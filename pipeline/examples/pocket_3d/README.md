@@ -1,0 +1,8 @@
+# pocket_3d: first LIFE WITH vs WITHOUT reel in LOW-POLY 3D (2026-11-28 19:00)
+Kit v3 on top of `forgotfri_3d` (copy lib3d.js + stage3d.js + NEW `home3d.js`; build3d.sh concatenates `lib3d.js stage3d.js home3d.js scenes3d.js`):
+- set `home` (x=500): family kitchen-living room. Living zone (mustard sofa facing +z, cushions + throw, rug, side table, floor lamp, TV with flickering screen, frames, big window with two sky textures that drift + an animated RAIN overlay, curtains) and kitchen zone (teal cabinets + tiles, hob + red kettle, sink, fridge with magnets + kid drawing, dining table + 2 chairs, swaying pendant lamp, wall calendar SAT, wall clocks 8:40 / 9:00).
+- `homeMood('grey'|'gold',t)` = one call per shot: grey rainy morning (cool hemi, weak sun, rain on) vs golden sunny (warm key light), also animates sky/rain/lamp/TV/plant.
+- props: `PIGGY` (piggy bank), `INVOICE` (kid's handwritten bill, canvas texture) + torn halves `INV_L/INV_R`, `CALC`, `COIN3`; all auto-hidden by begin3d.
+- cast helpers: `addCurly(c,col)`, `addBeard(c,col)`, `handPos(c,'R'|'L')`, `scr3(x,y,z)` (3D point → screen px, for 2D sweat drops, sparkles, voice rings at a hand). Cast: `DAD` (plum jumper, beard, side hair) + `LEO` (curly hair, glasses, orange tee; use s:.66).
+- shots: POV pull-out from Dad's eyes onto the invoice (hook), week-counter pill montage, 2D invoice card + OVERDUE stamp, sofa voice note + memo() hop, crane down from the 9:00 clock into a tracking walk + coin arc into the piggy, payoff in A's framing torn invoice. Dedicated cover shot sh(1000) (faces below the title band). 28.5 s rendered in ~5 min.
+Lesson: camera 3.5-4.5 units from a seated adult; with a kid in front, put the camera on the side the kid is NOT on or he blocks Dad.

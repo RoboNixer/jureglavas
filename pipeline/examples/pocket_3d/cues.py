@@ -1,0 +1,8 @@
+beat(0,DUR,turn=T('s3'),seed=319,key=54)
+add(sfx,whoosh(.35),T('s1')-.12,.35)
+add(sfx,whoosh(.35),T('s2')-.12,.35)
+add(sfx,whoosh(.45),T('s3')-.12,.4)
+add(sfx,whoosh(.35),T('s3')+2.13,.35)
+add(sfx,whoosh(.45),T('s4')-.12,.4)
+add(sfx,whoosh(.45),T('p1')-.1,.4)
+chime(T('cta'))

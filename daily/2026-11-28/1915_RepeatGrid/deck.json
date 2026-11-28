@@ -1,0 +1,67 @@
+{
+"theme": "ledger",
+"slides": [
+{
+"type": "cover",
+"bg": "cream",
+"foot": true,
+"kicker": "Weekly promises",
+"title": "Stop paying *interest* on your promises",
+"sub": "5 things to put on repeat. Swipe →"
+},
+{
+"type": "timeline",
+"kicker": "Your week, on repeat",
+"title": "Say it once. *Every week.*",
+"rows": [
+[
+"MON 19:00",
+"Bins out 🗑️"
+],
+[
+"WED 18:30",
+"Call Grandma 📞"
+],
+[
+"FRI 17:00",
+"Water the plants 🪴"
+],
+[
+"SAT 09:00",
+"Pocket money 💶",
+1
+],
+[
+"SUN 20:00",
+"Pack school bags 🎒"
+]
+],
+"sub": "Repeats until you say stop."
+},
+{
+"type": "tip",
+"n": "🔁",
+"title": "How to set one",
+"me": "Every Saturday at 9, remind me: Leo's pocket money",
+"reply": "✅ Got it! Every Saturday · 09:00 🔁",
+"note": "Text it or send a voice note. Reply *snooze* and it comes back in 10 minutes."
+},
+{
+"type": "tip",
+"n": "👵",
+"title": "Or remind someone else",
+"me": "Every Wednesday at 18:30, remind Mum: call Grandma",
+"reply": "✅ Got it! I'll remind Mum every Wednesday at 18:30 🔁",
+"note": "She taps *Accept* once. No app, no account for her."
+},
+{
+"type": "cta",
+"title": "No more IOUs",
+"lines": [
+"Memopai lives in your WhatsApp.",
+"You say it once. It remembers every week."
+],
+"button": "memopai.com"
+}
+]
+}

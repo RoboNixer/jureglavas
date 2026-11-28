@@ -1,0 +1,54 @@
+{
+ "total": 28.35,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 2.872,
+   "text": "Dad... that's six Saturdays. You owe me \u20ac12.",
+   "tag": "h1",
+   "voice": "kid"
+  },
+  {
+   "t0": 3.052,
+   "t1": 7.249,
+   "text": "Saturday's pocket-money day. You always say: later... and then it slips your mind.",
+   "tag": "s1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 7.409,
+   "t1": 9.351,
+   "text": "By week six, he's charging interest.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.571,
+   "t1": 15.534,
+   "text": "So you voice-note Memopai, the reminder contact in your WhatsApp: every Saturday at nine, pocket money.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 15.713,
+   "t1": 19.601,
+   "text": "Next Saturday, nine o'clock, it pings. You pay him before he even asks.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 19.901,
+   "t1": 23.07,
+   "text": "Same dad. Same Saturday. Zero invoices.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.42,
+   "t1": 26.747,
+   "text": "Promised something every week? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

@@ -107,10 +107,20 @@ body{width:%(W)dpx;height:%(H)dpx;overflow:hidden;font-family:'Inter Display',In
 .opt b{position:absolute;left:34px;top:50%%;transform:translateY(-50%%);width:90px;height:90px;border-radius:50%%;display:flex;align-items:center;justify-content:center;font-size:52px;color:#fff;background:#ef5350}
 .opt.y b{background:#16a352}.opt.y{outline:8px solid #39ff88}
 .orx{text-align:center;font-size:60px;font-weight:900;margin-top:34px;opacity:.9}
+/* ---- 2026-11-28 19:00: theme ledger (kid's lined notebook, red margin) + type timeline (a week on repeat) ---- */
+.ledger{background:#fffdf3 repeating-linear-gradient(180deg,transparent 0,transparent 62px,#cfe0f3 62px,#cfe0f3 65px);color:#1d3c7a}
+.ledger:after{content:'';position:absolute;top:0;bottom:0;left:64px;width:4px;background:#f19a9a}
+.ledger .kicker{background:#c0392b;color:#fff}.ledger .hl{background:#ffe066;color:#1d3c7a}.ledger .num{background:#c0392b}
+.ledger .title{color:#c0392b}
+.tl .row{display:flex;align-items:center;gap:26px;margin-top:26px;background:#fff;border:4px solid #1d3c7a;border-radius:30px;padding:20px 28px;box-shadow:8px 8px 0 #1d3c7a;font-size:44px;font-weight:800;line-height:1.15}
+.tl .row b{flex:0 0 auto;background:#1d3c7a;color:#fff;border-radius:18px;padding:10px 16px;font-size:36px;min-width:150px;text-align:center}
+.tl .row i{flex:0 0 auto;margin-left:auto;font-style:normal;font-size:40px}
+.tl .row.hot{background:#fff4c2;border-color:#c0392b;box-shadow:8px 8px 0 #c0392b}.tl .row.hot b{background:#c0392b}
+.tl .title{font-size:80px}
 """
 
 THEMES = {'classic': ('purple', 'cream'), 'night': ('night', 'night'), 'sunset': ('sunset', 'peach'), 'paper': ('paper', 'paper'),
-          'poster': ('poster', 'poster'), 'mint': ('green', 'mint'), 'chat': ('chatbg', 'chatbg'), 'frost': ('frost', 'ice')}
+          'poster': ('poster', 'poster'), 'mint': ('green', 'mint'), 'chat': ('chatbg', 'chatbg'), 'frost': ('frost', 'ice'), 'ledger': ('ledger', 'ledger')}
 
 def page(sl, i, n, tall, theme='classic'):
     th = THEMES.get(sl.get('theme', theme), THEMES['classic']); D, L = th
@@ -163,6 +173,10 @@ def _page(sl, i, n, tall, D, L):
         return (f'<div class="s {D} tot"><div class="pad"><span class="kicker" style="align-self:center">{esc(sl.get("kicker","This or that?"))}</span><div class="title">{hl(sl["title"])}</div>'
                 f'<div class="opt"><b>A</b>{hl(sl["a"])}</div><div class="orx">or</div><div class="opt y"><b>B</b>{hl(sl["b"])}</div>'
                 f'<div class="sub" style="text-align:center">{hl(sl.get("sub",""))}</div>{_btn(sl)}</div>{foot}</div>')
+    if t == 'timeline':  # 2026-11-28: a week of recurring reminders, rows = [day, text, hot?]
+        rows = ''.join(f'<div class="row{" hot" if len(r)>2 and r[2] else ""}"><b>{esc(r[0])}</b><span>{hl(r[1])}</span><i>🔁</i></div>' for r in sl.get('rows', []))
+        return (f'<div class="s {L} tl"><div class="pad"><span class="kicker">{esc(sl.get("kicker","On repeat"))}</span><div class="title" style="margin-top:24px">{hl(sl["title"])}</div>{rows}'
+                f'<div class="sub">{hl(sl.get("sub",""))}</div>{_btn(sl)}</div>{foot}</div>')
     raise ValueError(t)
 
 def _btn(sl): return f'<div class="btn">{esc(sl["button"])}</div>' if sl.get('button') else ''
