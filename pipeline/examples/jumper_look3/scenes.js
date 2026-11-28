@@ -1,75 +1,87 @@
-// 2026-11-23 12:00 PRODUCTIVITY — "Friday, after school. Your kid walks out. No jumper. Again."
-// craft ladder: sm({jumper}) school jumper, jumper3(), lostbox3() (look3.js)
-const YOU={hair:'curl'};
-const KID={hair:'spike',hairc:'#5a3a22'};
-const TEE={tee:'#f4f1ea',num:''};
+// 2026-11-28 20:00 STORY 2 — "'Mum! I'm the only one not in a Christmas jumper!'"
+// craft ladder (look3.js): sm o.xmas (+o.lights) Christmas jumper, sm hair 'puffs', playground3(), kidCrowd3(), schoolLetter3(), radiator3(), bookbagDive3()
+const YOU={hair:'bun',hairc:'#3b2618',col:'#f3d2b4',puffer:'#2f8a7a',lashes:1};
+const KID={hair:'puffs',hairc:'#1e1714',col:'#8d5a3b',lashes:1};
+const SIT={legL:82,kneeL:82,legR:-82,kneeR:-82};
 const HD=(y,s)=>y-767*s;
-function phoneH(hx,hy,rot=-.15,on=0,col='#25d366'){X.save();X.translate(hx,hy-30);X.rotate(rot);if(on)glow(0,0,130,'130,240,160',.4);rr(-36,-62,72,124,12,'#1b1b1f',5);rr(-28,-52,56,104,7,on?col:'#3a4a66',0);X.restore()}
-function emo(x,y,e,s=1,a=1){if(a<=0||s<=0)return;X.save();X.globalAlpha=C(a);X.translate(x,y);X.scale(s,s);X.shadowColor='rgba(0,0,0,.25)';X.shadowBlur=14;circ(0,0,62,'#fff',6);X.shadowColor='transparent';X.font="64px 'Noto Color Emoji'";X.textAlign='center';X.textBaseline='middle';X.fillText(e,0,4);X.restore()}
-// cold breeze: a few autumn leaves drifting across
-function leaves(t,a=1){X.save();X.globalAlpha=a;for(let k=0;k<7;k++){const q=((t*.18+k/7)%1),x=-80+q*1240,y=520+k*120+Math.sin(t*2+k)*40;X.save();X.translate(x,y);X.rotate(t*2+k);ell(0,0,22,11,k%2?'#e8913a':'#c9612f',3);X.restore()}X.restore()}
-function gate(t,o={}){school(t,{h:o.h||3,m:o.m==null?35:o.m,warm:o.warm});if(o.cold){X.save();X.globalAlpha=.22;X.fillStyle='#8aa0c0';X.fillRect(-300,-300,1700,2400);X.restore();leaves(t,.9)}else psun(880,300,70,t)}
-// A: frame 1 = Friday 15:35 at the school gate: your kid comes down the steps in a T-shirt, shivering; you, coffee in hand, look at his arms
-function shotA(t,r,lab,cv){if(cv)cam(540,1040,1.06,t,0);else cam(540,1040,lerp(1.05,1.11,C(r/4)),t,.1);
- gate(t,{cold:1});
- const shv=Math.sin(t*40)*3,wk=cv?null:(r<1.6?t:null),kx=cv?380:lerp(330,390,C(r/1.6)),noticed=cv||r>1.9;
- kidbag(kx+shv,1800,1.0,'#ffb02e',1);
- sm(kx+shv,1800,1.0,Object.assign({t,walk:wk,eyes:'open',lid:.1,brow:'flat',mouth:'smile',look:[.6,.1],armL:150,bendL:-150,armR:150,bendR:-150},KID,TEE));
- sm(760,1820,1.16,Object.assign({t,flip:1,eyes:'open',brow:noticed?'up':'flat',mouth:noticed?'o':'smile',look:[-.6,.35],armR:100,bendR:-100,holdR:(hx,hy)=>pmug(hx,hy+20,1.0,'#ffd23f'),armL:20,bendL:10},YOU));
- if(lab)label3('You, Friday 15:35 🧐',C(r/.2))}
-sh(0,(t,r)=>shotA(t,r,1));
-// B: close on the kid: big happy shrug 'What jumper?'
-sh(T('k1')-.08,(t,r)=>{cam(470,1000,lerp(1.32,1.38,C(r/1.2)),t,.1);
- gate(t,{cold:1});
- kidbag(430,1800,1.0,'#ffb02e',1);
- sm(430,1800,1.0,Object.assign({t,eyes:'happy',brow:'up',mouth:'grin',talk:r<.9?t:null,armR:150,bendR:-40,armL:-150,bendL:40,tilt:6,look:[.4,0]},KID,TEE));
- label3('Your kid 🤷',C(r/.2))});
-// C: the lost-property crate; a jumper drops onto the heap at each price step: €25 → €50 → €75
-const C0=T('r1')-.08,CS=[.15,1.15,2.15];
-sh(C0,(t,r)=>{cam(560,1080,lerp(1.04,1.1,C(r/3.6)),t,.1);
- proom(t,{win:null,frame:[230,560],plant:0,lamp:0,wall:'#dfeee4',wall2:'#c8dfd0',floor:'#b9b2a6',floor2:'#a39c90'});
- // coat pegs on the wall: all empty
- for(let k=0;k<4;k++){const px=300+k*170;rr(px-50,700,100,26,8,'#9a7b5a',5);circ(px,740,14,'#6b4a35',4)}
- let n=6,fall=null;for(let i=0;i<3;i++){if(r>CS[i]+.45)n++;else if(r>CS[i]){fall=C((r-CS[i])/.45);break}}
- lostbox3(620,1720,1.12,{n,t});
- if(fall!=null)jumper3(620+60*(1-fall),lerp(560,1720-300*1.12-600*1.12+80,eo(fall)),.78,{rot:lerp(-1.2,.2,fall),drape:.8,tag:1});
- const step=CS.filter(c=>r>c).length;
- sm(250,1860,1.0,Object.assign({t,eyes:'open',brow:'worried',mouth:'wavy',sweat:step>=3,look:[.7,.2],armR:160,bendR:-170,armL:20,bendL:10},YOU));
- const lab=['Lost property €25','Lost property €50','Lost property €75 💸'][Math.max(0,step-1)];
- const k=CS[Math.max(0,step-1)];label3(lab,step?C((r-k)/.15):0)});
-// D: that evening on the sofa: Memopai hops onto the sofa arm, you type, 👕 flies into the phone
-const D0=T('s2')-.45;
-sh(D0,(t,r)=>{cam(540,1010,lerp(1.03,1.08,C(r/5)),t,.1);
- proom(t,{win:780,plant:200,lamp:1,night:1,frame:[250,520],wall:'#e9d6bd',wall2:'#d6bd9c'});glow(220,800,600,'255,210,140',.4);
- psofa(560,1700,1.15,'#5a7fb5','#4a6a9a');
- const y=1830,s=1.14,hy=HD(y,s);
- sm(430,y,s,Object.assign({t,eyes:'open',brow:'up',mouth:'smirk',look:[.5,.35],armR:110,bendR:-110,holdR:(x,yy)=>phoneH(x+10,yy,.1,1),armL:110,bendL:-100},YOU));
- const mp=C((r-.05)/.5);if(mp>0){memo(800,1520,.8,{t,wave:mp>=1,hop:mp,glow:1});if(mp<1)sparkles(800,1220,mp,8,180)}
- const ft=3.0,fl=C((r-ft)/.9);if(r>ft-.35){if(fl<1){const px=lerp(240,600,eo(fl)),py=lerp(hy-430,hy+200,eo(fl))-Math.sin(fl*Math.PI)*60;emo(px,py,'👕',C((r-ft+.35)/.3)*(1-fl*.4))}else sparkles(600,hy+200,C((r-ft-.9)/.5),8,120,'#7cf0a0')}
- label3('Memopai 😎',C((r-.05)/.2))});
-// E: the chat: your message → confirmation → invite → he accepts
-sh(T('s3')-.05,(t,r)=>{NOFX=1;X.setTransform(1,0,0,1,0,0);const g=X.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#2a2f62');g.addColorStop(1,'#b98fd0');X.fillStyle=g;X.fillRect(0,0,1080,1920);glow(540,900,700,'140,220,255',.3);
- phoneUI(540,930,1.16,r,{typing:r>.3&&r<.6,list:[{a:0,me:1,text:'Every school day at 15:30, remind my son: bring your jumper 👕',time:'20:41'},{a:.6,me:0,text:'✅ Got it! Mon–Fri 15:30 → your son: 👕 Jumper! Before you leave.',time:'20:41'},{a:1.5,date:'Invite sent · no app needed'},{a:2.4,date:'✓ He tapped Accept'}]})});
-// F: next school day, 15:30 at the school door: his phone buzzes, he grabs the jumper off the bench and pulls it on
-const F0=T('k2')-1.0,NT=.15;
-sh(F0,(t,r)=>{cam(540,1040,lerp(1.05,1.1,C(r/2.4)),t,.12);
- gate(t,{h:3,m:30,cold:1});
- const ping=r>NT,grab=r>1.15,on=r>1.75;
- rr(770,930,120,30,10,'#6b4a35',5);circ(830,975,14,'#3a2a20',4);
- if(!grab)jumper3(830,985,.7,{rot:0,drape:1,tag:1});
- kidbag(520,1810,1.04,'#ffb02e',1);
- sm(520,1810,1.04,Object.assign({t,eyes:ping&&!on?'open':'happy',brow:'up',mouth:on?'grin':(ping?'o':'smile'),talk:r>1.0&&r<1.9?t:null,look:ping&&!grab?[0,.5]:[.6,.1],
-  armR:on?38:(grab?150:60),bendR:on?-10:(grab?-20:-50),holdR:grab&&!on?(hx,hy)=>jumper3(hx+20,hy-40,.7,{rot:.3,drape:1}):(!grab?(hx,hy)=>phoneH(hx,hy,0,ping&&Math.sin(t*24)>0):null),armL:on?38:30,bendL:on?-10:20},KID,on?{jumper:1}:TEE));
- if(ping)notif(338,C((r-NT)/.3)*(1-C((r-NT-1.6)/.25)),'Memopai','👕 Jumper! Before you leave.')});
-// G: same gate framing as A, warm sun: your kid walks out IN the jumper, you raise your coffee
-sh(T('p1')-.08,(t,r)=>{cam(540,1040,lerp(1.05,1.09,C(r/3.5)),t,.12);
- gate(t,{warm:1,h:3,m:35});
- const kx=lerp(330,400,C(r/1.6));
- kidbag(kx,1800,1.0,'#ffb02e',1);
- sm(kx,1800,1.0,Object.assign({t,walk:r<1.6?t:null,eyes:'happy',brow:'up',mouth:'grin',look:[.6,.1],armR:r>1.6?150:20,bendR:r>1.6?-40:10,armL:20,bendL:10,jumper:1},KID));
- sm(760,1820,1.16,Object.assign({t,flip:1,eyes:'happy',brow:'up',mouth:'smile',blush:r>1.2,look:[-.6,.3],armR:r>1.6?150:100,bendR:r>1.6?-40:-100,holdR:(hx,hy)=>pmug(hx,hy+20,1.0,'#ffd23f'),armL:20,bendL:10},YOU));
- if(r>1.7)sparkles(400,1200,C((r-1.7)/1.2),8,160);
- label3('You, sorted 😌',C(r/.2))});
+function phoneH(hx,hy,rot=-.15,on=0){X.save();X.translate(hx,hy-30);X.rotate(rot);if(on)glow(0,0,130,'130,240,160',.45);rr(-36,-62,72,124,12,'#1b1b1f',5);rr(-28,-52,56,104,7,on?'#25d366':'#3a4a66',0);X.restore()}
+function grade(c,a){X.save();X.setTransform(1,0,0,1,0,0);X.globalCompositeOperation='multiply';X.fillStyle=`rgba(${c},${a})`;X.fillRect(0,0,1080,1920);X.restore()}
+function brackets(x,y,w,h,p,col='#ff3b3b'){if(p<=0)return;const k=lerp(1.6,1,eo(p)),W=w*k,H=h*k,L=60;X.save();X.globalAlpha=C(p*2);X.strokeStyle=col;X.lineWidth=10;X.lineCap='round';
+ for(const[sx,sy]of[[-1,-1],[1,-1],[-1,1],[1,1]]){X.beginPath();X.moveTo(x+sx*W/2,y+sy*H/2-sy*L);X.lineTo(x+sx*W/2,y+sy*H/2);X.lineTo(x+sx*W/2-sx*L,y+sy*H/2);X.stroke()}X.restore()}
+// A: playground. Tight on her shouting, pull out to the crowd of jumpers + lock-on, pan to you at the railing with a coffee
+function shotA(t,r,cv,nol,happy){
+ const pull=cv?.85:eo(C((r-1.0)/1.5)),pan=cv?0:eo(C((r-3.0)/1.2));
+ if(happy)cam(lerp(500,560,eo(C(r/2.2))),lerp(1110,1150,eo(C(r/2.2))),lerp(1.15,1.03,eo(C(r/2.6))),t,.08);else cam(lerp(470,520,pull)+pan*110,lerp(1010,1150,pull),lerp(1.9,1.0,pull)+pan*.12,t,.08);
+ {const _pb=pblur;pblur=(px,fn)=>fn();playground3(t,{warm:happy,frost:!happy});pblur=_pb}
+ kidCrowd3(t,{gasp:happy&&r>.8});
+ const kx=happy?lerp(260,470,eo(C(r/1.6))):470;
+ sm(kx,1730,.8,Object.assign({t,walk:happy&&r<1.6?t:null,eyes:happy?'happy':'open',brow:happy?'up':'angry',mouth:happy?'grin':((!cv&&r<2.5)?'open':'frown'),talk:(!happy&&!cv&&r<2.5)?t:null,look:happy?[.3,-.2]:[.2,-.3],
+  armL:happy?150+Math.sin(t*7)*14:(r<2.5?40:-20),bendL:happy?-150:(r<2.5?-20:-130),armR:happy?30:(r<2.5?120:-20),bendR:happy?-20:(r<2.5?-40:-130),jumper:happy?'#c8323c':'#7a7f88',xmas:happy?1:0,lights:happy?1:0,blush:happy?1:0},KID));
+ if(happy)sparkles(kx,1300,C((r-.6)/.8),10,200,'#ffd23f');
+ sm(790,1790,.98,Object.assign({t,eyes:happy?'happy':'wide',brow:happy?'up':'worried',mouth:happy?'grin':'o',look:[-.7,.1],sweat:!happy&&r>3?1:0,
+  armL:happy?150+Math.sin(t*8)*10:60,bendL:happy?-140:-80,holdL:(x,y)=>{if(!happy)pmug(x+10,y+20,.9,'#c8323c')},armR:20,bendR:-20},YOU));
+ if(!happy&&!cv&&!nol)brackets(470,1340,330,560,C((r-1.6)/.4)*(1-C((r-3.0)/.3)));
+ if(!happy)grade('150,180,230',.16);else grade('255,210,160',.08);
+ if(cv||nol)return;
+ if(!happy){if(r>1.7&&r<3.1){X.save();X.setTransform(1,0,0,1,0,0);const pp=C((r-1.8)/.2);X.translate(540,560);X.scale(lerp(1.4,1,eo(pp)),lerp(1.4,1,eo(pp)));X.globalAlpha=pp;rr(-230,-50,460,100,50,'#c8323c',6);txt('NO JUMPER: 1',0,2,50,'#fff',0,'900 ');X.restore()}
+  if(r>3.3)label3('You, school run 😬',C((r-3.3)/.2))}
+ else{if(r>1.8)label3('You, sorted 😌',C((r-1.8)/.2))}}
+sh(0,(t,r)=>shotA(t,r));
+// B: the book bag on the playground floor: crumpled letter + an October banana (stink lines, a fly)
+const B0=T('b1')-.3;
+function bagShot(t,r){cam(lerp(520,560,eo(C(r/3))),lerp(1500,1560,eo(C(r/3))),lerp(1.35,1.6,eo(C(r/3.2))),t,.06);
+ {const _pb=pblur;pblur=(px,fn)=>fn();playground3(t,{frost:1});pblur=_pb;X.save();X.setTransform(1,0,0,1,0,0);X.fillStyle='rgba(225,232,242,.45)';X.fillRect(0,0,1080,1920);X.restore()}
+ X.fillStyle='rgba(200,208,220,.9)';X.fillRect(-200,1380,1500,700);
+ schoolbag3(560,1720,1.15,{col:'#7e57c2',open:1});
+ const up=eo(C((r-.3)/.5));
+ schoolLetter3(470,lerp(1640,1520,up),.62,{rot:-.18,crumple:1});
+ banana3(690,lerp(1660,1590,up),.8,{t,fossil:1});stink(690,1520,t,C((r-.8)/.4),.8);
+ const fx=690+Math.cos(t*5)*70,fy=1440+Math.sin(t*9)*30;circ(fx,fy,7,'#151515',0);X.save();X.globalAlpha=.6;ell(fx-6,fy-8,8,5,'#cfe6ff',0);ell(fx+6,fy-8,8,5,'#cfe6ff',0);X.restore();
+ grade('150,180,230',.14)}
+sh(B0,(t,r)=>{bagShot(t,r);label3('The book bag 🎒',C((r-.2)/.2))});
+// C: dive into the bag → Monday night kitchen: the letter falls out, the 🎄 thought, Memo hops on the table, the thought flies into the phone
+const C0=T('rw')-.3,DV=1.0,MP=2.9;
+sh(C0,(t,r)=>{if(r<DV){bagShot(t,3+r);bookbagDive3(r/DV*1.1);return}
+ const q=r-DV,tr=eo(C(q/4.6));cam(lerp(420,560,tr),1150,lerp(1.16,1.05,tr),t,.08);
+ proom(t,{win:520,night:1,lamp:300,wall:'#c9b49a',wall2:'#a8917a',floor:'#7a5a3e',floor2:'#5e432c',curtain:'#3f5a80',curtain2:'#2f4766'});
+ winFX(t,520,{snow:1});
+ wclock(860,640,.6,9,10);fridge3(150,1500,.9,{});
+ rr(250,1420,640,34,8,'#9a6a3a',6);rr(280,1454,24,260,4,'#7a4a2a',4);rr(836,1454,24,260,4,'#7a4a2a',4);
+ const fall=eo(C((q-.2)/.6));
+ schoolbag3(360,1420,.7,{col:'#7e57c2',open:1});
+ schoolLetter3(lerp(380,520,fall),lerp(1300,1380,fall),lerp(.2,.42,fall),{rot:lerp(-.8,.1,fall)});
+ const talk=q>2.6;
+ sm(640,1800,1.0,Object.assign({t,eyes:q>.8&&q<1.4?'wide':'open',brow:talk?'up':(q>.8?'up':'flat'),mouth:talk?'smile':(q>.8&&q<1.6?'o':'flat'),talk:talk?t:null,look:talk?[.3,-.3]:[-.6,.4],
+  armL:60,bendL:-60,armR:talk?140:40,bendR:talk?-130:-30,holdR:(x,y)=>{if(talk)phoneH(x,y,.2,1)},puffer:0,jumper:0,noshadow:1},YOU,SIT,{puffer:null}));
+ const hy=HD(1800,1.0),ta=C((q-1.0)/.3)*(1-C((q-2.7)/.2));
+ thought3(760,hy-200,140,ta,690,hy-90,(x,yy)=>{X.save();X.font="70px 'Noto Color Emoji'";X.textAlign='center';X.fillText('🎄',x,yy-10);X.restore();txt('jumper Thu',x,yy+62,32,'#151515',0,'900 ')});
+ const mp=C((q-(MP-DV))/.5);if(mp>0){memo(800,1420,.5,{t,hop:mp,glow:1});if(mp<1)sparkles(800,1310,mp,10,170)}
+ const fl=C((q-2.7)/.7);if(fl>0&&fl<1){X.save();X.font="74px 'Noto Color Emoji'";X.textAlign='center';X.fillText('🎄',lerp(760,700,eo(fl)),lerp(hy-200,hy+150,eo(fl))-Math.sin(fl*Math.PI)*60);X.restore()}
+ if(fl>=1)sparkles(700,hy+150,C((q-3.4)/.5),8,120,'#7cf0a0');
+ grade('120,130,200',.12);
+ if(q<MP-DV+.2)label3('You, Monday 21:10 🌙',C((q-.1)/.2));else label3('Memopai 😎 · in WhatsApp',C((q-(MP-DV)-.2)/.2))});
+// E: the WhatsApp chat (voice note → transcript → ✅)
+const E0=T('s2')-.15;
+sh(E0,(t,r)=>{NOFX=1;X.setTransform(1,0,0,1,0,0);const g=X.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#1f4a7a');g.addColorStop(1,'#2f8a5a');X.fillStyle=g;X.fillRect(0,0,1080,1920);glow(540,900,700,'255,230,180',.3);
+ for(let k=0;k<26;k++){const x=(k*173)%1080,y=((k*311)+t*90)%1920;circ(x,y,4+(k%3)*3,'rgba(255,255,255,.7)',0)}
+ const q=r+.6;phoneUI(540,930,1.16,q,{typing:q>1.3&&q<1.8,list:[{a:0,me:1,voice:1,dur:'0:04',pl:C(q/1),time:'21:11'},{a:.4,me:1,text:'"Wednesday at 7pm, remind me: Christmas jumper for tomorrow 🎄"',time:'21:11'},{a:1.8,me:0,text:'✅ Got it! Wed 19:00 → 🎄 Christmas jumper',time:'21:11'}]})});
+// F: Wednesday 19:00 living room: notification, you pull the jumper out of the loft box, she bounces, jumper onto the radiator
+const F0=T('s3')-.2,NT=.35;
+sh(F0,(t,r)=>{const wk=eo(C(r/3.2));cam(lerp(460,600,wk),1150,lerp(1.1,1.03,wk),t,.08);
+ proom(t,{win:820,night:1,lamp:200,wall:'#f0d9b8',wall2:'#dcbf98',floor:'#a8794e',floor2:'#86603c',curtain:'#c8553d',curtain2:'#a3402d'});
+ fairyLights3(-80,620,1180,620,60,t,16);
+ wclock(300,620,.7,7,0);
+ radiator3(740,1500,.72,{jumper:r>2.4?'#c8323c':null,t});
+ rr(330,1500,260,200,10,'#c8975a',7);rr(320,1480,280,40,6,'#b08048',6);txt('XMAS',460,1600,40,'#7a4a2a',0,'900 ');
+ const pull=C((r-1.0)/.5),hold=r>1.0&&r<2.4;
+ sm(560,1810,1.0,Object.assign({t,eyes:r>NT&&r<1.0?'wide':'happy',brow:'up',mouth:r>1.0?'grin':'o',look:r<1.0?[.2,-.4]:[-.3,.2],
+  armL:hold?150:(r<1.0?60:20),bendL:hold?-40:-60,holdL:(x,y)=>{if(hold){X.save();X.translate(x,y-40);X.rotate(Math.sin(t*6)*.08);X.fillStyle='#c8323c';X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.moveTo(-90,0);X.lineTo(90,0);X.lineTo(110,160);X.lineTo(-110,160);X.closePath();X.fill();X.stroke();X.strokeStyle='#fff';X.beginPath();for(let k=0;k<=8;k++)X.lineTo(-90+k*22.5,70+(k%2?-10:10));X.stroke();circ(0,30,12,'#ff2a2a',4);X.restore()}},
+  armR:r<1.0?120:30,bendR:r<1.0?-120:-20,holdR:(x,y)=>{if(r<1.0)phoneH(x,y,.3,r>NT)},puffer:0},YOU,{puffer:null}));
+ const hop=Math.abs(Math.sin(t*7))*(r>1.4?40:0);
+ sm(250,1800-hop,.72,Object.assign({t,eyes:'happy',brow:'up',mouth:r>1.4?'grin':'smile',look:[.6,-.2],armL:r>1.4?160:20,bendL:-20,armR:r>1.4?160:20,bendR:-20,jumper:'#7a7f88'},KID));
+ if(r>NT&&r<2.0)notif(338,C((r-NT)/.3)*(1-C((r-1.8)/.2)),'Memopai','🎄 Christmas jumper for tomorrow · 19:00');
+ if(r>2.0)label3('Wednesday, 19:00 ⏰',C((r-2.0)/.2))});
+// G: payoff = playground again, golden: she struts in, the lights blink, the crowd stares
+sh(T('p1')-.45,(t,r)=>shotA(t,r,0,0,1));
 sh(T('cta'),(t,r)=>endcard(t,r));
-// cover-only: frame 1 without overlays
-sh(1000,(t,r)=>shotA(t,3.0,0,1));
+sh(1000,(t,r)=>shotA(t,2.6,1));

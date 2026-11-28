@@ -57,8 +57,9 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
   X.beginPath();X.moveTo(...a);X.lineTo(...b);X.lineTo(...c);X.lineTo(...d);X.closePath();X.fill();X.stroke();
   X.fillStyle='rgba(0,0,0,.18)';X.beginPath();X.moveTo(...P(hip[0]-92,hip[1]+22));X.lineTo(...P(hip[0]+92,hip[1]+22));X.lineTo(...c);X.lineTo(...d);X.closePath();X.fill();
   X.strokeStyle='rgba(0,0,0,.25)';X.lineWidth=4*s;for(let k=-4;k<=4;k++){X.beginPath();X.moveTo(...P(hip[0]+k*20,hip[1]+24));X.lineTo(...P(hip[0]+k*20,hip[1]+58));X.stroke()}
+  if(o.xmas){xmasKnit3(P,neck,hip,s,t,o,OUT);X.restore()}else{
   X.strokeStyle=OUT;X.lineWidth=7*s;X.fillStyle='#ffffff';X.beginPath();X.moveTo(...P(neck[0]-50,neck[1]+20));X.lineTo(...P(neck[0],neck[1]+110));X.lineTo(...P(neck[0]+50,neck[1]+20));X.closePath();X.fill();X.stroke();
-  X.fillStyle=o.tie||'#c8323c';X.beginPath();X.moveTo(...P(neck[0]-10,neck[1]+40));X.lineTo(...P(neck[0]+10,neck[1]+40));X.lineTo(...P(neck[0]+6,neck[1]+100));X.lineTo(...P(neck[0]-6,neck[1]+100));X.closePath();X.fill();X.restore()}
+  X.fillStyle=o.tie||'#c8323c';X.beginPath();X.moveTo(...P(neck[0]-10,neck[1]+40));X.lineTo(...P(neck[0]+10,neck[1]+40));X.lineTo(...P(neck[0]+6,neck[1]+100));X.lineTo(...P(neck[0]-6,neck[1]+100));X.closePath();X.fill();X.restore()}}
  // craft ladder 2026-11-28 08:00: o.puffer (colour) = quilted puffer coat; o.tight=1 -> outgrown (ends at the belly, zip gapes open over a striped tee); o.sleeve 0..1 = sleeve length along the arm (.45 = stops above the elbow = too small, .9 = to the wrist)
  if(o.puffer&&!o.crawl){const pc=o.puffer===1?'#e53935':o.puffer,tg=o.tight?1:0;const yb=tg?hip[1]-30:hip[1]+95,wT=tg?62:96,wB=tg?70:104;
   const a=P(neck[0]-wT,neck[1]+18),b=P(neck[0]+wT,neck[1]+18),c=P(hip[0]+wB,yb),d=P(hip[0]-wB,yb);
@@ -84,12 +85,15 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
  // craft ladder 2026-11-17: o.veil = translucent bridal veil behind the head (+ tiny flower crown)
  if(o.veil){X.save();X.globalAlpha=.78;const vg=X.createLinearGradient(0,-R,0,R*3.2);vg.addColorStop(0,'#ffffff');vg.addColorStop(1,'rgba(240,244,255,.55)');X.fillStyle=vg;X.strokeStyle='rgba(150,160,190,.7)';X.lineWidth=5;X.beginPath();X.moveTo(-R*.7,-R*.9);X.quadraticCurveTo(-R*1.7,R*.6,-R*1.55,R*3.1);X.quadraticCurveTo(0,R*3.4,R*1.55,R*3.1);X.quadraticCurveTo(R*1.7,R*.6,R*.7,-R*.9);X.quadraticCurveTo(0,-R*1.35,-R*.7,-R*.9);X.fill();X.stroke();X.restore()}
  if(o.hair=='bun'){X.fillStyle=o.hairc||'#e2508a';X.strokeStyle=OUT;X.lineWidth=9;X.beginPath();X.arc(0,-R-34,52,0,7);X.fill();X.stroke()}
+ // craft ladder 2026-11-28 20:00: hair 'puffs' = two round afro puffs on top (bounce with t), front hairline like 'bun'
+ if(o.hair=='puffs'){const hp=o.hairc||'#1e1714';for(const d of[-1,1]){const by=-R*.86+Math.sin(t*6+d)*4;X.save();X.fillStyle=hp;X.strokeStyle=OUT;X.lineWidth=8;X.beginPath();for(let k=0;k<=16;k++){const a=k/16*Math.PI*2,rr0=58*(1+.07*Math.sin(k*2.3));X.lineTo(d*R*.66+Math.cos(a)*rr0,by+Math.sin(a)*rr0)}X.closePath();X.fill();X.stroke();X.fillStyle=o.tiec||'#e2353a';X.beginPath();X.ellipse(d*R*.5,by+40,20,12,d*.6,0,7);X.fill();X.stroke();X.restore()}}
  // craft ladder 2026-11-28 14:00: o.hair='braids' = two plaits hanging past the shoulders (hairc), bead ties (o.beadc), fringe cap drawn in front
  if(o.hair=='braids'){const hcB=o.hairc||'#2a1a14';for(const sd of [-1,1]){const sw=Math.sin(t*2.4+sd)*6;X.save();X.strokeStyle=OUT;X.lineWidth=7;for(let k=0;k<6;k++){const bx=sd*(R*.92+k*3)+sw*k/5,by=-R*.1+k*36;X.fillStyle=hcB;X.beginPath();X.ellipse(bx,by,22-k*1.2,24,sd*.3*(k%2?1:-1),0,7);X.fill();X.stroke()}
   const ex=sd*(R*.92+18)+sw,ey=-R*.1+6*36;X.fillStyle=o.beadc||'#ffd23f';X.beginPath();X.arc(ex,ey-6,13,0,7);X.fill();X.stroke();X.strokeStyle=hcB;X.lineWidth=8;line([[ex-6,ey+6],[ex-10,ey+34]],8,hcB);line([[ex+6,ey+6],[ex+8,ey+32]],8,hcB);X.restore()}}
  X.fillStyle=col;X.strokeStyle=OUT;X.lineWidth=10;X.beginPath();X.arc(0,0,R,0,7);X.fill();
  const g=X.createRadialGradient(-R*.35,-R*.45,R*.1,0,0,R*1.05);g.addColorStop(0,'rgba(255,255,255,.35)');g.addColorStop(.7,'rgba(255,255,255,0)');g.addColorStop(1,o.col?'rgba(0,0,0,.18)':'rgba(120,120,160,.22)');X.fillStyle=g;X.fill();X.stroke();
  if(o.hair=='braids'){X.save();X.fillStyle=o.hairc||'#2a1a14';X.strokeStyle=OUT;X.lineWidth=9;X.beginPath();X.moveTo(-R*.97,-R*.2);X.quadraticCurveTo(-R*.7,-R*1.2,0,-R*1.03);X.quadraticCurveTo(R*.7,-R*1.2,R*.97,-R*.2);X.quadraticCurveTo(R*.6,-R*.62,R*.08,-R*.6);X.lineTo(0,-R*.82);X.lineTo(-R*.08,-R*.6);X.quadraticCurveTo(-R*.6,-R*.62,-R*.97,-R*.2);X.closePath();X.fill();X.stroke();X.strokeStyle='rgba(255,255,255,.18)';X.lineWidth=5;X.beginPath();X.moveTo(-R*.5,-R*.8);X.quadraticCurveTo(-R*.3,-R*.95,-R*.1,-R*.9);X.stroke();X.restore()}
+ if(o.hair=='puffs'){X.fillStyle=o.hairc||'#1e1714';X.beginPath();X.moveTo(-R*.95,-R*.3);X.quadraticCurveTo(-R*.6,-R*1.2,0,-R*1.02);X.quadraticCurveTo(R*.6,-R*1.2,R*.95,-R*.3);X.quadraticCurveTo(R*.5,-R*.75,0,-R*.7);X.quadraticCurveTo(-R*.5,-R*.75,-R*.95,-R*.3);X.fill();X.stroke()}
  if(o.hair=='bun'){X.fillStyle=o.hairc||'#e2508a';X.beginPath();X.moveTo(-R*.95,-R*.3);X.quadraticCurveTo(-R*.6,-R*1.2,0,-R*1.02);X.quadraticCurveTo(R*.6,-R*1.2,R*.95,-R*.3);X.quadraticCurveTo(R*.5,-R*.75,0,-R*.7);X.quadraticCurveTo(-R*.5,-R*.75,-R*.95,-R*.3);X.fill();X.stroke()}
  if(o.veil){for(let k=-3;k<=3;k++){const a=-Math.PI/2+k*.28;X.fillStyle=k%2?'#ffd1dc':'#fff6c8';X.strokeStyle=OUT;X.lineWidth=4;X.beginPath();X.arc(Math.cos(a)*R*1.0,Math.sin(a)*R*1.0,15,0,7);X.fill();X.stroke()}}
  // craft ladder 2026-11-28 12:00: o.hair='afro' = big round afro behind/over the head (hairc colour)
@@ -2344,3 +2348,73 @@ function noteCat3(x,y,s=1,o={}){cat3(x,y,s,o);const n=o.n??NOTE_SET.length,fly=o
  for(let i=0;i<n;i++){const [nx,ny,r,c,l]=NOTE_SET[i];const k=C((fly-i*.07)/.4);const wx=x+nx*s,wy=y+ny*s+Math.sin(t*3+i)*2;
   if(k>=1)continue;const ex=o.tx??x,ey=o.ty??y-900;const bx=lerp(wx,ex,eio(k)),by=lerp(wy,ey,eio(k))-Math.sin(k*Math.PI)*260;
   stickyNote3(bx,by,s*.62*(1-k*.6),r+k*6,c,l,{a:1-C((k-.8)/.2)})}}
+
+// craft ladder 2026-11-28 20:00 (Christmas jumper day): sm option o.xmas = knitted CHRISTMAS JUMPER on top of o.jumper (colour) instead of the school V-neck:
+//   crew neck rib, white zigzag knit band, snowflakes, reindeer face with a red nose; o.lights=1 adds a blinking fairy-light string across the chest.
+//   playground3(t,{warm,frost}) winter school playground set; kidCrowd3(t,{warm,kids}) background kids in jumpers; bookbagDive3(p) dive-into-the-bag transition;
+//   schoolLetter3(x,y,s,{rot,crumple,title}) school letter; radiator3(x,y,s,{jumper}) radiator with a jumper warming on it.
+function xmasKnit3(P,neck,hip,s,t,o,OUT){
+ const q=(x,y)=>P(x,y),cy=(neck[1]+hip[1])/2;X.save();
+ X.strokeStyle='rgba(255,255,255,.9)';X.lineWidth=7*s;X.beginPath();for(let k=0;k<=12;k++){const xx=neck[0]-88+k*14.6,yy=cy-40+(k%2?-14:14);X.lineTo(...q(xx,yy))}X.stroke();
+ X.beginPath();for(let k=0;k<=12;k++){const xx=hip[0]-90+k*15,yy=hip[1]+4+(k%2?-12:12);X.lineTo(...q(xx,yy))}X.stroke();
+ X.fillStyle='#fff';for(const [dx,dy] of [[-58,-120],[58,-120],[-62,-6],[62,-6]]){const[a,b]=q(neck[0]+dx,cy+dy+40);X.save();X.translate(a,b);for(let k=0;k<3;k++){X.rotate(Math.PI/3);X.fillRect(-12*s,-2.5*s,24*s,5*s)}X.restore()}
+ const[rx,ry]=q((neck[0]+hip[0])/2,cy+18);X.save();X.translate(rx,ry);X.scale(s,s);
+ X.strokeStyle='#6b3f22';X.lineWidth=6;X.beginPath();X.moveTo(-16,-24);X.lineTo(-30,-50);X.lineTo(-40,-46);X.moveTo(-30,-50);X.lineTo(-26,-62);X.moveTo(16,-24);X.lineTo(30,-50);X.lineTo(40,-46);X.moveTo(30,-50);X.lineTo(26,-62);X.stroke();
+ X.fillStyle='#9a6a3a';X.strokeStyle=OUT;X.lineWidth=4;X.beginPath();X.ellipse(0,0,26,32,0,0,7);X.fill();X.stroke();
+ X.fillStyle='#151515';X.beginPath();X.arc(-9,-8,4,0,7);X.arc(9,-8,4,0,7);X.fill();
+ const np=o.lights?(.6+.4*Math.sin(t*8)):1;X.fillStyle='#ff2a2a';X.shadowColor='rgba(255,60,60,'+np+')';X.shadowBlur=o.lights?24:0;X.beginPath();X.arc(0,16,11,0,7);X.fill();X.shadowBlur=0;X.restore();
+ const[c1x,c1y]=q(neck[0],neck[1]+22);X.fillStyle='rgba(255,255,255,.95)';X.strokeStyle=OUT;X.lineWidth=5*s;X.beginPath();X.ellipse(c1x,c1y,48*s,16*s,0,0,7);X.fill();X.stroke();
+ if(o.lights){const cols=['#ff4d4d','#ffd23f','#4dd2ff','#7cf07c','#ff7ae0'];X.strokeStyle='#1d5a2a';X.lineWidth=4*s;X.beginPath();const pts=[];for(let k=0;k<=8;k++){const xx=neck[0]-84+k*21,yy=neck[1]+70+Math.sin(k/8*Math.PI)*46;pts.push(q(xx,yy));X.lineTo(...q(xx,yy))}X.stroke();
+  pts.forEach((pp,k)=>{const on=Math.sin(t*7+k*1.7)>-.2,c=cols[k%5];X.save();if(on){X.shadowColor=c;X.shadowBlur=26*s}X.fillStyle=on?c:'#555';X.beginPath();X.ellipse(pp[0],pp[1]+8*s,7*s,10*s,0,0,7);X.fill();X.restore()})}
+ X.restore()}
+function playground3(t,o={}){const w=o.warm;
+ psky(w?'#ffb27a':'#8ec5f2',w?'#ffd9a8':'#d7ecff',w?'#fff0d6':'#f4fbff',980);
+ pblur(3,()=>{pclouds(t,230,w?'#fff3e0':'#fbfbff',w?'#f6d0b0':'#d9e2f0',4,0);});
+ // distant rooftops
+ for(let k=0;k<7;k++){const hx=-300+k*260;rr(hx,840-(k%3)*40,220,300,4,w?'#c89a8a':'#a9b8cc',0);path(()=>{X.moveTo(hx-10,850-(k%3)*40);X.lineTo(hx+110,760-(k%3)*40);X.lineTo(hx+230,850-(k%3)*40);X.closePath()},w?'#9a6a5a':'#7c8aa0',0)}
+ // school building
+ const g=X.createLinearGradient(0,560,0,1300);g.addColorStop(0,w?'#e08a5e':'#c9734f');g.addColorStop(1,w?'#c0643f':'#a5583a');X.fillStyle=g;X.fillRect(-500,600,2100,700);
+ X.save();X.globalAlpha=.16;X.strokeStyle='#4a1f12';X.lineWidth=3;for(let y=620;y<1300;y+=40){X.beginPath();X.moveTo(-500,y);X.lineTo(1600,y);X.stroke()}X.restore();
+ rr(-520,570,2160,50,6,'#7a3a26',6);
+ for(let k=0;k<6;k++){const wx=-380+k*360;if(Math.abs(wx+110-540)<200)continue;rr(wx,700,220,240,10,'#f5efe2',7);rr(wx+14,714,192,212,5,w?'#ffe3a0':'#bfe0f5',0);
+  if(w)glow(wx+110,820,160,'255,220,140',.35);
+  X.fillStyle='#fff';for(let j=0;j<3;j++){const sx=wx+50+j*60,sy=760+Math.sin(t*1.5+j+k)*6;X.save();X.translate(sx,sy);X.rotate(t*.3+j);for(let m=0;m<3;m++){X.rotate(Math.PI/3);X.fillRect(-16,-3,32,6)}X.restore()}
+  line([[wx+110,714],[wx+110,926]],7,'#f5efe2')}
+ rr(380,640,320,80,18,'#1f5a3a',7);txt('SCHOOL',540,682,52,'#fff',0,'900 ');
+ rr(420,740,240,420,18,'#5a3a26',8);rr(436,756,100,396,10,'#c8323c',5);rr(544,756,100,396,10,'#c8323c',5);
+ // wreath on the door
+ X.save();X.strokeStyle='#2f7a3a';X.lineWidth=22;X.beginPath();X.arc(540,850,46,0,7);X.stroke();X.fillStyle='#e2353a';X.beginPath();X.arc(540,896,12,0,7);X.fill();X.restore();
+ bunting(t,600,40);
+ // xmas tree by the door
+ xtree(220,1320,.9,t);
+ // fence + playground
+ X.fillStyle=w?'#d8b89a':'#c4cdd8';X.fillRect(-500,1300,2100,800);
+ X.save();X.globalAlpha=.5;X.strokeStyle='#fff';X.lineWidth=12;X.beginPath();X.ellipse(540,1640,420,110,0,0,7);X.stroke();X.restore();
+ for(let k=0;k<4;k++){const hx=180+k*240;X.save();X.globalAlpha=.55;X.strokeStyle=['#ffd23f','#4dd2ff','#ff7ae0','#7cf07c'][k];X.lineWidth=8;X.strokeRect(hx-50,1440,100,70);X.restore()}
+ if(o.frost){X.save();X.globalAlpha=.35;X.fillStyle='#fff';for(let k=0;k<60;k++){const x=(k*137)%1500-200,y=1300+(k*71)%600;X.beginPath();X.ellipse(x,y,26,6,0,0,7);X.fill()}X.restore()}
+ // railing
+ X.strokeStyle=w?'#3a5a3a':'#2f4a5a';X.lineWidth=9;X.beginPath();X.moveTo(-500,1240);X.lineTo(1600,1240);X.moveTo(-500,1300);X.lineTo(1600,1300);X.stroke();for(let x=-480;x<1600;x+=60){X.beginPath();X.moveTo(x,1230);X.lineTo(x,1310);X.stroke()}
+ // a robin on the railing
+ const bx=880+Math.sin(t*.7)*10,hop=Math.abs(Math.sin(t*5))*(Math.sin(t*.9)>.6?10:0);X.save();X.translate(bx,1222-hop);ell(0,0,24,18,'#7a5a3a',4);ell(10,4,13,10,'#e2533a',0);circ(16,-10,11,'#7a5a3a',4);circ(19,-12,2.5,'#111',0);path(()=>{X.moveTo(27,-10);X.lineTo(36,-7);X.lineTo(27,-5);X.closePath()},'#e8a83a',0);X.restore();
+ if(w)glow(900,320,900,'255,190,120',.35);else{glow(860,280,800,'255,250,225',.3);psnow(t,.35,40)}}
+// kidCrowd3(t,o): 5 background kids in Christmas jumpers milling about (smaller, behind the hero); o.kids = scale, o.gasp=1 -> they all turn and stare (for the payoff)
+function kidCrowd3(t,o={}){const s=o.kids||.62,cols=['#c8323c','#2f7a3a','#e0a43a','#3a6ac8','#9a3ac8'],hairs=['bun','spike','mop','curl','braids'],hc=['#e2508a','#151515','#d8662a',null,'#2a1a14'],sk=['#ffffff','#f2c9a0','#8d5a3b','#ffffff','#c08457'];
+ const xs=[150,330,760,930,560];
+ for(let k=0;k<5;k++){const x=xs[k]+Math.sin(t*.8+k*2)*40,y=1440-(k==4?40:0);
+  sm(x,y,s*(k==4?.9:1),{t:t+k,walk:o.gasp?null:t+k*.4,hair:hairs[k],hairc:hc[k],col:sk[k],jumper:cols[k],xmas:1,eyes:o.gasp?'wide':'happy',mouth:o.gasp?'o':(k%2?'grin':'smile'),brow:o.gasp?'up':'flat',look:o.gasp?[(540-x)/400,.1]:[Math.sin(t+k)*.5,0],armR:o.gasp&&k%2?140:20+Math.sin(t*3+k)*10,bendR:o.gasp&&k%2?-60:-20,armL:20,noshadow:0,lashes:k==0||k==4?1:0})}}
+// schoolLetter3(x,y,s,o): crumpled school letter 'CHRISTMAS JUMPER DAY · THURSDAY'
+function schoolLetter3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);X.globalAlpha=.2;ell(8,180,170,16,'#000',0);X.globalAlpha=1;
+ rr(-150,-200,300,390,8,'#fffdf5',7);if(o.crumple){X.save();X.globalAlpha=.25;X.strokeStyle='#8a7a6a';X.lineWidth=3;for(const l of[[[-150,-60],[-20,-110],[150,-40]],[[-150,80],[40,30],[150,110]],[[-60,-200],[-20,0],[-80,190]]]){X.beginPath();l.forEach((p,i)=>i?X.lineTo(...p):X.moveTo(...p));X.stroke()}X.restore()}
+ rr(-120,-170,240,40,6,'#1f5a3a',0);txt('SCHOOL NEWS',0,-150,24,'#fff',0,'900 ');
+ txt('🎄',0,-80,70,'#111',0,'400 ');txt(o.title||'CHRISTMAS',0,0,36,'#c8323c',0,'900 ');txt('JUMPER DAY',0,40,36,'#c8323c',0,'900 ');
+ rr(-90,76,180,40,20,'#ffd23f',4);txt('THURSDAY',0,96,24,'#151515',0,'900 ');
+ X.fillStyle='rgba(0,0,0,.25)';for(let k=0;k<3;k++)X.fillRect(-110,138+k*16,220-k*50,6);X.restore()}
+// radiator3(x,y,s,o): white radiator under a window, o.jumper (colour) = a Christmas jumper draped on it warming, o.t for heat shimmer
+function radiator3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);rr(-200,-180,400,200,14,'#f4f4f2',7);for(let k=-3;k<=3;k++){rr(k*54-20,-170,40,180,14,'#ffffff',4)}
+ rr(-200,10,30,40,4,'#d9d9d6',5);rr(170,10,30,40,4,'#d9d9d6',5);
+ if(o.jumper){X.fillStyle=o.jumper;X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.moveTo(-150,-196);X.lineTo(150,-196);X.lineTo(170,-60);X.lineTo(-170,-60);X.closePath();X.fill();X.stroke();
+  X.strokeStyle='#fff';X.lineWidth=6;X.beginPath();for(let k=0;k<=12;k++)X.lineTo(-150+k*25,-130+(k%2?-12:12));X.stroke();circ(0,-160,14,'#ff2a2a',4)}
+ if(o.t!=null){X.save();X.globalAlpha=.35;X.strokeStyle='#fff';X.lineWidth=4;for(let k=0;k<3;k++){X.beginPath();for(let j=0;j<12;j++)X.lineTo(-80+k*80+Math.sin(o.t*4+j+k)*10,-220-j*12);X.stroke()}X.restore()}X.restore()}
+// bookbagDive3(p): screen-space dive into a dark bag opening (p 0..1): navy zip-mouth closes in, black at 1
+function bookbagDive3(p){if(p<=0)return;X.save();X.setTransform(1,0,0,1,0,0);const r=lerp(1400,0,eo(C(p)));X.fillStyle='#0d0f1c';X.beginPath();X.rect(0,0,1080,1920);X.ellipse(540,960,Math.max(1,r*.75),Math.max(1,r),0,0,Math.PI*2,true);X.fill('evenodd');
+ X.strokeStyle='#5b3fa8';X.lineWidth=40;X.beginPath();X.ellipse(540,960,Math.max(1,r*.75),Math.max(1,r),0,0,Math.PI*2);X.stroke();X.strokeStyle='#ffd23f';X.setLineDash([18,14]);X.lineWidth=8;X.stroke();X.restore()}
