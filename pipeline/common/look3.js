@@ -2329,3 +2329,18 @@ function examHall3(t,o={}){proom(t,{win:null,frame:null,plant:0,lamp:0,wall:'#e9
 // timer3(x,y,s,p,{t}) round 30-minute study timer ring (p = progress 0..1), screen-space friendly
 function timer3(x,y,s,p,o={}){X.save();X.translate(x,y);X.scale(s,s);circ(0,0,92,'#fff',7);X.strokeStyle='#e8e2d6';X.lineWidth=16;X.beginPath();X.arc(0,0,66,0,7);X.stroke();X.strokeStyle=p>=1?'#1faa59':'#ff8a3d';X.lineCap='round';X.beginPath();X.arc(0,0,66,-Math.PI/2,-Math.PI/2+Math.PI*2*C(p));X.stroke();
  const m=Math.max(0,Math.ceil(30*(1-C(p))));txt(p>=1?'✓':m+':00',0,4,p>=1?60:36,p>=1?'#1faa59':'#151515',0,'900 ');X.restore()}
+// ---- sticky-note kit (2026-11-28 18:00, example pipeline/examples/notecat_chalk/) ----
+// stickyNote3(x,y,s,rot,col,label,{curl,a}): square post-it with a curled corner, scribble lines and a short handwritten label (+emoji)
+function stickyNote3(x,y,s=1,rot=0,col='#ffe45c',label='',o={}){X.save();X.translate(x,y);X.rotate(rot);X.scale(s,s);X.globalAlpha=o.a??1;
+ X.fillStyle='rgba(0,0,0,.18)';X.fillRect(-56,-50,118,118);
+ X.fillStyle=col;X.beginPath();X.moveTo(-60,-60);X.lineTo(60,-60);X.lineTo(60,40);X.quadraticCurveTo(52,58,34,60);X.lineTo(-60,60);X.closePath();X.fill();X.strokeStyle='#151515';X.lineWidth=4;X.stroke();
+ X.fillStyle='rgba(0,0,0,.12)';X.beginPath();X.moveTo(60,40);X.quadraticCurveTo(44,44,34,60);X.quadraticCurveTo(52,58,60,40);X.fill();
+ X.fillStyle='rgba(0,0,0,.07)';X.fillRect(-60,-60,120,18);
+ if(label){X.fillStyle='#2a2a36';X.font="800 "+(label.length>6?22:28)+"px Inter,'Noto Color Emoji'";X.textAlign='center';X.textBaseline='middle';X.fillText(label,0,-6)}
+ X.strokeStyle='rgba(40,40,60,.45)';X.lineWidth=3;X.beginPath();X.moveTo(-40,26);X.quadraticCurveTo(-10,18,10,28);X.quadraticCurveTo(25,34,40,24);X.stroke();X.restore()}
+const NOTE_SET=[[-60,-150,.25,'#ffe45c','BINS'],[55,-90,-.2,'#ff9ec4','GRAN 🎂'],[-10,-40,.1,'#9fe0ff','DENTIST'],[-95,-380,-.3,'#b8f28a','PAY 💡'],[90,-420,.35,'#ffe45c','VET?'],[0,-470,-.08,'#ffb86b','MILK'],[-120,-260,.4,'#ff9ec4','CALL MUM'],[110,-230,-.35,'#9fe0ff','PARCEL']];
+// noteCat3(x,y,s,o): cat3 sitting, wearing your to-do list. o.fly 0..1 = notes peel off and fly to (o.tx,o.ty) world coords one by one; o.n = how many notes (default 8)
+function noteCat3(x,y,s=1,o={}){cat3(x,y,s,o);const n=o.n??NOTE_SET.length,fly=o.fly||0,t=o.t||0;
+ for(let i=0;i<n;i++){const [nx,ny,r,c,l]=NOTE_SET[i];const k=C((fly-i*.07)/.4);const wx=x+nx*s,wy=y+ny*s+Math.sin(t*3+i)*2;
+  if(k>=1)continue;const ex=o.tx??x,ey=o.ty??y-900;const bx=lerp(wx,ex,eio(k)),by=lerp(wy,ey,eio(k))-Math.sin(k*Math.PI)*260;
+  stickyNote3(bx,by,s*.62*(1-k*.6),r+k*6,c,l,{a:1-C((k-.8)/.2)})}}
