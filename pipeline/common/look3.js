@@ -2418,3 +2418,31 @@ function radiator3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);rr(-200,
 // bookbagDive3(p): screen-space dive into a dark bag opening (p 0..1): navy zip-mouth closes in, black at 1
 function bookbagDive3(p){if(p<=0)return;X.save();X.setTransform(1,0,0,1,0,0);const r=lerp(1400,0,eo(C(p)));X.fillStyle='#0d0f1c';X.beginPath();X.rect(0,0,1080,1920);X.ellipse(540,960,Math.max(1,r*.75),Math.max(1,r),0,0,Math.PI*2,true);X.fill('evenodd');
  X.strokeStyle='#5b3fa8';X.lineWidth=40;X.beginPath();X.ellipse(540,960,Math.max(1,r*.75),Math.max(1,r),0,0,Math.PI*2);X.stroke();X.strokeStyle='#ffd23f';X.setLineDash([18,14]);X.lineWidth=8;X.stroke();X.restore()}
+// craft ladder 2026-11-28 22:00 (Advent kit): adventWreath3(x,y,s,{t,h:[4 burn heights 0..1],lit:[4 bools],tags:[4 bools],num:p,cols}) pine wreath with 4 candles,
+// per-candle height (stub = burnt down, with wax drips), flickering flames + glow, swinging price tags on unused candles, number badges 1-4 popping in with p (0..4).
+// (x,y) = centre of the wreath ring on a table top. matchStrike3(x,y,s,{t,lit}) = a match (draw it in holdR), flame + tiny smoke.
+function _advFlame(x,y,t,k,s=1){const f=Math.sin(t*13+k*2)*2.5+Math.sin(t*7.3+k)*1.5;glow(x,y-16*s,95*s,'255,190,90',.55);X.save();X.translate(x,y);X.scale(s,s);
+ path(()=>{X.moveTo(f*.6,-46);X.quadraticCurveTo(16,-14,0,6);X.quadraticCurveTo(-16,-14,f*.6,-46)},'#ffb02e',3);path(()=>{X.moveTo(f*.3,-26);X.quadraticCurveTo(7,-8,0,3);X.quadraticCurveTo(-7,-8,f*.3,-26)},'#fff3b0',0);X.restore()}
+function adventWreath3(x,y,s=1,o={}){const t=o.t||0,H=o.h||[1,1,1,1],L=o.lit||[0,0,0,0],TG=o.tags||[0,0,0,0],cols=o.cols||['#7b2d8e','#7b2d8e','#e86aa6','#7b2d8e'];
+ X.save();X.translate(x,y);X.scale(s,s);X.globalAlpha=.22;ell(0,26,250,60,'#000',0);X.globalAlpha=1;
+ const ring=(front)=>{for(let k=0;k<44;k++){const a=k/44*Math.PI*2,sn=Math.sin(a);if(front?sn<-.05:sn>=-.05)continue;const px=Math.cos(a)*190,py=sn*-52;
+   const c=['#1f5f3a','#2b7a48','#17492c','#3a8f55'][k%4];X.save();X.translate(px,py);X.rotate(a*1.7);ell(0,0,34,15,c,3);X.strokeStyle='rgba(255,255,255,.16)';X.lineWidth=3;X.beginPath();X.moveTo(-30,0);X.lineTo(30,0);X.stroke();X.restore();
+   if(k%6==2){circ(px+10,py-8,10,'#d62839',3);circ(px+24,py,8,'#e63946',3)}if(k%11==5){X.save();X.translate(px-8,py+6);ell(0,0,16,24,'#7a4a2a',4);for(let j=-1;j<=1;j++)line([[-12,j*8],[12,j*8+4]],2,'#4a2a14');X.restore()}}};
+ ring(false);
+ const pos=[[-165,14],[-62,-38],[62,-38],[165,14]];const order=[1,2,0,3];
+ for(const i of order){const[px,py]=pos[i],hh=lerp(34,210,C(H[i])),w=56;X.save();X.translate(px,py);
+  const g=X.createLinearGradient(-w/2,0,w/2,0);g.addColorStop(0,cols[i]);g.addColorStop(.35,'#ffffff55');g.addColorStop(.36,cols[i]);g.addColorStop(1,'rgba(0,0,0,.25)');
+  rr(-w/2,-hh,w,hh,10,cols[i],6);X.fillStyle=g;X.globalAlpha=.55;X.fillRect(-w/2+6,-hh+6,w-12,hh-12);X.globalAlpha=1;
+  if(H[i]<.9){for(let d=0;d<3;d++){const dx=-18+d*17,dl=14+((d*37+i*11)%22);rr(dx-5,-hh,10,dl,5,'#f6e7ff',3)}ell(0,-hh,w/2-2,9,'#f3dcff',4)}
+  line([[0,-hh],[0,-hh-16]],4,'#222');
+  if(L[i])_advFlame(0,-hh-16,t,i,1);
+  if(TG[i]){const sw=Math.sin(t*2.6+i*1.3)*.22;X.save();X.translate(w/2-4,-hh*.62);X.rotate(sw);line([[0,0],[26,30]],2.5,'#333');X.translate(26,30);X.rotate(-.25);rr(-4,0,124,60,10,'#ffffff',4);circ(10,14,5,'#333',0);txt('€2.99',62,32,34,'#d62839',0);X.restore()}
+  if(o.num!=null){const pk=C((o.num-i)*2.2);if(pk>0){const sc=eo(pk)*(1+.25*Math.sin(C(pk)*Math.PI));X.save();X.translate(0,-hh-72);X.scale(sc,sc);circ(0,0,38,L[i]?'#ffd23f':'#ffffff',5);txt(String(i+1),0,2,44,'#151515',0);X.restore()}}
+  X.restore()}
+ ring(true);
+ // ribbon bow at the front
+ X.save();X.translate(0,52);path(()=>{X.moveTo(0,0);X.quadraticCurveTo(-60,-46,-74,-6);X.quadraticCurveTo(-60,30,0,0)},'#c1121f',5);path(()=>{X.moveTo(0,0);X.quadraticCurveTo(60,-46,74,-6);X.quadraticCurveTo(60,30,0,0)},'#c1121f',5);
+ path(()=>{X.moveTo(-8,4);X.lineTo(-34,62);X.lineTo(-14,56);X.lineTo(0,8)},'#a10e1a',4);path(()=>{X.moveTo(8,4);X.lineTo(34,62);X.lineTo(14,56);X.lineTo(0,8)},'#a10e1a',4);circ(0,0,14,'#e63946',4);X.restore();
+ X.restore()}
+function matchStrike3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);X.rotate(-.5);rr(-5,-90,10,100,4,'#f2d29b',3);circ(0,-92,10,'#c1121f',3);
+ if(o.lit){_advFlame(0,-96,t,7,.9);X.globalAlpha=.35;for(let k=0;k<3;k++){const u=(t*.8+k/3)%1;circ(Math.sin(u*6+k)*10,-150-u*90,8+u*14,'#bbbbbb',0)}X.globalAlpha=1}X.restore()}
