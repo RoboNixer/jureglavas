@@ -1,0 +1,96 @@
+{
+ "total": 43.26,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 2.699,
+   "text": "This man forgot his court date. Seven times.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 2.899,
+   "t1": 4.05,
+   "text": "So the court came to him.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 4.3,
+   "t1": 8.95,
+   "text": "Sunday, 9 a.m. Officer Gary carried in the bench, the flag, and the whole jury.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 9.11,
+   "t1": 11.205,
+   "text": "Order! Order in the living room!",
+   "tag": "j1",
+   "voice": "him"
+  },
+  {
+   "t0": 11.365,
+   "t1": 13.354,
+   "text": "Your Honour... I'll remember next time.",
+   "tag": "d1",
+   "voice": "him"
+  },
+  {
+   "t0": 13.514,
+   "t1": 17.26,
+   "text": "That's what you said the last six times. I wrote them all down.",
+   "tag": "j2",
+   "voice": "him"
+  },
+  {
+   "t0": 17.56,
+   "t1": 20.962,
+   "text": "So the judge grabbed his phone, and texted Memopai himself.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.562,
+   "t1": 26.519,
+   "text": "December 14, 8 a.m., it pings. And for once... he's early.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 26.869,
+   "t1": 28.291,
+   "text": "The courtroom is empty.",
+   "tag": "s4",
+   "voice": "her_w"
+  },
+  {
+   "t0": 28.491,
+   "t1": 29.617,
+   "text": "Uh... the judge forgot.",
+   "tag": "g1",
+   "voice": "gary"
+  },
+  {
+   "t0": 29.867,
+   "t1": 35.845,
+   "text": "So he texted Memopai one more time. The judge tapped Accept once... and the reminder went straight to him.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 37.045,
+   "t1": 38.339,
+   "text": "Your Honour... you're under arrest.",
+   "tag": "g2",
+   "voice": "gary"
+  },
+  {
+   "t0": 38.789,
+   "t1": 41.661,
+   "text": "Stop forgetting. Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
