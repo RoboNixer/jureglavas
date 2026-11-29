@@ -90,6 +90,8 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
  // craft ladder 2026-11-28 14:00: o.hair='braids' = two plaits hanging past the shoulders (hairc), bead ties (o.beadc), fringe cap drawn in front
  if(o.hair=='braids'){const hcB=o.hairc||'#2a1a14';for(const sd of [-1,1]){const sw=Math.sin(t*2.4+sd)*6;X.save();X.strokeStyle=OUT;X.lineWidth=7;for(let k=0;k<6;k++){const bx=sd*(R*.92+k*3)+sw*k/5,by=-R*.1+k*36;X.fillStyle=hcB;X.beginPath();X.ellipse(bx,by,22-k*1.2,24,sd*.3*(k%2?1:-1),0,7);X.fill();X.stroke()}
   const ex=sd*(R*.92+18)+sw,ey=-R*.1+6*36;X.fillStyle=o.beadc||'#ffd23f';X.beginPath();X.arc(ex,ey-6,13,0,7);X.fill();X.stroke();X.strokeStyle=hcB;X.lineWidth=8;line([[ex-6,ey+6],[ex-10,ey+34]],8,hcB);line([[ex+6,ey+6],[ex+8,ey+32]],8,hcB);X.restore()}}
+ // craft ladder 2026-11-29 12:00: o.hair='bob' = chin-length bob with a blunt fringe (hairc); back mass here, fringe after the head
+ if(o.hair=='bob'){X.save();X.fillStyle=o.hairc||'#7a3b1e';X.strokeStyle=OUT;X.lineWidth=9;X.beginPath();X.moveTo(-R*1.12,R*.55);X.quadraticCurveTo(-R*1.32,-R*.6,-R*.55,-R*1.12);X.quadraticCurveTo(0,-R*1.32,R*.55,-R*1.12);X.quadraticCurveTo(R*1.32,-R*.6,R*1.12,R*.55);X.quadraticCurveTo(R*.95,R*.72,R*.7,R*.6);X.lineTo(-R*.7,R*.6);X.quadraticCurveTo(-R*.95,R*.72,-R*1.12,R*.55);X.closePath();X.fill();X.stroke();X.restore()}
  X.fillStyle=col;X.strokeStyle=OUT;X.lineWidth=10;X.beginPath();X.arc(0,0,R,0,7);X.fill();
  const g=X.createRadialGradient(-R*.35,-R*.45,R*.1,0,0,R*1.05);g.addColorStop(0,'rgba(255,255,255,.35)');g.addColorStop(.7,'rgba(255,255,255,0)');g.addColorStop(1,o.col?'rgba(0,0,0,.18)':'rgba(120,120,160,.22)');X.fillStyle=g;X.fill();X.stroke();
  if(o.hair=='braids'){X.save();X.fillStyle=o.hairc||'#2a1a14';X.strokeStyle=OUT;X.lineWidth=9;X.beginPath();X.moveTo(-R*.97,-R*.2);X.quadraticCurveTo(-R*.7,-R*1.2,0,-R*1.03);X.quadraticCurveTo(R*.7,-R*1.2,R*.97,-R*.2);X.quadraticCurveTo(R*.6,-R*.62,R*.08,-R*.6);X.lineTo(0,-R*.82);X.lineTo(-R*.08,-R*.6);X.quadraticCurveTo(-R*.6,-R*.62,-R*.97,-R*.2);X.closePath();X.fill();X.stroke();X.strokeStyle='rgba(255,255,255,.18)';X.lineWidth=5;X.beginPath();X.moveTo(-R*.5,-R*.8);X.quadraticCurveTo(-R*.3,-R*.95,-R*.1,-R*.9);X.stroke();X.restore()}
@@ -101,6 +103,7 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
  // craft ladder 2026-11-29: o.hair='pigtails' = side-parted cap + two bunches with bobbles (hairc, tiec)
  if(o.hair=='pigtails'){X.save();X.fillStyle=o.hairc||'#c8602a';X.strokeStyle=OUT;X.lineWidth=8;for(const sd of[-1,1]){X.beginPath();X.ellipse(sd*R*1.12,-R*.1,R*.32,R*.5,sd*.5,0,7);X.fill();X.stroke();X.fillStyle=o.tiec||'#ff4f8b';X.beginPath();X.arc(sd*R*.92,-R*.42,R*.13,0,7);X.fill();X.stroke();X.fillStyle=o.hairc||'#c8602a'}
   X.beginPath();X.moveTo(-R*.97,-R*.25);X.quadraticCurveTo(-R*.7,-R*1.2,0,-R*1.03);X.quadraticCurveTo(R*.7,-R*1.2,R*.97,-R*.25);X.quadraticCurveTo(R*.5,-R*.7,R*.1,-R*.55);X.quadraticCurveTo(-R*.2,-R*.8,-R*.97,-R*.25);X.closePath();X.fill();X.stroke();X.restore()}
+ if(o.hair=='bob'){X.save();X.fillStyle=o.hairc||'#7a3b1e';X.strokeStyle=OUT;X.lineWidth=8;X.beginPath();X.moveTo(-R*.98,R*.1);X.quadraticCurveTo(-R*1.0,-R*1.08,0,-R*1.06);X.quadraticCurveTo(R*1.0,-R*1.08,R*.98,R*.1);X.quadraticCurveTo(R*.86,-R*.3,R*.78,-R*.42);X.lineTo(-R*.78,-R*.42);X.quadraticCurveTo(-R*.86,-R*.3,-R*.98,R*.1);X.closePath();X.fill();X.stroke();X.strokeStyle='rgba(255,255,255,.25)';X.lineWidth=6;X.beginPath();X.moveTo(-R*.5,-R*.85);X.quadraticCurveTo(-R*.1,-R*.98,R*.35,-R*.88);X.stroke();X.restore()}
  if(o.hair=='curl'){X.lineWidth=9;X.beginPath();X.moveTo(-14,-R+4);X.bezierCurveTo(-30,-R-50,30,-R-60,18,-R-24);X.stroke()}
  // craft ladder 2026-11-27 20:00: o.hair='mop' = shaggy messy mop with a jagged fringe + one bed-head tuft (hairc colour)
  if(o.hair=='mop'){X.save();X.fillStyle=o.hairc||'#d8662a';X.strokeStyle=OUT;X.lineWidth=8;X.lineJoin='round';X.beginPath();X.moveTo(-R*1.04,-R*.05);
@@ -2571,3 +2574,36 @@ function tablet3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.sc
  rr(-w/2-14,-h/2-14,w+28,h+28,26,'#1d1f26',6);X.save();X.beginPath();X.rect(-w/2,-h/2,w,h);X.clip();X.fillStyle='#0b0f17';X.fillRect(-w/2,-h/2,w,h);if(o.fn)o.fn(w,h);
  const g=X.createLinearGradient(-w/2,-h/2,w/2,h/2);g.addColorStop(0,'rgba(255,255,255,.14)');g.addColorStop(.5,'rgba(255,255,255,0)');X.fillStyle=g;X.fillRect(-w/2,-h/2,w,h);X.restore();
  X.fillStyle='#444';X.beginPath();X.arc(w/2+7,0,4,0,7);X.fill();X.restore()}
+
+// ===== craft ladder 2026-11-29 12:00 (empty-party kit, example pipeline/examples/party_look3/) =====
+// partyHat3(x,y,s,rot,col,stripe): striped cone party hat with a pompom, base centre at x,y (on a head: y = head top)
+function partyHat3(x,y,s=1,rot=-.12,col='#ff5a7a',stripe='#ffd23f'){X.save();X.translate(x,y);X.rotate(rot);X.scale(s,s);
+ X.save();X.beginPath();X.moveTo(-95,0);X.lineTo(0,-230);X.lineTo(95,0);X.closePath();X.fillStyle=col;X.fill();X.clip();
+ X.strokeStyle=stripe;X.lineWidth=26;for(let k=-3;k<4;k++){X.beginPath();X.moveTo(-160,k*70+40);X.lineTo(160,k*70-60);X.stroke()}X.restore();
+ X.beginPath();X.moveTo(-95,0);X.lineTo(0,-230);X.lineTo(95,0);X.closePath();X.strokeStyle='#151515';X.lineWidth=7;X.stroke();
+ for(let k=0;k<7;k++){const a=k/7*Math.PI*2;line([[0,-236],[Math.cos(a)*34,-236+Math.sin(a)*34]],8,k%2?'#ffffff':'#7cf0a0')}circ(0,-236,14,'#ffffff',4);X.restore()}
+// crown3(x,y,s,o): gold paper birthday crown (x,y = centre of the band, put it on the head top), o.num = number on the front, o.tilt
+function crown3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.tilt||0);X.scale(s,s);
+ X.fillStyle='#ffc93c';X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.moveTo(-120,40);X.lineTo(-120,-40);X.lineTo(-80,-10);X.lineTo(-40,-70);X.lineTo(0,-20);X.lineTo(40,-70);X.lineTo(80,-10);X.lineTo(120,-40);X.lineTo(120,40);X.closePath();X.fill();X.stroke();
+ X.fillStyle='rgba(255,255,255,.35)';X.fillRect(-112,8,224,10);
+ for(const[gx,gc]of[[-80,'#ff5a7a'],[80,'#4a8fe0']])circ(gx,18,11,gc,4);
+ if(o.num!=null)txt(String(o.num),0,26,52,'#c8323c',0,'900 ');X.restore()}
+// partyTable3(x,y,s,o): long party table with a spotty cloth, o.n plates + cups (12), o.cake (draws cake() in the middle), y = table-top
+function partyTable3(x,y,s=1,o={}){const t=o.t||0,n=o.n||12;X.save();X.translate(x,y);X.scale(s,s);
+ X.globalAlpha=.2;ell(0,330,640,40,'#000',0);X.globalAlpha=1;
+ for(const lx of[-560,560])rr(lx-14,40,28,290,6,'#8a5a36',5);
+ rr(-620,-30,1240,90,16,'#ffffff',7);
+ X.fillStyle='#ffffff';X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.moveTo(-620,-30);X.lineTo(620,-30);X.lineTo(620,150);for(let k=0;k<=24;k++)X.lineTo(620-k*1240/24,150+(k%2?18:0));X.closePath();X.fill();X.stroke();
+ for(let k=0;k<26;k++)circ(-590+(k*97)%1180,20+((k*53)%110),11,['#ff5a7a','#4a8fe0','#ffd23f','#7cc47c'][k%4],0);
+ const cs=['#ff5a7a','#4a8fe0','#ffd23f','#7cc47c','#b07ae0','#ff9a3c'];
+ for(let k=0;k<n;k++){const px=-560+k*(1120/(n-1));if(Math.abs(px)<150)continue;ell(px,-36,44,10,'#ffffff',4);ell(px,-38,30,6,cs[k%6],0);
+  rr(px+26,-100,24,56,5,cs[(k+2)%6],4);}
+ if(o.cake)cake(0,-40,.5,{t});
+ X.restore()}
+// inviteFan3(x,y,s,p,o): a stack of sealed party invitations; p 0..1 lifts and fans them out like cards (o.n=12, heart seals, top one 'PARTY!')
+function inviteFan3(x,y,s=1,p=1,o={}){const n=o.n||12,q=eo(C(p));X.save();X.translate(x,y);X.scale(s,s);
+ for(let k=0;k<n;k++){const a=(k-(n-1)/2)*.12*q;X.save();X.translate(0,-k*3*(1-q));X.rotate(a);X.translate(0,-140*q);
+  const col=['#fff6e0','#ffe0ec','#e2f0ff'][k%3];rr(-110,-150,220,150,10,col,6);X.strokeStyle='rgba(0,0,0,.35)';X.lineWidth=4;X.beginPath();X.moveTo(-104,-144);X.lineTo(0,-70);X.lineTo(104,-144);X.stroke();
+  X.save();X.translate(0,-72);X.fillStyle='#e8344a';X.beginPath();X.moveTo(0,12);X.bezierCurveTo(-30,-10,-16,-34,0,-18);X.bezierCurveTo(16,-34,30,-10,0,12);X.fill();X.restore();
+  if(k==n-1)txt('PARTY!',0,-28,28,'#c8323c',0,'900 ');X.restore()}
+ X.restore()}
