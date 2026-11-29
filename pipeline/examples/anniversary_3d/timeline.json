@@ -1,0 +1,75 @@
+{
+ "total": 41.96,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 5.399,
+   "text": "For 14 years, this man forgot his wedding anniversary. Tonight, he came home with flowers.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.599,
+   "t1": 8.329,
+   "text": "His wife took one look at them... and called the police.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 8.509,
+   "t1": 13.498,
+   "text": "14 years, and suddenly he remembers? That's not her husband. Seal the street!",
+   "tag": "s2",
+   "voice": "him"
+  },
+  {
+   "t0": 13.698,
+   "t1": 17.984,
+   "text": "So they sealed the street, and searched the house for the real husband. Even in the fridge.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 18.164,
+   "t1": 20.271,
+   "text": "Chief... it is him. Look at his phone.",
+   "tag": "s4",
+   "voice": "him"
+  },
+  {
+   "t0": 20.471,
+   "t1": 25.647,
+   "text": "One chat. Three weeks ago, he'd texted Memopai, the reminder contact in his WhatsApp.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 25.827,
+   "t1": 29.119,
+   "text": "Today at five, it reminded him. He bought the flowers himself.",
+   "tag": "s5b",
+   "voice": "her"
+  },
+  {
+   "t0": 29.299,
+   "t1": 33.119,
+   "text": "A phone remembered for him? Bag the flowers. They're evidence.",
+   "tag": "s6",
+   "voice": "him"
+  },
+  {
+   "t0": 33.369,
+   "t1": 36.786,
+   "text": "Then the chief's phone buzzed. His wife: do you know what day it is?",
+   "tag": "s7",
+   "voice": "her"
+  },
+  {
+   "t0": 37.136,
+   "t1": 40.363,
+   "text": "Forget the days that matter? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
