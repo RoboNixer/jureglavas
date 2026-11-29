@@ -2743,3 +2743,56 @@ function jungle3(t,k,o={}){const x0=o.x0??-200,x1=o.x1??1280,y0=o.y0??300,y1=o.y
   leaf3(x,y,len,a,i%3?'#3f8a44':(i%2?'#5fb25c':'#2f7038'),{split:i%4==0,curl:(rnd(i*11)-.5)*.6,bg:o.bg})}}
 // weekChip3(text,p) a big date chip near the top that flips in (screen space, inside the safe box)
 function weekChip3(text,p,col='#2f7038'){if(p<=0)return;X.save();X.setTransform(1,0,0,1,0,0);X.translate(540,380);X.scale(1,Math.max(.05,eo(C(p))));rr(-210,-62,420,124,30,col,7);txt(text,0,4,70,'#ffffff',0,'900 ');X.restore()}
+// ---- 2026-11-29 20:00 STORY 2 car-park kit ----
+// carPark3(t,{lvl:'2',name:'RED',col:'#e2533d',night:1,flick:1,cars:[{x,col,flip,eyes}],sweep:1}) multi-storey car park level:
+// beamed ceiling + fluorescent tubes (one flickers), open far wall with a night city, painted pillars with a giant level number,
+// parked cars (pcar), bay lines in perspective, EXIT sign, pay machine, puddle + drip, passing headlight sweep. Floor y≈1350.
+function carPark3(t,o={}){const col=o.col||'#e2533d',lvl=o.lvl||'2',nm=o.name||'RED',hz=1330;
+ let g=X.createLinearGradient(0,300,0,hz);g.addColorStop(0,'#2a2f3a');g.addColorStop(1,'#454b57');X.fillStyle=g;X.fillRect(-2000,-1000,5200,hz+1000);
+ // open slot in the far wall: night city
+ X.save();X.beginPath();X.rect(-2000,690,5200,260);X.clip();
+ g=X.createLinearGradient(0,690,0,950);g.addColorStop(0,o.dusk?'#f08a5a':'#141a3a');g.addColorStop(1,o.dusk?'#ffd08a':'#3a3570');X.fillStyle=g;X.fillRect(-2000,690,5200,260);
+ for(let k=0;k<40;k++){const bx=-1200+k*110+rnd(k)*40,bh=90+rnd(k+7)*150;X.fillStyle=o.dusk?'#7a4a6a':'#0d1028';X.fillRect(bx,950-bh,90,bh);
+  for(let w=0;w<6;w++)if(rnd(k*9+w)>.45){X.fillStyle=(Math.sin(t*1.3+k+w)>-.8)?'rgba(255,214,120,.9)':'rgba(255,214,120,.2)';X.fillRect(bx+12+(w%3)*24,950-bh+16+Math.floor(w/3)*34,12,16)}}
+ if(!o.dusk)for(let k=0;k<12;k++){X.globalAlpha=.6+.4*Math.sin(t*2+k);circ(-900+k*260+rnd(k+3)*90,720+rnd(k+1)*40,2.5,'#fff',0);X.globalAlpha=1}
+ X.restore();rr(-2000,940,5200,40,0,'#5a606c',0);rr(-2000,670,5200,26,0,'#5a606c',0);
+ // ceiling + beams
+ g=X.createLinearGradient(0,-600,0,670);g.addColorStop(0,'#15181e');g.addColorStop(1,'#2c313b');X.fillStyle=g;X.fillRect(-2000,-1000,5200,1670);
+ for(let k=-6;k<=12;k++){const x=k*240;X.fillStyle='#22262e';X.fillRect(x,-1000,46,1670);X.fillStyle='rgba(255,255,255,.05)';X.fillRect(x,-1000,8,1670)}
+ rr(-2000,560,5200,60,0,'#1d2027',0);
+ // tubes
+ for(let k=-3;k<=6;k++){const x=k*360+60,on=!(o.flick&&k==1&&Math.sin(t*23)+Math.sin(t*7.1)>.9);
+  if(on)glow(x+90,520,260,'200,230,255',.35);rr(x,500,180,20,10,on?'#eef8ff':'#5a6270',3)}
+ // floor
+ g=X.createLinearGradient(0,hz,0,1950);g.addColorStop(0,'#3a3e45');g.addColorStop(1,'#25282d');X.fillStyle=g;X.fillRect(-2000,hz,5200,1000);
+ X.save();X.globalAlpha=.08;for(let k=0;k<70;k++)circ(-600+rnd(k)*2400,hz+40+rnd(k+5)*560,3+rnd(k+2)*6,'#fff',0);X.restore();
+ for(let k=-8;k<=14;k++){const x=k*260;line([[x,hz],[x+(x-540)*.9,1950]],8,'rgba(255,255,255,.55)')}
+ line([[-2000,hz+4],[3200,hz+4]],6,'rgba(255,255,255,.4)');
+ // pillars
+ for(const px of(o.pillars||[-260,330,940,1550])){rr(px-62,560,124,hz-560+10,6,'#8f949c',5);X.fillStyle='rgba(0,0,0,.18)';X.fillRect(px+20,566,40,hz-566);
+  rr(px-62,820,124,260,4,col,4);txt(lvl,px,930,120,'#fff',0,'900 ');txt(nm,px,1035,30,'#fff',0,'900 ');
+  X.save();X.translate(px,hz+6);X.scale(1,.2);X.globalAlpha=.3;circ(0,0,120,'#000',0);X.restore();
+  for(let s=0;s<6;s++){X.fillStyle=s%2?'#151515':'#ffd23f';X.fillRect(px-62,hz-120+s*20,124,20)}}
+ // EXIT sign
+ if(o.exit!==0){rr(o.exitX||640,610,170,64,10,'#1f9a55',5);txt('EXIT ➜',(o.exitX||640)+85,644,32,'#fff',0,'900 ');glow((o.exitX||640)+85,642,120,'60,220,120',.25)}
+ // pay machine
+ if(o.pay!==undefined){const mx=o.pay;rr(mx-50,1110,100,230,12,'#d9a63a',5);rr(mx-34,1130,68,50,6,'#1c3a3a',3);txt('PAY',mx,1210,26,'#151515',0,'900 ');rr(mx-20,1240,40,10,4,'#151515',0)}
+ // passing headlights on the far wall
+ if(o.sweep!==0){const sx=((t*520)%3400)-900;X.save();X.globalAlpha=.25;const lg=X.createRadialGradient(sx,1150,10,sx,1150,320);lg.addColorStop(0,'rgba(255,240,200,.9)');lg.addColorStop(1,'rgba(255,240,200,0)');X.fillStyle=lg;X.fillRect(sx-340,820,680,520);X.restore()}
+ // parked cars
+ for(const c of(o.cars||[])){pcar(c.x,hz+20,c.s||.46,{t,col:c.col,col2:c.col2||'rgba(0,0,0,.25)',flip:c.flip});if(c.eyes)carEyes3(c.x,hz+20,c.s||.46,t,c.eyes,c.flip);if(c.blink)carBlink3(c.x,hz+20,c.s||.46,c.blink,c.flip)}
+ // puddle + drip
+ const pdx=o.puddle||200;X.save();X.translate(pdx,hz+300);X.scale(1,.22);X.globalAlpha=.55;circ(0,0,150,'#5a6a86',0);X.globalAlpha=.5;X.strokeStyle='#cfe0ff';X.lineWidth=6;const rp=(t*1.1)%1;X.beginPath();X.arc(0,0,20+rp*120,0,7);X.stroke();X.restore();
+ const dp=(t*1.1)%1;circ(pdx,lerp(620,hz+300,dp*dp),5,'#cfe0ff',0)}
+// carEyes3: cartoon eyes in a pcar windscreen (the car 'recognises' you). e={look:[x,y],lid:0..1,brow}
+function carEyes3(x,gy,s,t,e,flip){const sx=flip?-1:1;X.save();X.translate(x,gy);X.scale(s*sx,s);
+ for(const d of[0,1]){const ex=(d?205:80),ey=-350;ell(ex,ey,52,66,'#fff',7);const lk=e.look||[0,0];circ(ex+lk[0]*sx*20,ey+lk[1]*18+6,26,'#151515',0);circ(ex+lk[0]*sx*20-8,ey+lk[1]*18,8,'#fff',0);
+  if(e.lid){X.save();X.beginPath();X.ellipse(ex,ey,52,66,0,0,7);X.clip();X.fillStyle='#b9bec6';X.fillRect(ex-56,ey-70,112,132*e.lid);X.restore();path(()=>X.ellipse(ex,ey,52,66,0,0,7),null,7)}
+  line([[ex-40,ey-86+(e.brow&&d?-16:0)],[ex+40,ey-86+(e.brow&&!d?-16:0)]],14,'#151515')}X.restore()}
+// carBlink3: indicator flash on a pcar (p>0 = unlocked, blinking orange + 'beep' arcs)
+function carBlink3(x,gy,s,p,flip){if(p<=0)return;const on=Math.floor(p*6)%2==0;if(!on)return;const sx=flip?-1:1;
+ for(const lx of[426,-434]){glow(x+lx*s*sx,gy-208*s,90,'255,170,40',.8);circ(x+lx*s*sx,gy-208*s,14,'#ffb02e',0)}}
+// carFob3(x,y,s,p): car key fob in a hand; p>0 sends signal arcs
+function carFob3(x,y,s=1,p=0){X.save();X.translate(x,y);X.scale(s,s);rr(-26,-50,52,90,20,'#1d1f24',5);circ(0,-22,11,'#e2533d',0);circ(0,10,9,'#8a929c',0);
+ X.lineWidth=5;X.strokeStyle='#151515';X.beginPath();X.arc(0,-62,14,0,7);X.stroke();
+ if(p>0)for(let k=0;k<3;k++){const q=(p*2+k*.33)%1;X.globalAlpha=1-q;X.strokeStyle='#7cf0a0';X.lineWidth=6;X.beginPath();X.arc(0,-50,30+q*90,-2.4,-.7);X.stroke()}X.restore()}
