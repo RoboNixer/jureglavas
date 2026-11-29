@@ -2700,3 +2700,46 @@ function xmasStreet3(t,o={}){const hz=o.hz||1480,lit=o.lit||[1,0,1];
  for(let k=-8;k<20;k++){const fx=k*90-200;rr(fx,hz+30,26,150,6,o.day?'#f4efe6':'#c9c3d6',5)}rr(-1000,hz+60,3000,18,4,o.day?'#f4efe6':'#c9c3d6',4);rr(-1000,hz+130,3000,18,4,o.day?'#f4efe6':'#c9c3d6',4);
  // passer-by with a dog (background life), walking along the pavement
  if(o.walker!==0){const px=((t*90)%2400)-700;X.save();X.globalAlpha=.9;sm(px,hz+40,.32,{t,walk:t,col:'#f2d0b0',jumper:'#7a4a9a',flip:1,eyes:'happy',mouth:'smile',noshadow:1});X.fillStyle='#8a5a30';X.beginPath();X.ellipse(px+90,hz+20,34,18,0,0,7);X.fill();circ(px+122,hz+6,14,'#8a5a30',0);X.restore()}}
+
+// ---------- craft ladder 2026-11-29 19:00: houseplant kit (LIFE 'Steve the plant') ----------
+// hexmix(a,b,k) blend two #rrggbb colours
+function hexmix(a,b,k){const p=s=>[1,3,5].map(i=>parseInt(s.substr(i,2),16)),A=p(a),B=p(b);return'#'+A.map((v,i)=>Math.round(v+(B[i]-v)*C(k)).toString(16).padStart(2,'0')).join('')}
+// leaf3(x,y,len,ang,col,o) one big glossy leaf from its stem base at (x,y), angle in rad (0 = up), o.curl droops the tip, o.split = monstera slits
+function leaf3(x,y,len,ang,col,o={}){X.save();X.translate(x,y);X.rotate(ang);const w=len*.42,cu=o.curl||0;
+ X.beginPath();X.moveTo(0,0);X.bezierCurveTo(-w,-len*.25,-w*.9,-len*.8,cu*len*.5,-len);X.bezierCurveTo(w*.9,-len*.8,w,-len*.25,0,0);
+ X.fillStyle=col;X.fill();X.lineWidth=Math.max(2,len*.035);X.strokeStyle='#1d2a16';X.stroke();
+ X.globalAlpha=.25;X.fillStyle='#fff';X.beginPath();X.ellipse(-w*.3,-len*.55,w*.18,len*.22,-.2,0,7);X.fill();X.globalAlpha=1;
+ X.strokeStyle='rgba(20,40,10,.45)';X.lineWidth=Math.max(1.5,len*.02);X.beginPath();X.moveTo(0,0);X.quadraticCurveTo(cu*len*.2,-len*.5,cu*len*.5,-len*.97);X.stroke();
+ if(o.split){X.strokeStyle=o.bg||'rgba(255,250,240,.9)';X.lineWidth=Math.max(2,len*.03);for(const sd of[-1,1])for(let k=1;k<=3;k++){const yy=-len*(.25+k*.17);X.beginPath();X.moveTo(sd*w*.85,yy+len*.03);X.lineTo(sd*w*.35,yy);X.stroke()}}
+ X.restore()}
+// houseplant3(x,potBottomY,s,{t,life:0 crispy..1 lush,grow:1..4 size,name,pot,fall:0..1 falling leaf,perk:0..1 bounce})
+function houseplant3(x,y,s=1,o={}){const t=o.t||0,L=C(o.life==null?1:o.life),g=o.grow||1,sw=Math.sin(t*1.6)*.04*(.3+L);X.save();X.translate(x,y);X.scale(s,s);
+ X.globalAlpha=.2;ell(0,4,90,14,'#000',0);X.globalAlpha=1;
+ const pc=o.pot||'#d8774a';X.beginPath();X.moveTo(-70,-130);X.lineTo(70,-130);X.lineTo(54,0);X.lineTo(-54,0);X.closePath();X.fillStyle=pc;X.fill();X.lineWidth=6;X.strokeStyle='#151515';X.stroke();
+ rr(-80,-150,160,30,8,hexmix(pc,'#ffffff',.15),6);if(o.name){X.fillStyle='#fff8ec';X.beginPath();X.roundRect(-52,-100,104,44,8);X.fill();txt(o.name,0,-78,30,'#3a2a1a',0,'900 ')}
+ X.fillStyle='#4a3020';X.beginPath();X.ellipse(0,-148,66,10,0,0,7);X.fill();
+ const n=Math.round(4+g*3),dark=hexmix('#8a6a3a','#3f8a44',L),lite=hexmix('#b08a50','#5fb25c',L),droop=(1-L)*1.1,pk=Math.sin(C(o.perk||0)*Math.PI)*.15;
+ for(let k=0;k<n;k++){const side=k%2?1:-1,f=(k+1)/n,a=side*(.25+f*.9)*(1+droop*.6)+sw*(1+f)-side*pk,len=(90+60*f)*(.75+g*.28)*(.55+.45*L),stem=(80+120*(1-f*.6))*(.6+g*.35)*(.6+.4*L);
+  const sx=Math.sin(a)*stem,sy=-150-Math.cos(a)*stem*(1-droop*.35);X.strokeStyle=hexmix('#7a5a30','#3c7a3a',L);X.lineWidth=7;X.beginPath();X.moveTo(0,-150);X.quadraticCurveTo(sx*.3,sy+40,sx,sy);X.stroke();
+  leaf3(sx,sy,len,a+side*droop*.9,k%2?dark:lite,{curl:side*(droop*.8),split:L>.8&&g>1.6&&k%3==0})}
+ if(o.fall>0&&o.fall<1){const f=o.fall;leaf3(60+Math.sin(f*9)*40,-260+f*280,50,Math.sin(f*7)*1.4,'#a8844c',{curl:.4})}
+ X.restore()}
+// grave3(x,y,s,text) a tiny folded-paper gravestone for an ex-plant (comic prop)
+function grave3(x,y,s=1,text='RIP'){X.save();X.translate(x,y);X.scale(s,s);X.globalAlpha=.2;ell(0,3,52,8,'#000',0);X.globalAlpha=1;
+ X.beginPath();X.moveTo(-44,0);X.lineTo(-44,-70);X.arc(0,-70,44,Math.PI,0);X.lineTo(44,0);X.closePath();X.fillStyle='#f4f1ea';X.fill();X.lineWidth=5;X.strokeStyle='#151515';X.stroke();
+ line([[0,-100],[0,-72]],5,'#555');line([[-12,-90],[12,-90]],5,'#555');txt('RIP',0,-52,20,'#555',0,'900 ');txt(text,0,-26,17,'#151515',0,'900 ');X.restore()}
+// wateringCan3(x,y,s,{tilt:0..1,t,pour}) held by its handle at (x,y); pour draws a water arc + drops from the spout
+function wateringCan3(x,y,s=1,o={}){const t=o.t||0,tl=C(o.tilt||0);X.save();X.translate(x,y);X.rotate(tl*.7);X.scale(s,s);
+ rr(-60,-10,120,90,22,'#3aa6a0',6);X.lineWidth=12;X.strokeStyle='#151515';X.beginPath();X.arc(-6,-12,46,Math.PI*1.05,Math.PI*1.95);X.stroke();X.lineWidth=7;X.strokeStyle='#3aa6a0';X.beginPath();X.arc(-6,-12,46,Math.PI*1.05,Math.PI*1.95);X.stroke();
+ X.fillStyle='#3aa6a0';X.beginPath();X.moveTo(50,30);X.lineTo(140,-30);X.lineTo(150,-18);X.lineTo(58,56);X.closePath();X.fill();X.lineWidth=5;X.strokeStyle='#151515';X.stroke();
+ ell(150,-26,16,9,'#2c8a85',5,.6);X.globalAlpha=.3;rr(-48,4,30,60,12,'#ffffff',0);X.globalAlpha=1;
+ if(o.pour&&tl>.5){X.strokeStyle='rgba(120,200,255,.85)';X.lineWidth=6;for(let k=0;k<5;k++){const ph=(t*3+k*.2)%1;X.beginPath();X.arc(150+k*4-ph*10,-20+ph*120,4,0,7);X.fillStyle='rgba(140,210,255,.9)';X.fill()}
+  X.beginPath();X.moveTo(150,-20);X.quadraticCurveTo(175,30,165,110);X.stroke()}
+ X.restore()}
+// jungle3(t,k,o) the room overgrown: big swaying leaves in a deterministic scatter over world box o.x0..o.x1, o.y0..o.y1; o.hole=[x,y,r] keeps a gap (a face)
+function jungle3(t,k,o={}){const x0=o.x0??-200,x1=o.x1??1280,y0=o.y0??300,y1=o.y1??1900,N=Math.round((o.n||70)*C(k));
+ for(let i=0;i<N;i++){const x=x0+rnd(i*3+1)*(x1-x0),y=y0+rnd(i*3+2)*(y1-y0);if(o.hole){const[hx,hy,hr]=o.hole;if(Math.hypot(x-hx,y-hy)<hr)continue}
+  const len=(110+rnd(i*7)*130)*Math.min(1,C(k*1.4-i/N*.4)),a=(rnd(i*5)-.5)*3+Math.sin(t*1.3+i)*.06;if(len<8)continue;
+  leaf3(x,y,len,a,i%3?'#3f8a44':(i%2?'#5fb25c':'#2f7038'),{split:i%4==0,curl:(rnd(i*11)-.5)*.6,bg:o.bg})}}
+// weekChip3(text,p) a big date chip near the top that flips in (screen space, inside the safe box)
+function weekChip3(text,p,col='#2f7038'){if(p<=0)return;X.save();X.setTransform(1,0,0,1,0,0);X.translate(540,380);X.scale(1,Math.max(.05,eo(C(p))));rr(-210,-62,420,124,30,col,7);txt(text,0,4,70,'#ffffff',0,'900 ');X.restore()}

@@ -1,0 +1,8 @@
+{"theme":"frost","slides":[
+{"type":"cover","bg":"purple","foot":true,"kicker":"Plant parents","title":"Lies we tell our *plants*","sub":"Swipe →"},
+{"type":"quote","quote":"I'll water you *tomorrow*.","sub":"— you, three weeks ago 🥀"},
+{"type":"quote","quote":"It's fine. This one *likes* being ignored.","sub":"(It did not.)"},
+{"type":"quote","quote":"This time I'll *remember*.","sub":"— famous last words, plant #3"},
+{"type":"tip","n":"🌱","title":"Say it once instead","me":"Every Sunday at 10, remind me: water the plants","reply":"✅ Got it! Every Sunday · 10:00 🔁 🌱","note":"It pings you in WhatsApp every week until you say stop."},
+{"type":"cta","title":"Your plants will *thank you*","lines":["No new app. Just WhatsApp.","Typed or voice note."],"button":"memopai.com"}
+]}
