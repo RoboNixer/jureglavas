@@ -132,3 +132,58 @@ function parkingTicket(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.
  X.fillStyle='rgba(0,0,0,.2)';X.fillRect(-56,-76,120,160);X.fillStyle='#ffd23f';X.fillRect(-62,-82,124,164);X.fillStyle='rgba(255,255,255,.35)';X.fillRect(-62,-82,124,30);
  X.fillStyle='#c0262d';X.fillRect(-50,-72,100,24);X.fillStyle='#fff';X.font='900 18px Inter';X.textAlign='center';X.textBaseline='middle';X.fillText('PENALTY',0,-60);
  X.fillStyle='#3a3020';for(let i=0;i<6;i++)X.fillRect(-46,-30+i*18,i%2?70:92,7);X.fillStyle='#111';for(let i=0;i<14;i++)X.fillRect(-46+i*7,64,i%3?3:5,12);X.restore()}
+
+// ===== v3 (2026-11-29 10:00, chimp_doc): research LAB world + chimp hero + touchscreen memory test widget
+// docLab(t,o)                 night primate-research lab: panelled wall, observation window with a pacing researcher silhouette, shelves, blinking rack LEDs, ceiling spot over the booth, tiled floor. o={bx (booth x, default 540), spot:0..1}
+// chimp(x,y,s,o)              flat-vector chimpanzee, feet at (x,y), ~640*s tall. o={t,flip,walk(t),reach(0..1 right hand to a screen at ~(+250,-440)),look:[x,y],grin,wow,blink}
+// memTest(x,y,w,h,o)          the touchscreen task: black panel with numbers at fixed spots; o.state(i) -> 'num'|'sq'|'ok'|'hot'|'off'; o.cells=[[digit,fx,fy]] (fx,fy -1..1); o.frame=1 draws a monitor bezel
+const MT_CELLS=[[1,-.62,-.5],[2,.55,-.62],[3,-.12,.55],[4,.7,.35],[5,.05,-.1]];
+function docLab(t,o={}){const bx=o.bx==null?540:o.bx;
+ X.fillStyle='#152238';X.fillRect(-1600,-1600,4800,3100);for(let k=-8;k<16;k++){X.fillStyle=k%2?'#192a45':'#16253e';X.fillRect(k*170,-1600,170,3100);X.fillStyle='rgba(255,255,255,.04)';X.fillRect(k*170,-1600,4,3100)}
+ X.fillStyle='#0f1a2c';X.fillRect(-1600,1380,4800,24);
+ // observation window (left) with researcher silhouette pacing
+ X.save();rr(-520,560,600,430,20,'#0b1322',10);X.beginPath();X.rect(-505,575,570,400);X.clip();const g=X.createLinearGradient(0,575,0,975);g.addColorStop(0,'#2d5a86');g.addColorStop(1,'#1b3550');X.fillStyle=g;X.fillRect(-505,575,570,400);
+ const rx=-420+((Math.sin(t*.5)+1)/2)*380;X.fillStyle='rgba(8,14,24,.85)';X.beginPath();X.arc(rx,720,46,0,7);X.fill();rr(rx-60,770,120,220,40,'rgba(8,14,24,.85)',0);X.fillStyle='rgba(230,240,255,.5)';X.fillRect(rx+30,800,44,58);
+ X.fillStyle='rgba(255,255,255,.08)';X.beginPath();X.moveTo(-505,575);X.lineTo(-380,575);X.lineTo(-505,760);X.fill();X.restore();
+ // shelves (right) with boxes, a plant, a monitor with a live graph
+ for(let i=0;i<3;i++){const sy=640+i*190;X.fillStyle='#2a3a55';X.fillRect(900,sy,520,18);for(let k=0;k<4;k++){const c=['#e0a040','#4f8fd0','#d8dde6','#6fb36a'][(i+k)%4];rr(920+k*120,sy-60-((i+k)%2)*24,90,60+((i+k)%2)*24,8,c,0)}}
+ X.fillStyle='#3a6a3a';for(let k=0;k<5;k++){X.beginPath();X.ellipse(1340+Math.cos(k)*30,560-k*14,22,50,k-.5+Math.sin(t+k)*.05,0,7);X.fill()}rr(1310,560,60,60,8,'#c96a3a',0);
+ rr(-560,1080,300,200,14,'#0b1322',8);X.strokeStyle='#5bd38a';X.lineWidth=5;X.beginPath();for(let k=0;k<=28;k++){const xx=-545+k*10,yy=1190+Math.sin(k*.7+t*4)*30*Math.sin(k*.3);k?X.lineTo(xx,yy):X.moveTo(xx,yy)}X.stroke();
+ // rack LEDs
+ rr(1180,1060,180,300,12,'#0d1626',6);for(let k=0;k<18;k++){const on=rnd(k*13+Math.floor(t*3+k))>.45;X.fillStyle=on?(k%3?'#4cff8a':'#ffb43a'):'#22324a';X.beginPath();X.arc(1215+(k%3)*55,1100+Math.floor(k/3)*42,8,0,7);X.fill()}
+ // floor
+ X.fillStyle='#0d1626';X.fillRect(-1600,1404,4800,1600);X.strokeStyle='rgba(255,255,255,.05)';X.lineWidth=3;for(let k=-14;k<20;k++){X.beginPath();X.moveTo(540+k*90,1404);X.lineTo(540+k*260,2400);X.stroke()}for(let k=0;k<8;k++){const yy=1404+k*k*14;X.beginPath();X.moveTo(-1600,yy);X.lineTo(3200,yy);X.stroke()}
+ // ceiling spot over the booth
+ const sp_=o.spot==null?1:o.spot;if(sp_>0){const gg=X.createLinearGradient(0,0,0,1600);gg.addColorStop(0,`rgba(255,230,170,${.32*sp_})`);gg.addColorStop(1,'rgba(255,230,170,0)');X.fillStyle=gg;X.beginPath();X.moveTo(bx-70,0);X.lineTo(bx+70,0);X.lineTo(bx+420,1600);X.lineTo(bx-420,1600);X.closePath();X.fill();
+  X.fillStyle=`rgba(255,230,170,${.18*sp_})`;X.beginPath();X.ellipse(bx,1560,380,60,0,0,7);X.fill()}
+ // floating dust in the beam
+ X.fillStyle='rgba(255,240,200,.5)';for(let k=0;k<26;k++){const d=rnd(k*7),xx=bx-260+rnd(k*3)*520+Math.sin(t*.6+k)*20,yy=200+((rnd(k*5)*1300+t*20*d)%1300);X.beginPath();X.arc(xx,yy,2+d*3,0,7);X.fill()}}
+function memTest(x,y,w,h,o={}){X.save();X.translate(x,y);if(o.frame){rr(-w/2-26,-h/2-26,w+52,h+52,30,'#2a2f3a',8);X.fillStyle='#444';X.beginPath();X.arc(0,h/2+13,6,0,7);X.fill()}
+ rr(-w/2,-h/2,w,h,18,'#05080e',0);const cells=o.cells||MT_CELLS,sz=o.sz||Math.min(w,h)*.2;
+ cells.forEach((c,i)=>{const cx=c[1]*w/2*.78,cy=c[2]*h/2*.72,st=o.state?o.state(i):'num';if(st==='off')return;
+  if(st==='num'||st==='ok'){X.fillStyle=st==='ok'?'#7dff9a':'#ffffff';X.font=`900 ${sz}px Inter`;X.textAlign='center';X.textBaseline='middle';X.fillText(String(c[0]),cx,cy+sz*.04);if(st==='ok'){X.strokeStyle='#7dff9a';X.lineWidth=5;X.beginPath();X.arc(cx,cy,sz*.62,0,7);X.stroke()}}
+  else{const q=sz*.42;X.fillStyle=st==='hot'?DOC_OR:'#f2f2f2';X.beginPath();X.roundRect?X.roundRect(cx-q,cy-q,q*2,q*2,8):X.rect(cx-q,cy-q,q*2,q*2);X.fill()}});
+ const g=X.createLinearGradient(-w/2,-h/2,w/2,h/2);g.addColorStop(0,'rgba(255,255,255,.10)');g.addColorStop(.45,'rgba(255,255,255,0)');X.fillStyle=g;X.fillRect(-w/2,-h/2,w,h);X.restore()}
+function chimp(x,y,s=1,o={}){const t=o.t||0,fl=o.flip?-1:1,br=Math.sin(t*2)*4,w=o.walk!=null?Math.sin(o.walk*8):0,bob=o.walk!=null?Math.abs(Math.cos(o.walk*8))*10:0;
+ const F='#3b2b23',F2='#281c16',SK='#dcae86',SK2='#c08a62',rc=C(o.reach||0);X.save();X.translate(x,y);X.scale(s*fl,s);
+ X.save();X.globalAlpha=.25;X.fillStyle='#000';X.beginPath();X.ellipse(0,4,180,26,0,0,7);X.fill();X.restore();X.translate(0,-bob);X.lineCap='round';X.lineJoin='round';
+ const limb=(pts,lw,c)=>{X.strokeStyle=c;X.lineWidth=lw;X.beginPath();X.moveTo(...pts[0]);for(let i=1;i<pts.length;i++)X.lineTo(...pts[i]);X.stroke()};
+ // back arm (left), hanging / knuckle
+ limb([[-90,-410+br],[-150,-260],[-140-w*20,-70]],48,F2);X.fillStyle=SK2;X.beginPath();X.arc(-140-w*20,-60,30,0,7);X.fill();
+ // legs + feet
+ limb([[-50,-190],[-80,-110],[-78-w*26,-24]],58,F2);limb([[50,-190],[85,-110],[78+w*26,-24]],58,F2);X.fillStyle=SK2;X.beginPath();X.ellipse(-92-w*26,-10,50,20,0,0,7);X.ellipse(92+w*26,-10,50,20,0,0,7);X.fill();
+ // body
+ X.fillStyle=F;X.beginPath();X.ellipse(0,-310+br*.5,135,175,0,0,7);X.fill();X.fillStyle='#4b372c';X.beginPath();X.ellipse(10,-275+br*.5,80,115,0,0,7);X.fill();
+ X.fillStyle='rgba(255,255,255,.07)';X.beginPath();X.ellipse(-50,-380,40,70,-.4,0,7);X.fill();
+ // front arm (right): hang -> reach to a screen
+ const hx=lerp(150+w*20,255,eo(rc)),hy=lerp(-70,-440+Math.sin(t*14)*rc*6,eo(rc)),ex=lerp(160,200,rc),ey=lerp(-250,-330,rc);limb([[90,-410+br],[ex,ey],[hx,hy]],50,F);
+ X.fillStyle=SK2;X.beginPath();X.arc(hx,hy,31,0,7);X.fill();if(rc>.6){X.strokeStyle=SK2;X.lineWidth=16;X.beginPath();X.moveTo(hx,hy);X.lineTo(hx+34,hy-6);X.stroke()}
+ // head
+ const HY=-540+br,lk=o.look||[0,0];X.fillStyle=SK;for(const sd of[-1,1]){X.beginPath();X.arc(sd*112,HY+8,36,0,7);X.fill()}X.fillStyle=SK2;for(const sd of[-1,1]){X.beginPath();X.arc(sd*114,HY+8,18,0,7);X.fill()}
+ X.fillStyle=F;X.beginPath();X.arc(0,HY,112,0,7);X.fill();X.fillStyle='rgba(255,255,255,.08)';X.beginPath();X.arc(-36,HY-50,40,0,7);X.fill();
+ X.fillStyle=SK;X.beginPath();X.ellipse(-36,HY-6,46,50,0,0,7);X.ellipse(36,HY-6,46,50,0,0,7);X.ellipse(0,HY+48,76,56,0,0,7);X.fill();
+ X.fillStyle=F2;X.beginPath();X.ellipse(0,HY-46,88,16,0,0,7);X.fill();
+ const blink=(o.blink!==0)&&((t+.7)%3.3)<.12;for(const sd of[-1,1]){const exx=sd*36,eyy=HY-14;if(blink){X.strokeStyle=F2;X.lineWidth=6;X.beginPath();X.moveTo(exx-14,eyy);X.lineTo(exx+14,eyy);X.stroke()}else{const r_=o.wow?17:14;X.fillStyle='#fff';X.beginPath();X.ellipse(exx,eyy,r_,r_*1.05,0,0,7);X.fill();X.fillStyle='#2a160c';X.beginPath();X.arc(exx+lk[0]*5,eyy+lk[1]*5,r_*.68,0,7);X.fill();X.fillStyle='#fff';X.beginPath();X.arc(exx+lk[0]*5-3,eyy+lk[1]*5-4,3.5,0,7);X.fill()}}
+ X.fillStyle=F2;X.beginPath();X.arc(-13,HY+34,6,0,7);X.arc(13,HY+34,6,0,7);X.fill();
+ X.strokeStyle=F2;X.lineWidth=6;X.beginPath();if(o.grin){X.fillStyle='#fff';X.moveTo(-44,HY+62);X.quadraticCurveTo(0,HY+98,44,HY+62);X.closePath();X.fill();X.stroke()}else if(o.wow){X.fillStyle=F2;X.ellipse(0,HY+70,14,18,0,0,7);X.fill()}else{X.moveTo(-34,HY+68);X.quadraticCurveTo(0,HY+80,34,HY+68);X.stroke()}
+ X.restore()}

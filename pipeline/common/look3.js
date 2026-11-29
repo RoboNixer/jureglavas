@@ -128,6 +128,7 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
  if(o.cap){const cc=o.cap===1?'#2f5d8a':o.cap;X.save();X.fillStyle=cc;X.strokeStyle=OUT;X.lineWidth=8;X.beginPath();X.moveTo(-R*.98,-R*.25);X.quadraticCurveTo(-R*.95,-R*1.12,0,-R*1.08);X.quadraticCurveTo(R*.95,-R*1.12,R*.98,-R*.25);X.quadraticCurveTo(0,-R*.5,-R*.98,-R*.25);X.closePath();X.fill();X.stroke();
   X.beginPath();X.moveTo(R*.3*fl,-R*.42);X.quadraticCurveTo(R*1.25*fl,-R*.5,R*1.45*fl,-R*.22);X.quadraticCurveTo(R*.9*fl,-R*.18,R*.3*fl,-R*.28);X.closePath();X.fill();X.stroke();X.beginPath();X.arc(0,-R*1.07,10,0,7);X.fill();X.stroke();X.restore()}
  // craft ladder 2026-11-27 13:00: o.beanie (colour or 1) = knit beanie with fold + pom-pom (drawn by beanie() in look5ex.js)
+ if(o.swimcap){const cc=o.swimcap===1?'#ff4f7b':o.swimcap;X.save();X.fillStyle=cc;X.strokeStyle=OUT;X.lineWidth=8;X.beginPath();X.arc(0,0,R*1.05,Math.PI*1.08,Math.PI*1.92);X.quadraticCurveTo(0,-R*.52,-R*1.0,-R*.27);X.closePath();X.fill();X.stroke();X.fillStyle='rgba(255,255,255,.38)';X.beginPath();X.ellipse(-R*.38,-R*.78,R*.24,R*.08,-.45,0,7);X.fill();X.restore()}
  if(o.beanie&&typeof beanie==='function')beanie(0,0,1,o.beanie===1?'#ff7a3d':o.beanie);
  if(o.santa){const sc=o.santa===1||o.santa===true?'#e2353a':o.santa;X.save();X.rotate(.12);X.fillStyle=sc;X.strokeStyle=OUT;X.lineWidth=8;X.beginPath();X.moveTo(-R*.92,-R*.55);X.quadraticCurveTo(-R*.5,-R*1.55,R*.35,-R*1.45);X.quadraticCurveTo(R*1.15,-R*1.35,R*1.2,-R*.6);X.quadraticCurveTo(R*.9,-R*1.05,R*.6,-R*.9);X.lineTo(R*.92,-R*.55);X.closePath();X.fill();X.stroke();
   X.fillStyle='#fff';X.beginPath();X.roundRect?X.roundRect(-R*1.0,-R*.78,R*2.0,R*.36,R*.18):X.rect(-R,-R*.78,R*2,R*.36);X.fill();X.stroke();X.beginPath();X.arc(R*1.2,-R*.55,R*.2,0,7);X.fill();X.stroke();X.restore()}
@@ -141,6 +142,8 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
   if(lid>0){X.save();X.beginPath();X.ellipse(ex,-14,rx,ry,0,0,7);X.clip();X.fillStyle=col;X.fillRect(ex-rx-4,-14-ry-4,2*rx+8,(2*ry+8)*lid);X.restore();X.lineWidth=7;X.beginPath();X.moveTo(ex-rx,-14-ry+2*ry*lid);X.lineTo(ex+rx,-14-ry+2*ry*lid);X.stroke();X.beginPath();X.ellipse(ex,-14,rx,ry,0,0,7);X.stroke()}
   if(o.lashes){X.lineWidth=5;for(let k=0;k<3;k++){const a=-2.4+k*.35*side;X.beginPath();X.moveTo(ex+side*rx*.6+Math.cos(a)*0,-14-ry*.8);X.lineTo(ex+side*(rx*.75+k*7),-14-ry-12+k*6);X.stroke()}}};
  eye(-44,36,46,-1);eye(44,36,46,1);
+// craft ladder 2026-11-29 10:00: o.goggles (1 or colour) = swimming goggles over the eyes (tinted lenses, strap); o.swimcap (1 or colour) = rubber swim cap dome
+ if(o.goggles){const gc=o.goggles===1?'#2fb6e0':o.goggles;X.save();X.strokeStyle=OUT;X.lineWidth=12;X.beginPath();X.moveTo(-R*.99,-22);X.lineTo(R*.99,-22);X.stroke();X.strokeStyle=gc;X.lineWidth=6;X.stroke();for(const ex of[-46,46]){X.fillStyle='rgba(110,200,255,.30)';X.strokeStyle=OUT;X.lineWidth=9;X.beginPath();X.ellipse(ex,-14,45,53,0,0,7);X.fill();X.stroke();X.strokeStyle=gc;X.lineWidth=7;X.beginPath();X.ellipse(ex,-14,40,48,0,0,7);X.stroke();X.fillStyle='rgba(255,255,255,.6)';X.beginPath();X.ellipse(ex-17,-40,8,14,-.5,0,7);X.fill()}X.restore()}
  // brows
  const bw=o.brow||'flat';X.lineWidth=10;const brow=(d)=>{X.beginPath();let y1=-74,y2=-74;if(bw=='worried'){y1=-80+(d<0?0:0);X.moveTo(d*16,-86);X.quadraticCurveTo(d*44,-80,d*76,-66)}else if(bw=='angry'){X.moveTo(d*14,-60);X.lineTo(d*76,-84)}else if(bw=='up'){X.moveTo(d*16,-88);X.quadraticCurveTo(d*46,-104,d*76,-90)}else if(bw=='smug'){if(d>0){X.moveTo(16,-92);X.quadraticCurveTo(46,-106,76,-94)}else{X.moveTo(-16,-72);X.lineTo(-76,-74)}}else if(bw=='sad'){X.moveTo(d*16,-84);X.lineTo(d*76,-70)}else{X.moveTo(d*18,-78);X.lineTo(d*74,-80)}X.stroke()};if(bw!='none'){brow(-1);brow(1)}
  // mouth
@@ -2561,3 +2564,10 @@ function kitchenIn3(t,o={}){const hz=1500;
  // table (foreground) or floor
  if(o.notable){const fg=X.createLinearGradient(0,1504,0,2000);fg.addColorStop(0,'#c9a27a');fg.addColorStop(1,'#9c7652');X.fillStyle=fg;X.fillRect(-300,1504,1700,700);X.strokeStyle='rgba(60,30,10,.15)';X.lineWidth=3;for(let k=-8;k<=8;k++){X.beginPath();X.moveTo(540+k*60,1504);X.lineTo(540+k*240,2000);X.stroke()}}
  else{X.fillStyle='#6d4426';X.fillRect(-300,hz,1700,40);X.fillStyle='rgba(0,0,0,.25)';X.fillRect(-300,hz+40,1700,600);}}
+
+// craft ladder 2026-11-29 10:00 (chimp_doc): tablet3(x,y,s,{fn(w,h) draws the screen content in local coords centred, rot, glow}) landscape tablet prop
+function tablet3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);const w=300,h=200;
+ X.save();X.globalAlpha=.25;X.fillStyle='#000';rr(-w/2+10,-h/2+14,w+8,h+8,26,'#000',0);X.restore();
+ rr(-w/2-14,-h/2-14,w+28,h+28,26,'#1d1f26',6);X.save();X.beginPath();X.rect(-w/2,-h/2,w,h);X.clip();X.fillStyle='#0b0f17';X.fillRect(-w/2,-h/2,w,h);if(o.fn)o.fn(w,h);
+ const g=X.createLinearGradient(-w/2,-h/2,w/2,h/2);g.addColorStop(0,'rgba(255,255,255,.14)');g.addColorStop(.5,'rgba(255,255,255,0)');X.fillStyle=g;X.fillRect(-w/2,-h/2,w,h);X.restore();
+ X.fillStyle='#444';X.beginPath();X.arc(w/2+7,0,4,0,7);X.fill();X.restore()}
