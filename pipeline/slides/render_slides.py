@@ -154,7 +154,7 @@ def _page(sl, i, n, tall, D, L):
     if t == 'vs':
         no = ''.join(f'<div>❌ {hl(x)}</div>' for x in sl.get('without', [])); ys = ''.join(f'<div>✅ {hl(x)}</div>' for x in sl.get('with', []))
         return (f'<div class="s {L} vs"><div class="pad"><div class="title">{hl(sl["title"])}</div><div class="cols">'
-                f'<div class="col no"><h3>{esc(sl.get("lw","Without Memopai 😩"))}</h3>{no}</div><div class="col yes"><h3>{esc(sl.get("rw","With Memopai 😌"))}</h3>{ys}</div></div></div>{foot}</div>')
+                f'<div class="col no"><h3>{esc(sl.get("lw","Without Memopai 😩"))}</h3>{no}</div><div class="col yes"><h3>{esc(sl.get("rw","With Memopai 😌"))}</h3>{ys}</div></div>{_btn(sl)}</div>{foot}</div>')  # 2026-11-29: vs takes a button too
     if t == 'fact':
         src = f'<div class="src">Source: {esc(sl["src"])}</div>' if sl.get('src') else ''
         return (f'<div class="s {D} fact"><div class="pad"><span class="kicker">{esc(sl.get("kicker","Fun fact"))}</span><div class="big">{hl(sl["big"])}</div>'
