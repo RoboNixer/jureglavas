@@ -1,0 +1,9 @@
+{
+"theme": "mint",
+"slides": [
+{"type":"cover","bg":"green","foot":true,"kicker":"What is Memopai?","title":"Bad timing? *Snooze it.*","sub":"Your reminder, 10 minutes later. Swipe →"},
+{"type":"steps","kicker":"How it works","title":"3 steps. *Zero guilt.*","steps":["Memopai pings you in WhatsApp ⏰","Busy? Reply *snooze*","It comes back in 10 minutes 😴"],"sub":"It reminds you. You still do the thing 😉"},
+{"type":"tip","n":"💬","title":"Try it like this","me":"Tonight at 20:00, remind me: book the garage","reply":"✅ Got it! Today · 20:00 🚗","note":"Type it or send a voice note. Mid-game at 20:00? Reply *snooze*."},
+{"type":"cta","title":"Remembered. *Not nagged.*","lines":["Memopai lives in your WhatsApp.","EN · HR · BS · SR · works 24/7"],"button":"memopai.com"}
+]
+}

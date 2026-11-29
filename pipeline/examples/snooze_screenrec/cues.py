@@ -1,0 +1,7 @@
+beat(0,DUR,turn=T('s2'),seed=71,key=54)
+buzz(T('h1')+1.9,.6);chime(T('h1')+2.0)
+add(sfx,whoosh(.35),T('q1')-.3,.35)
+add(sfx,whoosh(.35),T('s2')-.2,.35)
+add(sfx,whoosh(.35),T('s3')-.2,.35);buzz(T('s3')+1.3,.6);chime(T('s3')+1.4)
+add(sfx,whoosh(.35),T('p1')-.45,.35)
+chime(T('cta'))
