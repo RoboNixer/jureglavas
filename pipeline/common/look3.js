@@ -116,6 +116,10 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
   X.lineTo(R*1.04,-R*.05);X.lineTo(R*.86,-R*.32);X.lineTo(R*.66,-R*.44);X.lineTo(R*.5,-R*.3);X.lineTo(R*.3,-R*.5);X.lineTo(R*.1,-R*.36);X.lineTo(-R*.12,-R*.54);X.lineTo(-R*.32,-R*.38);X.lineTo(-R*.52,-R*.52);X.lineTo(-R*.7,-R*.34);X.lineTo(-R*.88,-R*.4);X.closePath();X.fill();X.stroke();
   X.strokeStyle='rgba(0,0,0,.22)';X.lineWidth=5;for(const a of[-.5,-.1,.3,.62]){X.beginPath();X.moveTo(R*a,-R*1.0);X.quadraticCurveTo(R*(a+.08),-R*.8,R*(a+.02),-R*.6);X.stroke()}
   X.strokeStyle=o.hairc||'#d8662a';X.lineWidth=12;X.lineCap='round';X.beginPath();X.moveTo(R*.1,-R*1.2);X.quadraticCurveTo(R*.35,-R*1.6,R*.05,-R*1.62);X.stroke();X.restore()}
+ // craft ladder 2026-11-29 22:00 (armlist_kinetic): o.hair='manbun' = swept-back cap + a top-knot bun with a hair tie (hairc, o.tiec)
+ if(o.hair=='manbun'){X.save();const hm=o.hairc||'#2a1c14';X.fillStyle=hm;X.strokeStyle=OUT;X.lineWidth=8;const bb=Math.sin(t*3)*3;X.beginPath();X.ellipse(R*.08,-R*1.18+bb,R*.36,R*.3,.15,0,7);X.fill();X.stroke();rr(R*.08-R*.2,-R*.98+bb,R*.4,R*.12,8,o.tiec||'#e2353a',5);
+  X.fillStyle=hm;X.beginPath();X.moveTo(-R*.98,-R*.12);X.quadraticCurveTo(-R*.92,-R*1.08,0,-R*1.04);X.quadraticCurveTo(R*.92,-R*1.08,R*.98,-R*.12);X.quadraticCurveTo(R*.78,-R*.62,R*.3,-R*.72);X.quadraticCurveTo(0,-R*.78,-R*.3,-R*.72);X.quadraticCurveTo(-R*.78,-R*.62,-R*.98,-R*.12);X.closePath();X.fill();X.stroke();
+  X.strokeStyle='rgba(255,255,255,.18)';X.lineWidth=5;for(const a of[-.5,-.15,.2,.55]){X.beginPath();X.moveTo(R*a,-R*.78);X.quadraticCurveTo(R*(a*.6),-R*.98,R*.05,-R*1.0);X.stroke()}X.restore()}
  if(o.hair=='spike'){X.fillStyle=o.hairc||'#151515';for(let k=-2;k<=2;k++){X.beginPath();X.moveTo(k*34-18,-R+12);X.lineTo(k*40,-R-46+Math.abs(k)*10);X.lineTo(k*34+18,-R+12);X.fill()}}
  // craft ladder 2026-11-27: o.beard = short stubble beard along the jaw + chin (tired new dad), o.bags = tired eye bags
  if(o.beard){X.save();X.fillStyle=o.beardc||'rgba(70,52,40,.9)';X.beginPath();X.moveTo(-R*.93,R*.05);X.quadraticCurveTo(-R*.8,R*1.02,0,R*1.03);X.quadraticCurveTo(R*.8,R*1.02,R*.93,R*.05);X.quadraticCurveTo(R*.62,R*.5,R*.36,R*.42);X.quadraticCurveTo(0,R*.3,-R*.36,R*.42);X.quadraticCurveTo(-R*.62,R*.5,-R*.93,R*.05);X.fill();X.restore()}
@@ -2796,3 +2800,35 @@ function carBlink3(x,gy,s,p,flip){if(p<=0)return;const on=Math.floor(p*6)%2==0;i
 function carFob3(x,y,s=1,p=0){X.save();X.translate(x,y);X.scale(s,s);rr(-26,-50,52,90,20,'#1d1f24',5);circ(0,-22,11,'#e2533d',0);circ(0,10,9,'#8a929c',0);
  X.lineWidth=5;X.strokeStyle='#151515';X.beginPath();X.arc(0,-62,14,0,7);X.stroke();
  if(p>0)for(let k=0;k<3;k++){const q=(p*2+k*.33)%1;X.globalAlpha=1-q;X.strokeStyle='#7cf0a0';X.lineWidth=6;X.beginPath();X.arc(0,-50,30+q*90,-2.4,-.7);X.stroke()}X.restore()}
+
+// ---------- craft ladder 2026-11-29 22:00 (armlist_kinetic): the ARM TO-DO LIST kit ----------
+// inkArm3(x,y,s,{t,rot,skin,sleeve,notes:[{txt,col,wash:0..1 (ink runs + fades),gone:0..1 (peels off upwards)}],heart:0..1 (kid draws a heart),drops:0..1 shower water,pen:[x,y] local pen tip})
+// Close-up FOREARM prop: (x,y) = wrist, the arm runs along +x (rot in rad) to a rolled sleeve at 980 px; black mitten hand at the wrist (look3 style). Handwritten ink notes are written along the arm.
+function inkArm3(x,y,s=1,o={}){const t=o.t||0,OUT='#151515',skin=o.skin||'#c98d63';X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ X.save();X.globalAlpha=.18;X.fillStyle='#000';X.beginPath();X.ellipse(470,150,560,60,0,0,7);X.fill();X.restore();
+ // forearm (tapers to the wrist), rolled sleeve at the elbow end
+ const g=X.createLinearGradient(0,-130,0,130);g.addColorStop(0,_mx(skin,'#ffffff',.18));g.addColorStop(.55,skin);g.addColorStop(1,_mx(skin,'#000000',.22));
+ X.fillStyle=g;X.strokeStyle=OUT;X.lineWidth=11;X.beginPath();X.moveTo(0,-112);X.quadraticCurveTo(420,-150,1000,-172);X.lineTo(1000,172);X.quadraticCurveTo(420,150,0,112);X.closePath();X.fill();X.stroke();
+ X.save();X.globalAlpha=.25;X.strokeStyle='#fff';X.lineWidth=12;X.beginPath();X.moveTo(80,-60);X.quadraticCurveTo(420,-96,900,-108);X.stroke();X.restore();
+ rr(940,-205,260,410,44,o.sleeve||'#2f8f83',10);X.strokeStyle='rgba(0,0,0,.25)';X.lineWidth=6;for(let k=0;k<3;k++){X.beginPath();X.moveTo(970+k*60,-185);X.lineTo(970+k*60,185);X.stroke()}
+ // mitten hand at the wrist
+ X.fillStyle=OUT;X.beginPath();X.ellipse(-80,0,124,112,0,0,7);X.fill();X.beginPath();X.ellipse(-36,-108,46,34,-.6,0,7);X.fill();
+ // ink notes
+ const N=o.notes||[];X.textBaseline='middle';
+ N.forEach((n,i)=>{const gone=C(n.gone||0),wash=C(n.wash||0);if(gone>=1)return;const POS=[[260,-78],[700,-86],[470,4],[270,86],[700,92]],pp=n.x!=null?[n.x,n.y]:POS[i%5];const nx=pp[0],ny=pp[1];
+  X.save();X.translate(nx+gone*60,ny-gone*420);X.rotate((i%2?.05:-.04)+gone*.6);X.globalAlpha=(1-wash*.92)*(1-gone);
+  X.font=`700 ${n.size||44}px 'Comic Relief','Comic Sans MS',Inter`;X.fillStyle=n.col||'#1f3fbf';X.textAlign='center';
+  if(wash>0){X.save();X.globalAlpha*=.5;for(let k=0;k<6;k++){const dx=-120+k*48,len=wash*(60+rnd(k+i*7)*120);X.strokeStyle=n.col||'#1f3fbf';X.lineWidth=7;X.beginPath();X.moveTo(dx+10*wash,-10);X.lineTo(dx+len,-10+wash*8);X.stroke()}X.restore();X.filter=`blur(${wash*6}px)`}
+  X.fillText(n.txt,0,0);X.filter='none';
+  if(n.ul){X.strokeStyle=n.col||'#1f3fbf';X.lineWidth=6;X.beginPath();X.moveTo(-X.measureText(n.txt).width/2,34);X.quadraticCurveTo(0,44,X.measureText(n.txt).width/2,30);X.stroke()}
+  X.restore()});
+ // the kid's heart (drawn stroke by stroke) + 'DAD'
+ if(o.heart>0){const k=C(o.heart);X.save();X.translate(480,-14);X.rotate(0);X.scale(.95,.95);X.strokeStyle='#e2353a';X.lineWidth=13;X.lineCap='round';X.beginPath();const steps=Math.floor(60*k);for(let q=0;q<=steps;q++){const a=q/60*Math.PI*2,hx=16*Math.pow(Math.sin(a),3)*5.2,hy=-(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a))*5.2;q?X.lineTo(hx,hy-20):X.moveTo(hx,hy-20)}X.stroke();
+  if(k>.75){X.globalAlpha=C((k-.75)/.25);X.font="700 54px 'Comic Relief',Inter";X.fillStyle='#e2353a';X.textAlign='center';X.fillText('DAD',0,92)}X.restore()}
+ // shower water running over the arm
+ if(o.drops>0){X.save();X.globalAlpha=.55*o.drops;for(let k=0;k<22;k++){const q=(t*1.6+rnd(k*3))%1,xx=rnd(k)*900+40;X.strokeStyle=k%2?'#bfe6ff':'#ffffff';X.lineWidth=6;X.beginPath();X.moveTo(xx,-150+q*300);X.lineTo(xx,-150+q*300+40);X.stroke();X.fillStyle='rgba(255,255,255,.8)';X.beginPath();X.arc(rnd(k+40)*900+40,rnd(k+9)*160-80,6+rnd(k)*6,0,7);X.fill()}X.restore()}
+ if(o.pen){const[px,py]=o.pen;X.save();X.translate(px,py);X.rotate(-.9);rr(-14,-210,28,190,10,o.penc||'#e2353a',6);X.fillStyle='#f4f4f4';X.beginPath();X.moveTo(-14,-20);X.lineTo(14,-20);X.lineTo(0,10);X.closePath();X.fill();X.strokeStyle=OUT;X.lineWidth=5;X.stroke();X.restore()}
+ X.restore()}
+// inkFly3(txt,x0,y0,x1,y1,p,col): one handwritten note flying off the arm into the phone (screen space), shrinking as it lands
+function inkFly3(txt,x0,y0,x1,y1,p,col='#1f3fbf'){if(p<=0||p>=1)return;const k=eio(p);X.save();X.setTransform(1,0,0,1,0,0);const x=lerp(x0,x1,k),y=Math.max(360,lerp(y0,y1,k)-Math.sin(p*Math.PI)*90);X.translate(x,y);X.rotate(lerp(-.2,.1,k));X.scale(lerp(1.1,.45,k),lerp(1.1,.45,k));X.globalAlpha=1-C((p-.8)/.2);
+ X.font="700 64px 'Comic Relief',Inter";X.textAlign='center';X.textBaseline='middle';const w=X.measureText(txt).width+50;rr(-w/2,-50,w,100,24,'#fdf3e3',6);X.fillStyle=col;X.fillText(txt,0,2);X.restore()}
