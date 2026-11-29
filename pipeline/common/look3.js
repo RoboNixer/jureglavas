@@ -86,6 +86,8 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
  if(o.veil){X.save();X.globalAlpha=.78;const vg=X.createLinearGradient(0,-R,0,R*3.2);vg.addColorStop(0,'#ffffff');vg.addColorStop(1,'rgba(240,244,255,.55)');X.fillStyle=vg;X.strokeStyle='rgba(150,160,190,.7)';X.lineWidth=5;X.beginPath();X.moveTo(-R*.7,-R*.9);X.quadraticCurveTo(-R*1.7,R*.6,-R*1.55,R*3.1);X.quadraticCurveTo(0,R*3.4,R*1.55,R*3.1);X.quadraticCurveTo(R*1.7,R*.6,R*.7,-R*.9);X.quadraticCurveTo(0,-R*1.35,-R*.7,-R*.9);X.fill();X.stroke();X.restore()}
  if(o.hair=='bun'){X.fillStyle=o.hairc||'#e2508a';X.strokeStyle=OUT;X.lineWidth=9;X.beginPath();X.arc(0,-R-34,52,0,7);X.fill();X.stroke()}
  // craft ladder 2026-11-28 20:00: hair 'puffs' = two round afro puffs on top (bounce with t), front hairline like 'bun'
+ // craft ladder 2026-11-29 14:00: o.hair='bald' = bald crown with a head shine + side tufts above the ears (hairc)
+ if(o.hair=='bald'){const hb=o.hairc||'#6a5040';X.save();X.fillStyle=hb;X.strokeStyle=OUT;X.lineWidth=6;for(const d of[-1,1]){X.beginPath();X.ellipse(d*R*.9,-R*.18,R*.2,R*.36,d*.25,0,7);X.fill();X.stroke()}X.restore();X.save();X.globalAlpha=.55;X.strokeStyle='#fff';X.lineWidth=10;X.beginPath();X.arc(-R*.2,-R*.35,R*.55,-2.6,-1.9);X.stroke();X.restore()}
  if(o.hair=='puffs'){const hp=o.hairc||'#1e1714';for(const d of[-1,1]){const by=-R*.86+Math.sin(t*6+d)*4;X.save();X.fillStyle=hp;X.strokeStyle=OUT;X.lineWidth=8;X.beginPath();for(let k=0;k<=16;k++){const a=k/16*Math.PI*2,rr0=58*(1+.07*Math.sin(k*2.3));X.lineTo(d*R*.66+Math.cos(a)*rr0,by+Math.sin(a)*rr0)}X.closePath();X.fill();X.stroke();X.fillStyle=o.tiec||'#e2353a';X.beginPath();X.ellipse(d*R*.5,by+40,20,12,d*.6,0,7);X.fill();X.stroke();X.restore()}}
  // craft ladder 2026-11-28 14:00: o.hair='braids' = two plaits hanging past the shoulders (hairc), bead ties (o.beadc), fringe cap drawn in front
  if(o.hair=='braids'){const hcB=o.hairc||'#2a1a14';for(const sd of [-1,1]){const sw=Math.sin(t*2.4+sd)*6;X.save();X.strokeStyle=OUT;X.lineWidth=7;for(let k=0;k<6;k++){const bx=sd*(R*.92+k*3)+sw*k/5,by=-R*.1+k*36;X.fillStyle=hcB;X.beginPath();X.ellipse(bx,by,22-k*1.2,24,sd*.3*(k%2?1:-1),0,7);X.fill();X.stroke()}
@@ -2662,3 +2664,39 @@ function screenRec3(t,r,o={}){X.save();X.setTransform(1,0,0,1,0,0);const y=o.y||
  X.strokeStyle='rgba(255,255,255,.85)';X.lineWidth=7;X.lineCap='round';const b=[[150,300,1],[930,300,-1],[150,1610,1],[930,1610,-1]];for(const[bx,by,d]of b){const v=by<900?1:-1;X.beginPath();X.moveTo(bx,by+v*60);X.lineTo(bx,by);X.lineTo(bx+d*60,by);X.stroke()}X.restore()}
 // tapRipple3(x,y,p) screen-space finger tap: grey dot + expanding ring (p 0..1)
 function tapRipple3(x,y,p){if(p<=0||p>=1)return;X.save();X.setTransform(1,0,0,1,0,0);X.globalAlpha=1-p;circ(x,y,34,'rgba(255,255,255,.55)',0);X.strokeStyle='#fff';X.lineWidth=6;X.beginPath();X.arc(x,y,34+p*70,0,7);X.stroke();X.restore()}
+
+// ===== craft ladder 2026-11-29 14:00 (HALF-HALF 'ladder since August') =====
+// ladder3(x,y,s,{rot,ivy:0..1,nest,t,leaves}) wooden step ladder (x,y = foot centre; rot = lean). ivy grows up the rails, nest = robin nest on rung 4
+function ladder3(x,y,s=1,o={}){const t=o.t||0,iv=o.ivy||0;X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);X.lineCap='round';
+ X.save();X.globalAlpha=.18;ell(0,6,150,18,'#000',0);X.restore();
+ for(let k=0;k<7;k++){const yy=-60-k*120;rr(-92+k*2,yy-11,184-k*4,22,6,'#c9955a',6)}
+ for(const d of[-1,1]){X.save();X.strokeStyle='#151515';X.lineWidth=36;X.beginPath();X.moveTo(d*105,0);X.lineTo(d*92,-860);X.stroke();X.strokeStyle='#d8a466';X.lineWidth=24;X.beginPath();X.moveTo(d*105,0);X.lineTo(d*92,-860);X.stroke();X.restore()}
+ if(iv>0){for(const d of[-1,1])for(let k=0;k<22*iv;k++){const yy=-k*36,xx=d*(100-k*.6)+Math.sin(k*1.7+d)*16,sw=Math.sin(t*2+k)*.15;X.save();X.translate(xx,yy);X.rotate(sw+(k%2?.7:-.7));X.fillStyle=k%3?'#3f8a3a':'#5aa64a';X.strokeStyle='#151515';X.lineWidth=3;X.beginPath();X.moveTo(0,0);X.quadraticCurveTo(22,-14,34,0);X.quadraticCurveTo(22,14,0,0);X.fill();X.stroke();X.restore()}}
+ if(o.web){X.save();X.globalAlpha=.6;X.strokeStyle='#eef';X.lineWidth=2;const cx=-60,cy=-300;for(let a=0;a<6;a++){X.beginPath();X.moveTo(cx,cy);X.lineTo(cx+Math.cos(a)*70,cy+Math.sin(a)*70);X.stroke()}for(let r=20;r<70;r+=16){X.beginPath();X.arc(cx,cy,r,0,7);X.stroke()}X.restore()}
+ if(o.nest){const ny=-60-4*120;X.save();X.translate(10,ny-6);ell(0,0,70,26,'#8a6038',6);X.strokeStyle='#5a3a20';X.lineWidth=4;for(let k=0;k<7;k++){X.beginPath();X.moveTo(-64+k*4,-6+k%3*6);X.quadraticCurveTo(0,10+k%2*8,64-k*3,-4-k%3*5);X.stroke()}
+  robin3(0,-20,.55,{t,mood:o.mood||'happy',hop:o.hop});X.restore()}
+ X.restore()}
+// litHouse3(x,y,w,h,col,t,{lit,dark,wreath}) suburban house front (x = left, y = ground). lit = fairy lights on roof edge + windows + garden tree; dark = windows off
+function litHouse3(x,y,w,h,col,t,o={}){const rh=h*.55;rr(x,y-h,w,h,6,col,6);
+ path(()=>{X.moveTo(x-30,y-h+8);X.lineTo(x+w/2,y-h-rh);X.lineTo(x+w+30,y-h+8);X.closePath()},o.roof||'#5a4048',6);
+ const win=(wx,wy,ww,wh)=>{rr(wx,wy,ww,wh,6,o.dark?'#2c3448':'#ffd98a',5);if(!o.dark){glow(wx+ww/2,wy+wh/2,ww*1.2,'255,200,110',.35)}X.strokeStyle='#151515';X.lineWidth=4;X.beginPath();X.moveTo(wx+ww/2,wy);X.lineTo(wx+ww/2,wy+wh);X.moveTo(wx,wy+wh/2);X.lineTo(wx+ww,wy+wh/2);X.stroke()};
+ win(x+w*.12,y-h*.82,w*.26,h*.26);win(x+w*.62,y-h*.82,w*.26,h*.26);win(x+w*.1,y-h*.42,w*.3,h*.24);
+ rr(x+w*.58,y-h*.44,w*.26,h*.44,6,o.door||'#2e5a4a',5);circ(x+w*.8,y-h*.22,5,'#ffd23f',0);
+ if(o.wreath||o.lit){X.save();X.strokeStyle='#2f7a3a';X.lineWidth=12;X.beginPath();X.arc(x+w*.71,y-h*.33,w*.06,0,7);X.stroke();circ(x+w*.71,y-h*.33+w*.06,8,'#e2353a',0);X.restore()}
+ if(o.lit){fairyLights3(x-24,y-h+6,x+w/2,y-h-rh+4,-6,t,7);fairyLights3(x+w/2,y-h-rh+4,x+w+24,y-h+6,-6,t+1,7);fairyLights3(x,y-h*.48,x+w,y-h*.48,24,t+2,9)}}
+// xmasStreet3(t,{grey,lit:[l0,l1,l2],dusk,hz,leaves}) suburban street at dusk: sky with first stars, blurred far roofs (some lit), 3 house fronts (index 1 = the neighbour's, x 660..1180), fences, hedge, lawn, street lamp, passer-by with a dog
+function xmasStreet3(t,o={}){const hz=o.hz||1480,lit=o.lit||[1,0,1];
+ if(o.day)psky('#8fc6ee','#cfe8fb','#fff1d6',hz);else psky(o.grey?'#3a4258':'#232a5a',o.grey?'#6a7088':'#6a4f8e',o.grey?'#9aa0b0':'#f2a07a',hz);
+ if(!o.day)for(let k=0;k<26;k++){const sx=-400+rnd(k)*1900,sy=-200+rnd(k+9)*700;X.save();X.globalAlpha=.5+.5*Math.sin(t*3+k);circ(sx,sy,3+rnd(k+3)*3,'#fff',0);X.restore()}
+ pblur(3,()=>{for(let k=-3;k<8;k++){const hx=k*260-200,hh=300+rnd(k+20)*120;X.fillStyle=o.day?'#c3cfdf':'#4a4870';X.fillRect(hx,hz-430-hh+300,220,hh+200);X.fillStyle=o.day?'#9aa8bf':'#35345a';X.beginPath();X.moveTo(hx-14,hz-430-hh+300);X.lineTo(hx+110,hz-560-hh+300);X.lineTo(hx+234,hz-430-hh+300);X.fill();
+  if(!o.day&&rnd(k+5)>.4)for(let q=0;q<6;q++){const c=['255,214,120','255,140,120','160,220,255'][q%3];glow(hx+20+q*36,hz-430-hh+306,30,c,.5*(.6+.4*Math.sin(t*4+q+k)))}}});
+ const H=[[-560,560,'#c98f7a'],[ 80,520,'#8fa6c8'],[680,560,'#d8c3a0'],[1300,520,'#a8b89a']];
+ H.forEach((h,i)=>litHouse3(h[0],hz,h[1],h[1]*1.1,h[2],t+i,{lit:!o.day&&lit[i],dark:!o.day&&!lit[i]&&!o.dimOK,roof:['#6a4a48','#4a5470','#7a5a50','#566a4a'][i]}));
+ // lamp post
+ const lx=o.lampX==null?620:o.lampX;rr(lx-10,hz-820,20,830,6,'#2a2f3a',0);rr(lx-40,hz-860,80,50,12,'#2a2f3a',0);if(!o.day){glow(lx,hz-800,240,'255,214,140',.45);X.save();X.globalAlpha=.12;X.fillStyle='#ffe0a0';X.beginPath();X.moveTo(lx-30,hz-810);X.lineTo(lx-260,hz+40);X.lineTo(lx+260,hz+40);X.lineTo(lx+30,hz-810);X.fill();X.restore()}
+ // pavement + lawn + fence
+ X.fillStyle=o.day?'#c9c3b8':'#5a5868';X.fillRect(-3000,hz,8000,90);X.fillStyle=o.day?'#7fb26a':'#3c5a4a';X.fillRect(-3000,hz+90,8000,3000);
+ X.save();X.globalAlpha=.25;for(let k=0;k<80;k++){const gx=-600+rnd(k)*2300,gy=hz+110+rnd(k+1)*600;X.strokeStyle='#1e3a2a';X.lineWidth=3;X.beginPath();X.moveTo(gx,gy);X.lineTo(gx+6,gy-18);X.stroke()}X.restore();
+ for(let k=-8;k<20;k++){const fx=k*90-200;rr(fx,hz+30,26,150,6,o.day?'#f4efe6':'#c9c3d6',5)}rr(-1000,hz+60,3000,18,4,o.day?'#f4efe6':'#c9c3d6',4);rr(-1000,hz+130,3000,18,4,o.day?'#f4efe6':'#c9c3d6',4);
+ // passer-by with a dog (background life), walking along the pavement
+ if(o.walker!==0){const px=((t*90)%2400)-700;X.save();X.globalAlpha=.9;sm(px,hz+40,.32,{t,walk:t,col:'#f2d0b0',jumper:'#7a4a9a',flip:1,eyes:'happy',mouth:'smile',noshadow:1});X.fillStyle='#8a5a30';X.beginPath();X.ellipse(px+90,hz+20,34,18,0,0,7);X.fill();circ(px+122,hz+6,14,'#8a5a30',0);X.restore()}}
