@@ -3100,3 +3100,15 @@ function partyBack3(t,o={}){const g=X.createLinearGradient(0,-300,0,1600);g.addC
  if(!o.grey)bokeh?.(t);for(let r=0;r<3;r++)fairyLights3(-200,320+r*170,1300,320+r*170,60,t,16);
  X.save();X.translate(1080,1500);X.fillStyle=o.grey?'#4a5a4e':'#2f7a4a';for(let k=0;k<4;k++){X.beginPath();X.moveTo(0,-620+k*130);X.lineTo(-170+k*-25,-380+k*130);X.lineTo(170+k*25,-380+k*130);X.fill()}txt('⭐',0,-640,70,'#fff',0,'400 ');X.restore();
  X.fillStyle=o.grey?'#3a3a40':'#5a3a2a';X.fillRect(-3000,1500,8000,800)}
+
+// ---------- 2026-11-30 owner: "explain it like they're 5": steps3() = the 1-2-3 of Memopai on screen in every reel ----------
+// steps3(step 1..3, p 0..1 fade, {labels:[...], y}) screen-space strip at the top (use INSTEAD of label3 in that shot):
+// three numbered dots (done = green ✓, current = big yellow) + the current step's words. Default labels = the product in 3 steps.
+function steps3(step,p=1,o={}){if(p<=0)return;const L=o.labels||['You text Memopai 💬','It pings on time ⏰','Done ✅'];const y=Math.max(o.y||330,320);
+ X.save();X.setTransform(1,0,0,1,0,0);const k=eo(C(p));X.globalAlpha=C(p*2);X.translate(540,y+lerp(-40,0,k));
+ rr(-330,-6,660,190,40,'rgba(255,255,255,.96)',0);X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.roundRect(-330,-6,660,190,40);X.stroke();
+ for(let i=0;i<3;i++){const x=-150+i*150,cur=i+1===step,done=i+1<step;if(i<2){X.strokeStyle=done?'#25d366':'#cfcfd8';X.lineWidth=8;X.beginPath();X.moveTo(x+34,46);X.lineTo(x+116,46);X.stroke()}
+  const R=cur?36+Math.sin(C(p*3)*Math.PI)*6:28;circ(x,46,R,done?'#25d366':cur?'#ffd23f':'#ececf2',0);X.strokeStyle='#151515';X.lineWidth=5;X.beginPath();X.arc(x,46,R,0,7);X.stroke();
+  txt(done?'✓':String(i+1),x,46+R*.36,R*1.0,done?'#fff':'#151515',0,'900 ')}
+ const s=L[step-1]||'';let fs=54;X.font=`900 ${fs}px 'Inter Display',Inter,'Noto Color Emoji'`;while(X.measureText(s).width>600&&fs>34){fs-=2;X.font=`900 ${fs}px 'Inter Display',Inter,'Noto Color Emoji'`}
+ txt(s,0,150,fs,'#151515',0,'900 ');X.restore()}
