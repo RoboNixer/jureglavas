@@ -177,8 +177,9 @@ def _img(path):
         f = (DECKDIR / path); ext = f.suffix.lower().lstrip('.') or 'png'
         _IMC[path] = f'data:image/{"jpeg" if ext in ("jpg","jpeg") else ext};base64,' + base64.b64encode(f.read_bytes()).decode()
     return _IMC[path]
-def _ph(path, pos='50% 50%', cls=''):
-    return f'<div class="ph {cls}" style="background-image:url({_img(path)});background-position:{pos}"></div>'
+def _ph(path, pos='50% 50%', cls='', blur=None):
+    st = f';filter:blur({blur}px) brightness(.7) saturate(1.2)' if blur is not None else ''
+    return f'<div class="ph {cls}" style="background-image:url({_img(path)});background-position:{pos}{st}"></div>'
 def _bar(i, n, brand=True):
     dots = ''.join(f'<i class="{"on" if k==i else ""}"></i>' for k in range(n)) if n > 1 else ''
     b = f'<div class="brand"><img src="data:image/png;base64,{MASCOT}">memopai.com</div>' if brand else '<span></span>'
@@ -194,7 +195,7 @@ def page_v5(sl, i, n, tall):
         return (f'<div class="s v5">{_ph(sl["img"], sl.get("pos","50% 50%"))}{scr}<div class="scrimB" style="height:22%"></div>'
                 f'<div class="vh {"bot" if at=="bottom" else ""}">{chip}<div class="title">{hl(sl["title"])}</div></div>{_stk(sl)}{_bar(i,n)}</div>')
     if t == 'chatcard':
-        return (f'<div class="s v5">{_ph(sl["img"], sl.get("pos","50% 50%"), "blur")}<div class="vh">{chip}<div class="title">{hl(sl["title"])}</div></div>'
+        return (f'<div class="s v5">{_ph(sl["img"], sl.get("pos","50% 50%"), "blur", sl.get("blur"))}<div class="vh">{chip}<div class="title">{hl(sl["title"])}</div></div>'
                 f'<div class="card"><div class="hd"><img src="data:image/png;base64,{MASCOT}"><div>Memopai<small>online</small></div></div>'
                 f'<div class="bd"><div class="b me">{esc(sl["me"])}<span class="t">✓✓</span></div><div class="b bot">{esc(sl["reply"])}</div></div></div>{_stk(sl)}{_bar(i,n)}</div>')
     if t == 'duo':
