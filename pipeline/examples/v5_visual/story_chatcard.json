@@ -1,1 +1,1 @@
-{"slides": [{"type": "chatcard", "img": "img/car.jpg", "chip": "Cyber Monday", "title": "Deals end at *midnight*.", "me": "Remind me at 21:00: order the headphones 🎧", "reply": "✅ Got it! Today · 21:00 🎧", "blur": 6}]}
+{"slides":[{"type":"chatcard","img":"img/car.jpg","blur":6,"chip":"Cyber Monday","title":"Text it once. *It reminds you.*","me":"Remind me at 21:00: order the headphones 🎧","reply":"✅ Got it! Today · 21:00","when":"Today · 21:00","ping":"Order the headphones 🎧"}]}

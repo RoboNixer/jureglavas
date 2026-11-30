@@ -185,6 +185,8 @@ THEMES = {'classic': ('purple', 'cream'), 'night': ('night', 'night'), 'sunset':
 #   hero    : img, title, [chip], [pos], [at:'top'|'bottom'], [stickers:[[text,x%,y%,'y'|'g'|''],...]]   -> picture + headline
 #   chatcard: img (blurred backdrop), title, me, reply, [chip]                                      -> the exact WhatsApp message, big
 #   duo     : img_a, img_b, [pos_a], [pos_b], [la], [lb]                                              -> without (top, grey) vs with (bottom)
+#   comic3  : title, [sub], panels:[{img,pos,cap} | {me, [reply], mascot:true, cap}] x3      -> 1-2-3 'explain like I'm 5' (problem -> message -> result)
+#   chatcard extra: [when] + [ping] = the reminder arriving later (closes the story)
 #   endv    : title, [img], [button]                                                                 -> brand end card
 DECKDIR = pathlib.Path('.')
 _IMC = {}
