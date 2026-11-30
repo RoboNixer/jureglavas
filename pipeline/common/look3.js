@@ -3112,3 +3112,54 @@ function steps3(step,p=1,o={}){if(p<=0)return;const L=o.labels||['You text Memop
   txt(done?'✓':String(i+1),x,46+R*.36,R*1.0,done?'#fff':'#151515',0,'900 ')}
  const s=L[step-1]||'';let fs=54;X.font=`900 ${fs}px 'Inter Display',Inter,'Noto Color Emoji'`;while(X.measureText(s).width>600&&fs>34){fs-=2;X.font=`900 ${fs}px 'Inter Display',Inter,'Noto Color Emoji'`}
  txt(s,0,150,fs,'#151515',0,'900 ');X.restore()}
+// ---- classroom / parents' evening kit (2026-11-30 19:00 LIFE, example pipeline/examples/petra_look3/) ----
+// classroom3(t,{clock:[h,m],dusk,warm,board,bunting}) primary-school classroom at parents' evening: dusk window with a swaying tree + street lamp,
+// chalkboard ('PARENTS' EVENING 🍎' by default), kids' crayon drawings, ABC bunting, coat pegs with school bags, bookshelf, wall clock, floor at y≈1250
+function classroom3(t,o={}){const hz=1250,dk=o.dusk?1:0;
+ proom(t,{win:null,frame:null,plant:0,lamp:0,wall:o.warm?'#fde6b8':'#e7e0c4',wall2:o.warm?'#f6cf96':'#cfc6a6',floor:'#b98a5c',floor2:'#8a6440',hz});
+ // window (left) with dusk sky, tree, lamp post
+ const wx=40;rr(wx-150,300,300,560,14,'#fffaf2',7);X.save();X.beginPath();X.rect(wx-135,315,270,530);X.clip();
+ const sg=X.createLinearGradient(0,315,0,845);if(dk){sg.addColorStop(0,'#24285e');sg.addColorStop(.6,'#8a4a8a');sg.addColorStop(1,'#ff9a6a')}else{sg.addColorStop(0,'#8fd0ff');sg.addColorStop(1,'#e4f5ff')}X.fillStyle=sg;X.fillRect(wx-140,310,280,540);
+ if(dk)for(let k=0;k<12;k++){X.globalAlpha=.4+.4*Math.sin(t*2+k);circ(wx-120+(k*53)%250,330+(k*37)%180,2.5,'#fff',0)}X.globalAlpha=1;
+ X.fillStyle=dk?'#3a2f4e':'#7fb06a';X.fillRect(wx-140,760,280,90);
+ X.save();X.translate(wx+60,840);X.rotate(Math.sin(t*1.3)*.04);X.fillStyle='#5a3a2a';X.fillRect(-10,-220,20,220);X.fillStyle=dk?'#3e5a4a':'#5aa05a';circ(0,-250,90,X.fillStyle,0);circ(-60,-200,60,X.fillStyle,0);circ(60,-200,60,X.fillStyle,0);X.restore();
+ line([[wx-80,850],[wx-80,560]],8,'#2a2a34');if(dk){circ(wx-80,550,14,'#ffe8a0',0);glow(wx-80,560,120,'255,220,140',.7)}
+ X.restore();line([[wx,315],[wx,845]],10,'#fffaf2');line([[wx-135,580],[wx+135,580]],10,'#fffaf2');
+ // chalkboard
+ rr(250,340,560,330,16,'#8a5a32',8);rr(268,358,524,294,8,'#2f5a46',0);X.save();X.globalAlpha=.08;X.fillStyle='#fff';for(let k=0;k<5;k++)X.fillRect(290+k*95,380+((k*37)%60),80,10);X.restore();
+ const bl=o.board||["PARENTS' EVENING","Thu 6 pm 🍎"];txt(bl[0],530,450,46,'#f4f4ea',0,"700 ");if(bl[1])txt(bl[1],530,540,52,'#ffd23f',0,"700 ");
+ rr(300,654,460,18,6,'#a8784a',4);rr(330,640,40,14,4,'#fff',0);rr(390,642,30,12,4,'#ffd23f',0);
+ // ABC bunting
+ const L='ABCDEFG';for(let k=0;k<7;k++){const bx=260+k*84,by=290+Math.sin(k*.9)*8+Math.sin(t*2+k)*3;X.fillStyle=['#ff6b6b','#ffd23f','#4dabf7','#69db7c','#da77f2','#ff922b','#38d9a9'][k];X.beginPath();X.moveTo(bx-34,by);X.lineTo(bx+34,by);X.lineTo(bx,by+62);X.closePath();X.fill();X.strokeStyle='#151515';X.lineWidth=3;X.stroke();txt(L[k],bx,by+22,28,'#151515',0,'900 ')}
+ line([[220,288],[860,292]],3,'#6a5040');
+ // kids' drawings (right)
+ const dr=[[880,420,-.06,'#ff8fab'],[1010,470,.05,'#8fd3ff'],[880,610,.04,'#b2f2bb']];for(const[d0,d1,d2,dc]of dr){X.save();X.translate(d0,d1);X.rotate(d2+Math.sin(t*1.5+d0)*.01);rr(-60,-70,120,140,4,'#fffef6',4);circ(-25,-35,14,'#ffd23f',0);rr(-30,0,60,40,4,dc,3);X.fillStyle='#e8584a';X.beginPath();X.moveTo(-36,2);X.lineTo(0,-28);X.lineTo(36,2);X.fill();line([[-50,55],[50,55]],6,'#69db7c');circ(0,-60,7,'#e8584a',0);X.restore()}
+ // wall clock
+ const ck=o.clock||[18,0];wclock(1000,780,.55,ck[0],ck[1]);
+ // coat pegs + school bags (right wall, low)
+ line([[860,960],[1180,960]],10,'#9a6a3a');for(let k=0;k<4;k++){const px=890+k*80;circ(px,962,8,'#555',0);X.save();X.translate(px,1000+Math.sin(t*1.2+k)*2);rr(-28,0,56,70,14,['#e8584a','#4dabf7','#ffd23f','#69db7c'][k],4);rr(-16,14,32,22,6,'rgba(255,255,255,.4)',0);X.restore()}
+ // bookshelf (left low)
+ rr(-180,980,340,270,8,'#a8784a',7);for(let r=0;r<2;r++){line([[-170,1090+r*90],[150,1090+r*90]],8,'#7a5432');for(let k=0;k<8;k++){rr(-160+k*38,1020+r*90,30,68,4,['#e8584a','#4dabf7','#ffd23f','#69db7c','#da77f2','#ff922b'][(k+r*3)%6],3)}}
+ if(o.bunting){for(let k=0;k<10;k++){const bx=120+k*90,by=250+Math.sin(k)*10;X.fillStyle=['#ff6b9a','#ffd23f','#7cf0a0'][k%3];X.beginPath();X.moveTo(bx-30,by);X.lineTo(bx+30,by);X.lineTo(bx,by+44);X.fill()}}
+ if(!o.warm){X.save();X.globalCompositeOperation='multiply';X.fillStyle='rgba(150,150,190,.22)';X.fillRect(-3000,-3000,8000,8000);X.restore()}else glow(540,500,700,'255,225,170',.25)}
+// kidTable3(x,y,s,{t,plate:0..1 biscuits left,crumbs,tea}) low kid-size table (top at y) with a plate of biscuits + a mug of tea
+function kidTable3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);gshadow(0,190,330,.25);
+ line([[-230,10],[-230,190]],16,'#7a5432');line([[230,10],[230,190]],16,'#7a5432');rr(-280,-20,560,40,12,'#f2c24a',6);
+ const n=Math.round(6*(o.plate==null?1:o.plate));ell(-70,-30,110,26,'#ffffff',5);for(let k=0;k<n;k++){circ(-130+(k%3)*58,-44-Math.floor(k/3)*14,24,'#c98a4a',4);circ(-130+(k%3)*58,-44-Math.floor(k/3)*14,8,'#7a4a2a',0)}
+ if(o.crumbs)for(let k=0;k<7;k++)circ(-120+k*30,-30+(k%2)*6,4,'#c98a4a',0);
+ if(o.tea!==0){rr(110,-90,80,74,12,'#4dabf7',5);X.strokeStyle='#151515';X.lineWidth=5;X.beginPath();X.arc(195,-55,18,-1.4,1.4);X.stroke();const t=o.t||0;X.save();X.globalAlpha=.45;for(let k=0;k<2;k++){X.strokeStyle='#fff';X.lineWidth=5;X.beginPath();X.moveTo(140+k*22,-100);X.bezierCurveTo(130+k*22+Math.sin(t*3)*8,-130,155+k*22,-150,140+k*22,-180);X.stroke()}X.restore()}
+ X.restore()}
+// tinyChair3(x,y,s,{col,name,web,squash}) a tiny primary-school chair (seat at y), optional name card + cobweb between the legs
+function tinyChair3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);gshadow(0,150,110,.22);const c=o.col||'#4dabf7';
+ line([[-60,0],[-60,150]],12,'#555');line([[60,0],[60,150]],12,'#555');line([[-60,0],[-60,-140]],12,'#555');line([[60,0],[60,-140]],12,'#555');
+ rr(-78,-150,156,70,16,c,6);rr(-82,-14,164,30,10,c,6);
+ if(o.name){rr(-60,-128,120,40,8,'#fff',4);txt(o.name,0,-108,26,'#151515',0,'900 ')}
+ if(o.web){X.save();X.globalAlpha=.7*o.web;X.strokeStyle='#eee';X.lineWidth=2;for(let k=0;k<6;k++){X.beginPath();X.moveTo(-60,20+k*20);X.quadraticCurveTo(0,50+k*18,60,20+k*20);X.stroke()}for(let k=0;k<4;k++){X.beginPath();X.moveTo(-60+k*40,20);X.lineTo(-60+k*40,130);X.stroke()}circ(10,60,6,'#151515',0);X.restore()}
+ X.restore()}
+// reportCard3(p,{rows:[[label,grade,col]],title,y}) screen-space school report card that drops in; the last row's grade gets a big circled stamp
+function reportCard3(p,o={}){if(p<=0)return;X.save();X.setTransform(1,0,0,1,0,0);const k=eo(C(p)),y=o.y||470;X.translate(540,y+lerp(-80,0,k));X.rotate(lerp(-.15,-.03,k));X.globalAlpha=C(p*2);
+ rr(-300,-120,600,(o.rows||[]).length*92+160,18,'#fffdf4',7);rr(-300,-120,600,74,18,'#2f5a46',0);txt(o.title||'PARENT REPORT 📋',0,-82,38,'#fff',0,'900 ');
+ (o.rows||[]).forEach((r,i)=>{const yy=-10+i*92;txt(r[0],-260,yy,40,'#151515',0,'800 ','left');const last=i==o.rows.length-1;const sp=last?C((p-.4)/.4):1;
+  if(sp>0){X.save();X.translate(200,yy);X.scale(lerp(2,1,eo(sp)),lerp(2,1,eo(sp)));X.globalAlpha=sp;txt(r[1],0,4,last?70:48,r[2]||'#151515',0,'900 ');if(last){X.strokeStyle=r[2]||'#e8584a';X.lineWidth=7;X.beginPath();X.ellipse(0,0,74,52,-.1,0,7);X.stroke()}X.restore()}
+  if(!last)line([[-260,yy+46],[260,yy+46]],2,'rgba(0,0,0,.15)')});
+ X.restore()}
