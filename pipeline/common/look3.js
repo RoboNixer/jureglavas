@@ -3229,3 +3229,77 @@ function station3(t,o={}){const hz=1300;
  if(o.board!==0){const bx=o.boardX==null?-60:o.boardX;rr(bx-170,420,340,150,12,'#141826',6);txt('PLATFORM 2',bx,460,26,'#ffd23f',0,'900 ');txt(o.board||'18:00  ON TIME',bx,515,34,'#ffb84a',0,'800 ');}
  if(o.snow!==0)psnow(t,.8,60);
  if(o.people){const px=((t*70)%2600)-800;sm(px,hz+260,.42,{t,walk:t,col:'#c99a76',jumper:'#4a6a9a',hair:'mop',hairc:'#2a1d16',noshadow:1})}}
+
+// ===== craft ladder 2026-11-30 22:00 (bus_kinetic): BUS-INTERIOR kit =====
+// busInside3(t,{speed,sun,night,pax,display})  one-point-perspective city bus looking down the aisle to the rear window
+//   (vanishing box x 390..690, y 700..1000). Side windows scroll a morning street (houses, trees, lamp posts) in perspective,
+//   yellow grab poles, swaying hand straps, ceiling light strips, LED destination board, back-row passengers (pax:0 = none).
+//   Characters: a seated passenger at x 300..460 with feet ~y 1820, s .8, then busSeatFront3(x,y,s) drawn OVER the lower body.
+// busSeatFront3(x,y,s,col)  the seat-back in front of the camera (hides a seated character's legs)
+// ticketReader3(x,y,s,{state:'red'|'green'|'idle',p,t})  handheld inspector's card reader (screen ✗ EXPIRED / ✓ VALID + LED flash rings)
+// busPass3(x,y,s,{month,exp,valid,rot,name})  monthly bus pass card (photo, month, red EXPIRED stamp or green ✓)
+// INSPECTOR = sm(...,{cap:'#1f2f4f',jumper:'#24365a',badge:1,lid:.35,brow:'angry'}) + ticketReader3 in holdR
+function busInside3(t,o={}){const B={x0:390,x1:690,y0:700,y1:1000},N={x0:-260,x1:1340,y0:-420,y1:2300};const sp=o.speed??1;
+ const dz=z=>1-1/(1+z*.42);const L=(a,b,k)=>a+(b-a)*k;
+ const pt=(side,z,f)=>{const d=dz(z);const x=side<0?L(N.x0,B.x0,d):L(N.x1,B.x1,d);const y=L(L(N.y0,B.y0,d),L(N.y1,B.y1,d),f);return[x,y]};
+ const quad=(a,b,c,d,fill)=>{X.beginPath();X.moveTo(...a);X.lineTo(...b);X.lineTo(...c);X.lineTo(...d);X.closePath();X.fillStyle=fill;X.fill()};
+ // ceiling + floor + walls
+ quad([N.x0,N.y0],[N.x1,N.y0],[B.x1,B.y0],[B.x0,B.y0],o.night?'#3a4152':'#e9edf1');
+ const fg=X.createLinearGradient(0,B.y1,0,N.y1);fg.addColorStop(0,'#4a5262');fg.addColorStop(1,'#2c323d');quad([B.x0,B.y1],[B.x1,B.y1],[N.x1,N.y1],[N.x0,N.y1],fg);
+ X.strokeStyle='rgba(255,210,63,.75)';X.lineWidth=10;for(const s of[-1,1]){X.beginPath();X.moveTo(540+s*40,B.y1);X.lineTo(540+s*360,N.y1);X.stroke()}
+ X.strokeStyle='rgba(255,255,255,.06)';X.lineWidth=4;for(let z=0;z<9;z++){const zz=(z+((t*sp*0)%1));const a=pt(-1,zz,1),b=pt(1,zz,1);X.beginPath();X.moveTo(a[0]+60,a[1]);X.lineTo(b[0]-60,b[1]);X.stroke()}
+ for(const s of[-1,1])quad(s<0?[N.x0,N.y0]:[N.x1,N.y0],s<0?[B.x0,B.y0]:[B.x1,B.y0],s<0?[B.x0,B.y1]:[B.x1,B.y1],s<0?[N.x0,N.y1]:[N.x1,N.y1],s<0?(o.night?'#5d6a7a':'#d8dee4'):(o.night?'#55606f':'#cfd6dd'));
+ // side windows with the street scrolling past (towards the back = towards the vanishing point)
+ const fw0=.2,fw1=.5;
+ for(const s of[-1,1]){X.save();X.beginPath();const a=pt(s,0,fw0),b=pt(s,9,fw0),c=pt(s,9,fw1),d=pt(s,0,fw1);X.moveTo(...a);X.lineTo(...b);X.lineTo(...c);X.lineTo(...d);X.closePath();X.clip();
+  const sg=X.createLinearGradient(0,-200,0,900);sg.addColorStop(0,o.night?'#1d2a4a':(o.sun?'#ffcf8a':'#bfe0f5'));sg.addColorStop(1,o.night?'#3d4a6a':(o.sun?'#ffe9c4':'#eaf6fd'));X.fillStyle=sg;X.fillRect(-400,-600,1900,2000);
+  const cols=['#e7a25a','#c9645a','#8fb3c9','#f0d27a','#9ac38a','#d68fb0','#f2efe6'];
+  const items=[];for(let k=0;k<14;k++){let z=((k*0.75-(t*sp*1.6))%10.5+10.5)%10.5-.6;items.push([z,k])}
+  items.sort((p,q)=>q[0]-p[0]);
+  for(const[z,k]of items){const w=.55;const kind=k%3;const p0=pt(s,z,0),p1=pt(s,z+w,0);
+   const top=kind==1?.16:.06,bot=fw1+.02;const A=pt(s,z,top),Bq=pt(s,z+w,top),Cq=pt(s,z+w,bot),D=pt(s,z,bot);
+   if(kind==1){// tree
+    const m=pt(s,z+w/2,.3),r=Math.abs(A[0]-Bq[0])*.6+6;X.fillStyle='#5a8a4e';X.beginPath();X.arc(m[0],m[1],r,0,7);X.fill();X.fillStyle='#6f4a2e';const tb=pt(s,z+w/2,bot);X.fillRect(m[0]-r*.12,m[1],r*.24,tb[1]-m[1]);}
+   else{quad(A,Bq,Cq,D,cols[k%cols.length]);X.fillStyle='rgba(255,255,255,.55)';for(const f of[.12,.26]){const wa=pt(s,z+w*.2,top+f),wb=pt(s,z+w*.45,top+f),wc=pt(s,z+w*.45,top+f+.06),wd=pt(s,z+w*.2,top+f+.06);quad(wa,wb,wc,wd,o.night?'rgba(255,214,120,.9)':'rgba(255,255,255,.6)');const wa2=pt(s,z+w*.6,top+f),wb2=pt(s,z+w*.85,top+f),wc2=pt(s,z+w*.85,top+f+.06),wd2=pt(s,z+w*.6,top+f+.06);quad(wa2,wb2,wc2,wd2,o.night?'rgba(255,214,120,.9)':'rgba(255,255,255,.6)')}}}
+  X.fillStyle='rgba(255,255,255,.16)';X.fillRect(-400,-600,1900,2000);X.restore();
+  // window pillars
+  for(let z=0;z<=9;z+=1.5){const a=pt(s,z,fw0-.02),b=pt(s,z,fw1+.02);X.strokeStyle=o.night?'#2b3140':'#9aa4ae';X.lineWidth=Math.max(4,30*(1-dz(z)));X.beginPath();X.moveTo(...a);X.lineTo(...b);X.stroke()}
+  for(const f of[fw0,fw1]){X.strokeStyle='#7d8792';X.lineWidth=6;X.beginPath();X.moveTo(...pt(s,0,f));X.lineTo(...pt(s,9,f));X.stroke()}}
+ // rear window: the road behind, a following car
+ X.save();X.beginPath();X.rect(B.x0+20,B.y0+40,B.x1-B.x0-40,150);X.clip();const rg=X.createLinearGradient(0,B.y0,0,B.y0+190);rg.addColorStop(0,o.night?'#24345a':(o.sun?'#ffc77a':'#cde8f7'));rg.addColorStop(1,o.night?'#3a4a6a':'#f7efe0');X.fillStyle=rg;X.fillRect(B.x0,B.y0,400,200);
+ X.fillStyle='#6d7480';X.beginPath();X.moveTo(500,B.y0+190);X.lineTo(580,B.y0+190);X.lineTo(545,B.y0+120);X.lineTo(535,B.y0+120);X.fill();const cy=B.y0+165+Math.sin(t*2)*3;rr(510,cy-22,60,30,10,'#3fa7d6',3);X.restore();
+ rr(B.x0+14,B.y0+34,B.x1-B.x0-28,162,14,'rgba(0,0,0,0)',8);
+ // back bench + passengers
+ rr(B.x0+10,B.y0+200,B.x1-B.x0-20,70,16,'#2f8f8a',5);
+ if(o.pax!==0){const bob=k=>Math.sin(t*5+k)*2;sm(470,B.y0+300+bob(1),.16,{t,hair:'bun',hairc:'#8a5a34',jumper:'#e86a5a',lashes:1,look:[0,.2],noshadow:1});sm(615,B.y0+300+bob(2),.16,{t,cap:'#e2353a',jumper:'#4a7bd1',look:[-.3,0],eyes:Math.sin(t*.9)>.85?'closed':null,noshadow:1,headphones:1})}
+ rr(B.x0+10,B.y0+240,B.x1-B.x0-20,60,14,'#2a7d78',5);
+ // LED destination board above the rear window
+ rr(B.x0+40,B.y0-26,B.x1-B.x0-80,46,8,'#151515',4);txt(o.display||'12 · CITY CENTRE',540,B.y0-2,24,'#ffb02e',0,'800 ');
+ // seats along both walls (far -> near)
+ for(let z=8;z>=0;z-=1.15){for(const s of[-1,1]){const a=pt(s,z,.5),b=pt(s,z+.5,.5);const d=1-dz(z);const sw=Math.abs(b[0]-a[0])+40*d,sh=Math.max(12,330*d);const x=s<0?a[0]+sw*.1:a[0]-sw*1.1;rr(x,a[1]-sh*.15,sw,sh,Math.max(4,40*d),z%2.3<1.15?'#2f8f8a':'#33a39b',Math.max(2,7*d));X.fillStyle='rgba(255,255,255,.12)';for(let k=0;k<3;k++)X.fillRect(x+sw*.15,a[1]-sh*.05+k*sh*.22,sw*.7,sh*.06)}}
+ // ceiling light strips + hand rail + swaying straps
+ for(const s of[-1,1]){X.strokeStyle=o.night?'rgba(255,240,200,.95)':'rgba(255,255,255,.95)';X.lineWidth=18;X.beginPath();X.moveTo(...pt(s,0,.06).map((v,i)=>i?v:v+s*-260));X.lineTo(...pt(s,9,.06).map((v,i)=>i?v:v+s*-30));X.stroke()}
+ for(const s of[-1,1]){const r0=pt(s,0,.13),r1=pt(s,9,.13);const rx=k=>L(r0[0]+s*-330,r1[0]+s*-36,k),ry=k=>L(r0[1],r1[1],k);X.strokeStyle='#b8c0c8';X.lineWidth=10;X.beginPath();X.moveTo(rx(0),ry(0));X.lineTo(rx(1),ry(1));X.stroke();
+  for(let z=.4;z<8;z+=1.1){const k=dz(z);const x=rx(k/dz(9)),y=ry(k/dz(9)),sc=1-k;const sw=Math.sin(t*2.4+z)*12*sc;X.strokeStyle='#e9e9e9';X.lineWidth=Math.max(2,10*sc);X.beginPath();X.moveTo(x,y);X.lineTo(x+sw,y+120*sc);X.stroke();X.strokeStyle='#ffd23f';X.lineWidth=Math.max(2,12*sc);X.beginPath();X.ellipse(x+sw,y+150*sc,26*sc,32*sc,0,0,7);X.stroke()}}
+ // yellow grab poles
+ for(const[s,z]of[[-1,.9],[1,1.6],[-1,3.4],[1,4.6]]){const k=dz(z),x=L(s<0?-40:1120,s<0?470:610,k),y0=L(N.y0,B.y0,k),y1=L(N.y1,B.y1,k),w=Math.max(5,30*(1-k));X.strokeStyle='#151515';X.lineWidth=w+6;X.beginPath();X.moveTo(x,y0);X.lineTo(x,y1);X.stroke();X.strokeStyle='#ffc21a';X.lineWidth=w;X.beginPath();X.moveTo(x,y0);X.lineTo(x,y1);X.stroke();X.strokeStyle='rgba(255,255,255,.5)';X.lineWidth=w*.25;X.beginPath();X.moveTo(x-w*.2,y0);X.lineTo(x-w*.2,y1);X.stroke()}
+ // light pass: sun strips sliding across the floor
+ if(o.sun&&!o.night){X.save();X.globalAlpha=.13;X.fillStyle='#ffd27a';for(let k=0;k<3;k++){const off=((t*sp*260+k*520)%1560)-300;X.beginPath();X.moveTo(off,1200);X.lineTo(off+180,1200);X.lineTo(off+420,2000);X.lineTo(off+180,2000);X.fill()}X.restore()}
+}
+function busSeatFront3(x,y,s=1,col='#2f8f8a'){X.save();X.translate(x,y);X.scale(s,s);
+ rr(-260,-40,520,420,70,col,9);rr(-230,-10,460,60,30,'rgba(255,255,255,.14)',0);X.fillStyle='rgba(255,255,255,.1)';for(let k=0;k<4;k++)X.fillRect(-200,70+k*70,400,22);
+ rr(-280,-70,560,70,35,'#d9dde2',8);rr(150,-120,60,70,16,'#ffc21a',6);X.restore()}
+function ticketReader3(x,y,s=1,o={}){const st=o.state||'idle',p=o.p??1,t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);X.rotate(o.rot||0);
+ rr(-70,-150,140,280,30,'#2b2f38',8);rr(-56,-130,112,120,14,st=='red'?'#e53935':st=='green'?'#20b25a':'#9fb6c8',5);
+ if(st=='red'){txt('✗',0,-82,70,'#fff',0,'900 ');txt('EXPIRED',0,-30,22,'#fff',0,'900 ')}else if(st=='green'){txt('✓',0,-82,70,'#fff',0,'900 ');txt('VALID',0,-30,24,'#fff',0,'900 ')}else txt('TAP',0,-62,30,'#24365a',0,'900 ');
+ for(let k=0;k<3;k++)circ(-32+k*32,20,10,'#4a5060',3);rr(-46,50,92,50,12,'#3a404c',4);
+ const led=st=='red'?'#ff3b30':st=='green'?'#25d366':'#ffb02e';circ(0,-170,14,led,5);
+ if(st!='idle'&&p<1){X.globalAlpha=1-p;X.strokeStyle=led;X.lineWidth=10;for(let k=0;k<2;k++){X.beginPath();X.arc(0,-80,90+p*160+k*50,0,7);X.stroke()}X.globalAlpha=1}
+ X.restore()}
+function busPass3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);X.rotate(o.rot||0);
+ rr(-200,-125,400,250,26,'#ffffff',8);rr(-200,-125,400,70,26,'#2f6fd6',0);X.fillStyle='#2f6fd6';X.fillRect(-200,-80,400,25);
+ txt('🚌 MONTHLY PASS',0,-88,30,'#fff',0,'900 ');rr(-175,-40,110,140,14,'#d8e6f5',5);circ(-120,10,26,'#f1c9a5',4);X.fillStyle='#151515';X.beginPath();X.arc(-120,0,28,Math.PI,0);X.fill();
+ txt(o.month||'NOV',60,10,64,'#151515',0,'900 ');txt(o.name||'STUDENT',60,70,24,'#5a6170',0,'800 ');
+ if(o.exp){X.save();X.translate(40,20);X.rotate(-.22);X.globalAlpha=Math.min(1,o.exp);const k=1+Math.max(0,1-o.exp)*1.2;X.scale(k,k);rr(-150,-46,300,92,14,'rgba(0,0,0,0)',0);X.strokeStyle='#e53935';X.lineWidth=10;X.strokeRect(-150,-44,300,88);txt('EXPIRED',0,4,54,'#e53935',0,'900 ');X.restore()}
+ if(o.valid){X.save();X.translate(120,-10);X.globalAlpha=Math.min(1,o.valid);circ(0,0,54,'#25d366',7);txt('✓',0,4,64,'#fff',0,'900 ');X.restore()}
+ X.restore()}
