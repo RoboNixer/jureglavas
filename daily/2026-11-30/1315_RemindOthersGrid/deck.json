@@ -1,11 +1,9 @@
 {
-"theme": "paper",
 "slides": [
-{"type":"cover","bg":"cream","foot":true,"kicker":"What is Memopai?","title":"Stop being *everyone's reminder*","sub":"It reminds other people too. Swipe →"},
-{"type":"vs","title":"Same week. *Who nags?*","without":["You remind the team (3x)","You remind your flatmate (rent)","You remind Dad (bins). Again."],"with":["Memopai pings the team Fri 10:00","Flatmate gets it on the 1st","Dad gets it Tue 19:00"]},
-{"type":"tip","n":"1","title":"Remind your team","me":"Fri 10:00, remind Ana, Leo & Marko: sign Sara's card","reply":"✅ Got it! All 3 · Fri 10:00 🎂","note":"Each of them taps Accept once. No app, no account."},
-{"type":"tip","n":"2","title":"Remind your flatmate","me":"Every 1st of the month at 9, remind Luka: rent","reply":"✅ Got it! Monthly · 1st · 09:00 🏠","note":"Recurring until you say stop."},
-{"type":"steps","kicker":"How it works","title":"They get it in *their WhatsApp*","steps":["You text or voice-note Memopai","They tap Accept once","It pings them at the right time ⏰"],"sub":"Up to 10 people. It reminds; they still do the thing 😉"},
-{"type":"cta","title":"Remembered. *Not nagged.*","lines":["Memopai lives in your WhatsApp.","EN · HR · BS · SR · works 24/7"],"button":"memopai.com"}
+{"type":"hero","img":"img/card.jpg","pos":"50% 50%","chip":"What is Memopai?","title":"It reminds *your colleagues* too","stickers":[["🎂 Signatures: 1 (yours)",40,46,"y"]]},
+{"type":"duo","img_a":"img/card_t.jpg","pos_a":"50% 62%","img_b":"img/party_t.jpg","pos_b":"50% 58%","la":"You chase everyone 😩","lb":"Memopai does it 😌"},
+{"type":"chatcard","img":"img/texting.jpg","title":"One *message*.","me":"Fri 10:00, remind Ana, Leo & Marko: sign Sara's card 🎂","reply":"✅ Got it! I'll remind all 3 on Fri at 10:00"},
+{"type":"hero","img":"img/phones.jpg","pos":"50% 55%","title":"They tap *Accept* once.","stickers":[["⏰ Fri 10:00 · ping!",52,82,"g"]]},
+{"type":"endv","img":"img/party.jpg","title":"Remembered. *Not nagged.*","button":"memopai.com"}
 ]
 }

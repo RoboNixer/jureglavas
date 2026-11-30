@@ -121,12 +121,95 @@ body{width:%(W)dpx;height:%(H)dpx;overflow:hidden;font-family:'Inter Display',In
 .tl .row i{flex:0 0 auto;margin-left:auto;font-style:normal;font-size:40px}
 .tl .row.hot{background:#fff4c2;border-color:#c0392b;box-shadow:8px 8px 0 #c0392b}.tl .row.hot b{background:#c0392b}
 .tl .title{font-size:80px}
+
+/* ===== v5 VISUAL posts (owner 2026-11-30: "more creative and professional, add photos and visuals, less text, instantly clear") ===== */
+.v5{background:#0e0b1e;color:#fff}
+.v5 .ph{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat}
+.v5 .scrimT{position:absolute;left:0;right:0;top:0;height:58%%;background:linear-gradient(rgba(14,10,40,.78),rgba(14,10,40,.35) 55%%,rgba(14,10,40,0))}
+.v5 .scrimB{position:absolute;left:0;right:0;bottom:0;height:40%%;background:linear-gradient(rgba(14,10,40,0),rgba(14,10,40,.82))}
+.v5 .vh{position:absolute;left:%(PX)dpx;right:%(PX)dpx;top:%(VT)dpx}
+.v5 .vh .title{font-size:%(VS)dpx;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.45)}
+.v5 .vh.bot{top:auto;bottom:%(VB)dpx}
+.v5 .chip{display:inline-block;background:#25d366;color:#0b3d1f;font-weight:800;font-size:30px;letter-spacing:.06em;padding:12px 24px;border-radius:40px;margin-bottom:26px;text-transform:uppercase}
+.v5 .bar{position:absolute;left:%(PX)dpx;right:%(PX)dpx;bottom:%(BB)dpx;display:flex;align-items:center;justify-content:space-between;font-weight:800;font-size:34px}
+.v5 .bar .brand{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.95);color:#2b1e74;padding:10px 26px 10px 10px;border-radius:50px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.v5 .bar .brand img{width:58px;height:58px;border-radius:50%%;background:#efeaff;object-fit:contain}
+.v5 .bar .dots i{display:inline-block;width:14px;height:14px;border-radius:50%%;background:rgba(255,255,255,.45);margin-left:10px}.v5 .bar .dots i.on{background:#fff;width:40px;border-radius:8px}
+.v5 .stk{position:absolute;background:#fff;color:#1b1b1f;font-weight:900;font-size:44px;padding:18px 30px;border-radius:26px;box-shadow:0 18px 40px rgba(0,0,0,.35);transform:rotate(-5deg);white-space:nowrap}
+.v5 .stk.y{background:#ffd23f}.v5 .stk.g{background:#25d366;color:#fff}
+.v5 .ph.blur{filter:blur(16px) brightness(.62) saturate(1.2);transform:scale(1.12)}
+.v5 .card{position:absolute;left:50%%;top:%(CC)dpx;transform:translate(-50%%,0);width:860px;background:#efe7dd;border-radius:44px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.5)}
+.v5 .card .hd{background:#075e54;color:#fff;display:flex;align-items:center;gap:20px;padding:24px 30px;font-size:40px;font-weight:800}
+.v5 .card .hd img{width:70px;height:70px;border-radius:50%%;background:#fff}
+.v5 .card .hd small{display:block;font-size:26px;font-weight:600;opacity:.8}
+.v5 .card .bd{padding:40px 34px 46px;display:flex;flex-direction:column;gap:28px}
+.v5 .card .b{font-size:50px;max-width:92%%;color:#111}
+.v5 .half{position:absolute;left:0;right:0;height:50%%;overflow:hidden}
+.v5 .half.ha{top:0}.v5 .half.hb{bottom:0}
+.v5 .half .ph{filter:none}.v5 .half.ha .ph{filter:grayscale(.85) brightness(.8) contrast(1.05)}
+.v5 .lab{position:absolute;left:%(PX)dpx;font-weight:900;font-size:52px;padding:14px 32px;border-radius:40px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.v5 .half.ha .lab{top:%(LT)dpx;background:#3a3f4b;color:#fff}.v5 .half.hb .lab{bottom:%(LB)dpx;background:#25d366;color:#fff}
+.v5 .vs{position:absolute;left:50%%;top:50%%;width:150px;height:150px;margin:-75px 0 0 -75px;border-radius:50%%;background:#ffd23f;color:#1b1b1f;font-weight:900;font-size:56px;display:flex;align-items:center;justify-content:center;border:10px solid #fff;box-shadow:0 14px 40px rgba(0,0,0,.4);z-index:3}
+.v5 .divl{position:absolute;left:0;right:0;top:50%%;height:10px;margin-top:-5px;background:#fff;z-index:2}
+.v5.end{background:radial-gradient(circle at 30%% 20%%,#5b3fc4 0,#2b1e74 55%%,#1a1150 100%%)}
+.v5.end .ph{opacity:.28;filter:blur(2px)}
+.v5 .endc{position:absolute;left:%(PX)dpx;right:%(PX)dpx;top:%(ET)dpx;display:flex;flex-direction:column;align-items:center;text-align:center}
+.v5 .endc img{width:%(EM)dpx;filter:drop-shadow(0 24px 40px rgba(0,0,0,.45))}
+.v5 .endc .title{font-size:%(VS)dpx;margin-top:30px}
+.v5 .endc .btn{margin-top:46px}
 """
 
 THEMES = {'classic': ('purple', 'cream'), 'night': ('night', 'night'), 'sunset': ('sunset', 'peach'), 'paper': ('paper', 'paper'),
           'poster': ('poster', 'poster'), 'mint': ('green', 'mint'), 'chat': ('chatbg', 'chatbg'), 'frost': ('frost', 'ice'), 'ledger': ('ledger', 'ledger')}
 
+
+# ---------- v5 VISUAL slide types (2026-11-30) ----------
+# Every v5 slide is a big PICTURE first and at most ~6 words of text. Images: 'img' = path relative to the deck file
+# (label-free reel stills from pipeline/slides/stills.js, or a generated photo). 'pos' = CSS background-position ('50% 30%').
+#   hero    : img, title, [chip], [pos], [at:'top'|'bottom'], [stickers:[[text,x%,y%,'y'|'g'|''],...]]   -> picture + headline
+#   chatcard: img (blurred backdrop), title, me, reply, [chip]                                      -> the exact WhatsApp message, big
+#   duo     : img_a, img_b, [pos_a], [pos_b], [la], [lb]                                              -> without (top, grey) vs with (bottom)
+#   endv    : title, [img], [button]                                                                 -> brand end card
+DECKDIR = pathlib.Path('.')
+_IMC = {}
+def _img(path):
+    if path not in _IMC:
+        f = (DECKDIR / path); ext = f.suffix.lower().lstrip('.') or 'png'
+        _IMC[path] = f'data:image/{"jpeg" if ext in ("jpg","jpeg") else ext};base64,' + base64.b64encode(f.read_bytes()).decode()
+    return _IMC[path]
+def _ph(path, pos='50% 50%', cls=''):
+    return f'<div class="ph {cls}" style="background-image:url({_img(path)});background-position:{pos}"></div>'
+def _bar(i, n, brand=True):
+    dots = ''.join(f'<i class="{"on" if k==i else ""}"></i>' for k in range(n)) if n > 1 else ''
+    b = f'<div class="brand"><img src="data:image/png;base64,{MASCOT}">memopai.com</div>' if brand else '<span></span>'
+    return f'<div class="bar">{b}<div class="dots">{dots}</div></div>'
+def _stk(sl):
+    return ''.join(f'<div class="stk {c[3] if len(c)>3 else ""}" style="left:{c[1]}%;top:{c[2]}%">{hl(c[0])}</div>' for c in sl.get('stickers', []))
+def page_v5(sl, i, n, tall):
+    t = sl['type']
+    chip = f'<span class="chip">{esc(sl["chip"])}</span><br>' if sl.get('chip') else ''
+    if t == 'hero':
+        at = sl.get('at', 'top')
+        scr = '<div class="scrimT"></div>' if at == 'top' else '<div class="scrimB" style="height:62%"></div>'
+        return (f'<div class="s v5">{_ph(sl["img"], sl.get("pos","50% 50%"))}{scr}<div class="scrimB" style="height:22%"></div>'
+                f'<div class="vh {"bot" if at=="bottom" else ""}">{chip}<div class="title">{hl(sl["title"])}</div></div>{_stk(sl)}{_bar(i,n)}</div>')
+    if t == 'chatcard':
+        return (f'<div class="s v5">{_ph(sl["img"], sl.get("pos","50% 50%"), "blur")}<div class="vh">{chip}<div class="title">{hl(sl["title"])}</div></div>'
+                f'<div class="card"><div class="hd"><img src="data:image/png;base64,{MASCOT}"><div>Memopai<small>online</small></div></div>'
+                f'<div class="bd"><div class="b me">{esc(sl["me"])}<span class="t">✓✓</span></div><div class="b bot">{esc(sl["reply"])}</div></div></div>{_stk(sl)}{_bar(i,n)}</div>')
+    if t == 'duo':
+        return (f'<div class="s v5"><div class="half ha">{_ph(sl["img_a"], sl.get("pos_a","50% 50%"))}<div class="lab">{esc(sl.get("la","Without Memopai 😩"))}</div></div>'
+                f'<div class="half hb">{_ph(sl["img_b"], sl.get("pos_b","50% 50%"))}<div class="lab">{esc(sl.get("lb","With Memopai 😌"))}</div></div>'
+                f'<div class="divl"></div><div class="vs">VS</div>{_stk(sl)}</div>')
+    if t == 'endv':
+        ph = _ph(sl['img'], sl.get('pos','50% 50%')) if sl.get('img') else ''
+        return (f'<div class="s v5 end">{ph}<div class="endc"><img src="data:image/png;base64,{MASCOT}"><div class="title">{hl(sl["title"])}</div>'
+                f'<div class="btn">{esc(sl.get("button","memopai.com"))}</div></div>{_bar(i,n,brand=False)}</div>')
+    return None
+
 def page(sl, i, n, tall, theme='classic'):
+    v = page_v5(sl, i, n, tall)
+    if v is not None: return v
     th = THEMES.get(sl.get('theme', theme), THEMES['classic']); D, L = th
     return _page(sl, i, n, tall, D, L)
 
@@ -200,7 +283,9 @@ def render(deck, out, size):
         for sz in todo:
             W, H = sizes[sz]; tall = sz == 'tall'
             css = CSS % dict(W=W, H=H, PX=90 if not tall else 96, PT=110 if not tall else 300, PB=150 if not tall else 470,
-                             FB=60 if not tall else 330, CT=132 if not tall else 128, CTAM=30 if not tall else 50)
+                             FB=60 if not tall else 330, CT=132 if not tall else 128, CTAM=30 if not tall else 50,
+                             VT=80 if not tall else 290, VS=104 if not tall else 112, VB=150 if not tall else 470, BB=50 if not tall else 300,
+                             CC=430 if not tall else 760, LT=50 if not tall else 290, LB=50 if not tall else 330, ET=170 if not tall else 420, EM=380 if not tall else 460)
             pg = b.new_page(viewport={'width': W, 'height': H})
             slides = [s for s in deck['slides'] if (s['type'] != 'story' or tall)]
             for i, sl in enumerate(slides):
@@ -213,4 +298,5 @@ def render(deck, out, size):
 if __name__ == '__main__':
     size = 'both'
     if '--size' in sys.argv: size = sys.argv[sys.argv.index('--size') + 1]
+    DECKDIR = pathlib.Path(sys.argv[1]).resolve().parent
     render(json.load(open(sys.argv[1])), sys.argv[2], size)
