@@ -1,0 +1,82 @@
+{
+ "total": 35.65,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 2.253,
+   "text": "This man forgot to cancel his free trials.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 2.453,
+   "t1": 3.362,
+   "text": "So they moved in.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 3.612,
+   "t1": 7.767,
+   "text": "Streaming, a meal box, a gym app. Every month, each one bites his card.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 7.927,
+   "t1": 9.444,
+   "text": "Alright, subscriptions. Out!",
+   "tag": "g1",
+   "voice": "gary"
+  },
+  {
+   "t0": 9.604,
+   "t1": 11.79,
+   "text": "But they had paperwork. He clicked, I agree.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 12.09,
+   "t1": 16.667,
+   "text": "So he texted Memopai. Remind me Thursday at 8: cancel all my trials.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 17.967,
+   "t1": 21.757,
+   "text": "Thursday, 8:00, it pings. He cancels them all. One by one, they're out.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 22.107,
+   "t1": 23.384,
+   "text": "Then Gary went home.",
+   "tag": "s5",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.584,
+   "t1": 24.209,
+   "text": "Oh no.",
+   "tag": "g2",
+   "voice": "gary"
+  },
+  {
+   "t0": 24.459,
+   "t1": 30.27,
+   "text": "So the man texted Memopai: remind Gary on the 1st, check your subscriptions. Gary tapped Accept.",
+   "tag": "s6",
+   "voice": "her"
+  },
+  {
+   "t0": 30.72,
+   "t1": 34.047,
+   "text": "Forgot to cancel something? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

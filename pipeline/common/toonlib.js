@@ -403,3 +403,31 @@ function wcan(x,y,s,o={}){X.save();X.translate(x,y);X.scale(s*(o.flip?-1:1),s);X
  rr(-90,-140,170,140,24,col,8);vol(()=>X.roundRect(-90,-140,170,140,24),-5,-70,85,70);rr(-90,-90,170,18,0,'rgba(255,255,255,.35)',0);
  if(o.pour>0){X.save();X.translate(212,-206);X.rotate(-(o.tilt||0));for(let k=0;k<14;k++){const q=((t*2.2+k/14)%1);const dx=20+q*60,dy=q*q*420;X.globalAlpha=C(o.pour)*(1-q*.6);circ(dx+Math.sin(k*3)*8,dy,9-q*3,'#7fd3ff',3)}X.restore()}
  X.restore()}
+// ---- 2026-11-30 craft ladder: subBox() = a personified SUBSCRIPTION / free-trial box creature (any forgotten-thing character) ----
+// o: {t,col,col2,label,icon,eyes:'smug'|'happy'|'wide'|'sad',mouth:'grin'|'chomp'|'o'|'frown',walk,sit,arm:deg,hold:fn,flip,blink,noshadow}
+function subBox(x,y,s,o={}){const t=o.t||0,c=o.col||'#e94b3c',c2=o.col2||'#b8352a',W=150,H=150;X.save();X.translate(x,y);X.scale(s*(o.flip?-1:1),s);
+ const w=o.walk,ph=w!=null?Math.sin(w*11):0,bob=w!=null?Math.abs(Math.sin(w*11))*10:Math.sin(t*3+(o.seed||0))*3;
+ if(!o.noshadow)gshadow(0,0,110,.25);
+ if(!o.sit){[-1,1].forEach((d,i)=>{const p=w!=null?(i?ph:-ph):0;line([[d*34,-40-bob],[d*38+p*22,-12]],18,O);line([[d*34,-40-bob],[d*38+p*22,-12]],9,'#2a2a2a');ell(d*40+p*22+d*8,-8,24,12,'#2a2a2a',5)})}
+ else{[-1,1].forEach(d=>{line([[d*34,-40],[d*56,-6]],18,O);line([[d*34,-40],[d*56,-6]],9,'#2a2a2a');ell(d*64,-2,24,12,'#2a2a2a',5)})}
+ X.translate(0,-bob);
+ // arms
+ const a1=(o.arm!=null?o.arm:-20+(w!=null?ph*25:Math.sin(t*2.4+(o.seed||0))*8))*Math.PI/180;
+ [[-1,-a1*.6-.3],[1,a1]].forEach(([d,a])=>{const sx=d*W/2,sy=-120,hx=sx+d*Math.cos(a)*70,hy=sy-Math.sin(a)*70;line([[sx,sy],[hx,hy]],16,O);line([[sx,sy],[hx,hy]],8,c2);circ(hx,hy,15,'#fff',5);if(d>0&&o.hold)o.hold(hx,hy)});
+ // box body (3/4 view): top flap, side
+ path(()=>{X.moveTo(W/2,-H-40);X.lineTo(W/2+30,-H-60);X.lineTo(W/2+30,-60);X.lineTo(W/2,-40);X.closePath()},c2,7);
+ path(()=>{X.moveTo(-W/2,-H-40);X.lineTo(-W/2+30,-H-60);X.lineTo(W/2+30,-H-60);X.lineTo(W/2,-H-40);X.closePath()},o.top||'#fff3',7);
+ rr(-W/2,-H-40,W,H,10,c,7);X.globalAlpha=.18;rr(-W/2+8,-H-32,W*.35,H-16,8,'#fff',0);X.globalAlpha=1;
+ const flap=Math.sin(t*5+(o.seed||0))*.15;X.save();X.translate(-W/2,-H-40);X.rotate(-.5+flap);rr(0,-12,W*.5,14,4,c2,5);X.restore();X.save();X.translate(W/2,-H-40);X.rotate(.5-flap);rr(-W*.5,-12,W*.5,14,4,c2,5);X.restore();
+ // face
+ const bl=o.blink||((Math.floor(t*1.3+(o.seed||0))%5==0)&&((t*1.3+(o.seed||0))%1<.12)),e=o.eyes||'smug',fy=-H+15;
+ [-1,1].forEach(d=>{const ex=d*30;if(bl||e=='happy'){path(()=>{X.moveTo(ex-15,fy+4);X.quadraticCurveTo(ex,fy-14,ex+15,fy+4)},null,6,O)}else{ell(ex,fy,17,e=='wide'?22:19,'#fff',5);circ(ex+5,fy+(e=='sad'?6:2),e=='wide'?7:9,O,0);if(e=='smug'){X.fillStyle=c;X.fillRect(ex-20,fy-24,40,18);line([[ex-18,fy-6],[ex+18,fy-6]],5,O)}if(e=='sad')line([[ex-14,fy-26+d*-6],[ex+14,fy-26-d*-6]],5,O)}});
+ const m=o.mouth||'grin',my=fy+44;
+ if(m=='grin')path(()=>{X.moveTo(-28,my-6);X.quadraticCurveTo(0,my+22,28,my-6);X.closePath()},'#7a1f1f',5);
+ else if(m=='chomp'){const k=Math.abs(Math.sin(t*12));ell(0,my,24,4+k*14,'#7a1f1f',5)}
+ else if(m=='o')ell(0,my,12,15,'#7a1f1f',5);else path(()=>{X.moveTo(-22,my+8);X.quadraticCurveTo(0,my-10,22,my+8)},null,6,O);
+ // label sticker
+ if(o.label){X.save();X.translate(0,-62);X.scale(o.flip?-1:1,1);rr(-70,-22,140,40,10,'#fff',4);txt((o.icon?o.icon+' ':'')+o.label,0,7,o.label.length>8?20:24,'#222',0,'900 ');X.restore()}
+ X.restore()}
+// a coin flying along an arc from (x0,y0) to (x1,y1), p 0..1
+function coinFly(x0,y0,x1,y1,p,s=1){if(p<=0||p>=1)return;const x=lerp(x0,x1,p),y=lerp(y0,y1,p)-Math.sin(p*Math.PI)*160;X.save();X.translate(x,y);X.scale(s*Math.abs(Math.cos(p*12)),s);circ(0,0,22,'#f2c94c',5);txt('€',0,10,26,'#a8791a',0,'900 ');X.restore()}
