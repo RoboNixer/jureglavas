@@ -3052,7 +3052,7 @@ function acceptPhone3(x,y,s=1,o={}){const p=C(o.p||0);X.save();X.translate(x,y);
  rr(-95,-180,190,360,26,'#1b1b1f',6);rr(-82,-160,164,320,16,'#ece5dd',0);
  X.fillStyle='#075e54';X.fillRect(-82,-160,164,46);txt(o.name||'Ana',0,-128,22,'#fff',0,'800 ');
  rr(-70,-96,140,150,14,'#fff',0);if(MAS.complete&&MAS.naturalWidth){X.drawImage(MAS,-24,-90,48,48*MAS.height/MAS.width)}
- txt('Memopai',0,-12,20,'#075e54',0,'900 ');txt('wants to remind you',0,14,15,'#444',0,'700 ');txt('🎂 Sign the card',0,36,15,'#444',0,'700 ');
+ txt('Memopai',0,-12,20,'#075e54',0,'900 ');txt('wants to remind you',0,14,15,'#444',0,'700 ');txt(o.what||'🎂 Sign the card',0,36,15,'#444',0,'700 ');
  const ok=p>.5;rr(-64,72,128,48,24,ok?'#25d366':'#128c7e',0);txt(ok?'✓ Accepted':'Accept',0,104,ok?19:22,'#fff',0,'900 ');
  if(p>.3&&p<.75){const q=(p-.3)/.45;X.globalAlpha=1-q;X.strokeStyle='#fff';X.lineWidth=5;X.beginPath();X.arc(0,96,20+q*50,0,7);X.stroke();X.globalAlpha=1}
  if(ok)sparkles(0,96,C((p-.5)/.4),8,90,'#8fff9f');
