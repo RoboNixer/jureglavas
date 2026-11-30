@@ -1,0 +1,52 @@
+{
+ "slides": [
+  {
+   "type": "comic3",
+   "title": "Never miss *school stuff*",
+   "sub": "Memopai = your reminder in WhatsApp",
+   "panels": [
+    {
+     "img": "img/s2300.jpg",
+     "pos": "50% 45%",
+     "cap": "Teacher waits. You forgot 😬"
+    },
+    {
+     "me": "Thu 5pm, remind me & Ana: parents' evening at 6 🍎",
+     "mascot": true,
+     "cap": "Tell Memopai 💬"
+    },
+    {
+     "img": "img/s2400.jpg",
+     "pos": "50% 45%",
+     "cap": "Ping! Both there ✅"
+    }
+   ]
+  },
+  {
+   "type": "duo",
+   "img_a": "img/s2000.jpg",
+   "pos_a": "50% 40%",
+   "img_b": "img/s2100.jpg",
+   "pos_b": "50% 62%",
+   "la": "Without Memopai 😩",
+   "lb": "With Memopai 😌"
+  },
+  {
+   "type": "chatcard",
+   "img": "img/s2200.jpg",
+   "blur": 6,
+   "title": "One voice note. *Two reminders.*",
+   "me": "Thursday at 5, remind me and Ana: parents' evening at 6 🍎",
+   "reply": "✅ Got it! I'll remind you and Ana · Thu 17:00",
+   "when": "Thursday · 17:00 · You + Ana",
+   "ping": "Parents' evening at 6 🍎"
+  },
+  {
+   "type": "endv",
+   "img": "img/s2100.jpg",
+   "pos": "50% 60%",
+   "title": "Both there. *Grade: A+*",
+   "button": "memopai.com"
+  }
+ ]
+}
