@@ -109,7 +109,9 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
  // craft ladder 2026-11-29: o.hair='pigtails' = side-parted cap + two bunches with bobbles (hairc, tiec)
  if(o.hair=='pigtails'){X.save();X.fillStyle=o.hairc||'#c8602a';X.strokeStyle=OUT;X.lineWidth=8;for(const sd of[-1,1]){X.beginPath();X.ellipse(sd*R*1.12,-R*.1,R*.32,R*.5,sd*.5,0,7);X.fill();X.stroke();X.fillStyle=o.tiec||'#ff4f8b';X.beginPath();X.arc(sd*R*.92,-R*.42,R*.13,0,7);X.fill();X.stroke();X.fillStyle=o.hairc||'#c8602a'}
   X.beginPath();X.moveTo(-R*.97,-R*.25);X.quadraticCurveTo(-R*.7,-R*1.2,0,-R*1.03);X.quadraticCurveTo(R*.7,-R*1.2,R*.97,-R*.25);X.quadraticCurveTo(R*.5,-R*.7,R*.1,-R*.55);X.quadraticCurveTo(-R*.2,-R*.8,-R*.97,-R*.25);X.closePath();X.fill();X.stroke();X.restore()}
- if(o.hair=='bob'||o.hair=='long'){X.save();X.fillStyle=o.hairc||(o.hair=='long'?'#3a2418':'#7a3b1e');X.strokeStyle=OUT;X.lineWidth=8;X.beginPath();X.moveTo(-R*.98,R*.1);X.quadraticCurveTo(-R*1.0,-R*1.08,0,-R*1.06);X.quadraticCurveTo(R*1.0,-R*1.08,R*.98,R*.1);X.quadraticCurveTo(R*.86,-R*.3,R*.78,-R*.42);X.lineTo(-R*.78,-R*.42);X.quadraticCurveTo(-R*.86,-R*.3,-R*.98,R*.1);X.closePath();X.fill();X.stroke();X.strokeStyle='rgba(255,255,255,.25)';X.lineWidth=6;X.beginPath();X.moveTo(-R*.5,-R*.85);X.quadraticCurveTo(-R*.1,-R*.98,R*.35,-R*.88);X.stroke();X.restore()}
+ // craft ladder 2026-11-30 14:00 (fringe_split): o.chop=1 on 'bob'/'long' = a wonky self-cut fringe (short, jagged, crooked) instead of the blunt one
+ if(o.chop&&(o.hair=='bob'||o.hair=='long')){X.save();X.fillStyle=o.hairc||'#7a3b1e';X.strokeStyle=OUT;X.lineWidth=8;X.beginPath();X.moveTo(-R*.98,R*.1);X.quadraticCurveTo(-R*1.0,-R*1.08,0,-R*1.06);X.quadraticCurveTo(R*1.0,-R*1.08,R*.98,R*.1);const J=[[.86,-.7],[.72,-.92],[.58,-.84],[.44,-.98],[.3,-.72],[.16,-.9],[.02,-.5],[-.1,-.78],[-.24,-.3],[-.38,-.62],[-.52,-.22],[-.66,-.5],[-.82,-.05]];for(const[a,b]of J)X.lineTo(R*a,R*b);X.closePath();X.fill();X.stroke();X.strokeStyle='rgba(255,255,255,.2)';X.lineWidth=5;X.beginPath();X.moveTo(-R*.5,-R*.95);X.quadraticCurveTo(-R*.1,-R*1.02,R*.35,-R*.95);X.stroke();X.restore()}
+ else if(o.hair=='bob'||o.hair=='long'){X.save();X.fillStyle=o.hairc||(o.hair=='long'?'#3a2418':'#7a3b1e');X.strokeStyle=OUT;X.lineWidth=8;X.beginPath();X.moveTo(-R*.98,R*.1);X.quadraticCurveTo(-R*1.0,-R*1.08,0,-R*1.06);X.quadraticCurveTo(R*1.0,-R*1.08,R*.98,R*.1);X.quadraticCurveTo(R*.86,-R*.3,R*.78,-R*.42);X.lineTo(-R*.78,-R*.42);X.quadraticCurveTo(-R*.86,-R*.3,-R*.98,R*.1);X.closePath();X.fill();X.stroke();X.strokeStyle='rgba(255,255,255,.25)';X.lineWidth=6;X.beginPath();X.moveTo(-R*.5,-R*.85);X.quadraticCurveTo(-R*.1,-R*.98,R*.35,-R*.88);X.stroke();X.restore()}
  if(o.hair=='curl'){X.lineWidth=9;X.beginPath();X.moveTo(-14,-R+4);X.bezierCurveTo(-30,-R-50,30,-R-60,18,-R-24);X.stroke()}
  // craft ladder 2026-11-27 20:00: o.hair='mop' = shaggy messy mop with a jagged fringe + one bed-head tuft (hairc colour)
  if(o.hair=='mop'){X.save();X.fillStyle=o.hairc||'#d8662a';X.strokeStyle=OUT;X.lineWidth=8;X.lineJoin='round';X.beginPath();X.moveTo(-R*1.04,-R*.05);
@@ -3056,3 +3058,45 @@ function acceptPhone3(x,y,s=1,o={}){const p=C(o.p||0);X.save();X.translate(x,y);
  if(ok)sparkles(0,96,C((p-.5)/.4),8,90,'#8fff9f');
  X.restore()}
 function pointer3(x0,y0,x1,y1,s=1){line([[x0,y0],[x1,y1]],8*s,'#5a4030');circ(x1,y1,8*s,'#ff5a5a',0)}
+
+// ===== craft ladder 2026-11-30 14:00 HALF-HALF (fringe_split): HAIR SALON kit =====
+// salon3(t,{grey,clock:[h,m],client:0|1,snow,dryer}) bright terracotta + sage salon: window with a street (snow/passers-by), 2 mirror stations with bulb rings,
+// shelf of bottles, hanging plants, hood dryer, wall clock, poster, checker floor (y≈1500..). Station chair centres at x 380 and x 820 (seat y≈1450).
+function salon3(t,o={}){const g=X.createLinearGradient(0,-300,0,1500);g.addColorStop(0,o.grey?'#cfc2b8':'#f2cdb4');g.addColorStop(1,o.grey?'#b5a89e':'#e7b293');X.fillStyle=g;X.fillRect(-3000,-3000,8000,4500);
+ X.fillStyle=o.grey?'#9fae9f':'#7fae93';X.fillRect(-3000,1080,8000,420);X.strokeStyle='rgba(255,255,255,.35)';X.lineWidth=4;for(let x=-1000;x<2200;x+=90){X.beginPath();X.moveTo(x,1080);X.lineTo(x,1500);X.stroke()}
+ // window
+ X.save();rr(-120,260,300,520,18,'#fff',10);X.beginPath();X.roundRect(-110,270,280,500,12);X.clip();const sk=X.createLinearGradient(0,270,0,770);sk.addColorStop(0,'#9cc6e4');sk.addColorStop(1,'#dcebf3');X.fillStyle=sk;X.fillRect(-110,270,280,500);
+ for(let k=0;k<3;k++){rr(-100+k*95,560-k*40,80,260,6,['#c9876a','#9a7fb0','#d9b46a'][k],0);for(let w=0;w<3;w++)rr(-88+k*95,590-k*40+w*60,22,30,3,'rgba(255,240,180,.8)',0)}
+ const wx=((t*70)%460)-120;sm(wx,800,.22,{t,walk:t,eyes:'open',mouth:'smile',jumper:'#3a6aa8',noshadow:1});
+ if(o.snow!==0)for(let k=0;k<22;k++){const q=(t*.18+rnd(k))%1;circ(-110+rnd(k+3)*280+Math.sin(t+k)*10,270+q*500,4,'#fff',0)}X.restore();line([[30,260],[30,780]],8,'#fff');
+ // poster
+ X.save();X.translate(1180,470);X.rotate(.03);rr(-90,-120,180,240,8,'#fff8ee',7);circ(0,-30,52,'#151515',0);X.fillStyle='#e2508a';X.beginPath();X.ellipse(0,-58,62,38,0,Math.PI,0);X.fill();txt('STYLE',0,80,30,'#e2508a',0,'900 ');X.restore();
+ // shelf + bottles
+ rr(470,700,300,16,6,'#8a5a3c',5);for(let k=0;k<7;k++){const bx=490+k*40,c=['#e2508a','#5ab0d8','#ffd23f','#7fc49a','#c4b2ff','#ff8a3d','#fff'][k];rr(bx,640-(k%3)*14,28,60+(k%3)*14,8,c,4)}
+ // hanging plants
+ for(const px of [420,1000]){line([[px,-60],[px,330]],4,'#6b4a30');rr(px-40,330,80,60,14,'#e2853a',5);for(let k=0;k<5;k++){X.save();X.translate(px-30+k*15,390);X.rotate(Math.sin(t*1.3+k)*.12);X.fillStyle='#4a9a5a';X.beginPath();X.ellipse(0,40+k%2*30,12,40+k%2*30,0,0,7);X.fill();X.restore()}}
+ // clock
+ if(o.clock){const[h,m]=o.clock;circ(780,380,62,'#fff',7);for(let k=0;k<12;k++){const a=k/12*Math.PI*2;line([[780+Math.sin(a)*48,380-Math.cos(a)*48],[780+Math.sin(a)*54,380-Math.cos(a)*54]],4,'#151515')}const ha=(h%12+m/60)/12*Math.PI*2,ma=m/60*Math.PI*2;line([[780,380],[780+Math.sin(ha)*30,380-Math.cos(ha)*30]],8,'#151515');line([[780,380],[780+Math.sin(ma)*44,380-Math.cos(ma)*44]],5,'#151515')}
+ // mirror stations
+ for(const mx of [380,820]){rr(mx-150,760,300,300,150,'#f7e8d8',9);X.save();X.globalAlpha=.55;const mg=X.createLinearGradient(mx-130,780,mx+130,1040);mg.addColorStop(0,'#dfeef5');mg.addColorStop(1,'#a8c4d2');X.fillStyle=mg;X.beginPath();X.roundRect(mx-130,780,260,260,130);X.fill();X.restore();
+  X.strokeStyle='rgba(255,255,255,.7)';X.lineWidth=8;X.beginPath();X.moveTo(mx-70,830);X.lineTo(mx-100,880);X.stroke();
+  for(let k=0;k<9;k++){const a=Math.PI*(1+k/8);const bx=mx+Math.cos(a)*170,by=910+Math.sin(a)*170;circ(bx,by,11,o.grey?'#e8e2da':'#fff3b0',3);if(!o.grey)glow(bx,by,34,'255,230,140',.35)}
+  rr(mx-170,1070,340,26,8,'#8a5a3c',5)}
+ // hood dryer
+ if(o.dryer!==0){const dx=1180;line([[dx,1500],[dx,1150]],10,'#9aa7b4');X.save();X.translate(dx-40,1100);X.rotate(-.35);ell(0,0,95,70,'#c4b2ff',7);X.restore()}
+ // floor
+ for(let i=-10;i<30;i++)for(let j=0;j<6;j++){X.fillStyle=(i+j)%2?(o.grey?'#d9d4ce':'#f6efe6'):(o.grey?'#8b8580':'#3a3540');X.beginPath();const y0=1500+j*j*22+j*40,y1=1500+(j+1)*(j+1)*22+(j+1)*40,k0=1+j*.28,k1=1+(j+1)*.28;X.moveTo(540+(i*90-540)*k0,y0);X.lineTo(540+((i+1)*90-540)*k0,y0);X.lineTo(540+((i+1)*90-540)*k1,y1);X.lineTo(540+(i*90-540)*k1,y1);X.fill()}
+ X.fillStyle='rgba(0,0,0,.1)';X.fillRect(-3000,1500,8000,16)}
+// salonChair3(x,y,s,{col}) styling chair (y = floor), seat top at y-330*s
+function salonChair3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);ell(0,-10,120,22,'#2b2b33',6);rr(-14,-180,28,170,8,'#9aa7b4',5);rr(-120,-250,240,80,26,o.col||'#e2508a',7);rr(-110,-470,220,240,40,o.col||'#e2508a',7);rr(-130,-300,40,24,10,'#2b2b33',5);rr(90,-300,40,24,10,'#2b2b33',5);X.restore()}
+// scissors3(x,y,s,{open:0..1,rot,kitchen}) big scissors (kitchen = chunky orange handles)
+function scissors3(x,y,s=1,o={}){const op=(o.open||0)*.45;X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);for(const sd of[-1,1]){X.save();X.rotate(sd*op);X.fillStyle='#d4dbe2';X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.moveTo(0,0);X.lineTo(150,-8*sd);X.lineTo(150,4*sd);X.lineTo(0,14*sd);X.closePath();X.fill();X.stroke();ell(-50,22*sd,o.kitchen?36:28,o.kitchen?24:18,o.kitchen?'#ff7a1a':'#e2508a',6);X.restore()}circ(0,0,8,'#151515',0);X.restore()}
+// hairBits3(x,y,p,col) locks of hair snipped and falling (p 0..1)
+function hairBits3(x,y,p,col='#1e1410'){if(p<=0)return;X.save();for(let k=0;k<7;k++){const q=C(p*1.2-k*.04);X.save();X.translate(x-40+k*14+Math.sin(q*6+k)*30,y+q*q*520);X.rotate(q*4+k);X.strokeStyle=col;X.lineWidth=7;X.lineCap='round';X.beginPath();X.moveTo(-18,0);X.quadraticCurveTo(0,-14,18,0);X.stroke();X.restore()}X.restore()}
+// apptCard3(x,y,s,{day,time,rot}) small appointment card from the salon
+function apptCard3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);rr(-130,-80,260,160,14,'#fff8ee',6);rr(-130,-80,260,44,14,'#e2508a',0);txt('✂️ SALON',0,-58,26,'#fff',0,'900 ');txt(o.day||'THU',0,-6,40,'#151515',0,'900 ');txt(o.time||'10:00',0,46,44,'#e2508a',0,'900 ');X.restore()}
+// partyBack3(t,{grey}) Christmas-party photo wall: dark navy, string lights, tinsel garland, tree, flash pops
+function partyBack3(t,o={}){const g=X.createLinearGradient(0,-300,0,1600);g.addColorStop(0,o.grey?'#3a3f4a':'#2b2a5e');g.addColorStop(1,o.grey?'#22252c':'#171637');X.fillStyle=g;X.fillRect(-3000,-3000,8000,6000);
+ if(!o.grey)bokeh?.(t);for(let r=0;r<3;r++)fairyLights3(-200,320+r*170,1300,320+r*170,60,t,16);
+ X.save();X.translate(1080,1500);X.fillStyle=o.grey?'#4a5a4e':'#2f7a4a';for(let k=0;k<4;k++){X.beginPath();X.moveTo(0,-620+k*130);X.lineTo(-170+k*-25,-380+k*130);X.lineTo(170+k*25,-380+k*130);X.fill()}txt('⭐',0,-640,70,'#fff',0,'400 ');X.restore();
+ X.fillStyle=o.grey?'#3a3a40':'#5a3a2a';X.fillRect(-3000,1500,8000,800)}
