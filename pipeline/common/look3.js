@@ -2880,3 +2880,23 @@ function shopLaptop3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);gshado
  headphones3(-120,-210,.62,{col:'#ff4f8b'});txt('-50%',90,-250,58,'#e53935',0,'900 ');txt('ends 23:59',90,-196,26,'#555',0,'700 ');
  if(o.ordered){circ(-110,-90,30,'#25d366',0);txt('✓',-110,-88,38,'#fff',0,'900 ');txt('ORDERED',40,-90,40,'#1a8a4a',0,'900 ')}else{const k=o.p||0;rr(-150,-120,300,62,31,k>.5?'#5a1fc0':'#7b2ff7',0);txt('ORDER NOW',0,-89,32,'#fff',0,'900 ')}
  X.restore()}
+// ---------- craft ladder 2026-11-30 10:00 FUN FACT (dolphin reel, pipeline/examples/dolphin_doc/) ----------
+// missingPoster3(x,y,s,{rot,fall,face}) hand-drawn 'MISSING' poster of you (tape corners, red header, doodled face with long dark hair, 'LAST SEEN: 3 WEEKS AGO')
+// granCam3(t,{poster,laugh,talk,gasp}) grandma's side of a video call (cosy flowery wallpaper, framed photo, lamp, grey bun + specs + pearls);
+//   draw it inside videoCall3: videoCall3(x,y,s,{t,name:'Grandma',fn:tt=>granCam3(tt,{poster:1})}). poster: 1 = held up, 0 = lowered/away.
+function missingPoster3(x,y,s=1,o={}){X.save();X.translate(x,y+(o.fall||0)*400);X.rotate((o.rot||0)+(o.fall||0)*.6);X.scale(s,s);X.globalAlpha=1-C((o.fall||0)*1.3)*.0;
+ X.fillStyle='rgba(0,0,0,.18)';X.fillRect(-150+10,-200+12,300,400);rr(-150,-200,300,400,6,'#fbf6e8',6);
+ X.fillStyle='rgba(255,230,140,.75)';for(const [a,b,r] of [[-140,-196,-.5],[140,-196,.5]]){X.save();X.translate(a,b);X.rotate(r);X.fillRect(-36,-12,72,24);X.restore()}
+ X.font="900 64px Inter";X.fillStyle='#e0322f';X.textAlign='center';X.textBaseline='middle';X.fillText('MISSING',0,-140);
+ rr(-90,-95,180,170,10,'#ffffff',5);X.fillStyle='#3a2418';X.beginPath();X.ellipse(0,-10,62,74,0,Math.PI,0);X.lineTo(62,60);X.lineTo(-62,60);X.closePath();X.fill();
+ circ(0,-5,48,'#f2d2b6',5);X.fillStyle='#151515';circ(-17,-10,6,'#151515',0);circ(17,-10,6,'#151515',0);X.strokeStyle='#151515';X.lineWidth=4;X.beginPath();X.arc(0,14,14,.15*Math.PI,.85*Math.PI);X.stroke();
+ X.fillStyle='#3a2418';X.beginPath();X.ellipse(0,-42,50,20,0,Math.PI,0);X.fill();
+ X.font="800 28px Inter";X.fillStyle='#151515';X.fillText('LAST SEEN:',0,112);X.fillStyle='#e0322f';X.fillText('3 WEEKS AGO',0,150);X.restore()}
+function granCam3(t,o={}){const g=X.createLinearGradient(0,-200,0,200);g.addColorStop(0,'#f2d7c9');g.addColorStop(1,'#e2b9a6');X.fillStyle=g;X.fillRect(-300,-200,600,400);
+ X.fillStyle='rgba(200,110,130,.35)';for(let i=0;i<9;i++)for(let j=0;j<5;j++){const x=-280+i*70+(j%2)*35,y=-180+j*80;X.beginPath();for(let k=0;k<5;k++){const a=k*1.2566;X.ellipse(x+Math.cos(a)*8,y+Math.sin(a)*8,7,5,a,0,7)}X.fill()}
+ rr(-250,-150,110,130,6,'#b98b4e',6);rr(-236,-136,82,102,4,'#bfe0f0',0);circ(-195,-95,18,'#f2d2b6',3);
+ X.fillStyle='#ffe6a8';X.beginPath();X.moveTo(190,-170);X.lineTo(250,-170);X.lineTo(270,-110);X.lineTo(170,-110);X.closePath();X.fill();X.fillStyle='rgba(255,230,160,.25)';X.beginPath();X.arc(220,-120,120,0,7);X.fill();
+ const hop=o.laugh?Math.abs(Math.sin(t*9))*8:0;
+ sm(-10,330-hop,.42,{t,hair:'bun',hairc:'#cfd3da',col:'#f0cdb0',jumper:'#7a5aa8',lashes:1,eyes:o.laugh?'happy':(o.gasp?'wide':'open'),brow:o.laugh?'up':(o.poster?'angry':'worried'),mouth:o.laugh?'grin':(o.gasp?'o':'frown'),talk:o.talk?t:null,look:[.2,0],armR:o.poster?150:20,bendR:o.poster?-30:0,armL:o.poster?150:20,bendL:o.poster?30:0,noshadow:1});
+ specs(-10+.2*14*.42,330-hop-845*.42,.42);X.strokeStyle='#f4f4f4';X.lineWidth=5;X.setLineDash([2,9]);X.beginPath();X.arc(-10,330-hop-640*.42,46,.2*Math.PI,.8*Math.PI);X.stroke();X.setLineDash([]);
+ if(o.poster)missingPoster3(150,-10+Math.sin(t*4)*4,.42,{rot:.08});}
