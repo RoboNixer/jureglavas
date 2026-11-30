@@ -1,0 +1,518 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Memopai Social Media Playbook</title>
+<style>
+@page{size:A4;margin:0}
+:root{--p:#6a3df0;--pd:#2a1470;--g:#1fbf5f;--y:#ffd23f;--ink:#17141f;--mut:#5d5870;--line:#e6e1f2;--cream:#faf7f1;--red:#e5484d}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,'Inter Display','Noto Sans','Noto Color Emoji',sans-serif;color:var(--ink);font-size:10.4pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:210mm;height:297mm;padding:17mm 16mm 16mm;position:relative;page-break-after:always;overflow:hidden;background:#fff}
+.pg:after{content:attr(data-n);position:absolute;bottom:8mm;right:16mm;font-size:8pt;color:#9a94ad}
+.pg:before{content:'MEMOPAI · SOCIAL MEDIA PLAYBOOK';position:absolute;bottom:8mm;left:16mm;font-size:7.5pt;letter-spacing:.12em;color:#b3adc5;font-weight:700}
+h1{font-size:24pt;line-height:1.1;margin:0 0 4mm;letter-spacing:-.02em}
+h2{font-size:12.5pt;margin:5mm 0 2mm;color:var(--pd)}
+h3{font-size:10.5pt;margin:3mm 0 1mm}
+.kick{font-size:8pt;font-weight:800;letter-spacing:.14em;color:var(--p);text-transform:uppercase;margin-bottom:2mm}
+p{margin:0 0 2.2mm}
+ul{margin:0 0 2.5mm;padding-left:5mm}li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;font-size:8.8pt;margin:1mm 0 3mm}
+th{background:var(--pd);color:#fff;text-align:left;padding:1.6mm 2mm;font-weight:700}
+td{padding:1.5mm 2mm;border-bottom:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:#faf8ff}
+code,.mono{font-family:'DejaVu Sans Mono',monospace;font-size:8.3pt;background:#f2eefc;padding:.2mm 1.2mm;border-radius:3px}
+pre{font-family:'DejaVu Sans Mono',monospace;font-size:8pt;background:#17141f;color:#e9e4ff;padding:3mm 4mm;border-radius:3mm;margin:1mm 0 3mm;white-space:pre-wrap;line-height:1.5}
+pre .ok{color:#53e08a}pre .x{color:#ff7a7a}pre .w{color:#ffcf5a}pre .c{color:#9a90c0}
+.box{border:1.5px solid var(--line);border-radius:3mm;padding:3mm 4mm;margin:0 0 3mm;background:#fff}
+.box.p{background:#f4f0ff;border-color:#d9cfff}.box.g{background:#ecfbf2;border-color:#bfeccf}.box.y{background:#fff8dc;border-color:#f5e2a0}.box.r{background:#fff0f0;border-color:#f6c9cb}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:4mm}.cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm}
+img{max-width:100%;border-radius:2mm;display:block}
+.cap{font-size:7.8pt;color:var(--mut);margin:1mm 0 3mm}
+.pill{display:inline-block;background:var(--p);color:#fff;border-radius:99px;padding:.4mm 2.6mm;font-size:7.8pt;font-weight:700;margin:0 1mm 1mm 0}
+.pill.g{background:var(--g)}.pill.y{background:var(--y);color:#3a2c00}.pill.d{background:var(--ink)}
+.step{display:flex;gap:3mm;margin:0 0 2.4mm}.step b.n{flex:0 0 7mm;height:7mm;border-radius:50%;background:var(--p);color:#fff;display:flex;align-items:center;justify-content:center;font-size:9pt}
+.lead{font-size:11.5pt;color:#3b3550}
+.cover{background:radial-gradient(120% 80% at 70% 10%,#7b4dff 0%,#3a1aa8 45%,#160a40 100%);color:#fff;padding:24mm 20mm}
+.cover:before,.cover:after{content:none}
+.cover h1{font-size:38pt;color:#fff;margin-top:12mm}
+.cover .big{font-size:13pt;color:#e7defd;max-width:140mm}
+.small{font-size:8.4pt;color:var(--mut)}
+.tag{font-weight:800;color:var(--p)}
+.tight{font-size:9.3pt;line-height:1.38}.tight li{margin:0 0 .6mm}.tight .box{padding:2.4mm 3.4mm;margin-bottom:2.4mm}.tight h2{margin:3.5mm 0 1.5mm}.tight table{font-size:8.3pt}
+.looks img{height:68mm;width:auto;margin:0 auto}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="pg cover">
+<div class="kick" style="color:#cbb8ff">Skill · v1 · 1 December 2026</div>
+<img src="img/mascot.png" style="width:62mm;margin:10mm 0 0 -3mm;border-radius:0">
+<h1>Memopai Social Media Playbook</h1>
+<p class="big">Everything the Memopai social media manager does and knows: reels, grid posts, Stories, captions, publishing, the learning loop, and the three writing skills (hooks, script, voice). One document, so any run, any person or any Claude can make the next post at the same standard.</p>
+<div style="margin-top:12mm">
+<span class="pill g">10 reels a day</span><span class="pill y">2 grid posts</span><span class="pill">3 Stories</span><span class="pill d">Instagram · Facebook · TikTok</span>
+</div>
+<div style="position:absolute;bottom:22mm;left:20mm;right:20mm;font-size:9pt;color:#cbbff3;line-height:1.6">
+<b style="color:#fff">How to use this skill:</b> read sections 1–4 once, then follow the run checklist (section 17) every time. Sections 5–16 are the reference. The working pipeline lives in the repo <b style="color:#fff">RoboNixer/jureglavas</b>, branch <b style="color:#fff">memopai-media</b> (<span style="font-family:monospace">pipeline/RUNBOOK.md</span> is the live source of truth; where they ever disagree, the newest owner update wins).
+</div>
+</section>
+
+<!-- 2 CONTENTS + SKILL CARD -->
+<section class="pg" data-n="2">
+<div class="kick">Start here</div>
+<h1>The skill in one page</h1>
+<div class="box p"><b>name:</b> memopai-social-media<br><b>use when:</b> making, publishing or improving ANY Memopai content (reel, carousel, single post, Story, caption, reply) for Instagram, Facebook or TikTok, or when reviewing performance and planning what to post next.<br><b>goal:</b> people watch, send it to someone, and think "what is this? I need it": a WhatsApp contact that reminds you (or anyone) at the right time.</div>
+<h2>Contents</h2>
+<table><tr><th>#</th><th>Section</th><th>#</th><th>Section</th></tr>
+<tr><td>1</td><td>What Memopai is (only real features)</td><td>10</td><td>Camera, motion, backgrounds, craft ladder</td></tr>
+<tr><td>2</td><td>The owner's standing orders</td><td>11</td><td>Safe zones and designer finish</td></tr>
+<tr><td>3</td><td>The daily plan: 10 slots, 10 series</td><td>12</td><td>Build pipeline (commands)</td></tr>
+<tr><td>4</td><td>Story rules: Memopai is the star, the viewer is "you"</td><td>13</td><td>Grid posts (v5 visual)</td></tr>
+<tr><td>5</td><td>Skill: memopai-hooks</td><td>14</td><td>Stories</td></tr>
+<tr><td>6</td><td>Skill: memopai-script</td><td>15</td><td>Captions and publishing (Buffer)</td></tr>
+<tr><td>7</td><td>Skill: memopai-voice + narrator + music</td><td>16</td><td>The learning loop: what the data says</td></tr>
+<tr><td>8</td><td>Series playbook (all 10)</td><td>17</td><td>The run checklist</td></tr>
+<tr><td>9</td><td>Look families and kits</td><td>18</td><td>Gotchas and failure handling</td></tr></table>
+<h2>The whole job in six moves</h2>
+<div class="step"><b class="n">1</b><div><b>Learn.</b> Pull the last 3 days of metrics, update the scoreboard, pick ONE experiment.</div></div>
+<div class="step"><b class="n">2</b><div><b>Choose.</b> A fresh premise for the slot's series that passes the Memopai fit test and differs from the last reel in look, cast, setting, colour and format. Claim it in the log first.</div></div>
+<div class="step"><b class="n">3</b><div><b>Write.</b> Voice skill → hook scan → script audit → fresh-reader gate. Rewrite until everything passes.</div></div>
+<div class="step"><b class="n">4</b><div><b>Build.</b> Illustrated/3D/kinetic reel 1080×1920, real camera moves, one new reusable kit item. Look at the preview, QA and safe-zone sheets; fix every problem.</div></div>
+<div class="step"><b class="n">5</b><div><b>Publish.</b> Host the MP4, schedule per channel with its own caption at the exact slot time. Extras (Stories, grid posts) where the slot asks.</div></div>
+<div class="step"><b class="n">6</b><div><b>Log.</b> Final log line, learnings entry, verify every post is scheduled with no error, short report.</div></div>
+<div class="box y" style="margin-top:4mm"><b>The three non-negotiables:</b> (1) Memopai is the star: the story is about forgetting or reminding and falls apart without it. (2) Explain it like the viewer is five: problem → the exact message → result, on every reel, post and Story frame. (3) Never the same: new story, new characters, new design, new format, every single time.</div>
+</section>
+
+<!-- 3 PRODUCT -->
+<section class="pg tight" data-n="3">
+<div class="kick">Section 1</div>
+<h1>What Memopai is</h1>
+<p class="lead">An AI reminder assistant that lives inside WhatsApp. You text it, or send a voice note, the way you'd tell a friend, and it reminds you, or other people, at the right time. <b>memopai.com</b></p>
+<div class="cols">
+<div class="box g"><h3>Show only these real features</h3><ul>
+<li>A WhatsApp contact. No new app, no account to set up.</li>
+<li>Type or SPEAK the reminder in plain words: "Remind me tomorrow at 8 to call Mom", "in 20 minutes".</li>
+<li>Recurring: daily, weekly, weekdays, monthly ("every first of the month") until you say stop.</li>
+<li>Snooze: reply "snooze", it comes back in 10 minutes.</li>
+<li><b>Reminds OTHER people:</b> "Remind Mom tomorrow at 9 to take her medicine" lands in her WhatsApp; she taps Accept once. Up to 10 people. The feature nobody expects: use it often.</li>
+<li>Works 24/7, even when your phone is off or silent.</li>
+<li>Languages: English, Croatian, Bosnian, Serbian.</li></ul></div>
+<div class="box r"><h3>Never</h3><ul>
+<li>Never say or show "free": it's a paid product.</li>
+<li>Never imply it does the task. Memopai reminds; the person does it (pays, books, tops up in the other app).</li>
+<li>Never invent features, testimonials, stats or guarantees ("you'll never be late again").</li>
+<li>No real people's likenesses, no copyrighted characters, no other creators' scripts, footage or audio.</li>
+<li>No jokes about race, ethnicity, religion, nationality, gender or disability. No graphic violence.</li>
+<li>No link stickers on Stories; no "comment MEMO and we'll DM you" (nobody answers DMs yet).</li></ul></div></div>
+<h2>The fit test (a topic must pass all four before you claim it)</h2>
+<table><tr><th>#</th><th>Question</th><th>Pass when</th></tr>
+<tr><td>1</td><td>Is the problem forgetting something, or having to remind/nag someone?</td><td>Yes</td></tr>
+<tr><td>2</td><td>Take Memopai out: does the story still work?</td><td>No, it falls apart</td></tr>
+<tr><td>3</td><td>Is what Memopai does on screen a real feature, used the way a real person would?</td><td>Yes</td></tr>
+<tr><td>4</td><td>Can a first-time viewer say "it's a WhatsApp contact you text, and it reminds you or someone else at the right time"?</td><td>Yes, and they want it</td></tr></table>
+<h2>The Memopai beat (centre of every reel)</h2>
+<div class="cols"><div><ul>
+<li>On screen by second 6–8, at least 6 s in total.</li>
+<li>First mention says what it is in 4–6 plain words: "Memopai, a reminder friend in your WhatsApp".</li>
+<li><b>Step 1</b> the exact message (≤12 words, readable 2.5 s) · <b>Step 2</b> the reminder ARRIVES at the critical moment (mascot avatar, "Memopai") · <b>Step 3</b> the person does the thing, disaster avoided.</li>
+<li>Show the 1-2-3 on screen with the <code>steps3()</code> strip.</li>
+<li>Ends on the Memopai end card + a spoken call to action ("Just text Memo Pie on WhatsApp").</li></ul></div>
+<div><img src="img/steps3.jpg" style="width:34mm;margin:0 auto"><div class="cap" style="text-align:center">The 1-2-3 strip on a reel: step 2 over the notification.</div></div></div>
+</section>
+
+<!-- 4 OWNER ORDERS -->
+<section class="pg" data-n="4">
+<div class="kick">Section 2</div>
+<h1>The owner's standing orders</h1>
+<p>Newest first. Each one is still in force; where two disagree, the newer one wins.</p>
+<table>
+<tr><th style="width:24%">Date</th><th>Order (owner's words, short)</th><th style="width:36%">What it means in practice</th></tr>
+<tr><td>1 Dec 01:00</td><td>"Use these skills" (hooks, script, voice)</td><td>Three writing skills are mandatory in every run (sections 5–7).</td></tr>
+<tr><td>30 Nov 13:50</td><td>Implement the 1-2-3 also on Stories</td><td>One Story a day = "What is Memopai?" comic; story reels show <code>steps3()</code>.</td></tr>
+<tr><td>30 Nov 12:40</td><td>"Explain to people like they are 5 … not keep them guessing."</td><td>Every frame: problem → message → result. Never a question without the answer.</td></tr>
+<tr><td>30 Nov 12:20</td><td>Posts/Stories: "more creative and professional, photos, visuals, less text"</td><td>v5 VISUAL: picture first, ≤6 words, one sticker.</td></tr>
+<tr><td>26 Nov 21:30</td><td>"You are uploading only the same videos." 10 series, 10 a day, 6 on TikTok, posts + Stories, half-half, policeman, move the camera.</td><td>Content system v4 (section 3); never the same twice.</td></tr>
+<tr><td>23 Nov 21:15</td><td>"Copy the best viral formats, but for Memopai. Where are the Stories?"</td><td>Trend formats first (skeleton only); Stories every day.</td></tr>
+<tr><td>22 Nov</td><td>Professional grid: reels off the main grid</td><td>IG reels <code>shouldShareToFeed:false</code>; grid = brand posts.</td></tr>
+<tr><td>21 Nov</td><td>"More clear and related … I don't know what it's about."</td><td>Line 1 states the whole situation; clarity beats cleverness.</td></tr>
+<tr><td>19 Nov</td><td>Woman narrator, safe zones, warm music, natural voice</td><td>Sections 7 and 11.</td></tr>
+<tr><td>13 Nov</td><td>"That's me. I want my life fixed."</td><td>Mirror → feeling → way out → fixed life (section 4).</td></tr>
+<tr><td>12 Nov</td><td>The viewer is the main character</td><td>Second person; YOU is the character.</td></tr>
+<tr><td>11 Nov</td><td>Memopai is the star; end card + CTA; simpler stories</td><td>Fit test; one idea, three beats.</td></tr>
+</table>
+<div class="box y"><b>The owner is never on camera.</b> The mascot Memo is the face of the brand. Never claim a link sticker, a pinned post or anything Buffer cannot do automatically; say what was done and what failed.</div>
+</section>
+
+<!-- 5 DAILY PLAN -->
+<section class="pg" data-n="5">
+<div class="kick">Section 3</div>
+<h1>The daily plan: 10 slots, 10 series</h1>
+<p>Each scheduled run starts at HH:55 and publishes 65 minutes later (run 06:55 → slot 08:00). Check the clock with <code>TZ=Europe/Zagreb date</code> and take the slot from this table. Times are Europe/Zagreb (+01:00 in winter, +02:00 in summer).</p>
+<table>
+<tr><th>Run</th><th>Slot</th><th>Series</th><th>What it is</th><th>Channels</th><th>Extras</th></tr>
+<tr><td>06:55</td><td><b>08:00</b></td><td>REMINDER OF THE DAY</td><td>10–15 s. Today's one useful reminder (date-aware), the EXACT words to send in a big bubble, ✅ reply. Opens on a character + a quoted line.</td><td>IG FB</td><td>3 Stories (10:30, 15:30, 19:30)</td></tr>
+<tr><td>08:55</td><td><b>10:00</b></td><td>FUN FACT</td><td>Nature/science memory fact, documentary look, opened by a kid's line.</td><td>IG FB TT</td><td>—</td></tr>
+<tr><td>10:55</td><td><b>12:00</b></td><td>STORY</td><td>"That's me" mirror, illustrated look3, the hit recipe.</td><td>IG FB TT</td><td>—</td></tr>
+<tr><td>11:55</td><td><b>13:00</b></td><td>WHAT IS MEMOPAI</td><td>15–22 s explainer answering ONE question; rotate the format.</td><td>IG FB</td><td>Grid post #1 (13:15)</td></tr>
+<tr><td>12:55</td><td><b>14:00</b></td><td>HALF-HALF</td><td>Split screen: top WITHOUT (grey) vs bottom WITH Memopai (warm), same person in sync, diverging at the reminder.</td><td>IG FB TT</td><td>—</td></tr>
+<tr><td>14:55</td><td><b>16:00</b></td><td>POLICEMAN</td><td>Absurd-authority comedy; low-poly 3D alternating with Officer Gary toon. 30–35 s.</td><td>IG FB TT</td><td>—</td></tr>
+<tr><td>16:55</td><td><b>18:00</b></td><td>FUN FACT 2</td><td>True "someone forgot one thing" story or human-memory science, in a different look from 10:00.</td><td>IG FB TT</td><td>—</td></tr>
+<tr><td>17:55</td><td><b>19:00</b></td><td>LIFE WITH vs WITHOUT</td><td>Same day twice, "your week" montage, or "POV: you start using Memopai" escalation.</td><td>IG FB</td><td>Grid post #2 (19:15)</td></tr>
+<tr><td>18:55</td><td><b>20:00</b></td><td>STORY 2</td><td>Second mirror: different cast, setting, light and target. Tue/Fri = "Memopai in 3 steps".</td><td>IG FB TT</td><td>—</td></tr>
+<tr><td>20:55</td><td><b>22:00</b></td><td>REMINDER FOR TOMORROW</td><td>Tomorrow's one reminder to set tonight; Fri "Forgot it Friday", Sun "Set up your week".</td><td>IG FB</td><td>—</td></tr>
+</table>
+<div class="cols">
+<div class="box p"><h3>Never the same (the owner's main complaint)</h3><p>Before writing, read the last 10 log entries. The new reel must differ from the previous one in <b>look, cast, setting, colour mood AND format</b>, and must not repeat a premise, object or punchline. Rotate the cast: woman, man, teen, grandparent, flatmate, new parent, student, office worker; different hair, skin tones, clothes, ages.</p></div>
+<div class="box g"><h3>TikTok</h3><p>Only the 10, 12, 14, 16, 18 and 20 o'clock reels. If TikTok answers "too many posts" or a rate limit, do NOT retry: post IG/FB and log <i>TikTok skipped (rate limit)</i>. TikTok reach has been near 0 since 29 Nov: keep posting, judge on Instagram.</p></div></div>
+</section>
+
+<!-- 6 STORY RULES -->
+<section class="pg tight" data-n="6">
+<div class="kick">Section 4</div>
+<h1>Story rules: the viewer is "you"</h1>
+<p class="lead">The video is not a story the viewer watches. It is a mirror, then a way out. Two reactions, in order: <b>"that's literally me"</b> in the first 3 seconds, <b>"I want my life to look like that ending"</b> in the last 5.</p>
+<h2>The arc</h2>
+<table><tr><th style="width:22%">Beat</th><th>What happens</th></tr>
+<tr><td><b>1 · Mirror</b> 0–6 s</td><td>One painfully specific moment, second person, present tense. Quote the lie word for word ("I'll remember." "I'll do it later."). Label the character with <code>label3()</code>: "Your kid, 07:40 🚌", "You at 23:47 😰".</td></tr>
+<tr><td><b>2 · The feeling</b></td><td>Show what it costs emotionally: the stomach drop, her face, the apology text, the late fee. One line may name it.</td></tr>
+<tr><td><b>3 · The way out</b> by 6–8 s</td><td>The Memopai beat: you say it the second the thought appears; the to-do leaves the head and lands in the chat; the reminder arrives; YOU does the thing.</td></tr>
+<tr><td><b>4 · The fixed life</b> last 5 s</td><td>Same room, same character, now calm. The payoff reverses frame 1 (seamless loop). Then CTA echoing it.</td></tr></table>
+<h2>The hit recipe (what the numbers reward)</h2>
+<div class="box g"><b>A kid's quoted line to a parent at 0.05 s</b> ("Mum! …", "Dad… …") + <b>one comic picture that is a joke with the sound off</b> + <b>a stand-alone gag line</b> + <b>the Memopai beat</b>. Kid lines land 900–1,600 views on Instagram; adult lines (partner, flatmate, couple) 130–550.</div>
+<h2>Rules that make it land</h2>
+<div class="cols"><ul>
+<li><b>One idea per video.</b> "&lt;character&gt; wants X, but Y, so Z." No subplot.</li>
+<li><b>Three beats</b>: setup, ONE escalation, payoff. Cause and effect ("so"/"but"), never "and then".</li>
+<li><b>One moment, deeply, beats a list.</b> At most two 1-second flashes of other moments.</li>
+<li><b>Tiny and universal</b>: things almost everyone did this week (bill, birthday, school letter, appointment, bins, a promise).</li></ul>
+<ul>
+<li><b>Time stamps and exact words</b> make it real ("23:47", "since August", "Seen ✓✓").</li>
+<li><b>Talk to one person</b>, warm and teasing, never preachy or shaming. Their head isn't lazy; it's full.</li>
+<li><b>Clarity first</b>: line 1 states the whole situation. The cover + first label tell the same thing muted.</li>
+<li><b>Explain like they're 5</b>: a first-time viewer can explain Memopai to a friend after one watch.</li></ul></div>
+<h2>The gate (fresh subagent, given only the script)</h2>
+<pre>(a) Retell the story in one sentence.        (e) Do you want your life to look like the ending? Would you try it?
+(b) What is Memopai and what exactly did it do?   (f) Anything preachy, shaming, exaggerated or dishonest?
+(c) Does it work without Memopai?  <span class="x">must be NO</span>     (g) From the FIRST LINE ONLY, what is it about?
+(d) Which exact moment made you think "that's me"? <span class="ok">quote it</span>  (h) Explain Memopai to a 5-year-old in one sentence.</pre>
+<p class="small">Rewrite until all pass. REMINDER / EXPLAINER / FUN FACT / POLICEMAN reels use a lighter gate: retell + what Memopai did + anything dishonest.</p>
+</section>
+
+<!-- 7 HOOKS -->
+<section class="pg" data-n="7">
+<div class="kick">Section 5 · Skill</div>
+<h1>memopai-hooks</h1>
+<p>Catches generic hooks before they kill the reel. The hook = first voice line (0–1.5 s) + first-frame picture + top label + cover text: all four say the same thing. Full file: <code>pipeline/skills/memopai-hooks/SKILL.md</code>.</p>
+<h2>Our proof: real Instagram views, 28–30 Nov 2026</h2>
+<table><tr><th>Views</th><th>Avg watch</th><th>Hook</th><th>Why it worked</th></tr>
+<tr><td>1,576</td><td>11.8 s</td><td>"Mum… where is everybody?" (12 plates, one guest: the dog)</td><td>kid line + picture joke in 0.5 s</td></tr>
+<tr><td>1,484</td><td>18.0 s</td><td>14 years of forgotten anniversaries. He came home with flowers… his wife called the police.</td><td>absurd-authority claim</td></tr>
+<tr><td>1,436</td><td>16.4 s</td><td>"Mum! Lily's here for the sleepover!" (mum in a face mask)</td><td>the PARENT is the sight gag</td></tr>
+<tr><td>1,335</td><td>12.4 s</td><td>Christmas Eve. Grandpa: "So… did the parcel get lost?"</td><td>date + loved one + stake</td></tr>
+<tr><td>1,305</td><td>18.7 s</td><td>He forgot his court date. Seven times. So the court came to his living room.</td><td>literal-logic escalation</td></tr>
+<tr><td>2,522</td><td>15.1 s</td><td>"Dad! The Wi-Fi's dead… did you forget to pay it?" (2 copies)</td><td>everyday disaster with a cause</td></tr>
+<tr><td>1,272</td><td>10.5 s</td><td>"Dad… the neighbour wants her ladder back. Since August!"</td><td>the time stamp is the joke</td></tr>
+<tr><td>1,218</td><td>11.8 s</td><td>"Mum! My headphones are half price… but only today!"</td><td>real deadline today</td></tr>
+<tr><td style="color:var(--red)">188</td><td>5.1 s</td><td>"Mate… that's your third dead plant this year."</td><td style="color:var(--red)">adult flatmate line</td></tr>
+<tr><td style="color:var(--red)">134</td><td>9.6 s</td><td>"Dad… that's six Saturdays. You owe me twelve euros."</td><td style="color:var(--red)">invoice to decode</td></tr>
+<tr><td style="color:var(--red)">296</td><td>8.6 s</td><td>"Dad… why is your arm a to-do list?"</td><td style="color:var(--red)">opens on a list</td></tr></table>
+<h2>The scan</h2>
+<pre>$ hooks scan "Mum! The ticket inspector's here... and my bus pass ran out!"
+Analyzing the hook...
+<span class="ok">✓</span> Speaker      kid → parent
+<span class="ok">✓</span> Picture      red EXPIRED reader + inspector looming (muted joke in 0.5 s)
+<span class="ok">✓</span> Tension      label "TOMORROW 07:40" = stake + clock
+<span class="ok">✓</span> One thing    one forgotten thing, present-tense picture
+<span class="w">⚠</span> That's me    only parents of kids with a monthly pass
+<span class="ok">✓</span> Memopai fit  recurring "every 1st" reminder
+<span class="ok">✓</span> Fresh / Match  not in the log; line = cover = label = picture
+<span class="w">→ 1 weak spot. score 8/10. ship (no ✗).</span></pre>
+<p class="small">Always write 3 rewrites (spoken line, first picture, label, 2-line cover) and pick the winner. Ship only 8+/10 with no ✗. Never: "Hey guys", "Today I'm sharing", "Do you ever forget things?", "free", clickbait the video doesn't pay off.</p>
+</section>
+
+<!-- 8 SCRIPT -->
+<section class="pg" data-n="8">
+<div class="kick">Section 6 · Skill</div>
+<h1>memopai-script</h1>
+<p>Audits the reel's structure so it stops rambling and gets sent, commented and tried. Run it on every script before the gate and before recording. Full file: <code>pipeline/skills/memopai-script/SKILL.md</code>.</p>
+<table><tr><th style="width:17%">Part</th><th style="width:13%">Time</th><th>Must contain</th></tr>
+<tr><td><b>HOOK</b></td><td>0–1.5 s</td><td>Passes memopai-hooks.</td></tr>
+<tr><td><b>PROBLEM</b></td><td>1.5–7 s</td><td>Stake + clock, ONE moment, the feeling, the lie quoted ("I'll remember"); pattern-interrupt at ~3 s (stamp, whip pan, sound gag).</td></tr>
+<tr><td><b>MEMOPAI</b></td><td>by 6–8 s, 6+ s</td><td>What-it-is line; the exact message ≤12 words; reminder arrives; person does the thing; <code>steps3()</code>.</td></tr>
+<tr><td><b>PROOF / RESULT</b></td><td>last ~5 s</td><td>Payoff reverses frame 1 (loop); one stand-alone joke line; "next month, again" for recurring.</td></tr>
+<tr><td><b>CTA</b></td><td>~3 s</td><td>Last line tagged <code>cta</code>, narrator, echoes the story; <code>endcard()</code> + <code>chime()</code>.</td></tr></table>
+<div class="cols">
+<div class="box p"><h3>Budgets</h3><ul>
+<li>Story 45–60 words (reminder slots 30–45), max 8 lines, max 2 speakers.</li>
+<li>STORY / HALF / LIFE 20–26 s + end card · REMINDER 10–20 s · POLICEMAN 30–35 s · FUN FACT 22–28 s.</li>
+<li>≤8 shots, each ≥2.5 s, each with a camera move and a moving character.</li>
+<li>One text element at a time besides captions (label OR notification OR kinetic word OR steps strip).</li>
+<li>Too long? Cut lines; never speed the voice up.</li></ul></div>
+<div class="box r"><h3>Failures we've shipped (don't repeat)</h3><ul>
+<li>A problem with no answer on the same frame ("Still in your cart?" alone).</li>
+<li>A setup the viewer must decode (flash-forward dates, invoices).</li>
+<li>A list of chores read aloud.</li>
+<li>Memopai only at second 10+ (the 30 Nov 22:00 bus reel: 10.9 s; target 6–8 s).</li>
+<li>Ending on a joke about someone else, not the viewer's life sorted.</li></ul></div></div>
+<h2>The audit printout</h2>
+<pre><span class="c">// script-audit · bus/script.py · 5 parts · 1 auditor</span>
+<span class="ok">✓</span> HOOK      "Mum! The ticket inspector's here... and my bus pass ran out!"
+<span class="ok">✓</span> PROBLEM   07:40 + "ended at midnight"; lie quoted: "You'll remember in the morning?"
+<span class="x">✗</span> MEMOPAI   first on screen at 10.9 s  → move the chat before the chaos gag
+<span class="ok">✓</span> PROOF     same bus framing, reader green, "Next month? It pings again."
+<span class="ok">✓</span> CTA       "New month tomorrow? Just text Memo Pie on WhatsApp." + end card
+<span class="w">⚠</span> BUDGET    60 words / 7 lines / 28.8 s (reminder target 10–20 s)
+<span class="ok">✓</span> HONEST    she pays in the bus app; Memopai only reminds; no "free"
+<span class="ok">✓</span> 5-YO TEST "A helper in Mummy's phone. She tells it, it beeps at the right time."
+<span class="w">→ 2 fixes. ready to record.</span></pre>
+</section>
+
+<!-- 9 VOICE -->
+<section class="pg" data-n="9">
+<div class="kick">Section 7 · Skill</div>
+<h1>memopai-voice, narrator and music</h1>
+<div class="cols">
+<div><h2>Who is talking</h2><ul>
+<li><b>Narrator</b> = a warm woman friend who has forgotten things too, talking to ONE person: "you". Slightly teasing, never preachy.</li>
+<li><b>Memo</b> (mascot) = calm, short: "✅ Got it! Tomorrow · 07:00 🚌".</li>
+<li><b>The kid</b> = the honest one who says the problem out loud.</li></ul>
+<h2>Rhythm</h2><ul>
+<li>One thought per sentence, 4–12 words; commas where a person breathes.</li>
+<li>Contractions, present tense, second person.</li>
+<li>Numbers and times, not adjectives ("three hours to spare").</li>
+<li>No one-word fragment chains ("Ping. Keys. Pocket." = robot).</li>
+<li>Dry understatement for the joke: "Mornings are famously calm." "Fridge: one yoghurt."</li></ul></div>
+<div><h2>Phrase shapes</h2><ul>
+<li>"Memopai, a reminder friend in your WhatsApp."</li>
+<li>"So tonight, text Memo Pie once: …"</li>
+<li>"&lt;time&gt;, it pings." · "It pings again next month."</li>
+<li>"You didn't get organised. You just stopped trusting your memory."</li>
+<li>CTA: "&lt;echo&gt;? Just text Memo Pie on WhatsApp." (Stop nagging / Deadline tonight / New month tomorrow)</li></ul>
+<div class="box r"><b>Banned:</b> game-changer, revolutionary, AI-powered productivity, unlock, level up, hack your life, never forget anything again, Hey guys, In today's video, Are you tired of…, seamless, effortless, "free", guarantees, shaming words, whispering.</div></div></div>
+<h2>Voice engine (Kokoro TTS, <code>vo_core.py</code>)</h2>
+<table><tr><th>Code</th><th>Voice</th><th>Use</th></tr>
+<tr><td><code>N</code></td><td>af_heart (woman)</td><td>The narrator, always. Never replace with a male voice.</td></tr>
+<tr><td><code>N:s</code> / <code>N:w</code></td><td>punchy / slow full-voice</td><td><code>:s</code> once for the hook, <code>:w</code> once for the payoff.</td></tr>
+<tr><td><code>K</code></td><td>kid (lightly raised)</td><td>The kid's quoted line at 0.05 s.</td></tr>
+<tr><td><code>M</code> / <code>B</code></td><td>man / older British man</td><td>Partner, boss, grandpa. Avoid a second adult woman next to the narrator.</td></tr></table>
+<p>Script lines: <code>(pause, 'speaker', speed, "text", 'tag')</code>, speed ≤1.16, ≥0.16 s breath between lines. TTS spells <b>"Memo Pie"</b>; captions show <b>"Memopai"</b> via <code>CAPFIX={'Memo Pie':'Memopai'}</code>. Never add pitch shifts for "funny" voices.</p>
+<h2>Music and sound (<code>cues.py</code>)</h2>
+<p>One call: <code>beat(0,DUR,turn=T('&lt;tag of the Memopai line&gt;'))</code> = a deep warm lo-fi bed that stays sparse during the problem and opens up (drums, brighter chords, melody) exactly at the Memopai moment. Optional <code>key</code>, <code>seed</code>. SFX few and soft: one <code>whoosh</code> per cut at most, <code>typing()</code> under the chat, <code>buzz()+chime()</code> only when the reminder arrives, <code>chime(T('cta'))</code>. Never commercial songs or audio from other videos.</p>
+</section>
+
+<!-- 10 SERIES -->
+<section class="pg" data-n="10">
+<div class="kick">Section 8</div>
+<h1>Series playbook</h1>
+<table><tr><th style="width:19%">Series</th><th>Format and rules</th><th style="width:25%">Seeds / notes</th></tr>
+<tr><td><b>REMINDER OF THE DAY</b><br>08:00</td><td>Opens on a look3 character + quoted line (no-character kinetic reels got 141). Date-aware: today's real deadline/event/season. The exact message big, actionable TODAY (posted 08:00, reminder 10:00). Kinetic type + phone look, rotate backdrop colours.</td><td>Cyber Monday car (1,218), Coat (1,219). Short reels loop: Birds 15 s got 30 s avg watch.</td></tr>
+<tr><td><b>FUN FACT</b><br>10:00</td><td>Kid's line + comic object first, then the animal/science fact in the documentary look: myth → experiment with a data widget → twist number → "So you…" → Memopai demo → callback about the animal.</td><td>Used: goldfish, shark, orca, nutcracker, bee, chimp, dolphin. Next: elephant, octopus, squirrel, salmon, parrot, sea lion.</td></tr>
+<tr><td><b>STORY / STORY 2</b><br>12:00 / 20:00</td><td>Look3 "that's me" mirror, hit recipe. STORY 2 differs in cast, setting, light and target (self / partner / kid / parent / flatmate). Tue + Fri 20:00 = "Memopai in 3 steps" (15–20 s, beats told slowly).</td><td>Party 1,576, Sleepover 1,436, Parcel 1,335, Jumper 1,213.</td></tr>
+<tr><td><b>WHAT IS MEMOPAI</b><br>13:00</td><td>15–22 s, answers ONE question, opened by the hit recipe. Rotate the format: explainer card, Q&amp;A bubbles, screen-record, mascot host, next = whiteboard doodle.</td><td>Questions left: "What languages?", "Every month?", "Is it free?" (honest: it's paid).</td></tr>
+<tr><td><b>HALF-HALF</b><br>14:00</td><td><code>splitPanel3()</code>: top WITHOUT (grey, cold) vs bottom WITH (warm), same person in sync, labels "Without Memopai 😩" / "With Memopai 😌", diverging at the reminder; the WITH half takes over at the end. Keep a kid's line at 0.05 s.</td><td>Ladder 1,272, Exam 1,091 (kid lines) vs Tyres 182 (no line). Split frames render ~3× slower.</td></tr>
+<tr><td><b>POLICEMAN</b><br>16:00</td><td>Deadpan literal logic, short past-tense clauses, one clause per shot, escalation (HUD lock-on, siren, courtroom + gavel, absurd sentence), twist ending; plot hinges on forgetting/reminding, Memopai is the turn. Satire mechanic 2–3×/week: authorities bend every fact to keep one wrong assumption. Low-poly 3D alternating with Gary toon.</td><td>Best avg watch on the account (17.7–18.7 s). Aim ~30 s for completion. Target of the joke = authorities' logic, never identity.</td></tr>
+<tr><td><b>FUN FACT 2</b><br>18:00</td><td>True "someone forgot one thing" history/business story or human-memory science, as a STORY with money + a ticking clock. Looks rotate: paper, chalkboard, data infographic, map; next = history stickman.</td><td>Wi-Fi/Knight infographic 2,522 total. Verify every fact on 2+ sources.</td></tr>
+<tr><td><b>LIFE WITH vs WITHOUT</b><br>19:00</td><td>Same day twice (sequential), "your week" montage, or "POV: you start using Memopai" escalation; ends on the sorted life. Weakest series so far: always open on the full hit recipe.</td><td>0-for-4 above 200 when opened on adult lines or decoding.</td></tr>
+<tr><td><b>REMINDER FOR TOMORROW</b><br>22:00</td><td>ONE thing for tomorrow + a kid line + a present-tense picture joke. Fri "Forgot it Friday", Sun "Set up your week" (5 messages, but still one picture gag). Keep 15–20 s.</td><td>Advent 735, Arm list 296. Recurring reminders shine here.</td></tr></table>
+</section>
+
+<!-- 11 LOOKS -->
+<section class="pg tight looks" data-n="11">
+<div class="kick">Section 9</div>
+<h1>Look families and kits</h1>
+<p>One look family per series, never the same look twice in a row. Every run adds ONE reusable kit item (character, set, prop, transition) to the shared libraries in <code>pipeline/common/</code> and uses it.</p>
+<div class="cols3">
+<div><img src="img/ann_cover.jpg"><div class="cap"><b>Low-poly 3D</b> (POLICEMAN): three.js world, original box-head cast, moving 3D camera; kits in <code>pipeline/examples/*_3d/</code>.</div></div>
+<div><img src="img/court_cover.jpg"><div class="cap"><b>Officer Gary toon</b> (POLICEMAN alternate): <code>toonlib.js</code>, detailed sets.</div></div>
+<div><img src="img/host.jpg"><div class="cap"><b>Look3 illustrated</b> (STORY, HALF, LIFE, explainers): <code>look3.js</code> big-head characters <code>sm()</code>, mascot <code>memo()</code>, painted sets.</div></div></div>
+<div class="cols3">
+<div><img src="img/knight.jpg"><div class="cap"><b>Data infographic</b> (FUN FACT 2): <code>look8info.js</code>; also chalkboard <code>look7chalk.js</code>, paper <code>look6paper.js</code>.</div></div>
+<div><img src="img/cabbie.jpg"><div class="cap"><b>Map infographic</b> (FUN FACT 2): self-drawing streets + moving route.</div></div>
+<div><img src="img/bus_cover.jpg"><div class="cap"><b>Kinetic type + phone</b> (REMINDER slots): <code>look2.js</code> kinBg/kinWord/kinDate + a look3 opener.</div></div></div>
+<div class="box p small"><b>Documentary flat-vector</b> (FUN FACT, <code>look4doc.js</code>): cinematic dark gradient world, one hero animal, top-left context chip, 1–3-word caps captions with one orange keyword, data widgets (stat bars, counters, stamps). <b>Explainer kit</b> (<code>look5ex.js</code>): framed scene on a purple backdrop, title plate, progress bar, location chips, mascot reveal with radar ring. Kit details and examples: RUNBOOK 0h.2 and <code>pipeline/examples/</code> (80+ approved projects).</div>
+</section>
+
+<!-- 12 CAMERA + SAFE -->
+<section class="pg" data-n="12">
+<div class="kick">Sections 10 + 11</div>
+<h1>Camera, motion and safe zones</h1>
+<div class="cols">
+<div><h2>Camera, motion, backgrounds</h2><ul>
+<li>Every shot has a real camera move: tracking pan following a walk, crane, drone top-down, over-the-shoulder, whip pan / match cut, push-in on the punchline, lock-on zoom gag. <code>cam(cx,cy,zoom,t,wobble,rot)</code> with animated values; call it BEFORE drawing the set.</li>
+<li>Characters move: walk in, cross, turn, react with anticipation and follow-through. No static shot over 2 s.</li>
+<li>Backgrounds detailed and alive: 3+ depth layers, real props, background life (bird, passer-by, steam, rain, blinking lights), one light mood per shot.</li>
+<li>One fresh visual idea per video that no earlier video used.</li>
+<li>Check motion: render 3 times per shot in the preview sheet.</li></ul>
+<h2>Safe zones (1080×1920)</h2>
+<table><tr><th>Zone</th><th>Rule</th></tr>
+<tr><td>Sides</td><td>x &lt;100 and &gt;980 may be cut off</td></tr>
+<tr><td>Top</td><td>y &lt;270 is under the app tabs</td></tr>
+<tr><td>Bottom</td><td>y &gt;1640 under username + caption</td></tr>
+<tr><td>Right column</td><td>x &gt;900, y 950–1640 under the buttons</td></tr>
+<tr><td>Text box</td><td>x 150–900, y 300–1610</td></tr>
+<tr><td>Faces + key props</td><td>x 140–900, y 300–1380</td></tr></table>
+<p class="small">Captions 92 px, max 650 px wide, bottom at y 1610. Labels ≤18 characters + one emoji. <code>notif(338,p,title,body)</code>. Run <code>safecheck.py</code> and look at <code>safe.jpg</code>: nothing readable may touch red.</p></div>
+<div><img src="img/safe.jpg"><div class="cap">Safe-zone sheet of the 30 Nov 22:00 reel: red = cropped or covered by the apps.</div>
+<img src="img/qa.jpg"><div class="cap">QA tile sheet (2 fps): check every tile for clipped text, faces under captions, blank shots.</div></div></div>
+</section>
+
+<!-- 13 BUILD -->
+<section class="pg" data-n="13">
+<div class="kick">Section 12</div>
+<h1>Build pipeline</h1>
+<pre><span class="c"># setup (fresh session)</span>
+git clone -b memopai-media https://github.com/RoboNixer/jureglavas ~/jg
+bash ~/jg/pipeline/setup.sh                 <span class="c"># Kokoro TTS + deps → SETUP_OK</span>
+mkdir -p ~/vid &amp;&amp; cp -r ~/jg/pipeline/common ~/vid/common
+<span class="c"># project</span>
+P=~/vid/&lt;slug&gt;; mkdir -p $P &amp;&amp; cp ~/jg/pipeline/assets/*.png $P/
+<span class="c"># write $P/script.py (S list), $P/scenes.js (shots), $P/cues.py (music + sfx)</span>
+cd $P &amp;&amp; python3 ../common/vo_core.py       <span class="c"># → vo.wav, timeline.json, prints TOTAL</span>
+bash ../common/build.sh $P 0.3 2 4 6 9 ...   <span class="c"># → sheet.jpg preview (red = unsafe). LOOK, fix, repeat</span>
+python3 ../common/score_core.py              <span class="c"># → mix.wav (music + sfx + ducking)</span>
+node render.js                               <span class="c"># → s_a..s_d.mp4 (long/split reels: run "a b" and "c d" with nohup)</span>
+bash ~/jg/pipeline/finish.sh $P &lt;cover_t&gt; "LINE ONE" "LINE TWO" "pill" "#ffd23f" $P/final.mp4
+python3 ~/jg/pipeline/safecheck.py $P/final.mp4      <span class="c"># → safe.jpg</span>
+ffmpeg -i final.mp4 -vf "fps=2,scale=120:213,tile=12x9" -frames:v 1 qa.jpg</pre>
+<div class="cols">
+<div><h2>scenes.js essentials</h2><ul>
+<li><code>sh(T('tag')-.1,(t,r)=>{...})</code> one shot per voice line; <code>r</code> = time in shot.</li>
+<li>Cover: <code>sh(1000,...)</code> = a clean copy of shot A (no label), <code>cover_t</code> 1000.5; cover = the hook as a claim, 2 lines ALL CAPS + a pill. It becomes frame 1 (the thumbnail).</li>
+<li><code>sm(x,y,s,{hair,col,jumper,mouth,brow,eyes,look,walk,holdR...})</code>, <code>label3()</code>, <code>steps3()</code>, <code>phoneUI()</code>, <code>notif()</code>, <code>kinWord()</code>, <code>endcard()</code>.</li>
+<li>Last shot: <code>sh(T('cta')-.12,(t,r)=>endcard(t,r))</code>.</li></ul></div>
+<div><h2>Speed and gotchas</h2><ul>
+<li>Blur filters (<code>pblur</code>, street/clouds) are ~5× slower: stub them for long shots.</li>
+<li><code>node --check scenes.js</code>: a broken shot makes frames.js time out instead of erroring.</li>
+<li>Missing <code>mascot.png</code> in the project = frames.js timeout.</li>
+<li>Some emoji render as tofu (🕯️ ❄️ 😴 in covers): check the sheet.</li>
+<li>Only after a successful render, commit new kit items to <code>pipeline/common/</code> and save the project to <code>pipeline/examples/&lt;slug&gt;/</code> + a RUNBOOK note.</li></ul></div></div>
+<img src="img/bus_sheet.jpg"><div class="cap">Preview sheet of the 30 Nov 22:00 bus-pass reel (new bus-interior kit): hook → date stamp → the lie + chaos gag → chat (step 1) → ping + top-up (step 2) → green reader (step 3) → end card.</div>
+</section>
+
+<!-- 14 POSTS -->
+<section class="pg" data-n="14">
+<div class="kick">Section 13</div>
+<h1>Grid posts (13:15 and 19:15)</h1>
+<p>The Instagram grid is a professional brand shelf: carousels and single images (reels are posted Reels-tab only). <b>v5 VISUAL system:</b> picture first on every slide, at most ~6 words of headline with one <i>highlight</i>, optionally ONE short sticker. No paragraphs, no bullet lists. If a slide needs a sentence to be understood, change the picture.</p>
+<img src="img/grid.jpg"><div class="cap">Grid carousel built from label-free stills of the reel's own world.</div>
+<div class="cols">
+<div><h2>Slide types (<code>render_slides.py</code>)</h2><table>
+<tr><td><code>hero</code></td><td>big image + headline + stickers</td></tr>
+<tr><td><code>chatcard</code></td><td>blurred image + the exact WhatsApp message + ✅ reply (+ <code>ping</code> = the reminder arriving)</td></tr>
+<tr><td><code>duo</code></td><td>grey "Without" picture vs warm "With" picture + VS disc</td></tr>
+<tr><td><code>comic3</code></td><td>three numbered panels: problem · message + mascot · result</td></tr>
+<tr><td><code>endv</code></td><td>mascot + 3–4 words + memopai.com button</td></tr></table>
+<h2>Carousel order (4–6 slides)</h2>
+<p>hero (the hook as a claim) → duo (problem vs fix) → chatcard (the exact message) → hero (the result) → endv. Or open on a comic3 = the whole 1-2-3 on slide 1. Headlines are plain sentences ("Text it once 💬"), never puns.</p></div>
+<div><div class="cols"><div><img src="img/pe1.jpg"><div class="cap">Slide 1: comic3, the whole story.</div></div><div><img src="img/pe2.jpg"><div class="cap">Slide 2: picture + ≤6 words.</div></div></div>
+<h2>Pictures</h2><p>(a) Label-free stills of the reel: add shots at t≥2000 to scenes.js, render with <code>node pipeline/slides/stills.js &lt;proj&gt; 2000.5 …</code>; (b) AI photo-style images (Canva generate-image) for real-life objects, fallback to (a) when quota is out. Variety comes from pictures, scene, cast, colour and slide order.</p>
+<p class="small">Check: contact sheet of every slide; headline never over a face; feed 1080×1350 content inside x 40–1040. New filenames for re-renders (raw.githubusercontent caches ~5 min).</p></div></div>
+</section>
+
+<!-- 15 STORIES -->
+<section class="pg" data-n="15">
+<div class="kick">Section 14</div>
+<h1>Stories (10:30, 15:30, 19:30)</h1>
+<p>The 08:00 run makes and schedules the day's three Story frames; any later run that finds none scheduled for the rest of the day adds them. A Story is seen alone between strangers' Stories, so <b>every frame tells the WHOLE mini-story: PROBLEM → TELL MEMOPAI → RESULT</b>.</p>
+<div class="cols3">
+<div><img src="img/whatis.jpg"><div class="cap"><b>Daily "What is Memopai?"</b> comic3 (mandatory, one a day): sub "Your reminder friend in WhatsApp"; 1 You text it 💬, 2 &lt;time&gt;: ping! ⏰, 3 Done 🎉. New everyday example each day.</div></div>
+<div><img src="img/chat.jpg"><div class="cap"><b>chatcard + ping</b>: your message → ✅ Got it → "Today · 21:00" → the reminder arriving.</div></div>
+<div><img src="img/comic.jpg"><div class="cap"><b>comic3</b>: three numbered panels, close-up stills for panels 1 and 3, the chat bubble + mascot in panel 2.</div></div></div>
+<div class="cols">
+<div class="box g"><h3>Rules</h3><ul>
+<li>One tall image per frame (1080×1920), each frame from its own one-slide deck, content in y 260–1500.</li>
+<li>Rotate hero / chatcard / duo / reel-teaser hero (from the reel's cover still); never the same design twice in a day.</li>
+<li>Frame/slide 1 says what Memopai is in 4 words: "Memopai = your reminder in WhatsApp".</li>
+<li><code>memopai.com</code> shown as a visible button. NO link stickers, NO notification scheduling (they fall back to a phone reminder and never post).</li>
+<li>5-second test: cover the caption and ask "what is this, what do I do, what happens?"</li></ul></div>
+<div class="box"><h3>Buffer</h3><p>Instagram <code>{type:"story", shouldShareToFeed:false}</code> (no <code>link</code>) + Facebook <code>{type:"story"}</code>, one image each, <code>customScheduled</code> at 10:30 / 15:30 / 19:30. Captions don't show on Stories; put alt text on every image. Interactive polls can't be posted via Buffer: ask the question as text in the image.</p>
+<p class="small">Log as <code>| STORIES |</code> in topics_log.md with the three formats.</p></div></div>
+</section>
+
+<!-- 16 PUBLISH -->
+<section class="pg tight" data-n="16">
+<div class="kick">Section 15</div>
+<h1>Captions and publishing</h1>
+<h2>Hosting</h2>
+<pre>D=daily/$(TZ=Europe/Zagreb date +%F); cp $P/final.mp4 ~/jg/$D/&lt;HHMM&gt;_&lt;Slug&gt;.mp4
+git add $D &amp;&amp; git commit -m "Daily video &lt;slot&gt;: &lt;title&gt;" &amp;&amp; git push      <span class="c"># retry after 30–60 s on 503 / conflicts</span>
+curl -s -o /dev/null -w "%{http_code}" https://raw.githubusercontent.com/RoboNixer/jureglavas/memopai-media/$D/&lt;file&gt;.mp4   <span class="c"># 200</span></pre>
+<h2>Buffer (organization "Memopai" <code>6af20c415819f36cb2c5beef</code>)</h2>
+<table><tr><th>Channel</th><th>ID</th><th>Reel metadata</th><th>Grid post / Story</th></tr>
+<tr><td>Instagram</td><td><code>6af20e7c62b70b94b0d3a965</code></td><td><code>{type:"reel", shouldShareToFeed:false}</code></td><td><code>{type:"post", shouldShareToFeed:true}</code> / <code>{type:"story", shouldShareToFeed:false}</code></td></tr>
+<tr><td>Facebook</td><td><code>6af20d1762b70b94b0d3928c</code></td><td><code>{type:"reel"}</code></td><td><code>{type:"post"}</code> / <code>{type:"story"}</code></td></tr>
+<tr><td>TikTok</td><td><code>6af20f6d62b70b94b0d3b4c1</code></td><td><code>{tiktok:{title}}</code> (10/12/14/16/18/20 only)</td><td>photo mode: tall images</td></tr></table>
+<p>All: <code>schedulingType:"automatic"</code>; video asset <code>{video:{url, metadata:{thumbnailOffset:0, title}}}</code>. If the slot is ≥3 min away: <code>mode:"customScheduled"</code>, <code>dueAt</code> = slot time with the Zagreb offset (e.g. <code>2026-12-01T08:00:00+01:00</code>); otherwise <code>shareNow</code>. <code>firstComment</code> is rejected on our plan: the send-prompt goes inside the caption.</p>
+<h2>Captions: separate per platform, never one pasted 3×</h2>
+<div class="cols3">
+<div class="box p"><b>Instagram</b><br>Hook line in quotes + emoji · 1️⃣2️⃣3️⃣ in plain words · "Memopai = your reminder friend inside WhatsApp 👉 memopai.com" · send-prompt ("Send this to the parent who…") · one easy question · max 3 hashtags.</div>
+<div class="box y"><b>Facebook</b><br>Warmer and longer, family audience, explain the situation, the 1-2-3, what Memopai is, "Share this with…", one question, 2–4 hashtags.</div>
+<div class="box g"><b>TikTok</b><br>Short hook + one question, 3–4 hashtags.</div></div>
+<pre><span class="c">// example (IG, 30 Nov 22:00)</span>
+"Mum! The ticket inspector's here… and my bus pass ran out!" 🚌😬
+That's tomorrow at 07:40. Tomorrow's the 1st, and the November pass ended at midnight.
+1️⃣ Tonight, text Memopai once: "Every 1st of the month at 07:00, remind me: top up Leo's bus pass"
+2️⃣ 07:00 tomorrow, it pings in WhatsApp   3️⃣ You top it up before the toast. And again next month.
+Memopai = your reminder friend inside WhatsApp 👉 memopai.com
+Send this to the parent who tops up the bus pass ON the bus 👀 What do you have to renew every month? 👇
+#memopai #parentlife #momlife</pre>
+<p class="small">After creating posts: <code>list_posts</code> (status scheduled/error) and confirm every post is scheduled with <code>error: null</code>. The 08:00 run also checks the previous day for errors and reposts or logs them.</p>
+</section>
+
+<!-- 17 DATA -->
+<section class="pg" data-n="17">
+<div class="kick">Section 16</div>
+<h1>The learning loop: what the data says</h1>
+<div class="cols">
+<div><h2>Every run</h2><ol style="padding-left:5mm">
+<li>Buffer <code>list_posts</code>: org ID, <code>createdAt.start</code> = 3 days ago, <code>includeMetrics:true</code>, <code>first:100</code>; the result is saved to a file: parse it with python (views, reach, shares, saves, averageTimeWatched).</li>
+<li>Update the scoreboard in <code>daily/learnings.md</code> (top 10, worst 5), compare series against each other, rewrite section 3 "what the data says".</li>
+<li>Fill in results of earlier experiments (section 4).</li>
+<li>Research what's viral now for the series; refresh the trend queue (section 6). Copy the FORMAT skeleton, never another creator's content.</li>
+<li>Pick ONE deliberate experiment and log it.</li></ol>
+<p class="small">Judge reels after ~24 h: late climbers are common (Note-cat 166 → 1,193, Advent 136 → 735). Judge by retention = avg watch ÷ length (target 60%+) and sends, not only views. Measure by job: virality = sends + watch %, posts = saves + follows, comments per 1,000 views.</p></div>
+<div><h2>What the numbers have taught us</h2><ul>
+<li><b>Kid's quoted line to a parent at 0.05 s</b> = 900–1,600 views; adult lines = 130–550.</li>
+<li><b>First frame = a joke with the sound off</b> (consequence in a picture). No decoding, no flash-forward, no lists, no invoices.</li>
+<li><b>The parent as the sight gag</b> works (Sleepover 1,436 / 16.4 s).</li>
+<li><b>POLICEMAN</b> deadpan absurd claims hold best (17.7–18.7 s avg watch) but run long: aim ~30 s.</li>
+<li><b>School settings</b> carry many hits (Coat, Jumper, Trip form, Exam).</li>
+<li><b>Short reels loop</b>: 15 s reels can hit 2× watch; end on a frame that rhymes with frame 1.</li>
+<li><b>Series ranking (IG, settled):</b> STORY ≈ POLICEMAN &gt; REMINDER OF THE DAY &gt; FUN FACT 2 ≈ HALF-HALF &gt; WHAT IS &gt; STORY 2 &gt; FUN FACT &gt; TOMORROW &gt; LIFE.</li>
+<li><b>Grid posts and Stories</b> get 0–12 views each: a brand shelf, not reach.</li>
+<li><b>TikTok</b> ≈ 0 since 29 Nov whatever we post; the old plain product reels did best there.</li>
+<li>Hashtags: fewer (IG max 3). Sends are the top signal for non-followers: every caption has a send-prompt.</li></ul></div></div>
+<div class="box y"><b>Experiment discipline:</b> every video applies the current best rules AND tests one new thing (hook formula, length, cover, opener, setting, target, camera). Write the hypothesis before, the result after 24 h, and turn wins into rules in section 3 of learnings.md and into the hooks table.</div>
+</section>
+
+<!-- 18 CHECKLIST -->
+<section class="pg" data-n="18">
+<div class="kick">Section 17</div>
+<h1>The run checklist</h1>
+<table><tr><th style="width:6%">✓</th><th>Step</th><th style="width:34%">Done when</th></tr>
+<tr><td>☐</td><td><b>Slot:</b> <code>TZ=Europe/Zagreb date</code> → slot + series + channels + extras</td><td>slot written down</td></tr>
+<tr><td>☐</td><td><b>Repo:</b> branch <code>memopai-media</code>, <code>git pull</code>, read RUNBOOK (newest owner updates first)</td><td>up to date</td></tr>
+<tr><td>☐</td><td><b>Learn:</b> metrics → scoreboard → rules → experiment</td><td>learnings.md updated</td></tr>
+<tr><td>☐</td><td><b>Topic:</b> last 10 log entries; fresh premise; fit test; differs in look, cast, setting, colour, format</td><td>all four fit questions pass</td></tr>
+<tr><td>☐</td><td><b>Claim:</b> append <code>- date | slot | SERIES | title | premise | IN PROGRESS</code>, commit + push with learnings</td><td>pushed</td></tr>
+<tr><td>☐</td><td><b>Voice skill</b> read → <b>hook scan</b> (3 rewrites, 8+/10) → <b>script audit</b> → <b>fresh-reader gate</b></td><td>no ✗ anywhere</td></tr>
+<tr><td>☐</td><td><b>Build:</b> new kit item, camera moves, moving characters, detailed backgrounds</td><td>preview sheet clean</td></tr>
+<tr><td>☐</td><td><b>Finish:</b> cover = the hook as a claim; safe-zone sheet; QA tile sheet</td><td>nothing in red, no clipped text</td></tr>
+<tr><td>☐</td><td><b>Extras:</b> 08:00 = 3 Stories (one "What is Memopai?"); 13:00/19:00 = grid carousel; LOOK at every image</td><td>contact sheet checked</td></tr>
+<tr><td>☐</td><td><b>Host:</b> commit MP4/images to <code>daily/&lt;date&gt;/</code>, push, raw URL = 200</td><td>200</td></tr>
+<tr><td>☐</td><td><b>Publish:</b> one <code>create_post</code> per channel, own caption, exact slot time</td><td>all scheduled</td></tr>
+<tr><td>☐</td><td><b>Log:</b> replace IN PROGRESS with the final entry (file, look, cast, post IDs + statuses); save the project to <code>pipeline/examples/</code>; RUNBOOK kit note</td><td>pushed</td></tr>
+<tr><td>☐</td><td><b>Verify:</b> <code>list_posts</code> → every post scheduled/sent, <code>error: null</code></td><td>verified</td></tr>
+<tr><td>☐</td><td><b>Report:</b> slot, series, title, hook, experiment, lesson from the numbers, post statuses, anything that failed. Notify the owner only when something needs them.</td><td>sent</td></tr></table>
+<h2 style="margin-top:6mm">Section 18 · Gotchas and failure handling</h2>
+<div class="cols"><ul>
+<li>Publishing blocked? Still commit the video and the logs, and say exactly what failed.</li>
+<li>TikTok rate limit: don't retry; log it.</li>
+<li>Buffer metrics lag hours; a same-day null isn't a verdict.</li>
+<li>Duplicate posts happen on errors (Wi-Fi reel went out twice): check before reposting.</li>
+<li>Higgsfield has 0 credits; Canva image quota runs out fast: stills from the reel are the default.</li></ul>
+<ul>
+<li>raw.githubusercontent caches ~5 min: use new filenames for re-renders.</li>
+<li>Git push 503s: wait 30–60 s and retry; rebase on conflicts.</li>
+<li>Never show phone use while driving: the chat happens "PARKED".</li>
+<li>Compute every weekday/date with python before writing it.</li>
+<li>Facts: 2+ sources; phrase contested claims honestly ("according to…").</li></ul></div>
+<div class="box p" style="margin-top:3mm;text-align:center"><b>Right thought. Right time.</b> · Just text Memopai on WhatsApp · memopai.com</div>
+</section>
+</body></html>
