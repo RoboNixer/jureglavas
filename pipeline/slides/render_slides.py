@@ -157,6 +157,22 @@ body{width:%(W)dpx;height:%(H)dpx;overflow:hidden;font-family:'Inter Display',In
 .v5 .endc img{width:%(EM)dpx;filter:drop-shadow(0 24px 40px rgba(0,0,0,.45))}
 .v5 .endc .title{font-size:%(VS)dpx;margin-top:30px}
 .v5 .endc .btn{margin-top:46px}
+
+.v5 .card .ping{align-self:flex-start;background:#fff;border-left:10px solid #25d366;font-size:48px;font-weight:700;color:#111;padding:22px 30px;border-radius:24px;max-width:92%%;box-shadow:0 4px 0 rgba(0,0,0,.08)}
+.v5 .card .ping small{display:block;font-size:28px;color:#128c7e;font-weight:800;margin-bottom:6px}
+.v5 .card .when{align-self:center;background:#d5e9f5;color:#3a4a5a;font-size:28px;font-weight:800;padding:8px 22px;border-radius:14px}
+.v5.c3{background:#f3ece1;color:#1b1b1f}
+.v5 .c3t{position:absolute;left:%(PX)dpx;right:%(PX)dpx;top:%(C3T)dpx;text-align:center}
+.v5 .c3t .title{font-size:%(C3S)dpx}
+.v5 .c3t .sub{font-size:40px;margin-top:14px;font-weight:700;opacity:.75}
+.v5 .pans{position:absolute;left:%(PX)dpx;right:%(PX)dpx;top:%(C3P)dpx;bottom:%(C3B)dpx;display:flex;flex-direction:row;gap:22px}
+.v5 .pan{flex:1;display:flex;flex-direction:column;gap:20px;min-width:0}
+.v5 .pimg{position:relative;flex:1;border-radius:30px;overflow:hidden;border:6px solid #1b1b1f;box-shadow:8px 8px 0 #1b1b1f;background:#e8dfd2}
+.v5 .pan .cap{display:flex;flex-direction:column;align-items:center;gap:12px;font-weight:900;font-size:40px;line-height:1.08;color:#1b1b1f;text-align:center;min-height:%(C3C)dpx}
+.v5 .pan .cap b{width:66px;height:66px;border-radius:50%%;background:#ffd23f;border:5px solid #1b1b1f;display:flex;align-items:center;justify-content:center;font-size:36px}
+.v5 .pan .cbub{position:absolute;left:14px;right:14px;top:30px;display:flex;flex-direction:column;gap:12px}
+.v5 .pan .cbub .b{font-size:32px;padding:16px 18px;color:#111;max-width:100%%;border-radius:22px}
+.v5 .pan .cbub .who{font-size:24px}
 """
 
 THEMES = {'classic': ('purple', 'cream'), 'night': ('night', 'night'), 'sunset': ('sunset', 'peach'), 'paper': ('paper', 'paper'),
@@ -197,11 +213,22 @@ def page_v5(sl, i, n, tall):
     if t == 'chatcard':
         return (f'<div class="s v5">{_ph(sl["img"], sl.get("pos","50% 50%"), "blur", sl.get("blur"))}<div class="vh">{chip}<div class="title">{hl(sl["title"])}</div></div>'
                 f'<div class="card"><div class="hd"><img src="data:image/png;base64,{MASCOT}"><div>Memopai<small>online</small></div></div>'
-                f'<div class="bd"><div class="b me">{esc(sl["me"])}<span class="t">✓✓</span></div><div class="b bot">{esc(sl["reply"])}</div></div></div>{_stk(sl)}{_bar(i,n)}</div>')
+                f'<div class="bd"><div class="b me">{esc(sl["me"])}<span class="t">✓✓</span></div><div class="b bot">{esc(sl["reply"])}</div>{(f'<div class="when">{esc(sl.get("when","Later"))}</div><div class="ping"><small>⏰ Memopai</small>{esc(sl["ping"])}</div>') if sl.get("ping") else ""}</div></div>{_stk(sl)}{_bar(i,n)}</div>')
     if t == 'duo':
         return (f'<div class="s v5"><div class="half ha">{_ph(sl["img_a"], sl.get("pos_a","50% 50%"))}<div class="lab">{esc(sl.get("la","Without Memopai 😩"))}</div></div>'
                 f'<div class="half hb">{_ph(sl["img_b"], sl.get("pos_b","50% 50%"))}<div class="lab">{esc(sl.get("lb","With Memopai 😌"))}</div></div>'
                 f'<div class="divl"></div><div class="vs">VS</div>{_stk(sl)}</div>')
+    if t == 'comic3':  # 2026-11-30 'explain it like I'm 5': 3 numbered panels = problem -> tell Memopai -> result
+        ps = ''
+        for k, pn in enumerate(sl['panels']):
+            inner = _ph(pn['img'], pn.get('pos', '50% 50%')) if pn.get('img') else ''
+            if pn.get('mascot'):
+                inner += f'<img src="data:image/png;base64,{MASCOT}" style="position:absolute;left:50%;bottom:24px;width:70%;transform:translateX(-50%);filter:drop-shadow(0 12px 20px rgba(0,0,0,.3))">'
+            if pn.get('me'):
+                inner += f'<div class="cbub"><div class="b me">{esc(pn["me"])}<span class="t">✓✓</span></div>' + (f'<div class="b bot">{esc(pn["reply"])}</div>' if pn.get('reply') else '') + '</div>'
+            ps += f'<div class="pan"><div class="pimg">{inner}</div><div class="cap"><b>{k+1}</b><span>{hl(pn["cap"])}</span></div></div>'
+        sub = f'<div class="sub">{hl(sl["sub"])}</div>' if sl.get('sub') else ''
+        return f'<div class="s v5 c3"><div class="c3t"><div class="title">{hl(sl["title"])}</div>{sub}</div><div class="pans">{ps}</div>{_bar(i,n)}</div>'
     if t == 'endv':
         ph = _ph(sl['img'], sl.get('pos','50% 50%')) if sl.get('img') else ''
         return (f'<div class="s v5 end">{ph}<div class="endc"><img src="data:image/png;base64,{MASCOT}"><div class="title">{hl(sl["title"])}</div>'
@@ -286,7 +313,8 @@ def render(deck, out, size):
             css = CSS % dict(W=W, H=H, PX=90 if not tall else 96, PT=110 if not tall else 300, PB=150 if not tall else 470,
                              FB=60 if not tall else 330, CT=132 if not tall else 128, CTAM=30 if not tall else 50,
                              VT=80 if not tall else 290, VS=104 if not tall else 112, VB=150 if not tall else 470, BB=50 if not tall else 300,
-                             CC=430 if not tall else 760, LT=50 if not tall else 290, LB=50 if not tall else 330, ET=170 if not tall else 420, EM=380 if not tall else 460)
+                             CC=300 if not tall else 640, LT=50 if not tall else 290, LB=50 if not tall else 330, ET=170 if not tall else 420, EM=380 if not tall else 460,
+                             C3T=60 if not tall else 270, C3S=76 if not tall else 84, C3P=250 if not tall else 520, C3B=130 if not tall else 440, C3C=150 if not tall else 160)
             pg = b.new_page(viewport={'width': W, 'height': H})
             slides = [s for s in deck['slides'] if (s['type'] != 'story' or tall)]
             for i, sl in enumerate(slides):

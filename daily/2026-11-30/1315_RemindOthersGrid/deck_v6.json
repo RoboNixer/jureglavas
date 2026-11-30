@@ -1,0 +1,50 @@
+{
+"slides": [
+{
+"type": "hero",
+"img": "img/card.jpg",
+"pos": "50% 50%",
+"chip": "Memopai = reminders in WhatsApp",
+"title": "It reminds *your colleagues* for you",
+"stickers": [
+[
+"🎂 Signatures: 1 (yours)",
+40,
+46,
+"y"
+]
+]
+},
+{
+"type": "duo",
+"img_a": "img/card_t.jpg",
+"pos_a": "50% 62%",
+"img_b": "img/party_t.jpg",
+"pos_b": "50% 58%",
+"la": "You chase everyone 😩",
+"lb": "Memopai does it 😌"
+},
+{
+"type": "chatcard",
+"img": "img/texting.jpg",
+"title": "Text it *once* 💬",
+"me": "Fri 10:00, remind Ana, Leo & Marko: sign Sara's card 🎂",
+"reply": "✅ Got it! I'll remind all 3",
+"when": "Friday · 10:00 · Ana, Leo & Marko",
+"ping": "Sign Sara's card 🎂"
+},
+{
+"type": "hero",
+"img": "img/phones.jpg",
+"pos": "50% 55%",
+"title": "They tap *Accept*. Friday: ping! ⏰",
+"stickers": []
+},
+{
+"type": "endv",
+"img": "img/party.jpg",
+"title": "Card full. *Nobody nagged.*",
+"button": "memopai.com"
+}
+]
+}
