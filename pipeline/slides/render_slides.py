@@ -91,6 +91,10 @@ body{width:%(W)dpx;height:%(H)dpx;overflow:hidden;font-family:'Inter Display',In
 .col{flex:1;border-radius:34px;padding:34px 30px;display:flex;flex-direction:column;gap:22px}
 .col h3{font-size:44px;font-weight:900}.col div{font-size:40px;line-height:1.25;font-weight:600}
 .col.no{background:#ffe1e1;color:#7a1515}.col.yes{background:#dcf8e6;color:#0b5a2a}
+.cd .digs{display:flex;gap:18px;justify-content:center;margin-top:70px}.cd .dg{display:flex;flex-direction:column;align-items:center}
+.cd .dg b{display:block;background:#151515;color:#ffd23f;font-size:150px;font-weight:900;border-radius:28px;padding:18px 26px;min-width:190px;text-align:center;box-shadow:0 14px 0 rgba(0,0,0,.25);font-variant-numeric:tabular-nums}
+.cd .dg i{font-style:normal;font-size:30px;font-weight:800;letter-spacing:.12em;margin-top:16px;opacity:.75}.cd .colon{font-size:130px;font-weight:900;align-self:flex-start;margin-top:30px}
+.cd .title{font-size:78px;margin-top:70px;text-align:center}.cd .me{margin-top:50px;background:#d9fdd3;color:#111;border-radius:30px 30px 6px 30px;padding:26px 34px;font-size:44px;font-weight:700;align-self:flex-end;max-width:86%%;box-shadow:0 8px 0 rgba(0,0,0,.15)}
 .fact .big{font-size:230px;font-weight:900;letter-spacing:-.04em;line-height:.95;margin-top:60px}
 .fact .title{font-size:76px;margin-top:30px}.src{margin-top:auto;font-size:30px;opacity:.7;font-weight:600}
 .quote .q{font-size:104px;font-weight:900;line-height:1.05;letter-spacing:-.02em;margin-top:40px}
@@ -155,6 +159,11 @@ def _page(sl, i, n, tall, D, L):
         no = ''.join(f'<div>❌ {hl(x)}</div>' for x in sl.get('without', [])); ys = ''.join(f'<div>✅ {hl(x)}</div>' for x in sl.get('with', []))
         return (f'<div class="s {L} vs"><div class="pad"><div class="title">{hl(sl["title"])}</div><div class="cols">'
                 f'<div class="col no"><h3>{esc(sl.get("lw","Without Memopai 😩"))}</h3>{no}</div><div class="col yes"><h3>{esc(sl.get("rw","With Memopai 😌"))}</h3>{ys}</div></div>{_btn(sl)}</div>{foot}</div>')  # 2026-11-29: vs takes a button too
+    if t == 'countdown':  # 2026-11-30: Story countdown to a real deadline (sl['digits'] = [['13','HRS'],['29','MIN'],...]) + the exact WhatsApp message to send
+        dg = '<span class="colon">:</span>'.join(f'<div class="dg"><b>{esc(d)}</b><i>{esc(u)}</i></div>' for d, u in sl.get('digits', []))
+        me = f'<div class="me">{esc(sl["me"])}</div>' if sl.get('me') else ''
+        return (f'<div class="s {D} cd"><div class="pad"><span class="kicker" style="align-self:center">{esc(sl.get("kicker","Countdown"))}</span><div class="digs">{dg}</div>'
+                f'<div class="title">{hl(sl["title"])}</div>{me}<div class="sub" style="text-align:center">{hl(sl.get("sub",""))}</div>{_btn(sl)}</div>{foot}</div>')
     if t == 'fact':
         src = f'<div class="src">Source: {esc(sl["src"])}</div>' if sl.get('src') else ''
         return (f'<div class="s {D} fact"><div class="pad"><span class="kicker">{esc(sl.get("kicker","Fun fact"))}</span><div class="big">{hl(sl["big"])}</div>'

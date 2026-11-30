@@ -87,6 +87,8 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
  if(o.hair=='bun'){X.fillStyle=o.hairc||'#e2508a';X.strokeStyle=OUT;X.lineWidth=9;X.beginPath();X.arc(0,-R-34,52,0,7);X.fill();X.stroke()}
  // craft ladder 2026-11-28 20:00: hair 'puffs' = two round afro puffs on top (bounce with t), front hairline like 'bun'
  // craft ladder 2026-11-29 14:00: o.hair='bald' = bald crown with a head shine + side tufts above the ears (hairc)
+ // craft ladder 2026-11-30 08:00 (cyber_kinetic): o.hair='pixie' = short cropped pixie cut with a side-swept fringe (hairc)
+ if(o.hair=='pixie'){X.save();X.fillStyle=o.hairc||'#3b2416';X.strokeStyle=OUT;X.lineWidth=8;X.beginPath();X.moveTo(-R*1.0,-R*.05);X.quadraticCurveTo(-R*1.08,-R*1.05,-R*.1,-R*1.12);X.quadraticCurveTo(R*.9,-R*1.12,R*1.02,-R*.2);X.quadraticCurveTo(R*.8,-R*.62,R*.35,-R*.6);X.quadraticCurveTo(-R*.2,-R*.42,-R*.62,-R*.75);X.quadraticCurveTo(-R*.82,-R*.4,-R*1.0,-R*.05);X.closePath();X.fill();X.stroke();X.strokeStyle='rgba(255,255,255,.28)';X.lineWidth=6;X.beginPath();X.moveTo(-R*.45,-R*.92);X.quadraticCurveTo(R*.05,-R*1.02,R*.5,-R*.86);X.stroke();X.restore()}
  if(o.hair=='bald'){const hb=o.hairc||'#6a5040';X.save();X.fillStyle=hb;X.strokeStyle=OUT;X.lineWidth=6;for(const d of[-1,1]){X.beginPath();X.ellipse(d*R*.9,-R*.18,R*.2,R*.36,d*.25,0,7);X.fill();X.stroke()}X.restore();X.save();X.globalAlpha=.55;X.strokeStyle='#fff';X.lineWidth=10;X.beginPath();X.arc(-R*.2,-R*.35,R*.55,-2.6,-1.9);X.stroke();X.restore()}
  if(o.hair=='puffs'){const hp=o.hairc||'#1e1714';for(const d of[-1,1]){const by=-R*.86+Math.sin(t*6+d)*4;X.save();X.fillStyle=hp;X.strokeStyle=OUT;X.lineWidth=8;X.beginPath();for(let k=0;k<=16;k++){const a=k/16*Math.PI*2,rr0=58*(1+.07*Math.sin(k*2.3));X.lineTo(d*R*.66+Math.cos(a)*rr0,by+Math.sin(a)*rr0)}X.closePath();X.fill();X.stroke();X.fillStyle=o.tiec||'#e2353a';X.beginPath();X.ellipse(d*R*.5,by+40,20,12,d*.6,0,7);X.fill();X.stroke();X.restore()}}
  // craft ladder 2026-11-28 14:00: o.hair='braids' = two plaits hanging past the shoulders (hairc), bead ties (o.beadc), fringe cap drawn in front
@@ -2832,3 +2834,49 @@ function inkArm3(x,y,s=1,o={}){const t=o.t||0,OUT='#151515',skin=o.skin||'#c98d6
 // inkFly3(txt,x0,y0,x1,y1,p,col): one handwritten note flying off the arm into the phone (screen space), shrinking as it lands
 function inkFly3(txt,x0,y0,x1,y1,p,col='#1f3fbf'){if(p<=0||p>=1)return;const k=eio(p);X.save();X.setTransform(1,0,0,1,0,0);const x=lerp(x0,x1,k),y=Math.max(360,lerp(y0,y1,k)-Math.sin(p*Math.PI)*90);X.translate(x,y);X.rotate(lerp(-.2,.1,k));X.scale(lerp(1.1,.45,k),lerp(1.1,.45,k));X.globalAlpha=1-C((p-.8)/.2);
  X.font="700 64px 'Comic Relief',Inter";X.textAlign='center';X.textBaseline='middle';const w=X.measureText(txt).width+50;rr(-w/2,-50,w,100,24,'#fdf3e3',6);X.fillStyle=col;X.fillText(txt,0,2);X.restore()}
+
+// ===== craft ladder 2026-11-30 08:00 (car-interior kit, example pipeline/examples/cyber_kinetic/) =====
+// carInside3(t,o): view from the DASHBOARD looking back into a family car: roof, rear window with a scrolling street (o.speed px/s, 0 = parked;
+// o.school = school front + SCHOOL sign in the rear window), side windows with passing blur, back bench (o.seat), front-seat headrest behind the driver.
+// Draw order: carInside3(t,o) -> back-seat passengers -> carFront3(t,o) (driver seat) -> driver -> carDash3(t,o) (wheel, dash, mirror + swinging air freshener).
+function carInside3(t,o={}){const sp=o.speed==null?160:o.speed,night=o.night;
+ X.fillStyle=night?'#1b1d2a':'#3a3f4b';X.fillRect(-2000,-2000,5080,6000);
+ // rear window scenery
+ X.save();X.beginPath();X.roundRect(250,500,580,370,60);X.clip();
+ const g=X.createLinearGradient(0,500,0,870);g.addColorStop(0,night?'#1c2450':'#9fd3f5');g.addColorStop(1,night?'#4a3a6a':'#fde7c4');X.fillStyle=g;X.fillRect(250,500,580,370);
+ const off=(t*sp)%360;
+ if(o.school){rr(300,600,480,260,0,'#c96f4f',0);rr(400,620,280,70,14,'#2f5d8a',0);txt('SCHOOL',540,655,48,'#fff',0,'900 ');for(const wx of[330,700])rr(wx,720,60,80,6,'#9fd0f0',0);rr(500,720,80,140,6,'#6a3a24',0);
+  for(let k=0;k<4;k++){const kx=320+k*130+Math.sin(t*2+k)*10;circ(kx,800,16,'#fff',4);rr(kx-14,814,28,40,10,['#e53935','#1e88e5','#ffb300','#43a047'][k],0)}}
+ else{pblur(2,()=>{for(let k=-1;k<4;k++){const hx=250+k*360+off;rr(hx,640,200,190,0,['#e8b38a','#c9d6a3','#e39a9a'][(k+9)%3],0);path(()=>{X.moveTo(hx-14,640);X.lineTo(hx+100,575);X.lineTo(hx+214,640);X.closePath()},'#7a4a3a',0);rr(hx+30,690,50,50,4,night?'#ffd77a':'#bfe3f7',0);rr(hx+120,690,50,50,4,night?'#ffd77a':'#bfe3f7',0);
+   circ(hx+300,700,52,'#5aa05a',0);rr(hx+294,740,12,90,4,'#6a4a2a',0)}});}
+ X.fillStyle='#5f6470';X.fillRect(250,830,580,40);X.restore();
+ rr(250,500,580,370,60,null,14);X.save();X.globalAlpha=.12;X.fillStyle='#fff';X.beginPath();X.moveTo(300,510);X.lineTo(420,510);X.lineTo(330,860);X.lineTo(260,860);X.fill();X.restore();
+ // side windows (cut by the frame edge) with motion streaks
+ for(const sx of[-120,960]){X.save();X.beginPath();X.roundRect(sx,430,240,520,40);X.clip();X.fillStyle=night?'#2a2f55':'#bfe3f7';X.fillRect(sx,430,240,520);X.globalAlpha=.5;for(let k=0;k<6;k++){const yy=520+k*70,xx=((t*sp*2.2+k*97)%360);X.fillStyle=k%2?'#7fbf7f':'#e0c09a';X.fillRect(sx+240-xx,yy,120,26)}X.restore();rr(sx,430,240,520,40,null,12)}
+ // roof + grab handle + interior light
+ X.fillStyle=night?'#262838':'#4a505d';X.fillRect(-200,0,1480,430);rr(380,300,320,60,30,'#5b6170',6);circ(540,330,16,night?'#ffe9a8':'#d9dde6',4);
+ // back bench
+ const sc=o.seat||'#2f3442';rr(170,880,740,520,90,sc,10);rr(230,920,280,380,60,'rgba(255,255,255,.06)',0);rr(570,920,280,380,60,'rgba(255,255,255,.06)',0);
+ line([[540,900],[540,1380]],6,'rgba(0,0,0,.35)');}
+function carFront3(t,o={}){const sc=o.front||'#252a36';const x=o.dx||360;rr(x-230,1020,460,900,120,sc,10);rr(x-130,880,260,190,60,sc,10);rr(x-30,1060,60,60,0,'#1a1d26',0);}
+function seatbelt3(x0,y0,x1,y1,s=1){line([[x0,y0],[x1,y1]],34*s,'#151515');line([[x0,y0],[x1,y1]],22*s,'#4b5160');}
+function carDash3(t,o={}){const night=o.night,x=o.dx||360;
+ // steering wheel (back side, seen from the dash) in front of the driver
+ X.save();X.translate(x+10,1520);X.rotate(Math.sin(t*1.3)*.06*(o.speed===0?0:1));X.lineWidth=46;X.strokeStyle='#151515';X.beginPath();X.ellipse(0,0,250,120,0,Math.PI*1.05,Math.PI*1.95);X.stroke();X.lineWidth=30;X.strokeStyle='#2c2f38';X.beginPath();X.ellipse(0,0,250,120,0,Math.PI*1.05,Math.PI*1.95);X.stroke();X.restore();
+ const g=X.createLinearGradient(0,1560,0,1920);g.addColorStop(0,'#2a2d36');g.addColorStop(1,'#14161c');X.fillStyle=g;X.beginPath();X.moveTo(-200,1600);X.quadraticCurveTo(540,1540,1280,1600);X.lineTo(1280,2100);X.lineTo(-200,2100);X.closePath();X.fill();
+ line([[-200,1600],[540,1556],[1280,1600]],8,'#3c404c');
+ rr(620,1640,240,90,16,night?'#0b2a2a':'#0f1a22',6);txt(o.clock||'08:10',740,1685,46,night?'#5ef0c0':'#7fd4ff',0,'800 ');
+ // rear-view mirror + swinging air freshener (background life)
+ rr(430,250,220,70,30,'#1c1f27',8);rr(446,262,188,46,22,night?'#30355a':'#9fb7d0',0);line([[540,220],[540,250]],10,'#1c1f27');
+ const sw=Math.sin(t*2.4)*.25;X.save();X.translate(540,320);X.rotate(sw);line([[0,0],[0,40]],3,'#eee');X.translate(0,40);path(()=>{X.moveTo(0,0);X.lineTo(28,40);X.lineTo(14,40);X.lineTo(34,72);X.lineTo(-34,72);X.lineTo(-14,40);X.lineTo(-28,40);X.closePath()},'#2fb36a',4);X.restore();}
+// headphones3(x,y,s,o): over-ear headphones (o.col cups, o.band, o.tag = price tag text e.g. '-50%'), o.wear = drawn as worn (band arc only above y)
+function headphones3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);X.rotate(o.rot||0);const c=o.col||'#ff4f8b';
+ X.lineWidth=26;X.strokeStyle='#151515';X.beginPath();X.arc(0,10,110,Math.PI*1.08,Math.PI*1.92);X.stroke();X.lineWidth=14;X.strokeStyle=o.band||'#f2f2f2';X.beginPath();X.arc(0,10,110,Math.PI*1.08,Math.PI*1.92);X.stroke();
+ for(const d of[-1,1]){rr(d*105-30,-10,60,100,26,c,7);rr(d*105-(d>0?34:-4)-0,6,30,68,14,'rgba(255,255,255,.35)',0)}
+ if(o.tag){X.save();X.translate(120,90);X.rotate(.25);rr(-62,-30,124,60,14,'#ffd23f',6);txt(o.tag,0,2,34,'#151515',0,'900 ');X.restore()}X.restore()}
+// shopLaptop3(x,y,s,o): laptop with a shop page: product (headphones) + button that turns into ORDERED ✓ (o.p 0..1 = press progress, o.ordered)
+function shopLaptop3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);gshadow(0,24,300,.3);
+ path(()=>{X.moveTo(-300,0);X.lineTo(300,0);X.lineTo(340,30);X.lineTo(-340,30);X.closePath()},'#aab3bd',7);rr(-280,-380,560,372,22,'#2e3440',8);rr(-256,-356,512,324,10,'#fbfbfd',0);rr(-256,-356,512,48,10,'#7b2ff7',0);txt('🛒 CYBER MONDAY',-90,-332,26,'#fff',0,'800 ');
+ headphones3(-120,-210,.62,{col:'#ff4f8b'});txt('-50%',90,-250,58,'#e53935',0,'900 ');txt('ends 23:59',90,-196,26,'#555',0,'700 ');
+ if(o.ordered){circ(-110,-90,30,'#25d366',0);txt('✓',-110,-88,38,'#fff',0,'900 ');txt('ORDERED',40,-90,40,'#1a8a4a',0,'900 ')}else{const k=o.p||0;rr(-150,-120,300,62,31,k>.5?'#5a1fc0':'#7b2ff7',0);txt('ORDER NOW',0,-89,32,'#fff',0,'900 ')}
+ X.restore()}
