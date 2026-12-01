@@ -1,0 +1,53 @@
+{
+ "slides": [
+  {
+   "type": "hero",
+   "img": "img/kettle.jpg",
+   "pos": "50% 40%",
+   "chip": "Memopai = your reminder in WhatsApp",
+   "title": "Set up before the *kettle* boils ☕",
+   "stickers": [
+    [
+     "4 easy steps 👉",
+     62,
+     74,
+     "y"
+    ]
+   ]
+  },
+  {
+   "type": "hero",
+   "img": "img/site.jpg",
+   "pos": "50% 62%",
+   "title": "1. Go to *memopai.com*"
+  },
+  {
+   "type": "hero",
+   "img": "img/plans.jpg",
+   "pos": "50% 62%",
+   "title": "2. Pick *a plan*"
+  },
+  {
+   "type": "hero",
+   "img": "img/pay.jpg",
+   "pos": "50% 62%",
+   "title": "3. Your number, *then pay*"
+  },
+  {
+   "type": "chatcard",
+   "img": "img/voice.jpg",
+   "blur": 6,
+   "title": "4. Say hi. *Tell it.* 💬",
+   "me": "Remind me every Saturday at 10 to call Mia 📞",
+   "reply": "✅ Got it! Every Sat · 10:00",
+   "when": "Saturday · 10:00",
+   "ping": "Call Mia 📞"
+  },
+  {
+   "type": "endv",
+   "img": "img/tea.jpg",
+   "title": "Kettle done. *Your turn.*",
+   "button": "memopai.com"
+  }
+ ]
+}
