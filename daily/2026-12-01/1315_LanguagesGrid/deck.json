@@ -1,0 +1,63 @@
+{
+"slides": [
+{
+"type": "hero",
+"img": "img/board.jpg",
+"pos": "50% 0%",
+"chip": "Memopai = your reminder in WhatsApp",
+"title": "The board got *wiped* 🦖",
+"stickers": [
+[
+"🎂 Birthday: ???",
+5,
+69,
+"y"
+]
+]
+},
+{
+"type": "hero",
+"img": "img/langs.jpg",
+"pos": "50% 36%",
+"title": "Text it in *your language*",
+"stickers": [
+[
+"EN · HR · BS · SR",
+6,
+76,
+"y"
+]
+]
+},
+{
+"type": "chatcard",
+"img": "img/kitchen.jpg",
+"blur": 6,
+"title": "Text it *once* 💬",
+"me": "Subota u 9, podsjeti me: djedov rođendan 🎂",
+"reply": "✅ Sub 5.12. · 09:00 🎂",
+"when": "Saturday · 09:00",
+"ping": "Djedov rođendan 🎂"
+},
+{
+"type": "hero",
+"img": "img/call.jpg",
+"pos": "50% 58%",
+"title": "Saturday 09:00: *ping!* 📞",
+"stickers": [
+[
+"You call Grandad first ✅",
+40,
+72,
+"y"
+]
+]
+},
+{
+"type": "endv",
+"img": "img/payoff.jpg",
+"title": "The dinosaur *stays.*",
+"button": "memopai.com"
+}
+]
+}
