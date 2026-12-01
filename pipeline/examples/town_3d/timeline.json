@@ -1,0 +1,82 @@
+{
+ "total": 38.92,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.561,
+   "text": "In this town, every time you forget something, your neck gets longer.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.761,
+   "t1": 7.336,
+   "text": "Forgot your keys? Boing. Forgot your mum's birthday? Boing, boing.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 7.516,
+   "t1": 9.4,
+   "text": "The barber started charging by the metre.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.65,
+   "t1": 11.678,
+   "text": "Everyone's neck grew. Except mine.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 11.858,
+   "t1": 15.088,
+   "text": "My secret? Memopai, a reminder friend in my WhatsApp.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 15.248,
+   "t1": 19.063,
+   "text": "I text it like a friend: Friday at nine, remind me, Mum's birthday.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 19.223,
+   "t1": 22.141,
+   "text": "Friday at nine, it pings. I call Mum. No boing.",
+   "tag": "s6",
+   "voice": "her"
+  },
+  {
+   "t0": 22.321,
+   "t1": 26.068,
+   "text": "So I told my neighbour. He told the baker. The baker told everyone.",
+   "tag": "s7",
+   "voice": "her"
+  },
+  {
+   "t0": 26.228,
+   "t1": 30.096,
+   "text": "By Sunday, the whole town was texting Memopai. And the necks came down.",
+   "tag": "s8",
+   "voice": "her"
+  },
+  {
+   "t0": 30.396,
+   "t1": 34.109,
+   "text": "That's how Memopai saved a city. Well... except the barber.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 34.459,
+   "t1": 37.323,
+   "text": "Want to keep your neck? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

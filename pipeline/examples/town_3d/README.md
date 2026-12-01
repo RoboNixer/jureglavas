@@ -1,0 +1,8 @@
+# town_3d: first 'IN THIS TOWN' trend reel (2026-12-01, owner request, NOT posted yet: waiting for owner review)
+Format (trend skeleton, our own script/characters/audio): "In this town, <absurd rule about forgetting>. ... Except me." -> Memopai explained in 3 plain steps -> word spreads -> the whole town joins -> callback joke -> end card. ~39 s, first-person woman narrator, trend-style ONE-WORD centred captions (`ow()` in scenes3d.js rebuilds CH word by word), 'BOING!' as our own repeating sound gag (synth `boing()` in cues.py).
+Kit v5 on top of anniversary_3d: build3d.sh concatenates `lib3d.js stage3d.js home3d.js police3d.js town3d.js scenes3d.js`.
+- lib3d.js: `P(c,{neck:L})` = extra neck length in units (head rides up on a stretched neck); `c.nk` neck mesh.
+- town3d.js: set `town` (x=800): one road (z +12..-70) with 2 rows of gabled houses + lit windows, lamps (+4 moving PointLights), trees, parked cars, BARBER shop (spinning pole, '€5 / METRE' sign, z≈-6 right), BAKERY (awning, z≈-13 left), TOWN SQUARE (z≈-42: fountain, clock tower, rising MEMOPAI banner `bannerOn(t,p)`), sky backdrop night/morning/day via `townLight(t,mode,focusZ)`; `spring(p)` + `nkAt(r,[[t0,dL],...],base)` for BOING neck growth; cast ME (purple hoodie, bun), NEIGH, BAKER (chef hat), BARB, T1-T4; `TFOLK` list.
+- scenes3d.js helpers: `proj()`/`headXY()` (3D -> screen for text over a head), `boingTxt()`, `chip()` centred step chips, `walkers()`, BENCH + LADDER props.
+Render: 39 s in ~6 min with two background `node render.js a b` / `c d`.
+Next ideas for the series (new rule each time): forget = you shrink / your hair turns grey / you turn into a statue / it rains on you only / your shadow leaves.
