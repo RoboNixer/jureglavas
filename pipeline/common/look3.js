@@ -3303,3 +3303,51 @@ function busPass3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);X.rotate(
  if(o.exp){X.save();X.translate(40,20);X.rotate(-.22);X.globalAlpha=Math.min(1,o.exp);const k=1+Math.max(0,1-o.exp)*1.2;X.scale(k,k);rr(-150,-46,300,92,14,'rgba(0,0,0,0)',0);X.strokeStyle='#e53935';X.lineWidth=10;X.strokeRect(-150,-44,300,88);txt('EXPIRED',0,4,54,'#e53935',0,'900 ');X.restore()}
  if(o.valid){X.save();X.translate(120,-10);X.globalAlpha=Math.min(1,o.valid);circ(0,0,54,'#25d366',7);txt('✓',0,4,64,'#fff',0,'900 ');X.restore()}
  X.restore()}
+
+// ---- craft ladder 2026-12-01 08:00 (Santa letter): hallway3() morning hallway set, santaLetter3() crayon letter to Santa, postbox3() red pillar postbox ----
+// hallway3(t,{frost,mess,coatCol,lamp}) : cosy morning hallway, floor y~1500: frosty window with snowy roofs + falling snow (x 640..920), coat hooks with 3 coats (x 150..470, coatCol = the dad's coat in the middle, its pocket at ~(330,980)), mirror, radiator with steam, stairs + banister at the back right, shoe rack, post on the mat
+function hallway3(t,o={}){const hz=1500;proom(t,{hz,win:null,frame:null,plant:null,lamp:0,wall:o.wall||'#f2e1c8',wall2:o.wall2||'#e3c9a6',floor:'#9a6a44',floor2:'#734b2e'});
+ // wainscot
+ X.fillStyle='#d9c3a3';X.fillRect(-3000,1180,8000,320);for(let k=-10;k<20;k++){rr(k*120,1210,96,260,6,'rgba(255,255,255,.18)',0)}line([[-3000,1180],[5000,1180]],8,'#b59a78');
+ // stairs at the back right (behind the window wall)
+ X.save();for(let k=0;k<7;k++){rr(960-k*0+k*0,1500-k*110,500,110,0,k%2?'#c79b6d':'#b88a5c',5)}line([[960,1500],[1300,740]],14,'#5a3a22');for(let k=0;k<6;k++)line([[1000+k*55,1440-k*122],[1000+k*55,1290-k*122]],8,'#5a3a22');X.restore();
+ // window with a snowy street
+ const wx=640,wy=500,ww=300,wh=420;rr(wx-16,wy-16,ww+32,wh+32,10,'#fffaf0',8);
+ X.save();X.beginPath();X.rect(wx,wy,ww,wh);X.clip();const g=X.createLinearGradient(0,wy,0,wy+wh);g.addColorStop(0,'#bcd3ea');g.addColorStop(1,'#eef4fb');X.fillStyle=g;X.fillRect(wx,wy,ww,wh);
+ for(let k=0;k<4;k++){const hx=wx-30+k*95,hh=140+(k%2)*50;X.fillStyle=['#c98f7a','#a9b6c8','#d6b98f','#9fb39a'][k];X.fillRect(hx,wy+wh-hh,85,hh);X.fillStyle='#fff';X.beginPath();X.moveTo(hx-8,wy+wh-hh);X.lineTo(hx+42,wy+wh-hh-40);X.lineTo(hx+93,wy+wh-hh);X.fill();rr(hx+25,wy+wh-hh+40,30,36,3,k%2?'#ffd98a':'#6e7f96',0)}
+ X.fillStyle='#fff';for(let i=0;i<26;i++){const sx=wx+((rnd(i)*ww+t*20*(0.5+rnd(i+9)))%ww),sy=wy+((rnd(i+3)*wh+t*70*(0.6+rnd(i+5)))%wh);circ(sx,sy,3+rnd(i+1)*3,'#fff',0)}
+ X.restore();line([[wx+ww/2,wy],[wx+ww/2,wy+wh]],10,'#fffaf0');line([[wx,wy+wh/2],[wx+ww,wy+wh/2]],10,'#fffaf0');
+ if(o.frost){X.save();X.globalAlpha=.5;for(const[cx,cy]of[[wx,wy],[wx+ww,wy],[wx,wy+wh],[wx+ww,wy+wh]]){const rg=X.createRadialGradient(cx,cy,0,cx,cy,120);rg.addColorStop(0,'#ffffff');rg.addColorStop(1,'rgba(255,255,255,0)');X.fillStyle=rg;X.fillRect(cx-120,cy-120,240,240)}X.restore()}
+ glow(wx+ww/2,wy+wh/2,380,'255,245,220',.3);
+ // radiator under the window with a little steam
+ rr(wx+10,1220,ww-20,170,10,'#f7f7f2',6);for(let k=0;k<7;k++)line([[wx+40+k*38,1240],[wx+40+k*38,1370]],5,'rgba(0,0,0,.12)');
+ X.save();X.globalAlpha=.25;for(let k=0;k<3;k++){const sy=1200-((t*40+k*40)%120);X.strokeStyle='#fff';X.lineWidth=6;X.beginPath();X.moveTo(wx+80+k*70,sy+40);X.quadraticCurveTo(wx+100+k*70+Math.sin(t*3+k)*12,sy+10,wx+80+k*70,sy-20);X.stroke()}X.restore();
+ // mirror + hook rail on the left
+ rr(470,560,130,200,60,'#c9a66b',7);rr(484,574,102,172,50,'#dbe8f2',0);line([[500,600],[530,680]],8,'rgba(255,255,255,.8)');
+ rr(120,700,380,30,8,'#7a5234',6);for(let k=0;k<3;k++)circ(180+k*120,715,10,'#d4b06a',4);
+ const cc=[o.coatCol||'#2f5d8a','#c0473a','#4f7f52'];[1,0,2].forEach(k=>{const cx=180+k*120,c=k==1?(o.coatCol||'#2f5d8a'):cc[k==0?1:2],big=k==1;X.save();X.translate(cx,720);X.fillStyle=c;X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.moveTo(-50,0);X.lineTo(50,0);X.quadraticCurveTo(big?95:70,180,big?85:62,big?460:380);X.lineTo(big?-85:-62,big?460:380);X.quadraticCurveTo(big?-95:-70,180,-50,0);X.fill();X.stroke();line([[0,10],[0,big?450:370]],5,'rgba(0,0,0,.25)');if(big){rr(-70,240,62,16,4,'rgba(0,0,0,.25)',0);}X.restore()});
+ // shoe rack + boots, post on the mat
+ rr(110,1420,380,20,6,'#6d4a2e',5);for(let k=0;k<4;k++){rr(130+k*88,1370,70,50,22,['#3d3d3d','#e57373','#5c6bc0','#8d6e63'][k],5)}
+ rr(560,1520,300,60,10,'#7f9a6a',5);txt('WELCOME',710,1550,26,'rgba(255,255,255,.7)',0,'900 ');
+ if(o.mess){X.save();X.translate(650,1540);X.rotate(-.2);rr(-40,-26,80,52,4,'#fff',4);X.restore();X.save();X.translate(760,1548);X.rotate(.25);rr(-40,-26,80,52,4,'#f3e3b5',4);X.restore()}
+ if(o.lamp!==0){line([[300,0],[300,380]],5,'#333');X.fillStyle='#f6c66b';X.beginPath();X.moveTo(240,460);X.lineTo(360,460);X.lineTo(330,380);X.lineTo(270,380);X.fill();glow(300,470,300,'255,210,140',.28)}}
+// santaLetter3(x,y,s,{rot,crumple,open}) : crayon envelope to Santa 260x170*s ('SANTA', 'NORTH POLE', a drawn star + tree, a heart stamp); crumple 0..1 adds creases
+function santaLetter3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ X.globalAlpha=.2;ell(6,96,130,12,'#000',0);X.globalAlpha=1;rr(-130,-85,260,170,10,'#fff8ec',7);
+ X.beginPath();X.moveTo(-122,-78);X.lineTo(0,8);X.lineTo(122,-78);X.strokeStyle='rgba(0,0,0,.35)';X.lineWidth=4;X.stroke();
+ X.save();X.font="700 34px 'Comic Relief', sans-serif";X.fillStyle='#d32f2f';X.textAlign='center';X.textBaseline='middle';X.fillText('SANTA',-6,22);X.font="700 22px 'Comic Relief', sans-serif";X.fillStyle='#2e7d32';X.fillText('NORTH POLE',-6,54);X.restore();
+ rr(78,-62,40,46,4,'#e53935',3);txt('❤',98,-38,22,'#fff',0,'900 ');
+ txt('⭐',-96,-46,26,'#000',0,'400 ');
+ X.fillStyle='#2e7d32';X.beginPath();X.moveTo(-100,70);X.lineTo(-84,34);X.lineTo(-68,70);X.fill();
+ if(o.crumple){X.save();X.globalAlpha=.3*o.crumple;X.strokeStyle='#8a7a6a';X.lineWidth=3;for(const l of[[[-130,-20],[-40,-50],[60,-10],[130,-40]],[[-90,85],[-30,30],[40,60],[90,-85]],[[-130,40],[0,70],[130,30]]]){X.beginPath();l.forEach((p,i)=>i?X.lineTo(...p):X.moveTo(...p));X.stroke()}X.restore()}
+ X.restore()}
+// postbox3(x,feetY,s,{t,slot,glow}) : red pillar postbox (height 640*s) with a cap, a black slot (slot 0..1 = a letter sliding in), a white collection plate ('Last collection 17:30'), a little snow cap
+function postbox3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);gshadow(0,6,160,.35);
+ rr(-120,-560,240,560,30,'#d6261f',8);X.fillStyle='rgba(0,0,0,.12)';X.fillRect(60,-550,50,540);X.fillStyle='rgba(255,255,255,.18)';X.fillRect(-100,-540,26,520);
+ X.fillStyle='#d6261f';X.strokeStyle='#151515';X.lineWidth=8;X.beginPath();X.ellipse(0,-560,150,70,0,Math.PI,0);X.lineTo(150,-540);X.lineTo(-150,-540);X.closePath();X.fill();X.stroke();
+ X.fillStyle='#fff';X.beginPath();X.ellipse(0,-600,120,34,0,Math.PI,0);X.fill();
+ rr(-150,-560,300,30,10,'#b81e18',6);rr(-90,-440,180,30,12,'#151515',4);
+ rr(-70,-360,140,120,10,'#f4f1e8',5);txt('LAST',0,-330,20,'#151515',0,'900 ');txt('COLLECTION',0,-305,18,'#151515',0,'900 ');txt('17:30',0,-268,30,'#d6261f',0,'900 ');
+ rr(-130,-40,260,40,8,'#a81c16',6);
+ if(o.slot>0&&o.slot<1){const k=o.slot;X.save();X.beginPath();X.rect(-200,-700,400,272);X.clip();santaLetter3(0,-430-170*(1-k)*0.8+40*k,.55,{rot:0});X.restore();}
+ X.restore()}
