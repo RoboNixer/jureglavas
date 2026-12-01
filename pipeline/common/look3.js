@@ -68,6 +68,13 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
   if(o.xmas){xmasKnit3(P,neck,hip,s,t,o,OUT);X.restore()}else{
   X.strokeStyle=OUT;X.lineWidth=7*s;X.fillStyle='#ffffff';X.beginPath();X.moveTo(...P(neck[0]-50,neck[1]+20));X.lineTo(...P(neck[0],neck[1]+110));X.lineTo(...P(neck[0]+50,neck[1]+20));X.closePath();X.fill();X.stroke();
   X.fillStyle=o.tie||'#c8323c';X.beginPath();X.moveTo(...P(neck[0]-10,neck[1]+40));X.lineTo(...P(neck[0]+10,neck[1]+40));X.lineTo(...P(neck[0]+6,neck[1]+100));X.lineTo(...P(neck[0]-6,neck[1]+100));X.closePath();X.fill();X.restore()}}
+ // craft ladder 2026-12-01 14:00 (suit_split): o.suit=1 with o.jumper (jacket colour) + o.tie = suit jacket (lapels + 2 buttons); o.suit='tight' = an outgrown suit: jacket stops at the belly, white shirt bulges out, strain lines, the button pops when o.pop>0 (hide it; draw the flying button yourself)
+ if(o.suit&&o.jumper&&!o.crawl){X.save();X.strokeStyle=OUT;X.lineWidth=7*s;const sh0='rgba(0,0,0,.22)';for(const d of[-1,1]){X.fillStyle=sh0;X.beginPath();X.moveTo(...P(neck[0]+d*50,neck[1]+20));X.lineTo(...P(neck[0]+d*86,neck[1]+40));X.lineTo(...P(neck[0]+d*40,neck[1]+170));X.lineTo(...P(neck[0]+d*8,neck[1]+118));X.closePath();X.fill();X.stroke()}
+  if(o.suit==='tight'){const g1=P(hip[0]-74,hip[1]-40),g2=P(hip[0]+74,hip[1]-40),g3=P(hip[0]+96,hip[1]+62),g4=P(hip[0]-96,hip[1]+62);X.fillStyle='#ffffff';X.beginPath();X.moveTo(...P(neck[0]-30,neck[1]+150));X.lineTo(...P(neck[0]+30,neck[1]+150));X.quadraticCurveTo(...P(hip[0]+140,hip[1]+10),...g3);X.quadraticCurveTo(...P(hip[0],hip[1]+92),...g4);X.quadraticCurveTo(...P(hip[0]-140,hip[1]+10),...P(neck[0]-30,neck[1]+150));X.closePath();X.fill();X.stroke();
+   X.strokeStyle='rgba(0,0,0,.35)';X.lineWidth=4*s;for(const d of[-1,1])for(let k=0;k<3;k++){X.beginPath();X.moveTo(...P(hip[0]+d*14,hip[1]-62+k*14));X.lineTo(...P(hip[0]+d*(46+k*10),hip[1]-76+k*16));X.stroke()}
+   if(!(o.pop>0)){X.fillStyle='#3a2a1a';X.strokeStyle=OUT;X.lineWidth=5*s;X.beginPath();X.arc(...P(hip[0],hip[1]-66),13*s,0,7);X.fill();X.stroke()}
+   X.fillStyle='#c98a6b';X.beginPath();X.arc(...P(hip[0]+6,hip[1]+30),7*s,0,7);X.fill()}
+  else{X.fillStyle='#1b1b22';for(let k=0;k<2;k++){X.beginPath();X.arc(...P(neck[0]+(hip[0]-neck[0])*.62,neck[1]+150+k*60),9*s,0,7);X.fill()}}X.restore()}
  // craft ladder 2026-11-28 08:00: o.puffer (colour) = quilted puffer coat; o.tight=1 -> outgrown (ends at the belly, zip gapes open over a striped tee); o.sleeve 0..1 = sleeve length along the arm (.45 = stops above the elbow = too small, .9 = to the wrist)
  if(o.puffer&&!o.crawl){const pc=o.puffer===1?'#e53935':o.puffer,tg=o.tight?1:0;const yb=tg?hip[1]-30:hip[1]+95,wT=tg?62:96,wB=tg?70:104;
   const a=P(neck[0]-wT,neck[1]+18),b=P(neck[0]+wT,neck[1]+18),c=P(hip[0]+wB,yb),d=P(hip[0]-wB,yb);
@@ -3438,3 +3445,70 @@ function cardShelf3(t,o={}){const wall=o.wall||'#b9a6d6',wall2=o.wall2||'#8f7ab8
  // lamp + glow
  glow(900,700,420,'255,214,150',.35);
  return gx}
+
+// ===== craft ladder 2026-12-01 14:00 (suit_split): dry-cleaner kit =====
+// garment3(x,y,s,{col,kind:'suit'|'dress'|'shirt',bag,tag,sw}) a garment on a hanger (hook at x,y) in a see-through plastic bag with a paper ticket
+function garment3(x,y,s,o={}){const c=o.col||'#2c3e66';X.save();X.translate(x,y);X.rotate(o.sw||0);X.scale(s,s);X.strokeStyle='#151515';X.lineCap='round';X.lineJoin='round';
+ X.lineWidth=6;X.beginPath();X.arc(0,-18,14,Math.PI,2.2*Math.PI);X.stroke();X.beginPath();X.moveTo(0,-4);X.lineTo(-70,30);X.lineTo(70,30);X.closePath();X.stroke();
+ X.fillStyle=c;X.lineWidth=6;X.beginPath();if(o.kind==='dress'){X.moveTo(-34,22);X.lineTo(34,22);X.lineTo(70,240);X.quadraticCurveTo(0,260,-70,240);X.closePath()}else{X.moveTo(-66,28);X.lineTo(66,28);X.lineTo(72,230);X.lineTo(-72,230);X.closePath()}X.fill();X.stroke();
+ if(o.kind!=='dress'){X.fillStyle='#fff';X.beginPath();X.moveTo(-26,26);X.lineTo(0,96);X.lineTo(26,26);X.closePath();X.fill();X.stroke();if(o.kind!=='shirt'){X.fillStyle='rgba(0,0,0,.22)';for(const d of[-1,1]){X.beginPath();X.moveTo(d*26,26);X.lineTo(d*56,40);X.lineTo(d*22,130);X.lineTo(d*4,96);X.closePath();X.fill();X.stroke()}}X.fillStyle='#c8323c';X.beginPath();X.moveTo(-6,40);X.lineTo(6,40);X.lineTo(4,92);X.lineTo(-4,92);X.closePath();X.fill()}
+ if(o.bag!==0){X.fillStyle='rgba(225,240,255,.32)';X.strokeStyle='rgba(255,255,255,.75)';X.lineWidth=4;X.beginPath();X.moveTo(-8,8);X.lineTo(-84,40);X.lineTo(-90,262);X.lineTo(90,262);X.lineTo(84,40);X.lineTo(8,8);X.closePath();X.fill();X.stroke();X.strokeStyle='rgba(255,255,255,.55)';X.lineWidth=6;X.beginPath();X.moveTo(-60,70);X.lineTo(-64,220);X.stroke()}
+ if(o.tag){X.save();X.translate(60,40);X.rotate(.25);rr(-4,0,56,34,6,'#ff8fb1',4);X.font="900 18px Inter";X.fillStyle='#151515';X.textAlign='center';X.textBaseline='middle';X.fillText(o.tag,24,18);X.restore()}X.restore()}
+// dcTicket3(x,y,s,{rot,day,num}) pink dry-cleaning collection ticket ('THU · closes 18:00')
+function dcTicket3(x,y,s,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);X.shadowColor='rgba(0,0,0,.25)';X.shadowBlur=10;rr(-120,-70,240,140,12,'#ffb3c8',6);X.shadowColor='transparent';X.strokeStyle='rgba(0,0,0,.25)';X.setLineDash([8,8]);X.lineWidth=4;X.beginPath();X.moveTo(-120,-20);X.lineTo(120,-20);X.stroke();X.setLineDash([]);
+ X.font="900 30px Inter";X.fillStyle='#151515';X.textAlign='center';X.textBaseline='middle';X.fillText(o.num||'No. 0417 👔',0,-44);X.font="900 40px Inter";X.fillText(o.day||'THU',0,10);X.font="800 24px Inter";X.fillText(o.close||'closes 18:00',0,48);X.restore()}
+// dryClean3(t,{grey,clock:[h,m],run,bell}) bright mint dry cleaner's inside: shop sign, moving garment conveyor (run = speed), wall clock, window onto the street with a passer-by, counter (top y 1330) with bell + ticket roll + attendant gap
+function dryClean3(t,o={}){X.save();X.setTransform(X.getTransform());const W='#cfeee2',W2='#b4e0cf';
+ const g=X.createLinearGradient(0,200,0,1500);g.addColorStop(0,W);g.addColorStop(1,W2);X.fillStyle=g;X.fillRect(-400,-200,1900,2400);
+ // floor
+ X.fillStyle='#e9e2d4';X.fillRect(-400,1500,1900,800);X.strokeStyle='rgba(0,0,0,.08)';X.lineWidth=3;for(let k=-6;k<16;k++){X.beginPath();X.moveTo(k*110,1500);X.lineTo(k*160-300,2100);X.stroke()}
+ // window (right) onto street
+ rr(700,420,300,560,18,'#7fb8d8',8);X.save();X.beginPath();X.roundRect(708,428,284,544,12);X.clip();const sk=X.createLinearGradient(0,428,0,972);sk.addColorStop(0,'#9fd0ec');sk.addColorStop(1,'#e6f3fa');X.fillStyle=sk;X.fillRect(700,420,300,560);
+ for(let k=0;k<4;k++)rr(712+k*80,640-k%2*60,70,340,4,['#e2a87a','#c97d6a','#d9c08a','#a9b8c9'][k],3);X.fillStyle='#8c8c96';X.fillRect(700,900,300,80);
+ const px=700+((t*70)%420)-60;sm(px,975,.32,{t,walk:t,hair:'bun',hairc:'#555',jumper:'#e2508a',noshadow:1});X.restore();X.strokeStyle='#ffffff';X.lineWidth=10;X.beginPath();X.moveTo(850,428);X.lineTo(850,972);X.stroke();
+ txt('✨',760,470,40,'#fff',0,'400 ');
+ // sign
+ rr(150,300,520,110,22,'#1f6f5c',7);txt('DRY CLEANING',410,358,52,'#ffffff',0,'900 ');circ(600,340,8,'#ffd23f',0);
+ // clock
+ if(o.clock){const[h,m]=o.clock;circ(600,520,58,'#ffffff',7);X.save();X.translate(600,520);X.strokeStyle='#151515';X.lineCap='round';X.lineWidth=8;X.rotate((h%12+m/60)/12*Math.PI*2);X.beginPath();X.moveTo(0,0);X.lineTo(0,-30);X.stroke();X.restore();X.save();X.translate(600,520);X.strokeStyle='#e2353a';X.lineCap='round';X.lineWidth=6;X.rotate(m/60*Math.PI*2);X.beginPath();X.moveTo(0,0);X.lineTo(0,-44);X.stroke();X.restore()}
+ // conveyor rail + moving garments
+ X.strokeStyle='#8a96a3';X.lineWidth=14;X.beginPath();X.moveTo(110,640);X.lineTo(690,640);X.stroke();for(let k=0;k<5;k++){X.fillStyle='#6b7684';X.fillRect(120+k*140,560,10,80)}
+ const run=o.run==null?1:o.run,cols=['#2c3e66','#e2508a','#ffffff','#7a5a3a','#2a9d8f','#c8323c','#ffd23f','#5b4a8a'];
+ for(let k=0;k<8;k++){let gx=130+((k*90+t*40*run)%720);if(gx>680)continue;garment3(gx,660,.62,{col:cols[k],kind:k%3==1?'dress':(k%3==2?'shirt':'suit'),tag:k%2?'#'+(3100+k*7):null,sw:Math.sin(t*2+k)*.04*run})}
+ // counter
+ rr(80,1330,920,60,14,'#f4efe6',7);rr(100,1390,880,420,10,'#1f6f5c',7);X.fillStyle='rgba(255,255,255,.12)';for(let k=0;k<6;k++)X.fillRect(130+k*150,1420,100,360);
+ // bell + ticket roll
+ X.fillStyle='#d4a017';X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.arc(260,1330,38,Math.PI,0);X.closePath();X.fill();X.stroke();circ(260,1288,8,'#d4a017',5);rr(214,1326,92,10,4,'#8a6a10',4);
+ rr(780,1270,90,60,10,'#ffffff',6);X.fillStyle='#ffb3c8';X.fillRect(796,1300,58,30);
+ if(o.grey)X.restore();else X.restore()}
+// dryFront3(t,{dusk,shut:0..1,sign}) the same dry cleaner's from the pavement: brick front, shop window with the rail inside (your suit hangs there), door with OPEN/CLOSED sign, roller shutter coming down (shut), street lamp, passer-by
+function dryFront3(t,o={}){const dk=o.dusk?1:0;const sk=X.createLinearGradient(0,-200,0,700);sk.addColorStop(0,dk?'#3a4a7a':'#9fd0ec');sk.addColorStop(1,dk?'#e99a7a':'#e6f3fa');X.fillStyle=sk;X.fillRect(-400,-200,1900,900);
+ X.fillStyle='#b5523b';X.fillRect(-400,300,1900,1260);X.strokeStyle='rgba(0,0,0,.12)';X.lineWidth=4;for(let y=320;y<1560;y+=44){X.beginPath();X.moveTo(-400,y);X.lineTo(1500,y);X.stroke();for(let x=-400+((y/44)%2)*50;x<1500;x+=100){X.beginPath();X.moveTo(x,y);X.lineTo(x,y+44);X.stroke()}}
+ rr(140,330,800,120,20,'#1f6f5c',8);txt('DRY CLEANING',540,392,60,'#ffffff',0,'900 ');
+ // window with interior
+ rr(140,500,520,820,14,'#2b2b33',8);X.save();X.beginPath();X.rect(150,510,500,800);X.clip();X.fillStyle=dk?'#6f8f86':'#cfeee2';X.fillRect(150,510,500,800);X.strokeStyle='#8a96a3';X.lineWidth=12;X.beginPath();X.moveTo(150,640);X.lineTo(650,640);X.stroke();
+ const cols=['#7a5a3a','#e2508a','#2c3e66','#2a9d8f'];for(let k=0;k<4;k++)garment3(220+k*120,660,.6,{col:cols[k],kind:k==1?'dress':'suit',tag:k==2?'YOURS':null});
+ X.fillStyle='rgba(255,255,255,.18)';X.beginPath();X.moveTo(150,510);X.lineTo(330,510);X.lineTo(150,800);X.fill();
+ const sh=C(o.shut||0);if(sh>0){X.fillStyle='#9aa3ad';X.fillRect(150,510,500,800*sh);X.strokeStyle='rgba(0,0,0,.25)';X.lineWidth=4;for(let y=530;y<510+800*sh;y+=26){X.beginPath();X.moveTo(150,y);X.lineTo(650,y);X.stroke()}}X.restore();
+ // door
+ rr(700,500,240,1000,12,'#1f6f5c',8);rr(730,540,180,420,8,dk?'#4a5a72':'#bfe0f0',6);const cl=o.sign==='closed';rr(745,700,150,70,10,cl?'#e2353a':'#1faa59',5);txt(cl?'CLOSED':'OPEN',820,736,34,'#fff',0,'900 ');circ(910,1040,12,'#d4a017',5);
+ // pavement + lamp
+ X.fillStyle='#8c8c96';X.fillRect(-400,1500,1900,700);X.fillStyle='#a8a8b2';X.fillRect(-400,1500,1900,30);
+ X.fillStyle='#2b2b33';X.fillRect(1010,560,18,960);circ(1019,550,30,dk?'#ffe08a':'#e0e0e0',6);if(dk)glow(1019,560,220,'255,220,140',.45);
+ if(o.walker!==0){const wx=-120+((t*90)%1400);sm(wx,1720,.5,{t,walk:t,hair:'spike',hairc:'#333',jumper:'#4a6fa5',noshadow:1})}}
+// weddingHall3(t,{grey,flash}) blush wedding reception: flower arch with fairy-light garland, gold balloons, rows of white chairs with bows at the back, 3-tier cake on a table at the right, photographer at the left edge
+function weddingHall3(t,o={}){const g=X.createLinearGradient(0,0,0,1600);g.addColorStop(0,'#f6d9d6');g.addColorStop(1,'#efc4c0');X.fillStyle=g;X.fillRect(-400,-200,1900,2400);
+ X.fillStyle='#e6b8b2';for(let k=-3;k<12;k++)X.fillRect(k*120,0,6,1500);
+ X.fillStyle='#d9b38c';X.fillRect(-400,1500,1900,700);X.strokeStyle='rgba(0,0,0,.08)';X.lineWidth=3;for(let k=-6;k<16;k++){X.beginPath();X.moveTo(k*120,1500);X.lineTo(k*170-280,2100);X.stroke()}
+ // garland of lights
+ for(let r=0;r<2;r++){X.strokeStyle='#5a7a4a';X.lineWidth=5;X.beginPath();for(let x=-100;x<=1200;x+=20){const y=330+r*80+Math.sin((x/1300)*Math.PI)*90;x==-100?X.moveTo(x,y):X.lineTo(x,y)}X.stroke();for(let x=-80;x<=1200;x+=60){const y=330+r*80+Math.sin((x/1300)*Math.PI)*90;const on=.5+.5*Math.sin(t*4+x*.05+r);circ(x,y+10,9,`rgba(255,${210+on*40|0},120,1)`,0);glow(x,y+10,30,'255,220,140',.25*on)}}
+ // arch of flowers
+ X.strokeStyle='#ffffff';X.lineWidth=26;X.beginPath();X.arc(540,1100,330,Math.PI,0);X.stroke();X.beginPath();X.moveTo(210,1100);X.lineTo(210,1520);X.moveTo(870,1100);X.lineTo(870,1520);X.stroke();
+ const fc=['#ff8fb1','#ffffff','#ffd1dc','#e2508a','#fff3b0'];for(let k=0;k<=26;k++){const a=Math.PI+k/26*Math.PI;const fx=540+Math.cos(a)*330,fy=1100+Math.sin(a)*330;circ(fx,fy,22+((k*7)%3)*5,fc[k%5],4);X.fillStyle='#5a9a5a';X.beginPath();X.ellipse(fx+16,fy+12,16,8,a,0,7);X.fill()}
+ // balloons
+ for(const[bx,by,c]of[[150,640,'#e8c060'],[210,560,'#ffffff'],[930,600,'#e8c060'],[870,520,'#ffd1dc']]){X.strokeStyle='#999';X.lineWidth=3;X.beginPath();X.moveTo(bx,by+60);X.lineTo(bx+Math.sin(t*2+bx)*10,by+260);X.stroke();ell(bx,by+Math.sin(t*2+bx)*8,48,58,c,5)}
+ // chairs
+ for(let k=0;k<6;k++){const cx=140+k*160;rr(cx-44,1250,88,110,14,'#ffffff',5);rr(cx-44,1350,88,20,6,'#f4f4f4',4);X.fillStyle='#e2508a';X.beginPath();X.ellipse(cx-14,1300,16,10,.4,0,7);X.ellipse(cx+14,1300,16,10,-.4,0,7);X.fill()}
+ // cake table right
+ rr(800,1320,220,30,8,'#ffffff',5);rr(820,1350,180,170,6,'#fbe9ec',5);rr(840,1240,140,80,10,'#ffffff',5);rr(860,1180,100,62,10,'#ffffff',5);rr(880,1130,60,52,10,'#ffffff',5);circ(910,1118,10,'#e2508a',3);
+ if(o.flash>0){X.save();X.setTransform(1,0,0,1,0,0);X.globalAlpha=C(o.flash)*.8;X.fillStyle='#fff';X.fillRect(0,0,1080,1920);X.restore()}}
