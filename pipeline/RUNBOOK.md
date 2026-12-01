@@ -300,7 +300,7 @@ curl -sI https://raw.githubusercontent.com/RoboNixer/jureglavas/memopai-media/$D
 ```
 Buffer (organization "Memopai", id `6af20c415819f36cb2c5beef`), one `create_post` per channel:
 - TikTok `6af20f6d62b70b94b0d3b4c1`: metadata `{tiktok:{title:"<short hook + emoji>"}}` — **ONLY for the 10:00, 12:00, 14:00, 16:00, 18:00 and 20:00 slots (owner, 2026-11-26: 6 TikTok uploads a day). The 08:00, 13:00, 19:00 and 22:00 reels go to Instagram + Facebook only.**
-- Instagram `6af20e7c62b70b94b0d3a965`: metadata `{instagram:{type:"reel", shouldShareToFeed:false}}` (Reels tab only, owner 2026-11-22: the grid is for brand posts)
+- Instagram `6b0e9ba48541f09ecb06d9e5` (NEW ID since 2026-12-01 ~11:00 Zagreb: the IG channel was reconnected in Buffer and the old ID `6af20e7c62b70b94b0d3a965` now returns "Channel not found"; scheduled IG posts on the old ID were dropped, so check list_channels if a create_post 404s): metadata `{instagram:{type:"reel", shouldShareToFeed:false}}` (Reels tab only, owner 2026-11-22: the grid is for brand posts)
 - Facebook `6af20d1762b70b94b0d3928c`: metadata `{facebook:{type:"reel"}}`
 - All three: `schedulingType:"automatic"`, asset `{video:{url:<raw URL>, metadata:{thumbnailOffset:0, title:"<title>"}}}`.
 - Timing: if the slot time (e.g. 14:00 Europe/Zagreb) is still ≥3 min in the future, use `mode:"customScheduled"` with `dueAt` = slot time with the correct Zagreb offset (+01:00 in winter, +02:00 in summer). Otherwise use `mode:"shareNow"`.
