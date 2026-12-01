@@ -3512,3 +3512,57 @@ function weddingHall3(t,o={}){const g=X.createLinearGradient(0,0,0,1600);g.addCo
  // cake table right
  rr(800,1320,220,30,8,'#ffffff',5);rr(820,1350,180,170,6,'#fbe9ec',5);rr(840,1240,140,80,10,'#ffffff',5);rr(860,1180,100,62,10,'#ffffff',5);rr(880,1130,60,52,10,'#ffffff',5);circ(910,1118,10,'#e2508a',3);
  if(o.flash>0){X.save();X.setTransform(1,0,0,1,0,0);X.globalAlpha=C(o.flash)*.8;X.fillStyle='#fff';X.fillRect(0,0,1080,1920);X.restore()}}
+// ---- 2026-12-01 22:00 violin kit (pipeline/examples/violin_kinetic/) ----
+// violin3(x,y,s,{rot,bow:-1..1 bow position (null = no bow),t}) a violin centred on its body; draw in holdL at the chin
+function violin3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ // neck + scroll
+ rr(-14,-250,28,170,8,'#2a1a12',4);X.save();X.translate(0,-262);circ(0,0,20,'#7a3f1c',5);circ(0,0,8,'#5a2a10',0);X.restore();
+ for(const py of[-238,-214])for(const sx of[-1,1])line([[sx*14,py],[sx*30,py-4]],6,'#3a2414');
+ // body (two bouts)
+ X.fillStyle='#c4601f';X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();
+ X.moveTo(0,-95);X.bezierCurveTo(70,-100,78,-40,48,-12);X.bezierCurveTo(38,0,38,10,52,22);X.bezierCurveTo(95,60,80,135,0,140);
+ X.bezierCurveTo(-80,135,-95,60,-52,22);X.bezierCurveTo(-38,10,-38,0,-48,-12);X.bezierCurveTo(-78,-40,-70,-100,0,-95);X.closePath();X.fill();X.stroke();
+ X.save();X.globalAlpha=.35;ell(-18,-50,22,30,'#ffd08a',0);ell(-22,70,28,36,'#ffd08a',0);X.restore();
+ // f-holes, fingerboard, bridge, tailpiece, strings
+ for(const sx of[-1,1]){X.beginPath();X.moveTo(sx*26,-8);X.quadraticCurveTo(sx*34,25,sx*24,58);X.lineWidth=4;X.strokeStyle='#151515';X.stroke()}
+ rr(-11,-90,22,110,6,'#151515',0);rr(-26,30,52,9,3,'#f2d9a8',3);rr(-13,72,26,52,8,'#151515',0);
+ X.lineWidth=1.5;X.strokeStyle='#e9e2d0';for(const k of[-6,-2,2,6]){X.beginPath();X.moveTo(k,-250);X.lineTo(k*1.4,110);X.stroke()}
+ circ(0,138,7,'#151515',0);
+ X.restore();
+ if(o.bow!=null){const b=o.bow;X.save();X.translate(x,y);X.rotate((o.rot||0)+1.25);X.scale(s,s);X.translate(b*120-20,10);
+  line([[-210,0],[210,0]],7,'#5a3218');line([[-205,9],[205,9]],3,'#f4ecda');rr(196,-6,24,24,4,'#151515',0);X.restore()}}
+// hairbrush3(x,y,s,{rot}) a pink paddle hairbrush (the stand-in "violin")
+function hairbrush3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ rr(-16,0,32,170,14,'#ff7aa8',5);ell(0,-60,62,82,'#ff7aa8',6);ell(0,-60,46,64,'#ffd1e1',0);
+ for(let i=0;i<5;i++)for(let j=0;j<6;j++)circ(-28+i*14,-104+j*17,3.5,'#151515',0);X.restore()}
+// violinCase3(x,y,s,{name,rot,glow:0..1,t}) a black violin case with a name tag (bottom at y, stands upright leaning at rot)
+function violinCase3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);gshadow(0,0,80,.25);
+ if(o.glow)glow(0,-200,220,'255,210,90',.6*o.glow);
+ X.fillStyle='#1d1d26';X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.moveTo(-70,0);X.bezierCurveTo(-90,-120,-90,-200,-48,-250);X.lineTo(-30,-420);X.quadraticCurveTo(0,-445,30,-420);X.lineTo(48,-250);X.bezierCurveTo(90,-200,90,-120,70,0);X.closePath();X.fill();X.stroke();
+ line([[-62,-130],[62,-130]],4,'#3a3a48');rr(-26,-300,52,14,6,'#c9a227',3);
+ X.save();X.globalAlpha=.25;ell(-30,-120,14,80,'#ffffff',0);X.restore();
+ if(o.name){X.save();X.translate(48,-210);X.rotate(.25+Math.sin((o.t||0)*3)*.08);line([[0,0],[18,30]],3,'#c9a227');rr(-4,30,88,48,8,'#fffaf0',4);txt(o.name,40,54,26,'#151515',0,'900 ');X.restore()}
+ X.restore()}
+// musicRoom3(t,{clock:[h,m],warm,notes}) a school MUSIC ROOM: wood panel wall, big winter window, staff-line banner, xylophone, drum, music stands
+function musicRoom3(t,o={}){proom(t,{win:null,frame:null,plant:0,lamp:0,wall:'#f6dcb0',wall2:'#e9c08a',floor:'#a8744a',floor2:'#7a5232',hz:1300});
+ // wood panelling
+ X.fillStyle='#c98f5a';X.fillRect(-3000,1000,8000,300);for(let k=-10;k<20;k++)rr(k*110,1020,90,260,6,'rgba(255,255,255,.12)',0);line([[-3000,1000],[5000,1000]],8,'#9a6a3a');
+ // big window (left) with a winter morning
+ const wx=-60,wy=330,ww=330,wh=560;rr(wx-14,wy-14,ww+28,wh+28,12,'#fffaf2',7);X.save();X.beginPath();X.rect(wx,wy,ww,wh);X.clip();
+ const g=X.createLinearGradient(0,wy,0,wy+wh);g.addColorStop(0,'#9fd2ff');g.addColorStop(1,'#fff1d6');X.fillStyle=g;X.fillRect(wx,wy,ww,wh);
+ X.fillStyle='#e9f1f7';X.fillRect(wx,wy+wh-90,ww,90);for(let k=0;k<3;k++){const tx=wx+60+k*110;X.fillStyle='#6a4a3a';X.fillRect(tx-6,wy+wh-200,12,120);circ(tx,wy+wh-210,46,'#ffffff',4)}
+ for(let i=0;i<18;i++){const sx=wx+((rnd(i)*ww+t*15)%ww),sy=wy+((rnd(i+4)*wh+t*55*(0.6+rnd(i+2)))%wh);circ(sx,sy,3,'#fff',0)}
+ X.restore();line([[wx+ww/2,wy],[wx+ww/2,wy+wh]],10,'#fffaf2');line([[wx,wy+wh*.45],[wx+ww,wy+wh*.45]],10,'#fffaf2');glow(wx+ww/2,wy+wh/2,360,'255,240,210',.35);
+ // staff-line banner with bouncing notes
+ rr(330,330,560,250,18,'#fffef6',7);for(let i=0;i<5;i++)line([[360,380+i*36],[860,380+i*36]],3,'#8a8a9a');
+ txt('𝄞',395,450,150,'#3b1f5a',0,'400 ');const nc=['#e2483d','#ffb020','#2f9e6e','#3a6fd8','#9b4dca'];
+ for(let k=0;k<5;k++){const nx=500+k*72,ny=470-((k*2)%5)*20+Math.sin(t*4+k)*5;ell(nx,ny,17,12,nc[k],4);line([[nx+15,ny],[nx+15,ny-70]],5,'#151515')}
+ // wall clock + poster
+ const ck=o.clock||[9,0];wclock(990,450,.5,ck[0],ck[1]);
+ X.save();X.translate(1010,700);X.rotate(.05);rr(-70,-90,140,180,6,'#3b1f5a',4);txt('🎻',0,-20,70,'#fff',0,'400 ');txt('ORCHESTRA',0,56,20,'#ffd23f',0,'900 ');X.restore();
+ // xylophone on a low bench (right) + drum (left)
+ X.save();X.translate(900,1180);rr(-140,30,280,26,6,'#7a5232',5);for(let k=0;k<7;k++){rr(-126+k*38,-40+k*4,30,74-k*8,5,nc[k%5],4)}X.restore();
+ X.save();X.translate(150,1200);ell(0,-90,90,26,'#f4f0e6',5);rr(-90,-90,180,110,8,'#d23b3b',5);for(let k=0;k<5;k++)line([[-90+k*45,-80],[-70+k*45,10]],3,'#ffd23f');ell(0,20,90,24,'#a82a2a',5);X.restore();
+ // music stands (back row)
+ for(const sx of[310,770]){line([[sx,1290],[sx,1080]],6,'#2a2a34');line([[sx-40,1300],[sx,1290],[sx+40,1300]],5,'#2a2a34');X.save();X.translate(sx,1060);X.rotate(-.08);rr(-70,-50,140,80,6,'#2a2a34',3);rr(-62,-44,124,66,4,'#fffef6',0);for(let i=0;i<3;i++)line([[-52,-30+i*20],[52,-30+i*20]],2,'#999');X.restore()}
+ if(o.warm!==0)glow(540,700,700,'255,215,150',.22);}
