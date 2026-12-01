@@ -3394,3 +3394,47 @@ function crowdRow3(t,o={}){const y=o.y||1900,cols=['#2a1a14','#7a3b1e','#c9a46a'
  for(let k=0;k<6;k++){const hx=40+k*200+(k%2)*20,hop=o.cheer?Math.abs(Math.sin(t*6+k))*18:0,hy=y-hop;X.fillStyle='#2b2f45';X.beginPath();X.ellipse(hx,hy+170,130,120,0,0,7);X.fill();X.fillStyle=sk[k];X.beginPath();X.arc(hx,hy,78,0,7);X.fill();X.fillStyle=cols[k];X.beginPath();X.arc(hx,hy-8,80,Math.PI*.95,Math.PI*2.05);X.fill();
   if((o.phones||[]).includes(k)){rr(hx+40,hy-220,70,120,12,'#1b1b1f',0);rr(hx+47,hy-212,56,104,8,'#7fd0ff',0);X.strokeStyle='#1d1d1d';X.lineWidth=22;X.lineCap='round';X.beginPath();X.moveTo(hx+60,hy+60);X.lineTo(hx+75,hy-110);X.stroke()}
   if(o.cheer&&k%2==0){X.strokeStyle='#1d1d1d';X.lineWidth=22;X.lineCap='round';X.beginPath();X.moveTo(hx-60,hy+60);X.lineTo(hx-90+Math.sin(t*10+k)*15,hy-120);X.stroke();X.fillStyle='#1d1d1d';X.beginPath();X.arc(hx-90+Math.sin(t*10+k)*15,hy-130,24,0,7);X.fill()}}}
+
+// ---- 2026-12-01 12:00 STORY 'Christmas cards in the drawer' kit ----
+// cardStack3(x,y,s,{n,tag,dust,t,rot,string}): string-tied stack of stamped Christmas envelopes (y = bottom centre). tag = paper luggage tag text ('2025'), dust 0..1 = dust puff
+function cardStack3(x,y,s=1,o={}){const n=o.n||6,t=o.t||0;X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ const cols=['#c0392b','#2f8a4a','#fffef6','#e8584a','#1f6f5a','#f4e1c1'];
+ for(let k=0;k<n;k++){const yy=-k*14,dx=Math.sin(k*1.7)*8;rr(-120+dx,yy-70,240,70,6,cols[k%cols.length],4);
+  if(k==n-1){line([[-120+dx,yy-70],[dx,yy-30],[120+dx,yy-70]],3,'rgba(0,0,0,.35)');rr(70+dx,yy-62,36,40,3,'#ffd23f',3);txt('🎄',88+dx,yy-34,22,'#000',0,'400 ');
+   line([[-90+dx,yy-28],[20+dx,yy-28]],3,'rgba(30,30,60,.55)');line([[-90+dx,yy-14],[0+dx,yy-14]],3,'rgba(30,30,60,.55)')}}
+ if(o.string!==0){const top=-(n-1)*14-70;line([[0,6],[0,top-4]],5,'#b5835a');line([[-124,-40],[124,-40]],5,'#b5835a');circ(0,top-10,10,'#b5835a',0);ell(-16,top-18,16,10,'#b5835a',0);ell(16,top-18,16,10,'#b5835a',0)}
+ if(o.tag){X.save();X.translate(140,-(n-1)*14-40);X.rotate(.25+Math.sin(t*3)*.08);line([[-30,-10],[0,0]],3,'#8a6a4a');rr(0,-30,110,60,8,'#f6e7c8',4);circ(16,0,6,'#8a6a4a',0);txt(o.tag,62,12,32,'#c0392b',0,'900 ');X.restore()}
+ if(o.dust>0){const d=o.dust;X.save();for(let k=0;k<9;k++){const a=k/9*6.28,rr2=40+d*150;X.globalAlpha=(1-d)*.55;circ(Math.cos(a)*rr2,-60+Math.sin(a)*rr2*.6-d*40,18+d*30,'#d8cfc0',0)}X.restore()}
+ X.restore()}
+// sideboard3(x,y,s,{open,stack,t,dust,tag,empty,top:fn}): wooden sideboard (y = floor), top drawer slides out toward camera by open 0..1; stack = draw the card stack inside
+function sideboard3(x,y,s=1,o={}){const op=o.open||0,t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);gshadow(0,0,300,.25);
+ rr(-280,-420,560,400,14,'#8a5a36',6);rr(-262,-400,524,20,6,'#a8744a',0);
+ for(const sx of[-1,1])rr(sx*140-110,-250,220,210,10,'#7a4c2c',5),circ(sx*140+sx*-80,-150,9,'#e8c46a',3);
+ rr(-250,-26,24,26,4,'#5e3b22',0);rr(226,-26,24,26,4,'#5e3b22',0);
+ if(o.top)o.top();
+ // drawer: grows + drops as it slides out
+ const dw=500+op*60,dh=110+op*40,dy=-380+op*40;
+ if(op>0){rr(-dw/2,dy-op*30,dw,dh*0.55+op*30,8,'#3a2414',0);if(o.stack&&!o.empty)o.stack(0,dy+dh*0.45);}
+ rr(-dw/2,dy+dh*0.45-(op>0?0:0),dw,dh*0.55,10,'#9c6a40',6);circ(0,dy+dh*0.72,12,'#e8c46a',3);
+ if(o.empty&&op>.5){X.save();X.globalAlpha=C((op-.5)/.3);rr(-170,dy-op*40-110,340,90,45,'#fff',5);txt('EMPTY ✅',0,dy-op*40-50,56,'#1f8a4a',0,'900 ');X.restore()}
+ X.restore()}
+// cardShelf3(t,{gap:0..1 (1 = empty gap), filled:0..1, n, wall, x}): a relative's living-room wall with a long shelf of standing Christmas cards, one GAP in the middle, garland, lamp glow, window snow
+function cardShelf3(t,o={}){const wall=o.wall||'#b9a6d6',wall2=o.wall2||'#8f7ab8';const g=X.createLinearGradient(0,-200,0,1300);g.addColorStop(0,wall);g.addColorStop(1,wall2);X.fillStyle=g;X.fillRect(-3000,-3000,8000,4400);
+ for(let k=-12;k<30;k++){X.fillStyle='rgba(255,255,255,.06)';X.fillRect(k*90,-3000,30,4300)}
+ const fg=X.createLinearGradient(0,1300,0,2000);fg.addColorStop(0,'#7a5a4a');fg.addColorStop(1,'#4e382e');X.fillStyle=fg;X.fillRect(-3000,1300,8000,3000);
+ // window with snow at night
+ const wx=o.win??-120;rr(wx-170,380,340,440,14,'#fffaf2',6);X.save();X.beginPath();X.rect(wx-150,400,300,400);X.clip();const sg=X.createLinearGradient(0,400,0,800);sg.addColorStop(0,'#1c2452');sg.addColorStop(1,'#3d4790');X.fillStyle=sg;X.fillRect(wx-150,400,300,400);
+ for(let k=0;k<30;k++){const sx=wx-150+((k*67+t*20)%300),sy=400+((k*131+t*60)%400);circ(sx,sy,3,'#fff',0)}X.restore();line([[wx,400],[wx,800]],10,'#fffaf2');
+ // framed photo + clock
+ rr(1060,520,160,200,8,'#c99a52',5);rr(1076,536,128,168,4,'#f6e0c8',0);circ(1140,600,30,'#e8b48a',0);rr(1100,640,80,60,20,'#2f6fb8',0);
+ // shelf + cards
+ const sy=900,x0=o.x0??180,x1=o.x1??980;rr(x0-60,sy,x1-x0+120,26,6,'#6b4428',5);
+ strlights(t,sy-260,3,60);
+ const n=o.n||9,gapI=Math.floor(n/2);for(let k=0;k<n;k++){const cx=x0+(x1-x0)*k/(n-1);if(k==gapI)continue;const h=110+((k*37)%40),w=80+((k*23)%30);
+  X.save();X.translate(cx,sy);X.rotate(((k%3)-1)*.06);rr(-w/2,-h,w,h,4,['#fffef6','#c0392b','#2f8a4a','#f4e1c1','#1f6f5a'][k%5],4);txt(['🎄','⭐','❄','🔔','🎁'][k%5],0,-h/2+12,34,'#000',0,'400 ');X.restore()}
+ const gx=x0+(x1-x0)*gapI/(n-1);
+ if(o.filled>0){const f=eo(C(o.filled));X.save();X.translate(gx,sy-lerp(160,0,f));X.globalAlpha=C(o.filled*3);rr(-55,-140,110,140,4,'#ffd23f',5);txt('🎄',0,-80,44,'#000',0,'400 ');txt('Love,',0,-28,20,'#c0392b',0,'800 ');X.restore();if(f>=1)sparkles(gx,sy-80,C((o.filled-1)*2),10,140,'#ffd23f')}
+ else if(o.gap){X.save();X.globalAlpha=.6+.4*Math.sin(t*5);X.setLineDash([12,10]);X.strokeStyle='#ffd23f';X.lineWidth=5;X.strokeRect(gx-55,sy-140,110,140);X.setLineDash([]);X.restore()}
+ // lamp + glow
+ glow(900,700,420,'255,214,150',.35);
+ return gx}
