@@ -1,0 +1,75 @@
+{
+ "total": 42.21,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.913,
+   "text": "In 2019, this man told his mum: I'll call you back. Today, he actually called.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.113,
+   "t1": 7.478,
+   "text": "She stared at the phone... and called the police.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 7.658,
+   "t1": 12.519,
+   "text": "Nobody calls their mum back. That's not her son. Surround the house!",
+   "tag": "s2",
+   "voice": "him"
+  },
+  {
+   "t0": 12.719,
+   "t1": 17.084,
+   "text": "So they questioned him for six hours. He knew her birthday. He even knew the dog's name.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 17.264,
+   "t1": 19.11,
+   "text": "Chief... look at his phone.",
+   "tag": "s4",
+   "voice": "him"
+  },
+  {
+   "t0": 19.31,
+   "t1": 24.941,
+   "text": "Memopai, a reminder contact in his WhatsApp. He'd texted it once: every Sunday at six, call Mum.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 25.121,
+   "t1": 28.08,
+   "text": "Now it reminds him every week. He does the calling himself.",
+   "tag": "s5b",
+   "voice": "her"
+  },
+  {
+   "t0": 28.26,
+   "t1": 32.462,
+   "text": "So he's not a good son. His phone is. Arrest the phone!",
+   "tag": "s6",
+   "voice": "him"
+  },
+  {
+   "t0": 32.712,
+   "t1": 37.094,
+   "text": "Then the chief quietly texted it too. His mum's been waiting since 2021.",
+   "tag": "s7",
+   "voice": "her_w"
+  },
+  {
+   "t0": 37.444,
+   "t1": 40.609,
+   "text": "Still calling back later? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
