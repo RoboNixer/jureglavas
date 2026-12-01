@@ -1,0 +1,75 @@
+{
+ "total": 40.37,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.731,
+   "text": "In this town, every time you forget something, a little rain cloud follows you around.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.931,
+   "t1": 7.889,
+   "text": "Forgot the bins? Cloud. Forgot the dentist? Thunder.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 8.089,
+   "t1": 10.848,
+   "text": "My dad had eleven. He hadn't seen the sun since March.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 11.027,
+   "t1": 16.923,
+   "text": "So I texted Memopai, a reminder friend in WhatsApp: remind Dad every Monday at seven, bins out.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 17.083,
+   "t1": 19.703,
+   "text": "Dad got one message. He tapped Accept. That's it.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 19.883,
+   "t1": 23.468,
+   "text": "Monday at seven, his phone pinged. Bins out. One cloud gone.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 23.628,
+   "t1": 26.552,
+   "text": "Then the dentist. Then Mum's birthday. Pop, pop.",
+   "tag": "s6",
+   "voice": "her"
+  },
+  {
+   "t0": 26.732,
+   "t1": 30.844,
+   "text": "Soon the neighbours wanted his weather guy. By spring, the whole street had sun.",
+   "tag": "s7",
+   "voice": "her"
+  },
+  {
+   "t0": 31.144,
+   "t1": 35.59,
+   "text": "That's how Memopai fixed the weather. Well... except at the umbrella shop.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 35.94,
+   "t1": 38.771,
+   "text": "Got a cloudy dad? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
