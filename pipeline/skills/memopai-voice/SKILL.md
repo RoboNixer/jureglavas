@@ -10,7 +10,7 @@ description: "Memopai's brand voice. Use it before writing a single word of a Me
 - **Memo the mascot** = calm, cheerful, short: "✅ Got it! Tomorrow · 07:00 🚌".
 - **The kid** = the honest one who says the problem out loud ("Mum! ...", "Dad... ...").
 
-## 2. Our rhythm
+## 2. Our rhythm (Voice v5, 2026-12-01: every sentence gets its own breath and each line its own pitch, so write in short sentences and let punctuation do the acting: "?" lifts, "…" pauses, ":w" payoff drops)
 - One thought per sentence, 4-12 words. Commas where a person breathes.
 - Mix long and very short. "You'll remember in the morning? Mornings are famously calm."
 - Contractions always (you'll, it's, didn't). Present tense, second person.
@@ -43,7 +43,7 @@ voice-check · <file>
 ✓/✗ one dry joke line that works alone
 ✓/✗ concrete times/numbers instead of adjectives
 ✓/✗ no banned phrases, no "free", no shaming, no guarantees
-✓/✗ TTS spelling "Memo Pie", captions "Memopai"
+✓/✗ write "Memopai" (Voice v5 says it MEH-mo-pie from its dictionary; old "Memo Pie" still works), times as digits "9:00" (spoken "nine o'clock"), captions keep the digits
 -> rewrites: <line> => <line>
 ```
 Output: "Sounds like Memopai. Zero generic-coach vibe." only when every line passes.

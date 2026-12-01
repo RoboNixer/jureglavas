@@ -73,18 +73,32 @@ def whisper(a):
     return peq(o,4500,3,0.8)
 def shout(a): return peq(a,2800,2.0,0.9)   # brighter and a touch louder, no distortion
 def goofy(a): return peq(peq(a,1300,6,1.4),200,-4,0.7)
+# --- Voice v5 (owner 2026-12-01: "more human, better pronunciation, not monotone"): see voice5.py ---
+V5=globals().get('V5',1);RANGE=globals().get('RANGE',1.15)
+if V5:
+    import sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import voice5 as v5
+    PRON=dict(v5.PRON,**{k.lower():v for k,v in globals().get('PRONX',{}).items()})
 out=[];tl=[];t=0.0
 for gap,spec,sp_,text,tag in S:
     v=spec.split(':')[0];mod=spec.split(':')[1] if ':' in spec else ''
     sp_=min(sp_,MAXSP)*(0.9 if mod=='w' else 1.0)   # ':w' = slow dramatic line at full voice (never a whisper)
     if v in PITCH:
-        f=PITCH[v];a,_=K.create(text,voice=style(VO[v]),speed=sp_/f,lang='en-us');a=trim(a);a=pitch(a,f)
+        f=PITCH[v]
+        if V5: a=v5.render(K,text,style(VO[v]),sp_/f,'en-us',PRON,SR,trim)
+        else: a,_=K.create(text,voice=style(VO[v]),speed=sp_/f,lang='en-us');a=trim(a)
+        a=pitch(a,f)
         if v=='G': a=goofy(a)
         if v=='D': a=peq(a,120,3,0.8)
         if v=='K': a=peq(a,1800,3,1.0)
         g=.8
     else:
-        a,_=K.create(text,voice=style(VO[v]),speed=sp_,lang='en-gb' if VO[v].startswith('b') else 'en-us');a=trim(a);g=.8
+        lg='en-gb' if VO[v].startswith('b') else 'en-us'
+        if V5:
+            a=v5.render(K,text,style(VO[v]),sp_,lg,PRON,SR,trim)
+            if v=='N': a=v5.psola(a,SR,v5.register(len(tl),len(S),text,tag,mod,REG),RANGE)
+            elif v in('M','B','F'): a=v5.psola(a,SR,0.0,1.1)
+        else: a,_=K.create(text,voice=style(VO[v]),speed=sp_,lang=lg);a=trim(a)
+        g=.8
     if EXPR and v not in PITCH: a=expressive(a,EXPR,REG.get(tag,2.0 if mod=='s' else (-1.5 if mod=='w' else AUTOREG[len(tl)%len(AUTOREG)])))
     if mod=='s': a=shout(a)
     if POLISH: a=polish(a)

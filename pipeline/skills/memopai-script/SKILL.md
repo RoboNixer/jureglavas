@@ -17,7 +17,7 @@ Input: the script (voice lines with tags, speakers, pauses) + the shot plan (one
 | **CTA** | final ~3 s | ask for the action | last voice line tagged `cta`, narrator, echoes the story ("New month tomorrow? Just text Memo Pie on WhatsApp."), `endcard()`, `chime()` |
 
 ## 2. Budgets
-- Words: story 45-60 (REMINDER slots 30-45), max 8 voice lines, max 2 speakers (narrator `N` woman + one: `K` kid / `M` man / `B` older man). TTS spells it "Memo Pie", captions "Memopai" (`CAPFIX`).
+- Words: story 45-60 (REMINDER slots 30-45), max 8 voice lines, max 2 speakers (narrator `N` woman + one: `K` kid / `M` man / `B` older man). Write "Memopai" and digit times ("9:00") directly: Voice v5 (voice5.py) pronounces them from its dictionary/normaliser; captions show the text as written. Voice v5 adds ~0.12-0.24 s breath between sentences, so budget about 8% more time per line than before.
 - Length: STORY/HALF/LIFE 20-26 s + end card; REMINDER OF THE DAY / TOMORROW 10-20 s + end card; POLICEMAN 30-35 s; FUN FACT 22-28 s. `vo_core.py` prints TOTAL: cut lines, never speed her up.
 - Shots: ≤8, each ≥2.5 s, each with a real camera move and a moving character; one text element at a time besides captions (label OR notif OR kinWord OR steps3).
 - Cause and effect: every beat starts with "so" or "but" in spirit, never "and then".
