@@ -1,0 +1,7 @@
+{"slides":[
+{"type":"duo","img_a":"img/s2000.jpg","pos_a":"50% 34%","img_b":"img/s2001.jpg","pos_b":"50% 34%","la":"Without: school tie 😩","lb":"With Memopai: dino day 🦖","stickers":[["Memopai = your reminder in WhatsApp",6,39,"g"]]},
+{"type":"hero","img":"img/s2004.jpg","pos":"50% 30%","title":"Teacher: Friday is *pyjama day* 🧸","stickers":[["You: \"I'll remember\" 👍",10,78,"y"]]},
+{"type":"chatcard","img":"img/s2003.jpg","blur":7,"title":"Hands full? *Voice-note* it 🎤","me":"🎤 Thursday 8 pm, remind me: Noah's pyjamas for Friday","reply":"✅ Got it! Thu · 20:00 🦖","when":"Thursday · 20:00","ping":"🦖 Noah's pyjamas for Friday!"},
+{"type":"hero","img":"img/s2002.jpg","pos":"50% 40%","title":"Thursday 20:00: *ping!* 🦖","stickers":[["Onesie ready ✅",30,80,"g"]]},
+{"type":"endv","img":"img/s2001.jpg","pos":"50% 30%","title":"One very happy *dinosaur*","button":"memopai.com"}
+]}

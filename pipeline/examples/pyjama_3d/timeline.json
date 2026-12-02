@@ -1,0 +1,68 @@
+{
+ "total": 32.39,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.206,
+   "text": "Dad! Everyone's in pyjamas... and I'm in my school tie!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 4.456,
+   "t1": 6.209,
+   "text": "That's your Friday without Memopai.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 6.409,
+   "t1": 10.884,
+   "text": "On Monday, the teacher said: Friday is pyjama day. You said: got it, I'll remember.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 11.044,
+   "t1": 11.846,
+   "text": "You did not.",
+   "tag": "s1b",
+   "voice": "her"
+  },
+  {
+   "t0": 12.096,
+   "t1": 17.831,
+   "text": "Rewind. Same Monday, hands full. You send Memopai a voice note. It's a reminder friend in your WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 18.031,
+   "t1": 20.983,
+   "text": "Thursday at 20:00, it pings: pyjamas for Noah.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 21.183,
+   "t1": 24.814,
+   "text": "Friday. Same door, same class. One very happy dinosaur.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 25.114,
+   "t1": 27.455,
+   "text": "You didn't remember. You didn't have to.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.805,
+   "t1": 30.791,
+   "text": "Hands full? Just voice-note Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
