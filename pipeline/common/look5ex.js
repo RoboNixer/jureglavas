@@ -80,3 +80,50 @@ function exChatList(x,y,w,t,o={}){const rows=o.rows||[];X.save();rr(x,y,w,260+ro
   if(rw.pin){X.font="26px 'Noto Color Emoji'";X.textAlign='right';X.fillText('📌',x+w-(rw.badge?96:36),ry+92)}
   X.fillStyle='#eef1f2';X.fillRect(x+170,ry+142,w-200,2)});
  X.restore();X.restore()}
+// ---- craft ladder 2026-12-02 13:00 (gymfree, "Is Memopai free?"): subscription-you-forgot props ----
+// gymCard3(x,y,s,{t,open,rot,sad,big})  greeting card from the gym: a crying dumbbell character + 'WE MISS YOU 💔' + '9 months · €40/mo' (open 0..1 unfolds it)
+// gymBag3(x,y,s,{t,dust,web})           sports bag with a dust layer, cobweb in the handle and a spider bobbing on a thread (unused for months)
+// cancelLaptop3(x,y,s,{p,done})          laptop with a gym 'Membership' page: p = cursor travel to 'Cancel membership', done = green 'Membership cancelled ✓'
+// crisps3(x,y,s,{t,rot})                 crisp packet held in a hand (holdL/holdR) with a crumb falling
+function dumbbell3(x,y,s,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);X.rotate(Math.sin(t*2)*.05);
+ rr(-120,-14,240,28,12,'#9aa3b5',6);for(const d of[-1,1]){rr(d*120-(d>0?0:44),-62,44,124,14,'#4a5266',7);rr(d*168-(d>0?0:30),-44,30,88,10,'#5d667c',6)}
+ // face on the bar
+ X.fillStyle='#1b1b24';for(const d of[-1,1]){X.beginPath();X.arc(d*34,-2,7,0,7);X.fill()}
+ X.strokeStyle='#1b1b24';X.lineWidth=5;X.lineCap='round';X.beginPath();X.arc(0,22,14,Math.PI*1.15,Math.PI*1.85);X.stroke();
+ if(o.sad!==0){const ty=((t*60)%60);X.fillStyle='#5ad1ff';X.beginPath();X.ellipse(-36,14+ty*.6,6,9,0,0,7);X.fill()}
+ X.restore()}
+function gymCard3(x,y,s,o={}){const t=o.t||0,op=C(o.open==null?1:o.open);X.save();X.translate(x,y);X.rotate((o.rot||0)+Math.sin(t*3)*.03);X.scale(s,s);
+ X.save();X.globalAlpha=.25;X.fillStyle='#000';X.beginPath();X.roundRect(-196,-246,400,520,22);X.fill();X.restore();
+ // back half (inside) shows when open
+ if(op>0){X.save();X.scale(1,1);rr(-190,-250,380,500,20,'#fff7fb',7);txt('9 months',0,40,46,'#5a2a86',0,'900 ');txt('of payments 💸',0,96,36,'#7a5a96',0,'800 ');txt('€40 / month',0,170,44,'#e53958',0,'900 ');X.restore()}
+ // front cover: flips up around the top edge
+ X.save();X.scale(1,lerp(1,-.0001,eio(op))*1);if(op<.99){X.translate(0,0);
+  const g=X.createLinearGradient(0,-250,0,250);g.addColorStop(0,'#ff8fb1');g.addColorStop(1,'#ff5c8a');rr(-190,-250,380,500,20,g,7);
+  for(let k=0;k<7;k++){X.globalAlpha=.25;circ(-150+k*50,-210+Math.sin(k*2)*20,10,'#fff',0)}X.globalAlpha=1;
+  txt('WE MISS YOU',0,-170,50,'#fff',10,'900 ');txt('💔',0,-100,62,'#fff',0,'');
+  dumbbell3(0,60,.72,{t});txt('FitLife Gym',0,200,32,'#ffe6ee',0,'800 ');}
+ X.restore();X.restore()}
+function gymBag3(x,y,s,o={}){const t=o.t||0,d=o.dust==null?1:o.dust;X.save();X.translate(x,y);X.scale(s,s);
+ X.save();X.globalAlpha=.25;X.fillStyle='#000';X.beginPath();X.ellipse(0,8,190,26,0,0,7);X.fill();X.restore();
+ path(()=>{X.moveTo(-150,0);X.quadraticCurveTo(-180,-150,-60,-170);X.lineTo(60,-170);X.quadraticCurveTo(180,-150,150,0);X.closePath()},'#2f6fd0',8);
+ X.save();X.fillStyle='rgba(255,255,255,.18)';X.fillRect(-140,-120,280,22);X.restore();
+ path(()=>{X.moveTo(-70,-168);X.quadraticCurveTo(0,-290,70,-168)},null,16,'#1d3f7a');
+ txt('GYM',0,-70,48,'#fff',8,'900 ');
+ if(d>0){X.save();X.globalAlpha=.55*d;X.fillStyle='#d9cdb8';X.beginPath();X.ellipse(0,-166,120,10,0,0,7);X.fill();for(let k=0;k<26;k++){X.fillRect(-140+rnd(k)*280,-160+rnd(k+3)*150,3,3)}X.restore()}
+ if(o.web!==0){X.save();X.strokeStyle='rgba(255,255,255,.75)';X.lineWidth=2;for(let k=0;k<6;k++){const a=Math.PI*(1.05+k*.16);X.beginPath();X.moveTo(0,-200);X.lineTo(Math.cos(a)*60,-200+Math.sin(a)*-60*-1);X.stroke()}
+  for(let r0=16;r0<60;r0+=14){X.beginPath();X.arc(0,-200,r0,Math.PI*1.05,Math.PI*1.95,false);X.stroke()}
+  const sy=-200+40+Math.sin(t*2.2)*18;X.beginPath();X.moveTo(30,-215);X.lineTo(30,sy);X.stroke();X.fillStyle='#1b1b24';X.beginPath();X.arc(30,sy+8,9,0,7);X.fill();X.lineWidth=3;X.strokeStyle='#1b1b24';for(const dd of[-1,1])for(let k=0;k<3;k++){X.beginPath();X.moveTo(30,sy+8);X.lineTo(30+dd*18,sy+k*7);X.stroke()}X.restore()}
+ X.restore()}
+function cancelLaptop3(x,y,s,o={}){const p=C(o.p||0),dn=C(o.done||0);X.save();X.translate(x,y);X.scale(s,s);
+ path(()=>{X.moveTo(-330,0);X.lineTo(330,0);X.lineTo(370,40);X.lineTo(-370,40);X.closePath()},'#b9bfcc',7);
+ rr(-300,-400,600,400,24,'#2a2d38',8);rr(-276,-376,552,352,10,dn>0?'#eafff1':'#f7f7fb',0);
+ txt('FitLife Gym · Membership',0,-330,30,'#2a2d38',0,'800 ');
+ if(dn<1){X.save();X.globalAlpha=1-dn;txt('Plan: €40 / month',0,-260,34,'#555',0,'700 ');rr(-180,-200,360,84,42,'#e53958',0);txt('Cancel membership',0,-158,32,'#fff',0,'900 ');
+  const cx=lerp(220,40,eio(p)),cy=lerp(-40,-150,eio(p));path(()=>{X.moveTo(cx,cy);X.lineTo(cx,cy+46);X.lineTo(cx+12,cy+34);X.lineTo(cx+30,cy+40);X.closePath()},'#fff',4,'#111');X.restore()}
+ if(dn>0){X.save();X.globalAlpha=dn;const k=eo(dn);X.translate(0,-190);X.scale(lerp(1.6,1,k),lerp(1.6,1,k));circ(0,-40,52,'#25d366',0);txt('✓',0,-38,64,'#fff',0,'900 ');txt('Membership cancelled',0,50,36,'#128c4a',0,'900 ');X.restore()}
+ X.restore()}
+function crisps3(x,y,s,o={}){const t=o.t||0;X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ path(()=>{X.moveTo(-50,-80);X.lineTo(50,-80);X.lineTo(60,70);X.lineTo(-60,70);X.closePath()},'#ffcf3d',6);
+ X.save();X.fillStyle='#e53935';X.fillRect(-52,-30,104,40);X.restore();txt('CRISPS',0,-10,22,'#fff',0,'900 ');
+ for(let k=-2;k<=2;k++){X.fillStyle='#f2c14e';X.beginPath();X.ellipse(k*18,-88,14,8,k*.4,0,7);X.fill()}
+ const cy=((t*80)%220);X.fillStyle='#e8b23a';X.beginPath();X.ellipse(10,-60+cy,6,4,t,0,7);X.fill();X.restore()}
