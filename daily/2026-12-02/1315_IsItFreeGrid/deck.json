@@ -1,0 +1,6 @@
+{"slides":[
+{"type":"hero","img":"img/s2000.jpg","pos":"50% 22%","chip":"Memopai = your reminder in WhatsApp","title":"The gym *misses* you 💔","stickers":[["9 months · 0 visits",8,80,"y"]]},
+{"type":"chatcard","img":"img/s2001.jpg","blur":7,"title":"Text it *once* 💬","me":"Remind me Friday at 6: cancel the gym 🏋️","reply":"✅ Got it! Friday 18:00","when":"Friday · 18:00","ping":"Cancel the gym 🏋️"},
+{"type":"duo","img_a":"img/s2000.jpg","pos_a":"50% 50%","img_b":"img/s2001.jpg","pos_b":"50% 58%","la":"Gym: €40 a month 😩","lb":"Memopai: €3.99 😌"},
+{"type":"endv","img":"img/s2002.jpg","title":"Is it free? *No.* €3.99 a month.","button":"memopai.com"}
+]}
