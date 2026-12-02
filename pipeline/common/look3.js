@@ -3824,3 +3824,53 @@ function scraper3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.s
 function thermo3(x,y,s=1,o={}){const v=C(o.v==null?.3:o.v);X.save();X.translate(x,y);X.scale(s,s);rr(-40,-330,80,360,40,'#ffffff',8);circ(0,40,64,'#ffffff',8);
  const lvl=-300+(1-v)*280;rr(-18,lvl,36,40-lvl+20,18,'#3aa0ff',0);circ(0,40,44,'#3aa0ff',0);for(let k=0;k<6;k++)line([[22,-280+k*50],[34,-280+k*50]],5,'#151515');
  if(o.label)txt(o.label,0,150,64,'#ffffff',12,'900 ');X.restore()}
+
+// craft ladder 2026-12-02 (owner request: BREAKING NEWS parody reel): NEWS STUDIO kit (fictional channel 'MEMO NEWS 24', our own brand)
+// newsStudio3(t,{wall:fn(t) drawn inside the big video wall (local box 0..760 x 0..470), wallX,wallY}) dark-navy TV studio: lighting rig with
+//  swinging beams, back video wall + two side screens (city skyline loops), floor-to-ceiling LED strips, glossy floor with reflections.
+// newsDesk3(t,{y}) curved anchor desk (draw AFTER the anchor so it hides her legs), logo strip 'MEMO NEWS 24'. Desk top y = o.y (default 1380).
+// newsBug3(t,{time}) screen-space LIVE bug top-left + clock top-right (inside the safe box).
+// newsBanner3(head,sub,p,t,{y,tab}) screen-space red 'BREAKING NEWS' tab + white headline bar + scrolling ticker (clipped to x 150..930), y default 1150.
+// mic3(x,y,s,{rot,flag}) handheld reporter mic with a cube flag; newsWallMap(t,p) wall content: country map with ✓ pins popping.
+function newsStudio3(t,o={}){X.fillStyle='#0b1430';X.fillRect(-3000,-3000,8000,8000);
+ const g=X.createLinearGradient(0,0,0,1500);g.addColorStop(0,'#0b1838');g.addColorStop(1,'#16306a');X.fillStyle=g;X.fillRect(-3000,0,8000,1500);
+ // lighting rig + beams
+ rr(-400,250,1900,26,6,'#2a3350',0);for(let k=0;k<7;k++){const lx=40+k*170;rr(lx-22,276,44,52,10,'#3a4466',0);const sw=Math.sin(t*.8+k)*.35;
+  X.save();X.globalCompositeOperation='screen';X.globalAlpha=.10;X.translate(lx,328);X.rotate(sw);path(()=>{X.moveTo(-18,0);X.lineTo(-170,1300);X.lineTo(170,1300);X.lineTo(18,0);X.closePath()},k%2?'#7fb2ff':'#ff6f8a',0);X.restore();circ(lx,326,10,'#fff6d8',0)}
+ // LED strips
+ for(const lx of[70,1010]){for(let k=0;k<14;k++){const a=.4+.6*Math.abs(Math.sin(t*2-k*.4));rr(lx-8,400+k*70,16,50,6,`rgba(80,170,255,${a})`,0)}glow(lx,880,220,'80,160,255',.25)}
+ // side screens with skyline loops
+ for(const[sx,sy]of[[-120,560],[1000,560]]){rr(sx,sy,200,360,14,'#05091a',6);X.save();X.beginPath();X.rect(sx+8,sy+8,184,344);X.clip();
+  const sg=X.createLinearGradient(0,sy,0,sy+360);sg.addColorStop(0,'#3b2a7a');sg.addColorStop(1,'#ff8a5c');X.fillStyle=sg;X.fillRect(sx,sy,200,360);
+  for(let k=0;k<8;k++){const bx=sx+((k*60-t*30)%480+480)%480-80,bh=90+rnd(k)*160;rr(bx,sy+360-bh,52,bh,2,'#1a1440',0);for(let w=0;w<4;w++)if(rnd(k*5+w)>.4)rr(bx+10+(w%2)*20,sy+380-bh+Math.floor(w/2)*30,12,14,1,'#ffd98a',0)}X.restore()}
+ // main video wall
+ const wx=o.wallX==null?160:o.wallX,wy=o.wallY==null?520:o.wallY;rr(wx-14,wy-14,788,498,20,'#05091a',0);glow(wx+380,wy+235,520,'90,150,255',.35);
+ X.save();X.beginPath();X.rect(wx,wy,760,470);X.clip();X.translate(wx,wy);if(o.wall)o.wall(t);else newsWallMap(t,1);X.restore();
+ X.save();X.globalAlpha=.08;for(let y=wy;y<wy+470;y+=6)rr(wx,y,760,2,0,'#ffffff',0);X.restore();
+ // glossy floor
+ const fg=X.createLinearGradient(0,1500,0,2000);fg.addColorStop(0,'#1d2c5c');fg.addColorStop(1,'#0a1230');X.fillStyle=fg;X.fillRect(-3000,1500,8000,1200);
+ X.save();X.globalAlpha=.18;for(let k=0;k<7;k++)ell(40+k*170,1600,40,180,'#9fc4ff',0);X.restore();}
+function newsDesk3(t,o={}){const y=o.y||1380;X.save();
+ path(()=>{X.moveTo(60,y);X.quadraticCurveTo(540,y-60,1020,y);X.lineTo(980,y+400);X.lineTo(100,y+400);X.closePath()},'#e9eef8',8);rr(150,y+260,780,140,0,'#c9d3e6',0);X.save();X.globalAlpha=.25;for(let k=0;k<6;k++)rr(190+k*130,y+280,90,100,10,'#8fa0c0',0);X.restore();
+ path(()=>{X.moveTo(60,y);X.quadraticCurveTo(540,y-60,1020,y);X.lineTo(1020,y+26);X.quadraticCurveTo(540,y-34,60,y+26);X.closePath()},'#b8c4dc',0);
+ const sw=(t*120)%900;X.save();path(()=>{X.moveTo(120,y+90);X.quadraticCurveTo(540,y+40,960,y+90);X.lineTo(950,y+170);X.quadraticCurveTo(540,y+120,130,y+170);X.closePath()},'#d7263d',0);X.clip();
+ X.globalAlpha=.25;rr(sw-100,y+20,80,200,0,'#fff',0);X.globalAlpha=1;txt('MEMO NEWS 24',540,y+112,46,'#ffffff',0,'900 ');X.restore();X.restore()}
+function newsBug3(t,o={}){X.save();X.setTransform(1,0,0,1,0,0);const bl=Math.sin(t*5)>0;rr(160,318,150,62,12,'#d7263d',0);circ(190,349,9,bl?'#fff':'rgba(255,255,255,.35)',0);txt('LIVE',245,350,34,'#fff',0,'900 ');
+ rr(740,318,170,62,12,'rgba(5,9,26,.8)',0);txt(o.time||'21:58',825,350,34,'#fff',0,'800 ');X.restore()}
+function newsBanner3(head,sub,p,t,o={}){if(p<=0)return;const y=o.y||1150,k=eo(C(p));X.save();X.setTransform(1,0,0,1,0,0);
+ X.save();X.beginPath();X.rect(150,y-80,780,80);X.clip();rr(lerp(-200,150,k),y-70,340,66,8,'#d7263d',0);txt(o.tab||'BREAKING NEWS',lerp(-30,320,k),y-37,34,'#fff',0,'900 ');X.restore();
+ X.save();X.beginPath();X.rect(150,y,780*k,190);X.clip();rr(150,y,780,118,8,'#ffffff',0);txt(head,540,y+46,o.size||48,'#0b1430',0,'900 ');if(sub)txt(sub,540,y+94,30,'#d7263d',0,'800 ');
+ rr(150,y+126,780,58,8,'#0b1430',0);X.beginPath();X.rect(160,y+126,760,58);X.clip();X.font="800 30px 'Inter Display',Inter,'Noto Color Emoji'";
+ const tk=o.ticker||'BIRTHDAYS ON TIME ✅   BINS OUT ON THE RIGHT DAY ✅   DENTIST APPOINTMENTS KEPT ✅   MUM CALLED BACK ✅   ';const tw=X.measureText(tk).width;const off=(t*140)%tw;
+ X.fillStyle='#ffd23f';X.textAlign='left';X.textBaseline='middle';X.fillText(tk+tk+tk,930-off-tw,y+156);X.restore();X.restore()}
+function mic3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);rr(-16,0,32,170,12,'#222630',5);rr(-40,20,80,70,10,'#d7263d',5);txt(o.flag||'M24',0,56,26,'#fff',0,'900 ');
+ circ(0,-30,44,'#3a3f4c',6);X.save();X.globalAlpha=.4;for(let k=-2;k<=2;k++)line([[k*14,-66],[k*14,6]],3,'#8a90a0');X.restore();X.restore()}
+function newsWallMap(t,p){const g=X.createLinearGradient(0,0,0,470);g.addColorStop(0,'#123a7a');g.addColorStop(1,'#0a1d45');X.fillStyle=g;X.fillRect(0,0,760,470);
+ X.save();X.globalAlpha=.15;for(let x=0;x<760;x+=40)line([[x,0],[x,470]],2,'#9fc4ff');for(let y=0;y<470;y+=40)line([[0,y],[760,y]],2,'#9fc4ff');X.restore();
+ const gx=380,gy2=270,R=170;glow(gx,gy2,300,'90,170,255',.45);const gg=X.createRadialGradient(gx-60,gy2-60,20,gx,gy2,R);gg.addColorStop(0,'#5fb0ff');gg.addColorStop(1,'#1b4fa8');X.fillStyle=gg;X.beginPath();X.arc(gx,gy2,R,0,7);X.fill();
+ X.save();X.beginPath();X.arc(gx,gy2,R,0,7);X.clip();const rot=(t*30)%340;X.fillStyle='#3fbf7a';
+ for(let k=0;k<6;k++){const cx=gx-R+((k*120+rot)%680)-170,cy=gy2-90+rnd(k+2)*170;X.beginPath();X.ellipse(cx,cy,50+rnd(k)*40,30+rnd(k+1)*40,rnd(k+3),0,7);X.fill()}
+ X.strokeStyle='rgba(255,255,255,.35)';X.lineWidth=3;for(let k=-2;k<=2;k++){X.beginPath();X.ellipse(gx,gy2,R*Math.abs(Math.cos(k*.5+t*.3)),R,0,0,7);X.stroke();X.beginPath();X.moveTo(gx-R,gy2+k*60);X.lineTo(gx+R,gy2+k*60);X.stroke()}X.restore();
+ X.strokeStyle='#ffffff';X.lineWidth=5;X.beginPath();X.arc(gx,gy2,R,0,7);X.stroke();
+ for(let k=0;k<9;k++){const a=C((p*9-k)*1.0),an=k*2.4,px=gx+Math.cos(an)*R*(.3+.6*rnd(k+3)),py=gy2+Math.sin(an)*R*(.3+.6*rnd(k+8));if(a>0){const sc=eo(C(a*2));X.save();X.translate(px,py);X.scale(sc,sc);glow(0,0,60,'60,255,140',.5*(1-a*.5));circ(0,0,22,'#25d366',4);txt('✓',0,2,26,'#fff',0,'900 ');X.restore()}}
+ txt('BREAKING',380,60,54,'#ffffff',0,'900 ');}
