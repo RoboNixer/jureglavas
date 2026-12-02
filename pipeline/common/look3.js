@@ -3566,3 +3566,66 @@ function musicRoom3(t,o={}){proom(t,{win:null,frame:null,plant:0,lamp:0,wall:'#f
  // music stands (back row)
  for(const sx of[310,770]){line([[sx,1290],[sx,1080]],6,'#2a2a34');line([[sx-40,1300],[sx,1290],[sx+40,1300]],5,'#2a2a34');X.save();X.translate(sx,1060);X.rotate(-.08);rr(-70,-50,140,80,6,'#2a2a34',3);rr(-62,-44,124,66,4,'#fffef6',0);for(let i=0;i<3;i++)line([[-52,-30+i*20],[52,-30+i*20]],2,'#999');X.restore()}
  if(o.warm!==0)glow(540,700,700,'255,215,150',.22);}
+
+// craft ladder 2026-12-02 08:00 (St Nicholas boot, pipeline/examples/nikola_kinetic/):
+// nickBoot3(x,y,s,{mud:0..1,shine:0..1,sweets:0..1,snail,rot,t,col}) = a kid's red winter boot (origin = middle of the sole, toe to the right),
+//   mud splats + dripping clods, a snail crawling up the shaft, shine = sparkle glints, sweets = mandarins, chocolate coins + candy cane piled out of the top
+// winSill3(t,{dawn,night,boot:fn(x,y),lights}) = cosy living-room wall with a big window onto snowy roofs (chimney smoke, moon/dawn), deep white sill (y 1180),
+//   curtains, fairy lights, radiator, plant pot; boot fn gets the sill centre (540,1180)
+function nickBoot3(x,y,s=1,o={}){const t=o.t||0,m=C(o.mud||0),col=o.col||'#d8343f';X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ // sweets behind the opening
+ const sw=C(o.sweets||0);if(sw>0){const it=[[-40,-300,'m'],[30,-310,'c'],[-5,-345,'m'],[55,-350,'k'],[-60,-340,'c'],[20,-385,'m'],[-35,-395,'c']];
+  it.forEach((q,i)=>{const a=C(sw*it.length-i);if(a<=0)return;const yy=q[1]+(1-a)*60;X.save();X.globalAlpha=a;
+   if(q[2]=='m'){circ(q[0],yy,34,'#ff9a1f',6);path(()=>{X.ellipse(q[0]+8,yy-34,14,7,.5,0,7)},'#3f9a3a',4)}
+   else if(q[2]=='c'){circ(q[0],yy,26,'#f2c230',6);circ(q[0],yy,15,null,4)}
+   else{X.lineCap='round';X.strokeStyle='#151515';X.lineWidth=26;X.beginPath();X.moveTo(q[0],yy+60);X.lineTo(q[0],yy-40);X.arc(q[0]-26,yy-40,26,0,Math.PI,true);X.stroke();
+    X.strokeStyle='#fff';X.lineWidth=16;X.stroke();X.setLineDash([10,12]);X.strokeStyle='#e2483d';X.stroke();X.setLineDash([])}
+   X.restore()})}
+ // shaft + foot
+ path(()=>{X.moveTo(-70,-280);X.lineTo(60,-280);X.lineTo(66,-90);X.quadraticCurveTo(190,-80,200,-20);X.lineTo(200,0);X.lineTo(-80,0);X.lineTo(-76,-150);X.closePath()},col,9);
+ rr(-90,-300,170,46,20,'#f4efe6',8);for(let k=0;k<6;k++)circ(-70+k*30,-290+(k%2)*10,10,'#fffaf2',0);
+ rr(-88,-8,296,30,14,'#3a2a22',8);X.fillStyle='rgba(255,255,255,.25)';X.fillRect(-50,-250,16,180);
+ for(let k=0;k<3;k++){circ(-6,-230+k*44,7,'#f2c230',4)}
+ if(m>0){X.save();X.globalAlpha=m;const sp=[[-40,-60,46],[60,-40,40],[140,-30,34],[-50,-160,30],[20,-120,26],[30,-220,22],[170,-10,24]];
+  sp.forEach(([a,b,r],i)=>{path(()=>{X.ellipse(a,b,r*1.25,r,i,0,7)},i%2?'#6b4a2e':'#7d5634',0)});
+  for(let k=0;k<3;k++){const dy=((t*40+k*30)%60);circ(-30+k*70,22+dy,8+k*2,'#6b4a2e',0)}
+  path(()=>{X.moveTo(90,-60);X.quadraticCurveTo(130,-110,170,-90);X.quadraticCurveTo(130,-70,90,-60)},'#5fa83f',4);X.restore()}
+ if(o.snail){const sy=-60-((t*18)%160);X.save();X.translate(-74,sy);circ(-14,0,22,'#c98a4b',6);X.strokeStyle='#151515';X.lineWidth=4;X.beginPath();X.arc(-14,0,10,0,5);X.stroke();
+  path(()=>{X.ellipse(-4,22,28,9,0,0,7)},'#d9c7a3',4);X.lineWidth=4;X.beginPath();X.moveTo(18,18);X.lineTo(28,-6);X.moveTo(12,18);X.lineTo(16,-8);X.stroke();X.restore()}
+ const sh=C(o.shine||0);if(sh>0){for(let k=0;k<4;k++){const ph=(t*1.6+k*.37)%1,a=Math.sin(ph*Math.PI)*sh;if(a<=0)continue;X.save();X.globalAlpha=a;X.translate([-40,40,120,-20][k],[-200,-120,-40,-60][k]);X.rotate(ph);X.fillStyle='#fff';
+  X.beginPath();for(let j=0;j<8;j++){const r=j%2?6:26,an=j*Math.PI/4;X.lineTo(Math.cos(an)*r,Math.sin(an)*r)}X.fill();X.restore()}}
+ X.restore()}
+function winSill3(t,o={}){const night=o.night,dawn=o.dawn;
+ const g=X.createLinearGradient(0,-300,0,1900);g.addColorStop(0,night?'#3a2c4f':'#f2d9c4');g.addColorStop(1,night?'#24193a':'#dcb79a');X.fillStyle=g;X.fillRect(-3000,-3000,8000,6000);
+ // wallpaper dots
+ X.fillStyle=night?'rgba(255,255,255,.05)':'rgba(255,255,255,.22)';for(let r=0;r<22;r++)for(let c=-4;c<16;c++){X.beginPath();X.arc(c*90+(r%2)*45,r*90-200,7,0,7);X.fill()}
+ const wx0=230,wx1=850,wy0=330,wy1=1150;X.save();X.beginPath();X.rect(wx0,wy0,wx1-wx0,wy1-wy0);X.clip();
+ const sg=X.createLinearGradient(0,wy0,0,wy1);if(night){sg.addColorStop(0,'#14204a');sg.addColorStop(1,'#3b4f86')}else if(dawn){sg.addColorStop(0,'#8fa6e0');sg.addColorStop(.6,'#f6b8b0');sg.addColorStop(1,'#ffe0b0')}else{sg.addColorStop(0,'#a9cbee');sg.addColorStop(1,'#eef4fb')}
+ X.fillStyle=sg;X.fillRect(wx0,wy0,wx1-wx0,wy1-wy0);
+ if(night){circ(720,450,46,'#fff6d6',0);glow(720,450,160,'255,240,200',.35);for(let k=0;k<20;k++){X.fillStyle='rgba(255,255,255,'+(.4+.4*Math.sin(t*3+k))+')';X.fillRect(wx0+((k*97)%600),wy0+((k*53)%300),4,4)}}
+ else if(dawn){glow(560,1000,360,'255,200,140',.55)}
+ // far roofs + chimney smoke
+ pblur(2,()=>{for(let k=0;k<6;k++){const bx=wx0-60+k*120,bh=180+(k%3)*60;X.fillStyle=night?'#2a3560':'#b9a6b8';X.fillRect(bx,1150-bh,110,bh);
+   X.fillStyle=night?'#ffd98a':'#ffe7b8';if(k%2==0){X.fillRect(bx+22,1150-bh+50,26,30);X.fillRect(bx+62,1150-bh+50,26,30)}
+   X.fillStyle='#fbfdff';X.beginPath();X.moveTo(bx-12,1150-bh+6);X.lineTo(bx+55,1150-bh-60);X.lineTo(bx+122,1150-bh+6);X.fill()}});
+ for(let k=0;k<6;k++){const ph=(t*.35+k/6)%1;X.fillStyle=`rgba(255,255,255,${.5*(1-ph)})`;X.beginPath();X.arc(400+Math.sin(ph*6+k)*30,880-ph*360,20+ph*40,0,7);X.fill()}
+ rr(380,880,40,70,4,night?'#4a3a5a':'#9c6b5a',0);
+ psnow(t,.55,40);X.restore();
+ // frame + cross bars
+ X.lineWidth=26;X.strokeStyle='#fffaf2';X.strokeRect(wx0,wy0,wx1-wx0,wy1-wy0);X.lineWidth=12;X.beginPath();X.moveTo(540,wy0);X.lineTo(540,wy1);X.moveTo(wx0,700);X.lineTo(wx1,700);X.stroke();
+ X.lineWidth=6;X.strokeStyle='#151515';X.strokeRect(wx0-13,wy0-13,wx1-wx0+26,wy1-wy0+26);
+ // curtains
+ for(const d of[-1,1]){const cx=d<0?wx0-40:wx1+40,sw=Math.sin(t*1.2+d)*6;path(()=>{X.moveTo(cx-90*d*-1,260);X.lineTo(cx+60*d,260);X.quadraticCurveTo(cx+90*d+sw,800,cx+40*d,1260);X.lineTo(cx-110*d*-1+sw,1260);X.closePath()},night?'#7a2f4a':'#c8484f',7);
+  X.strokeStyle='rgba(0,0,0,.18)';X.lineWidth=6;for(let k=1;k<4;k++){X.beginPath();X.moveTo(cx+(-60+k*35)*d,280);X.lineTo(cx+(-50+k*40)*d+sw,1240);X.stroke()}}
+ rr(100,236,880,26,12,'#8a5a3a',6);
+ if(o.lights!==0)fairyLights3(wx0-20,300,wx1+20,300,70,t,16);
+ // radiator + sill
+ rr(300,1250,480,220,16,'#f4f4f2',7);for(let k=0;k<8;k++)rr(320+k*58,1262,40,196,14,'#ffffff',4);
+ rr(170,1150,740,52,10,'#fffaf2',8);X.fillStyle='rgba(0,0,0,.12)';X.fillRect(176,1196,728,10);
+ // plant pot on the sill (right)
+ rr(790,1060,90,92,14,'#e07a4f',6);for(let k=0;k<5;k++){const a=-1.9+k*.45+Math.sin(t*1.5+k)*.05;path(()=>{X.ellipse(835+Math.cos(a)*55,1060+Math.sin(a)*55,46,18,a,0,7)},'#4f9a52',5)}
+ // floor
+ const fg=X.createLinearGradient(0,1500,0,2000);fg.addColorStop(0,night?'#4a3456':'#b98a62');fg.addColorStop(1,night?'#2c1f38':'#8d613f');X.fillStyle=fg;X.fillRect(-3000,1500,8000,2000);
+ X.fillStyle='rgba(0,0,0,.08)';for(let k=-10;k<20;k++)X.fillRect(k*120,1500,6,600);
+ if(o.boot)o.boot(540,1150);
+ if(night){X.save();X.globalCompositeOperation='multiply';X.fillStyle='rgba(60,50,110,.25)';X.fillRect(-3000,-3000,8000,6000);X.restore()}}
