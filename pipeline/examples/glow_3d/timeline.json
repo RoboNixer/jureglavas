@@ -1,0 +1,75 @@
+{
+ "total": 36.88,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.192,
+   "text": "Mum! Luka forgot to text you he's home... and now he's glowing!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 4.442,
+   "t1": 7.63,
+   "text": "In this town, when you forget something, you glow. All night.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 7.83,
+   "t1": 13.144,
+   "text": "My son never texts me when he gets home. Three Fridays, he glowed like a lamp. The moths adore him.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.344,
+   "t1": 16.421,
+   "text": "So I texted Memopai, a reminder friend in WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 16.581,
+   "t1": 19.538,
+   "text": "Tonight at eleven, remind Luka: text Mum you're home.",
+   "tag": "s2b",
+   "voice": "her"
+  },
+  {
+   "t0": 19.738,
+   "t1": 23.287,
+   "text": "Luka tapped Accept, once. Eleven o'clock: ping, on his phone.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 23.487,
+   "t1": 26.236,
+   "text": "He texted me 'home'... and stayed nice and dark.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 26.436,
+   "t1": 29.754,
+   "text": "Now the whole town texts Memopai. The streets went dark again.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 30.054,
+   "t1": 32.249,
+   "text": "Well... the moths are heartbroken.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 32.599,
+   "t1": 35.282,
+   "text": "Glowing a bit? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
