@@ -3629,3 +3629,80 @@ function winSill3(t,o={}){const night=o.night,dawn=o.dawn;
  X.fillStyle='rgba(0,0,0,.08)';for(let k=-10;k<20;k++)X.fillRect(k*120,1500,6,600);
  if(o.boot)o.boot(540,1150);
  if(night){X.save();X.globalCompositeOperation='multiply';X.fillStyle='rgba(60,50,110,.25)';X.fillRect(-3000,-3000,8000,6000);X.restore()}}
+
+// ---------- craft ladder 2026-12-02 10:00 FUN FACT (squirrel / burnt cookies): festive BAKING KITCHEN set + props ----------
+// bakeKitchen3(t,{smoke:0..1,alarm:bool,oven:0..1 door open,glow:0..1 oven light,calm,outside:fn(t)}) evening Christmas kitchen:
+//  teal walls, fairy lights, snowy dusk window (neighbour's lit house; outside(t) draws on the sill, sill y=900, x 620..920), copper pans,
+//  jar shelf, wooden counter (top y=1200) with rolling pin/cutters/flour, built-in OVEN at x 130..450 (door drops open), ceiling smoke + alarm at (720,330)
+function bakeKitchen3(t,o={}){const sm_=o.smoke||0;
+ const g=X.createLinearGradient(0,-300,0,1500);g.addColorStop(0,'#24534f');g.addColorStop(1,'#3f7a70');X.fillStyle=g;X.fillRect(-2000,-2000,5200,3600);
+ // subtle wallpaper dots
+ X.fillStyle='rgba(255,255,255,.05)';for(let r=0;r<16;r++)for(let c=-4;c<16;c++){X.beginPath();X.arc(c*90+(r%2)*45,r*80+300,6,0,7);X.fill()}
+ // window
+ const wx0=610,wx1=930,wy0=430,wy1=900;X.save();X.beginPath();X.rect(wx0,wy0,wx1-wx0,wy1-wy0);X.clip();
+ const sg=X.createLinearGradient(0,wy0,0,wy1);sg.addColorStop(0,'#1d2a5a');sg.addColorStop(1,'#6a6fb0');X.fillStyle=sg;X.fillRect(wx0,wy0,wx1-wx0,wy1-wy0);
+ X.fillStyle='#fff7d0';for(let k=0;k<6;k++){X.globalAlpha=.6+.4*Math.sin(t*2+k);X.beginPath();X.arc(wx0+30+k*55,wy0+30+(k*37)%60,2.5,0,7);X.fill()}X.globalAlpha=1;
+ pblur(1.5,()=>{X.fillStyle='#2a2f4a';X.fillRect(wx0+20,700,200,200);X.beginPath();X.moveTo(wx0+0,700);X.lineTo(wx0+120,620);X.lineTo(wx0+240,700);X.fill();
+  X.fillStyle='#ffd27a';X.fillRect(wx0+50,740,50,50);X.fillRect(wx0+140,740,50,50);X.fillStyle='#e8eef8';X.fillRect(wx0,860,wx1-wx0,60)});
+ X.fillStyle='#ffffff';for(let k=0;k<26;k++){const xx=wx0+((k*67)%320),yy=wy0+((k*131+t*60*(1+k%3*.3))%470);X.globalAlpha=.8;X.beginPath();X.arc(xx+Math.sin(t+k)*6,yy,3+(k%3),0,7);X.fill()}X.globalAlpha=1;
+ X.restore();X.lineWidth=20;X.strokeStyle='#f4efe6';X.strokeRect(wx0,wy0,wx1-wx0,wy1-wy0);X.lineWidth=10;X.beginPath();X.moveTo((wx0+wx1)/2,wy0);X.lineTo((wx0+wx1)/2,wy1);X.stroke();
+ rr(wx0-30,wy1,wx1-wx0+60,26,6,'#f4efe6',5);X.lineWidth=5;X.strokeStyle='#151515';X.strokeRect(wx0-10,wy0-10,wx1-wx0+20,wy1-wy0+20);
+ if(o.outside)o.outside(t);
+ // little wreath on the window
+ X.save();X.translate((wx0+wx1)/2,wy0+70);X.lineWidth=16;X.strokeStyle='#2f7a3a';X.beginPath();X.arc(0,0,34,0,7);X.stroke();X.fillStyle='#e2353a';for(let k=0;k<6;k++){X.beginPath();X.arc(Math.cos(k)*34,Math.sin(k)*34,6,0,7);X.fill()}X.restore();
+ // copper pans on a rail
+ X.strokeStyle='#151515';X.lineWidth=8;X.beginPath();X.moveTo(140,470);X.lineTo(470,470);X.stroke();
+ [[190,1.0],[290,.8],[390,.9]].forEach(([px,s],i)=>{const sw=Math.sin(t*1.3+i)*.05;X.save();X.translate(px,470);X.rotate(sw);X.lineWidth=7;X.beginPath();X.moveTo(0,0);X.lineTo(0,40*s);X.stroke();
+  ell(0,40*s+70*s,52*s,60*s,'#c8733a',6);X.fillStyle='rgba(255,230,190,.45)';X.beginPath();X.ellipse(-18*s,40*s+50*s,12*s,26*s,.3,0,7);X.fill();X.restore()});
+ // jar shelf
+ rr(120,770,370,18,4,'#8a5a34',5);[['FLOUR','#f4efe6'],['SUGAR','#fde6ef'],['🍪','#ffe2a8']].forEach(([l,c],i)=>{const jx=150+i*115;rr(jx,660,90,110,18,c,5);rr(jx+8,646,74,22,6,'#8a5a34',4);txt(l,jx+45,720,l.length>2?20:40,'#3a2a20',0,'900 ')});
+ // fairy lights
+ const cols=['#ff5a5a','#ffd23f','#4fd1ff','#7dff8a','#ff9ad5'];X.strokeStyle='#1a1a1a';X.lineWidth=3;X.beginPath();for(let x=-100;x<=1180;x+=20){const y=330+Math.sin((x+100)/1280*Math.PI*3)*28+30;x===-100?X.moveTo(x,y):X.lineTo(x,y)}X.stroke();
+ for(let k=0;k<22;k++){const x=-80+k*60,y=330+Math.sin((x+100)/1280*Math.PI*3)*28+42,on=.5+.5*Math.sin(t*4+k*1.7);X.fillStyle=cols[k%5];X.globalAlpha=.35+.65*on;X.beginPath();X.ellipse(x,y,8,12,0,0,7);X.fill();X.globalAlpha=.25*on;X.beginPath();X.arc(x,y,26,0,7);X.fill();X.globalAlpha=1}
+ // smoke alarm
+ const al=o.alarm&&Math.sin(t*14)>0;rr(670,300,100,34,14,'#f4f4f4',5);X.fillStyle=al?'#ff2a2a':'#5a1a1a';X.beginPath();X.arc(720,320,8,0,7);X.fill();if(al){X.globalAlpha=.35;X.fillStyle='#ff2a2a';X.beginPath();X.arc(720,320,60,0,7);X.fill();X.globalAlpha=1}
+ // floor
+ const fg=X.createLinearGradient(0,1480,0,2000);fg.addColorStop(0,'#b07a4a');fg.addColorStop(1,'#7a4e2c');X.fillStyle=fg;X.fillRect(-2000,1480,5200,800);X.strokeStyle='rgba(60,30,10,.35)';X.lineWidth=4;for(let k=-10;k<20;k++){X.beginPath();X.moveTo(540+(k-5)*60,1480);X.lineTo(540+(k-5)*160,2000);X.stroke()}
+ // counter (base cabinets) + top
+ rr(-200,1220,1480,280,0,'#1f4a42',0);for(let k=0;k<6;k++){if(k===0||k===1)continue;rr(470+(k-2)*200+10,1240,180,240,10,'#2a5d53',5);rr(470+(k-2)*200+80,1260,40,10,5,'#d8c9a8',0)}
+ rr(-200,1190,1480,36,6,'#c99a62',6);X.fillStyle='rgba(255,255,255,.18)';X.fillRect(-200,1194,1480,8);
+ // tiles behind counter
+ X.fillStyle='rgba(255,255,255,.12)';for(let r=0;r<3;r++)for(let c=-2;c<14;c++)X.fillRect(c*84+(r%2)*42,1060+r*42,78,38);
+ // counter props: bowl, rolling pin, star cutters, flour dust
+ ell(820,1170,70,30,'#f4efe6',5);X.fillStyle='#f6e2b8';X.beginPath();X.ellipse(820,1158,58,14,0,0,7);X.fill();
+ rr(560,1168,150,20,10,'#e0b07a',4);rr(540,1172,24,12,6,'#a8723a',3);rr(706,1172,24,12,6,'#a8723a',3);
+ X.fillStyle='rgba(255,255,255,.55)';for(let k=0;k<14;k++){X.beginPath();X.arc(600+((k*53)%260),1186-(k%3)*3,3+(k%3),0,7);X.fill()}
+ X.save();X.translate(960,1176);X.fillStyle='#c0c8d0';X.strokeStyle='#151515';X.lineWidth=4;X.beginPath();for(let k=0;k<10;k++){const a=-Math.PI/2+k*Math.PI/5,r=k%2?9:20;X.lineTo(Math.cos(a)*r,Math.sin(a)*r)}X.closePath();X.fill();X.stroke();X.restore();
+ // OVEN
+ rr(130,1230,320,270,10,'#2b2b30',6);rr(150,1240,280,40,6,'#3a3a40',0);for(let k=0;k<4;k++){ell(185+k*70,1260,12,12,'#d8d8d8',3)}
+ const od=C(o.oven||0),gl=o.glow==null?1:o.glow;
+ X.save();X.translate(290,1480);
+ // inner cavity (visible when open)
+ rr(-130,-190,260,190,6,`rgba(255,${lerp(120,90,sm_)|0},40,${.35+.4*gl})`,0);
+ X.fillStyle='rgba(40,40,40,.9)';X.fillRect(-130,-110,260,6);
+ // door: rotates down around the bottom edge
+ X.scale(1,Math.cos(od*Math.PI*.46));rr(-140,-200,280,200,10,'#3a3a40',6);rr(-110,-175,220,120,10,`rgba(255,150,60,${.25+.5*gl*(1-od*.5)})`,4);rr(-90,-40,180,16,8,'#c0c0c8',3);X.restore();
+ // smoke from the oven + ceiling smoke
+ if(sm_>0){X.save();for(let k=0;k<14;k++){const u=((t*.35+k/14)%1),px=290+Math.sin(k*2.1+t)*60+u*(k%2?260:-60),py=1300-u*1050,r=40+u*140;X.globalAlpha=sm_*(1-u*.8)*.8;X.fillStyle=k%3?'#55555c':'#77777e';X.beginPath();X.arc(px,py,r*1.15,0,7);X.fill()}
+  X.globalAlpha=sm_*.75;const cg=X.createLinearGradient(0,150,0,820);cg.addColorStop(0,'#4a4a50');cg.addColorStop(1,'rgba(90,90,96,0)');X.fillStyle=cg;X.fillRect(-2000,-500,5200,1200);X.restore()}
+ if(o.calm){X.save();X.globalAlpha=.12;X.fillStyle='#ffd27a';X.fillRect(-2000,-2000,5200,4000);X.restore()}
+}
+// cookieTray3(x,y,s,{burnt:0..1,smoke,t,rot}) baking tray with 8 star/round cookies (golden -> black + smoke wisps); hold it in holdR/holdL
+function cookieTray3(x,y,s=1,o={}){const b=C(o.burnt||0),t=o.t||0;X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ rr(-150,-24,300,48,8,'#9aa4ae',6);rr(-138,-18,276,30,6,'#b8c2cc',0);
+ for(let k=0;k<8;k++){const cx=-105+(k%4)*70,cy=-6+(k>3?14:-6)-10;const c=hexmix('#e8a54a','#2a1a12',b);
+  if(k%2){X.save();X.translate(cx,cy);X.fillStyle=c;X.strokeStyle='#151515';X.lineWidth=4;X.beginPath();for(let j=0;j<10;j++){const a=-Math.PI/2+j*Math.PI/5,r=j%2?11:24;X.lineTo(Math.cos(a)*r,Math.sin(a)*r*.55)}X.closePath();X.fill();X.stroke();X.restore()}
+  else ell(cx,cy,24,12,c,4);
+  if(b<.5){X.fillStyle='#fff';X.globalAlpha=.6*(1-b*2);X.beginPath();X.arc(cx-5,cy-3,3,0,7);X.fill();X.globalAlpha=1}}
+ if(o.smoke){for(let k=0;k<7;k++){const u=((t*.6+k/7)%1);X.globalAlpha=(1-u)*.75;X.fillStyle=k%2?'#555':'#777';X.beginPath();X.arc(-110+k*36+Math.sin(t*3+k)*14,-30-u*220,18+u*44,0,7);X.fill()}X.globalAlpha=1}
+ if(!o.burnt&&o.steam!==0){X.strokeStyle='rgba(255,255,255,.7)';X.lineWidth=5;for(let k=0;k<3;k++){const u=((t*.8+k/3)%1);X.globalAlpha=1-u;X.beginPath();X.moveTo(-60+k*60,-30-u*90);X.quadraticCurveTo(-50+k*60+Math.sin(t*4+k)*14,-60-u*90,-60+k*60,-90-u*90);X.stroke()}X.globalAlpha=1}
+ X.restore()}
+// ovenMitt3(x,y,s,col) quilted oven mitt over a hand
+function ovenMitt3(x,y,s=1,col='#e2353a'){X.save();X.translate(x,y);X.scale(s,s);ell(0,0,30,24,col,5);ell(-22,-14,12,16,col,5);X.strokeStyle='rgba(255,255,255,.5)';X.lineWidth=3;X.beginPath();X.moveTo(-14,-10);X.lineTo(16,14);X.moveTo(0,-20);X.lineTo(24,0);X.stroke();X.restore()}
+// catRun3(x,y,s,{t,flip,fur}) a startled cat fleeing (bounding gallop, puffed tail, speed lines)
+function catRun3(x,y,s=1,o={}){const t=o.t||0,ph=Math.sin(t*16),c=o.fur||'#f2a24e';X.save();X.translate(x,y-Math.abs(ph)*14*s);X.scale(s*(o.flip?-1:1),s);
+ X.strokeStyle='rgba(20,20,20,.45)';X.lineWidth=5;for(let k=0;k<3;k++){X.beginPath();X.moveTo(-120-k*10,-50+k*22);X.lineTo(-190-k*20,-50+k*22);X.stroke()}
+ X.lineCap='round';X.strokeStyle='#151515';X.lineWidth=16;X.beginPath();X.moveTo(-40,-30);X.lineTo(-60+ph*30,10);X.moveTo(40,-30);X.lineTo(60-ph*30,10);X.stroke();X.strokeStyle=c;X.lineWidth=9;X.stroke();
+ ell(0,-50,62,30,c,6);X.save();X.translate(-58,-62);X.rotate(-.9+ph*.2);ell(0,-40,14,40,c,6);X.restore();
+ ell(62,-78,30,26,c,6);X.fillStyle=c;X.strokeStyle='#151515';X.lineWidth=5;for(const d of[-1,1]){X.beginPath();X.moveTo(62+d*10-8,-96);X.lineTo(62+d*18,-122);X.lineTo(62+d*24,-94);X.closePath();X.fill();X.stroke()}
+ ell(72,-82,8,9,'#fff',3);X.fillStyle='#151515';X.beginPath();X.arc(74,-82,4,0,7);X.fill();X.restore()}

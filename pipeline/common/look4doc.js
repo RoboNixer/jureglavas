@@ -291,3 +291,67 @@ function elephant(x,y,s=1,o={}){const t=o.t||0,w=o.walk?Math.sin(t*5.5):0,bob=o.
  if(o.wise){X.strokeStyle='rgba(255,255,255,.6)';X.lineWidth=3;for(let k=0;k<3;k++){X.beginPath();X.arc(20,-40-k*10,30,3.8,5.2);X.stroke()}}
  X.restore();X.restore()}
 function docDrop(x,y,s=1){X.save();X.translate(x,y);X.scale(s,s);X.fillStyle='#4fb6e8';X.beginPath();X.moveTo(0,-40);X.bezierCurveTo(30,-5,34,20,0,34);X.bezierCurveTo(-34,20,-30,-5,0,-40);X.fill();X.fillStyle='rgba(255,255,255,.6)';X.beginPath();X.ellipse(-9,8,6,11,-.4,0,7);X.fill();X.restore()}
+
+// ---------- look4doc v6 (2026-12-02 squirrel reel): docPark() autumn campus woods, squirrel(), nutIcon(), docSoil() cache cross-section ----------
+// docPark(t,{sunY,ground:1500}) golden autumn campus: sky, sun + rays, distant blurred oaks, a campus clock-tower silhouette, big oak trunk, path, lamp, bench, leaf litter, falling leaves
+function docPark(t,o={}){const gy=o.ground||1500;docBg('#f3a65a','#ffd59a','#ffe9c2');docSun(780,o.sunY||760,70);
+ pblur(4,()=>{X.fillStyle='rgba(140,90,60,.55)';X.fillRect(140,560,50,520);X.beginPath();X.moveTo(130,560);X.lineTo(165,470);X.lineTo(200,560);X.fill();X.fillRect(120,700,90,14);
+  const tc=['#d9672a','#e8952e','#b84a22','#f0b23a','#c25a2a'];for(let k=0;k<12;k++){X.fillStyle=tc[k%5];X.globalAlpha=.75;X.beginPath();X.arc(-100+k*120,1080-(k%3)*40,110+(k%2)*40,0,7);X.fill()}X.globalAlpha=1});
+ docRidge(1220,'#c9783a',{amp:30,seed:2});
+ // path
+ X.fillStyle='#e9cfa0';X.beginPath();X.moveTo(380,gy);X.quadraticCurveTo(560,1300,620,1180);X.lineTo(700,1180);X.quadraticCurveTo(760,1320,1000,gy+420);X.lineTo(200,gy+420);X.fill();
+ // ground
+ const gg=X.createLinearGradient(0,1160,0,2000);gg.addColorStop(0,'#c78a3a');gg.addColorStop(1,'#8a5a2a');X.fillStyle=gg;X.beginPath();X.moveTo(-1000,1200);X.lineTo(560,1180);X.quadraticCurveTo(470,1350,330,gy+420);X.lineTo(-1000,2400);X.fill();
+ X.beginPath();X.moveTo(2000,1200);X.lineTo(720,1180);X.quadraticCurveTo(820,1350,1060,gy+420);X.lineTo(2000,2400);X.fill();
+ // leaf litter
+ const lc=['#e0642a','#f0a02e','#b8401e','#ffc34a'];for(let k=0;k<70;k++){const lx=((k*97)%1400)-160,ly=1230+((k*53)%700);X.fillStyle=lc[k%4];X.save();X.translate(lx,ly);X.rotate(k);X.beginPath();X.ellipse(0,0,12,6,0,0,7);X.fill();X.restore()}
+ // lamp + bench
+ X.fillStyle='#2a2a2a';X.fillRect(846,820,12,420);rr(826,790,52,44,8,'#2a2a2a',0);X.fillStyle='rgba(255,230,160,.9)';X.fillRect(834,800,36,26);
+ rr(700,1150,180,16,4,'#6a4022',4);rr(700,1120,180,14,4,'#6a4022',4);X.fillStyle='#2a2a2a';X.fillRect(712,1166,10,40);X.fillRect(858,1166,10,40);
+ // big oak trunk (left, midground)
+ X.fillStyle='#5a3a24';X.beginPath();X.moveTo(40,1560);X.quadraticCurveTo(110,1100,90,300);X.lineTo(250,300);X.quadraticCurveTo(220,1100,300,1560);X.fill();X.strokeStyle='rgba(30,15,5,.35)';X.lineWidth=6;for(let k=0;k<5;k++){X.beginPath();X.moveTo(120+k*28,1500);X.quadraticCurveTo(130+k*25,1000,130+k*22,400);X.stroke()}
+ X.fillStyle='#d9672a';for(let k=0;k<9;k++){X.globalAlpha=.95;X.beginPath();X.arc(60+k*70,250+(k%3)*60,120,0,7);X.fill()}X.globalAlpha=1;
+ docLeaves(t,16);}
+// squirrel(x,y,s,{t,run,dig,hold:0|1 (sits up holding a nut),nib,flip,tail:'sway'}) flat-vector FOX SQUIRREL (rusty orange back, pale tan belly, huge bushy S-tail)
+function squirrel(x,y,s=1,o={}){const t=o.t||0,fl=o.flip?-1:1,run=o.run?1:0,ph=run?Math.sin(t*14):0,dig=o.dig?Math.sin(t*22):0,hold=o.hold?1:0;
+ X.save();X.translate(x,y-(run?Math.abs(ph)*26*s:0));X.scale(s*fl,s);X.lineJoin='round';X.lineCap='round';
+ X.save();X.globalAlpha=.25;X.fillStyle='#2a1508';X.beginPath();X.ellipse(0,4+(run?Math.abs(ph)*26:0),110,16,0,0,7);X.fill();X.restore();
+ const OR='#c8642a',OR2='#a84c1e',BE='#f2c88a',OL='#2a1508';
+ // tail
+ const sw=Math.sin(t*3)*.12+(run?ph*.1:0);X.save();X.translate(-60,-50);X.rotate(sw);X.fillStyle=OR;X.strokeStyle=OL;X.lineWidth=6;X.beginPath();X.moveTo(0,0);X.bezierCurveTo(-120,-10,-140,-170,-60,-230);X.bezierCurveTo(-10,-270,60,-240,40,-190);X.bezierCurveTo(10,-210,-40,-200,-50,-150);X.bezierCurveTo(-60,-90,-10,-40,40,-20);X.closePath();X.fill();X.stroke();
+ X.fillStyle='rgba(255,210,150,.45)';X.beginPath();X.moveTo(-20,-20);X.bezierCurveTo(-100,-40,-110,-160,-60,-205);X.bezierCurveTo(-90,-150,-80,-70,-20,-20);X.fill();X.restore();
+ if(hold){ // sitting upright
+  ell(0,-70,56,72,OR,6);ell(12,-62,30,50,BE,0);ell(-28,-8,40,22,OR2,6);
+  X.save();X.translate(10,-150);X.rotate(o.nib?Math.sin(t*20)*.05:0);ell(0,0,46,40,OR,6);ell(30,10,24,18,BE,0);
+  for(const d of[-1,1]){X.fillStyle=OR;X.strokeStyle=OL;X.lineWidth=5;X.beginPath();X.moveTo(-8+d*16,-30);X.lineTo(-2+d*24,-66);X.lineTo(8+d*22,-28);X.closePath();X.fill();X.stroke()}
+  ell(18,-6,10,11,'#151515',0);X.fillStyle='#fff';X.beginPath();X.arc(21,-10,4,0,7);X.fill();ell(46,8,6,5,'#3a1a10',0);X.restore();
+  // paws + nut
+  nutIcon('walnut',44,-96+(o.nib?Math.sin(t*20)*3:0),.9);ell(34,-88,10,8,OR2,4);ell(54,-90,10,8,OR2,4);
+ }else{ // on all fours (run/dig/stand)
+  const dip=o.dig?18:0;ell(0,-56,80,46,OR,6);ell(10,-34,54,20,BE,0);
+  // legs
+  X.strokeStyle=OL;X.lineWidth=16;X.beginPath();X.moveTo(-40,-30);X.lineTo(-50-ph*30,0);X.moveTo(50,-30);X.lineTo(64+ph*30+(o.dig?dig*14:0),0);X.stroke();X.strokeStyle=OR2;X.lineWidth=10;X.stroke();
+  X.save();X.translate(78,-84+dip);ell(0,0,44,36,OR,6);ell(26,12,22,16,BE,0);
+  for(const d of[-1,1]){X.fillStyle=OR;X.strokeStyle=OL;X.lineWidth=5;X.beginPath();X.moveTo(-14+d*12,-26);X.lineTo(-10+d*18,-58);X.lineTo(2+d*16,-24);X.closePath();X.fill();X.stroke()}
+  ell(14,-4,9,10,'#151515',0);X.fillStyle='#fff';X.beginPath();X.arc(17,-8,3.5,0,7);X.fill();ell(42,10,6,5,'#3a1a10',0);
+  if(o.nut)nutIcon(o.nut,50,22,.6);X.restore();
+  if(o.dig){X.fillStyle='#6b4a2e';for(let k=0;k<5;k++){const u=((t*3+k/5)%1);X.globalAlpha=1-u;X.beginPath();X.arc(110+u*40,-10-Math.sin(u*Math.PI)*70,6,0,7);X.fill()}X.globalAlpha=1}
+ }
+ X.restore()}
+// nutIcon(type,x,y,s) walnut | almond | hazelnut | pecan (flat vector, outlined)
+function nutIcon(type,x,y,s=1){X.save();X.translate(x,y);X.scale(s,s);X.strokeStyle='#2a1508';X.lineWidth=4;
+ if(type==='walnut'){ell(0,0,26,22,'#b8834a',4);X.beginPath();X.moveTo(0,-22);X.lineTo(0,22);X.stroke();X.lineWidth=2.5;for(const d of[-1,1]){X.beginPath();X.moveTo(d*8,-14);X.quadraticCurveTo(d*20,-4,d*8,4);X.quadraticCurveTo(d*20,12,d*8,16);X.stroke()}}
+ else if(type==='almond'){X.fillStyle='#c98a52';X.beginPath();X.moveTo(0,-28);X.bezierCurveTo(22,-14,20,18,0,26);X.bezierCurveTo(-20,18,-22,-14,0,-28);X.fill();X.stroke();X.lineWidth=2;X.beginPath();X.moveTo(-4,-14);X.lineTo(-6,10);X.moveTo(5,-10);X.lineTo(4,12);X.stroke()}
+ else if(type==='hazelnut'){ell(0,4,22,22,'#a8642a',4);X.fillStyle='#e8c89a';X.beginPath();X.ellipse(0,-14,16,8,0,0,7);X.fill();X.stroke()}
+ else{X.fillStyle='#8a4a22';X.beginPath();X.ellipse(0,0,14,28,0,0,7);X.fill();X.stroke();X.strokeStyle='rgba(20,10,5,.6)';X.lineWidth=2;X.beginPath();X.moveTo(0,-26);X.lineTo(0,26);X.stroke()}
+ X.restore()}
+// docSoil(t,{surf:700,groups:[{type,x,y,n,label,p}],dig:[x,y]}) ground CROSS-SECTION: leafy surface strip + soil layers, roots, pebbles; each group = a cluster of buried nuts in pockets that pop in by p (0..1) with a small label pill
+function docSoil(t,o={}){const sy=o.surf||700;docBg('#ffcf8a','#ffe2b0','#ffe2b0');
+ pblur(3,()=>{const tc=['#d9672a','#e8952e','#b84a22','#f0b23a'];for(let k=0;k<9;k++){X.fillStyle=tc[k%4];X.globalAlpha=.7;X.beginPath();X.arc(-60+k*150,sy-120-(k%3)*40,100,0,7);X.fill()}X.globalAlpha=1});
+ const layers=[['#8a5a32',sy],['#74482a',sy+330],['#5e3a22',sy+700],['#4a2c1a',sy+1050]];layers.forEach(([c,y])=>{X.fillStyle=c;X.beginPath();X.moveTo(-1000,y);for(let x=-1000;x<=2200;x+=80)X.lineTo(x,y+Math.sin(x*.01+y)*14);X.lineTo(2200,3000);X.lineTo(-1000,3000);X.fill()});
+ X.fillStyle='#c78a3a';X.fillRect(-1000,sy-30,3200,44);const lc=['#e0642a','#f0a02e','#b8401e','#ffc34a'];for(let k=0;k<40;k++){X.fillStyle=lc[k%4];X.save();X.translate(((k*97)%1300)-100,sy-26+(k%3)*6);X.rotate(k);X.beginPath();X.ellipse(0,0,14,6,0,0,7);X.fill();X.restore()}
+ X.strokeStyle='rgba(40,20,8,.55)';X.lineWidth=7;for(let k=0;k<5;k++){X.beginPath();X.moveTo(100+k*230,sy);X.bezierCurveTo(80+k*230,sy+200,160+k*230,sy+300,120+k*230+Math.sin(k)*60,sy+520);X.stroke()}
+ X.fillStyle='rgba(200,170,130,.35)';for(let k=0;k<50;k++){X.beginPath();X.arc((k*131)%1200-60,sy+80+(k*71)%1100,4+(k%4)*3,0,7);X.fill()}
+ (o.groups||[]).forEach(g=>{const p=C(g.p||0);if(p<=0)return;for(let i=0;i<(g.n||5);i++){const q=C(p*(g.n||5)-i);if(q<=0)continue;const a=i*2.4,rr_=i?26+i*8:0,nx=g.x+Math.cos(a)*rr_*1.4,ny=g.y+Math.sin(a)*rr_*.8;
+   X.fillStyle='rgba(30,15,5,.45)';X.beginPath();X.ellipse(nx,ny,34*q,28*q,0,0,7);X.fill();nutIcon(g.type,nx,ny,sp(q,14,.4)*.95)}
+  if(g.label&&p>.6){docPill(g.label,g.x,g.y+118,30,(p-.6)*2.5,{bg:g.col||'#fff',col:g.tc||'#2a1508'})}});}
