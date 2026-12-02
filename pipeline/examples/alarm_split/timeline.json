@@ -1,0 +1,61 @@
+{
+ "total": 33.82,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.569,
+   "text": "Dad! Your alarm's ringing again... what's it even for?",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 3.819,
+   "t1": 7.826,
+   "text": "Same dad, same Friday. Left: a phone alarm. Right: Memopai.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 8.026,
+   "t1": 11.469,
+   "text": "On Monday, Grandma said: my train gets in Friday at five.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 11.669,
+   "t1": 16.335,
+   "text": "Left Dad set an alarm. Right Dad texted Memopai, a reminder friend in WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 16.535,
+   "t1": 20.661,
+   "text": "Friday, half past four. One phone just says 'Alarm'. The other says why.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 20.861,
+   "t1": 24.596,
+   "text": "Five o'clock. Left, Grandma waits alone. Right, she gets a hug.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 24.896,
+   "t1": 27.832,
+   "text": "An alarm tells you when. Memopai tells you what.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 28.182,
+   "t1": 32.223,
+   "text": "Alarms just ring. Memopai reminds. Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
