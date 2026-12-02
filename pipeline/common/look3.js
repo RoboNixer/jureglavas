@@ -3770,3 +3770,57 @@ function missedCalls3(x,y,s=1,o={}){const p=C(o.p==null?1:o.p);if(p<=0)return;co
  for(let i=0;i<n;i++){const a=C(p*n*1.2-i*.6);if(a<=0)continue;X.save();X.globalAlpha=a;rr(-160,-100+i*92,320,78,22,'rgba(255,255,255,.92)',0);circ(-118,-61+i*92,24,'#e2483d',0);txt('📞',-118,-59+i*92,24,'#fff',0,'400 ');
   X.textAlign='left';txt(o.name||'Dentist 🦷',-82,-74+i*92,24,'#151515',0,'900 ','left');txt('Missed call',-82,-46+i*92,20,'#e2483d',0,'700 ','left');X.restore()}
  X.restore()}
+
+// craft ladder 2026-12-02 22:00 (REMINDER FOR TOMORROW 'ice-cube car'): FROSTY DAWN DRIVEWAY kit
+// frostDrive3(t,{dawn:0..1 (0 = blue hour 08:05 grey-blue, 1 = warmer peach sunrise), gy:ground y (default 1700), neighbour:1})
+//  blue-hour suburb: gradient sky + fading stars + moon, blurred far roofs with lit windows + chimney smoke, frosted hedge,
+//  street lamp still on (glow cone), white frosted lawn with twinkling crystals, pavement, kerb, a neighbour's iced car far back,
+//  a cat on the garden wall. Ground line = o.gy.
+// frostCar3(x,y,s,{t,ice:0..1,clear:0..1 (wiped share of the front side window),smiley:0..1 (the kid's wiped peephole in the rear window),
+//  kid:{mouth,wide,hairc}, col,col2, flip, steam, bounce, spin}) = pcar under a crystalline ice sheet + frost on the roof/bonnet.
+// loyaltyCard3(x,y,s,{rot}) tiny shop card used as a scraper; scraper3(x,y,s,{rot}) proper ice scraper; thermo3(x,y,s,{v:0..1,label})
+function frostDrive3(t,o={}){const gy=o.gy||1700,dw=o.dawn||0;
+ psky(hexmix('#16254a','#3a4f86',dw),hexmix('#4b6aa3','#c99bb0',dw),hexmix('#9db6d8','#ffd2a1',dw),gy-500);
+ X.save();for(let k=0;k<26;k++){const a=(1-dw)*(.4+.6*Math.abs(Math.sin(t*1.5+k)));X.globalAlpha=a*.8;circ(rnd(k+3)*1400-160,rnd(k+9)*700+40,2+rnd(k)*3,'#ffffff',0)}X.restore();
+ glow(880,360,160,'230,240,255',.35*(1-dw*.6));circ(880,360,48,'#f4f6ff',0);circ(900,350,44,hexmix('#3a4f86','#c99bb0',dw),0);
+ pblur(3,()=>{for(let k=0;k<7;k++)snowRoof(-300+k*240,gy-470,190,200+rnd(k+4)*110,['#8d7fa8','#7a8fb5','#a38c8c','#8aa0a8'][k%4],t,k)});
+ // frosted hedge + garden wall with a cat
+ X.fillStyle='#3d5d62';X.beginPath();X.moveTo(-3000,gy-260);for(let x=-600;x<=1700;x+=60)X.lineTo(x,gy-300-Math.abs(Math.sin(x*.05))*40);X.lineTo(5000,gy-260);X.lineTo(5000,gy-200);X.lineTo(-3000,gy-200);X.fill();
+ X.save();X.globalAlpha=.55;X.fillStyle='#e8f1ff';for(let x=-600;x<=1700;x+=34)ell(x,gy-292-Math.abs(Math.sin(x*.05))*40,22,8,'#e8f1ff',0);X.restore();
+ rr(-3000,gy-220,8000,90,0,'#9a8a86',0);for(let k=-30;k<60;k++)rr(k*90+(k%2)*45,gy-220,86,42,3,'rgba(0,0,0,.07)',0);rr(-3000,gy-226,8000,14,4,'#eef4ff',0);
+ if(o.cat!==0){const cx=180,cy=gy-226,tw=Math.sin(t*2)*.4;X.save();X.translate(cx,cy);ell(0,-30,46,30,'#2b2b33',0);circ(38,-62,24,'#2b2b33',0);path(()=>{X.moveTo(24,-80);X.lineTo(30,-104);X.lineTo(42,-82)},'#2b2b33',0);path(()=>{X.moveTo(44,-80);X.lineTo(56,-102);X.lineTo(60,-76)},'#2b2b33',0);
+  const bl=(Math.sin(t*1.3)>.95)?1:0;if(!bl){circ(34,-64,4,'#ffd23f',0);circ(48,-64,4,'#ffd23f',0)}X.strokeStyle='#2b2b33';X.lineWidth=10;X.lineCap='round';X.beginPath();X.moveTo(-40,-24);X.quadraticCurveTo(-80,0+tw*30,-70,40);X.stroke();X.restore()}
+ // neighbour's iced car far back
+ if(o.neighbour!==0)pblur(2,()=>frostCar3(-120,gy-180,.42,{t,ice:1,col:'#4a6fb0',col2:'#355590'}));
+ // street lamp
+ const lx=960;rr(lx-10,gy-900,20,720,6,'#2a2f3d',0);path(()=>{X.moveTo(lx,gy-900);X.quadraticCurveTo(lx,gy-960,lx-80,gy-960)},null,14);rr(lx-130,gy-975,100,34,12,'#2a2f3d',0);
+ const la=1-dw*.7;glow(lx-80,gy-930,260,'255,214,140',.55*la);X.save();X.globalAlpha=.12*la;path(()=>{X.moveTo(lx-120,gy-945);X.lineTo(lx-380,gy);X.lineTo(lx+220,gy);X.lineTo(lx-40,gy-945);X.closePath()},'#ffd98a',0);X.restore();
+ // frosted lawn + pavement + kerb + road
+ const lg=X.createLinearGradient(0,gy-140,0,gy+40);lg.addColorStop(0,'#cfdcef');lg.addColorStop(1,'#e9f0fa');X.fillStyle=lg;X.fillRect(-3000,gy-140,8000,180);
+ rr(-3000,gy+30,8000,26,0,'#b9c3d1',0);const rg=X.createLinearGradient(0,gy+56,0,gy+700);rg.addColorStop(0,'#7f8899');rg.addColorStop(1,'#5f6778');X.fillStyle=rg;X.fillRect(-3000,gy+56,8000,1200);
+ X.save();X.globalAlpha=.25;for(let k=0;k<30;k++)ell(-400+k*80,gy+150+rnd(k)*300,40+rnd(k+1)*60,6,'#dfe8f5',0);X.restore();
+ for(let k=0;k<40;k++){const a=Math.max(0,Math.sin(t*3+k*1.7));if(a>.6){const sx=rnd(k+11)*1300-100,sy=gy-120+rnd(k+21)*150;X.save();X.globalAlpha=(a-.6)*2.4;line([[sx-9,sy],[sx+9,sy]],3,'#fff');line([[sx,sy-9],[sx,sy+9]],3,'#fff');X.restore()}}}
+function iceSheet(a,t,seed=0){if(a<=0)return;X.save();X.globalAlpha=a;const g=X.createLinearGradient(-300,-480,300,-260);g.addColorStop(0,'#eef6ff');g.addColorStop(.5,'#cfe2f6');g.addColorStop(1,'#f6fbff');X.fillStyle=g;X.fillRect(-500,-520,1000,300);
+ X.strokeStyle='rgba(255,255,255,.9)';X.lineWidth=3;for(let k=0;k<26;k++){const cx=-300+rnd(k+seed)*600,cy=-460+rnd(k+seed+40)*200,r=10+rnd(k+seed+7)*26;for(let j=0;j<3;j++){const an=j*Math.PI/3+rnd(k)*.5;X.beginPath();X.moveTo(cx-Math.cos(an)*r,cy-Math.sin(an)*r);X.lineTo(cx+Math.cos(an)*r,cy+Math.sin(an)*r);X.stroke()}}
+ X.strokeStyle='rgba(150,180,215,.45)';X.lineWidth=2;for(let k=0;k<14;k++){const cx=-300+rnd(k+seed+90)*600,cy=-470+rnd(k+seed+60)*200;X.beginPath();X.moveTo(cx,cy);X.lineTo(cx+40*Math.cos(k),cy+30*Math.sin(k*2));X.lineTo(cx+70*Math.cos(k*1.3),cy+10);X.stroke()}X.restore()}
+function frostCar3(x,y,s,o={}){const t=o.t||0,ice=o.ice==null?1:o.ice,clr=o.clear||0,sm_=o.smiley||0,fl=o.flip?-1:1;
+ pcar(x,y,s,{t,col:o.col||'#d8452f',col2:o.col2||'#a93322',flip:o.flip,spin:o.spin,bounce:o.bounce,steam:o.steam,driver:o.driver});
+ if(o.kid)kidInCar(x,y-(o.bounce?Math.abs(Math.sin(t*9))*6:0),s,Object.assign({flip:o.flip},o.kid));
+ X.save();X.translate(x,y);X.scale(s*fl,s);
+ const RW=()=>{X.moveTo(-270,-265);X.lineTo(-195,-440);X.lineTo(-20,-440);X.lineTo(-20,-265);X.closePath()},FW=()=>{X.moveTo(10,-265);X.lineTo(10,-440);X.lineTo(150,-440);X.lineTo(285,-265);X.closePath()};
+ // rear window ice with an optional wiped peephole (the kid's face shows through)
+ X.save();X.beginPath();RW();if(sm_>0){X.moveTo(-130+92*sm_,-322);X.arc(-130,-322,92*sm_,0,Math.PI*2,true)}X.clip('evenodd');iceSheet(ice,t,1);X.restore();
+ if(sm_>0&&ice>0){X.save();X.globalAlpha=ice*.9;X.strokeStyle='rgba(255,255,255,.95)';X.lineWidth=10;X.beginPath();X.arc(-130,-322,92*sm_,0,7);X.stroke();X.restore()}
+ // front window ice, wiped from the top down by o.clear
+ X.save();X.beginPath();FW();X.clip();X.beginPath();X.rect(-100,-460+clr*200,500,400);X.clip();iceSheet(ice,t,5);
+ if(clr>0&&clr<1){X.globalAlpha=ice;line([[0,-460+clr*200],[300,-460+clr*200]],8,'#ffffff')}X.restore();
+ // frost on roof + bonnet + mirror sparkle
+ if(ice>0){X.save();X.globalAlpha=ice*.95;path(()=>{X.moveTo(-210,-470);X.quadraticCurveTo(-200,-492,-170,-492);X.lineTo(150,-492);X.quadraticCurveTo(185,-492,205,-468);X.lineTo(195,-458);X.lineTo(-205,-458);X.closePath()},'#f2f8ff',0);
+  rr(300,-280,150,22,10,'#f2f8ff',0);rr(-450,-280,140,22,10,'#f2f8ff',0);for(let k=0;k<5;k++)ell(-400+k*190,-268,40,7,'#f7fbff',0);
+  for(let k=0;k<8;k++){const a=Math.max(0,Math.sin(t*4+k*2.1));if(a>.7){const sx=-250+rnd(k+3)*520,sy=-470+rnd(k+5)*200;X.globalAlpha=ice*(a-.7)*3;line([[sx-10,sy],[sx+10,sy]],3,'#fff');line([[sx,sy-10],[sx,sy+10]],3,'#fff')}}X.restore()}
+ X.restore()}
+function loyaltyCard3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);rr(-55,-34,110,68,10,o.col||'#ffcc33',5);rr(-55,-14,110,16,0,'#e2533d',0);txt('★ CLUB',0,20,20,'#151515',0,'900 ');X.restore()}
+function scraper3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);rr(-14,0,28,120,12,o.col||'#1f8fff',5);path(()=>{X.moveTo(-70,0);X.lineTo(70,0);X.lineTo(40,-60);X.lineTo(-40,-60);X.closePath()},o.col||'#1f8fff',5);line([[-62,-4],[62,-4]],6,'#bfe4ff');X.restore()}
+function thermo3(x,y,s=1,o={}){const v=C(o.v==null?.3:o.v);X.save();X.translate(x,y);X.scale(s,s);rr(-40,-330,80,360,40,'#ffffff',8);circ(0,40,64,'#ffffff',8);
+ const lvl=-300+(1-v)*280;rr(-18,lvl,36,40-lvl+20,18,'#3aa0ff',0);circ(0,40,44,'#3aa0ff',0);for(let k=0;k<6;k++)line([[22,-280+k*50],[34,-280+k*50]],5,'#151515');
+ if(o.label)txt(o.label,0,150,64,'#ffffff',12,'900 ');X.restore()}
