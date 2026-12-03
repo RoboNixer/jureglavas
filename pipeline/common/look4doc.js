@@ -355,3 +355,41 @@ function docSoil(t,o={}){const sy=o.surf||700;docBg('#ffcf8a','#ffe2b0','#ffe2b0
  (o.groups||[]).forEach(g=>{const p=C(g.p||0);if(p<=0)return;for(let i=0;i<(g.n||5);i++){const q=C(p*(g.n||5)-i);if(q<=0)continue;const a=i*2.4,rr_=i?26+i*8:0,nx=g.x+Math.cos(a)*rr_*1.4,ny=g.y+Math.sin(a)*rr_*.8;
    X.fillStyle='rgba(30,15,5,.45)';X.beginPath();X.ellipse(nx,ny,34*q,28*q,0,0,7);X.fill();nutIcon(g.type,nx,ny,sp(q,14,.4)*.95)}
   if(g.label&&p>.6){docPill(g.label,g.x,g.y+118,30,(p-.6)*2.5,{bg:g.col||'#fff',col:g.tc||'#2a1508'})}});}
+
+// ---- v7 (2026-12-03 octopus reel, pipeline/examples/octopus_doc/) ----
+// docAquaLab(t,{inside:fn(t),x0,x1,y0,y1,sign}) dark aquarium research room: tiled wall, pipes, gauges, a huge lit tank window (inside = draw
+// the tank life in world coords, clipped), rock den, kelp, bubbles, keeper walkway with a rail. Keepers stand on the walkway (feet y≈1780).
+function docAquaLab(t,o={}){docBg('#04121f','#082a40','#0d3d57');const x0=o.x0??60,x1=o.x1??1020,y0=o.y0??430,y1=o.y1??1330;
+ X.save();for(let x=-600;x<1700;x+=120)for(let y=-200;y<1500;y+=120)rr(x,y,112,112,6,'rgba(30,110,150,.18)',0);
+ rr(-600,330,2400,24,12,'#5d7380',5);rr(-600,378,2400,14,7,'#46606e',4);for(const px of [-200,1240]){rr(px,330,26,1100,12,'#5d7380',5)}
+ for(const [gx,gy] of [[-120,520],[1180,560]]){circ(gx,gy,40,'#e8eef2',6);X.strokeStyle='#d33';X.lineWidth=5;X.beginPath();X.moveTo(gx,gy);X.lineTo(gx+Math.cos(t*.8)*26,gy+Math.sin(t*.8)*26);X.stroke()}
+ X.beginPath();X.roundRect(x0,y0,x1-x0,y1-y0,34);X.save();X.clip();
+ const g=X.createLinearGradient(0,y0,0,y1);g.addColorStop(0,'#2a9cc4');g.addColorStop(1,'#07304a');X.fillStyle=g;X.fillRect(x0,y0,x1-x0,y1-y0);
+ X.globalCompositeOperation='lighter';for(let i=0;i<6;i++){const rx=x0+40+i*170+Math.sin(t*.5+i)*30;const gg=X.createLinearGradient(0,y0,0,y1);gg.addColorStop(0,'rgba(170,240,255,.2)');gg.addColorStop(1,'rgba(170,240,255,0)');X.fillStyle=gg;X.beginPath();X.moveTo(rx,y0);X.lineTo(rx+60,y0);X.lineTo(rx+200,y1);X.lineTo(rx+80,y1);X.fill()}X.globalCompositeOperation='source-over';
+ for(let i=0;i<9;i++){const kx=x0+30+i*115,h=220+(i*71)%200;X.strokeStyle=i%2?'#1f6b4a':'#2b8a58';X.lineWidth=14;X.lineCap='round';X.beginPath();X.moveTo(kx,y1);for(let j=1;j<=6;j++)X.lineTo(kx+Math.sin(t*1.2+i+j*.6)*12*j/3,y1-h*j/6);X.stroke()}
+ for(const [rx,ry,r] of [[x0+120,y1-10,150],[x1-150,y1,170],[540,y1+40,200]]){ell(rx,ry,r,r*.6,'#24414f',6);ell(rx-r*.25,ry-r*.3,r*.45,r*.15,'rgba(150,210,235,.18)',0)}
+ for(let i=0;i<10;i++){const by=y1-((t*80+i*97)%(y1-y0));circ(x0+90+(i*89)%(x1-x0-160)+Math.sin(t*2+i)*8,by,5+(i%3)*3,'rgba(220,250,255,.5)',2)}
+ if(o.inside)o.inside(t);
+ X.restore();rr(x0,y0,x1-x0,y1-y0,34,null,16);X.fillStyle='rgba(255,255,255,.12)';X.fillRect(x0+40,y0+40,16,y1-y0-80);
+ X.fillStyle='#091722';X.fillRect(-600,y1+12,2400,900);rr(-600,y1+12,2400,20,8,'#6f8796',5);for(let x=-560;x<1700;x+=180)rr(x,y1+32,10,90,4,'#4a5d68',0);rr(-600,y1+118,2400,14,6,'#6f8796',4);
+ if(o.sign!==0){rr(x0+30,y0-80,330,62,14,'#0f3346',5);X.font="800 28px Inter,'Noto Color Emoji'";X.fillStyle='#bfe9ff';X.textAlign='center';X.textBaseline='middle';X.fillText('🐙 RESEARCH TANK 3',x0+195,y0-48)}
+ X.restore()}
+// octopus(x,y,s,{t,col,look:[x,y],bar:0..1 (dark eye bar = annoyed),happy,reach:-1..1 (arms toward left/right),jet:0..1,jetTo:[dx,dy] local,blink})
+function octopus(x,y,s=1,o={}){const t=o.t||0,col=o.col||'#e0604f',dk='#9e3236',bar=C(o.bar||0),re=o.reach||0;X.save();X.translate(x,y);X.scale(s,s);X.lineCap='round';X.lineJoin='round';
+ const arms=[];for(let i=0;i<8;i++){const a0=Math.PI-(i+.5)/8*Math.PI;const pts=[[-63+i*18,-10]];let a=a0,px=pts[0][0],py=pts[0][1];
+  for(let j=1;j<=11;j++){a+=Math.sin(t*1.8+i*1.3+j*.5)*.08+(j>7?(i<4?-.22:.22):0)+re*.05*(i<4?(re<0?-1:1):(re>0?-1:1))*(j<6?1:0);const L=24*(1+Math.abs(re)*.25*((re<0)==(i<4)?1:0));px+=Math.cos(a)*L;py+=Math.sin(a)*L*.85;pts.push([px,py])}arms.push(pts)}
+ for(const pass of [0,1])for(const pts of arms){for(let j=1;j<pts.length;j++){const w=30*(1-j/pts.length)+5;X.strokeStyle=pass?col:O;X.lineWidth=pass?w:w+12;X.beginPath();X.moveTo(pts[j-1][0],pts[j-1][1]);X.lineTo(pts[j][0],pts[j][1]);X.stroke()}}
+ for(const pts of arms)for(let j=3;j<pts.length-1;j+=2)circ(pts[j][0],pts[j][1]+6,6*(1-j/12)+2,'#ffd0c4',0);
+ const wob=Math.sin(t*1.6)*6;X.save();X.translate(0,-70);X.rotate(Math.sin(t*1.1)*.05);
+ ell(0,-70+wob*.3,118,150+wob,col,8);ell(-40,-130,34,22,'rgba(255,220,210,.35)',0,-.5);for(let k=0;k<7;k++)circ(-60+k*22,-30+(k%2)*24,6,dk,0);
+ const lk=o.look||[0,0],bl=o.blink&&((t*.7)%3<.12);for(const ex of [-46,46]){circ(ex,40,30,'#fff6e8',7);if(bl)path(()=>{X.moveTo(ex-22,40);X.lineTo(ex+22,40)},null,6);else{rr(ex-16+lk[0]*9,34+lk[1]*7,32,13,6,'#111',0)}
+  if(bar>0){X.globalAlpha=bar;rr(ex-38,4,76,22,10,'#3a0f14',0);X.globalAlpha=1}}
+ if(o.happy)path(()=>X.arc(0,92,20,.25,Math.PI-.25),null,7);
+ // funnel (siphon) on the right side
+ ell(104,78,26,18,dk,6,-.4);X.restore();
+ if(o.jet>0){const p=C(o.jet),to=o.jetTo||[700,-200],fx0=104,fy0=8;X.save();for(let k=0;k<26;k++){const q=k/25*p;const bx=fx0+to[0]*q,by=fy0+to[1]*q-Math.sin(q*Math.PI)*90;circ(bx+Math.sin(t*20+k)*4,by,14+9*Math.sin(q*Math.PI),'rgba(200,240,255,.8)',0)}
+  if(p>.95)for(let k=0;k<10;k++){const a=k/10*7+t*3;circ(fx0+to[0]+Math.cos(a)*(30+(k%3)*18),fy0+to[1]+Math.sin(a)*(30+(k%3)*18),7,'rgba(220,250,255,.85)',0)}X.restore()}
+ X.restore()}
+// keeperStick3(x,y,s) a bristly scrub stick (hold in holdR); keeperFish3(x,y,s) a herring held by the tail
+function keeperStick3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);rr(-6,-10,12,200,6,'#8a5a34',5);X.translate(0,190);rr(-30,0,60,26,6,'#5a3a22',5);X.strokeStyle='#2a2a2a';X.lineWidth=4;for(let k=-5;k<=5;k++){X.beginPath();X.moveTo(k*5,26);X.lineTo(k*6,58);X.stroke()}X.restore()}
+function keeperFish3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate((o.rot||0)+Math.sin((o.t||0)*6)*.15);X.scale(s,s);path(()=>{X.moveTo(0,0);X.lineTo(-18,-20);X.lineTo(18,-20);X.closePath()},'#9fb4c4',5);ell(0,60,22,62,'#b9cbd8',6);circ(-6,100,5,'#111',0);X.restore()}

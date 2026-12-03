@@ -3943,3 +3943,38 @@ function lounge3(t,o={}){const n=o.night,d=o.dawn,hz=1440;
  // calendar
  feltCal3(540,500,.95,Object.assign({t},o.cal||{}));
  if(n){X.save();X.fillStyle='rgba(20,10,40,.18)';X.fillRect(-3000,-3000,8000,6000);X.restore()}}
+
+// ---- Fish-tank kit (2026-12-03 10:00 FUN FACT octopus, pipeline/examples/octopus_doc/) ----
+// fishTank3(x,y,s,{t,murk:0..1,snorkel,eyes,happy,sparkle:0..1,fishX,fishY,flip,lid}) home aquarium on a wooden cabinet; (x,y) = top of the cabinet (tank bottom).
+// murk = algae green (only two eyes show when eyes:1), snorkel = the fish's yellow snorkel pokes out of the surface (sight gag).
+function fishTank3(x,y,s=1,o={}){const t=o.t||0,m=C(o.murk||0),W=460,H=300;X.save();X.translate(x,y);X.scale(s,s);
+ gshadow(0,236,300,.3);rr(-250,0,500,236,14,'#7a5236',7);rr(-230,26,220,190,10,'#8d6242',5);rr(10,26,220,190,10,'#8d6242',5);circ(-30,120,9,'#d9b26a',4);circ(30,120,9,'#d9b26a',4);
+ const fx=o.fishX!=null?o.fishX:Math.sin(t*.9)*120,fy=o.fishY!=null?o.fishY:-165+Math.sin(t*1.7)*12,ff=o.flip!=null?(o.flip?-1:1):(Math.cos(t*.9)>0?1:-1);
+ X.save();X.beginPath();X.roundRect(-W/2,-H,W,H,14);X.clip();
+ const wg=X.createLinearGradient(0,-H,0,0);wg.addColorStop(0,hexmix('#8fe0f5','#6f8f2a',m));wg.addColorStop(1,hexmix('#2f8fc0','#34501a',m));X.fillStyle=wg;X.fillRect(-W/2,-H,W,H);
+ X.globalCompositeOperation='lighter';for(let i=0;i<3;i++){const rx=-180+i*150+Math.sin(t*.6+i)*20;X.fillStyle=`rgba(200,250,255,${.12*(1-m)})`;X.beginPath();X.moveTo(rx,-H);X.lineTo(rx+40,-H);X.lineTo(rx+110,0);X.lineTo(rx+40,0);X.fill()}X.globalCompositeOperation='source-over';
+ for(let i=0;i<42;i++)circ(-W/2+6+i*11.2,-12+(i%3)*5,9,['#f2c94c','#e86a5a','#6fcf97','#f7f1e3'][i%4],0);
+ for(let i=0;i<5;i++){const px=-195+i*92;X.strokeStyle=i%2?'#2f9e5a':'#41b56b';X.lineWidth=13;X.lineCap='round';X.beginPath();X.moveTo(px,-12);for(let j=1;j<=5;j++)X.lineTo(px+Math.sin(t*1.5+i+j*.7)*11*j/3,-12-j*(28+i%3*6));X.stroke()}
+ rr(110,-125,96,114,6,'#c4ae90',5);for(let k=0;k<3;k++)rr(110+k*37,-148,22,26,3,'#c4ae90',4);rr(142,-62,32,52,14,'#3a2a1a',0);
+ for(let i=0;i<6;i++){const by=-((t*70+i*55)%H);circ(-150+(i%2)*14+Math.sin(t*3+i)*5,by,5+(i%3)*2,'rgba(255,255,255,.55)',2)}
+ // the fish 'Captain' (orange, white stripes)
+ X.save();X.translate(fx,fy);X.scale(ff,1);const wag=Math.sin(t*9)*.3;
+ X.save();X.translate(-44,0);X.rotate(wag);path(()=>{X.moveTo(0,0);X.lineTo(-42,-32);X.quadraticCurveTo(-30,0,-42,32);X.closePath()},'#ff7b2e',6);X.restore();
+ path(()=>{X.moveTo(-14,-28);X.quadraticCurveTo(4,-60,26,-26)},'#ff7b2e',5);ell(0,0,54,35,'#ff8c38',6);rr(-20,-31,11,62,5,'#fff',0);rr(8,-33,9,66,5,'#fff',0);
+ circ(28,-9,13,'#fff',4);circ(31,-9,6,'#111',0);if(o.happy)path(()=>X.arc(38,10,9,.2,Math.PI-.2),null,4);else path(()=>{X.moveTo(32,15);X.lineTo(46,12)},null,4);
+ if(o.snorkel){rr(16,-24,30,28,9,'rgba(190,235,255,.75)',4)}
+ X.restore();
+ if(m>0){X.fillStyle=`rgba(64,104,26,${.9*m})`;X.fillRect(-W/2,-H,W,H);for(let i=0;i<34;i++)circ(-W/2+(i*53)%W,-H+((i*97+t*6)%H),6+(i%4)*4,`rgba(34,70,14,${.55*m})`,0);
+  for(let i=0;i<10;i++)ell(-W/2+(i*47)%W,-H+30+(i*61)%(H-40),22,9,`rgba(120,160,40,${.5*m})`,0,i);
+  if(o.eyes){const ex=fx+ff*28;circ(ex,fy-9,15,'#fff',4);circ(ex+ff*3,fy-9,7,'#111',0)}}
+ X.fillStyle='rgba(255,255,255,.2)';X.fillRect(-W/2,-H,W,24);
+ X.restore();
+ if(o.snorkel){const sx=fx+ff*12,top=-H-50;X.strokeStyle=O;X.lineWidth=17;X.lineCap='round';X.beginPath();X.moveTo(sx,Math.min(fy-20,-H+60));X.lineTo(sx,top);X.lineTo(sx+ff*22,top-14);X.stroke();X.strokeStyle='#ffd23f';X.lineWidth=10;X.stroke();
+  for(let k=0;k<3;k++){const ph=(t*1.6+k/3)%1;circ(sx+ff*26+ph*10,top-24-ph*50,4+ph*6,`rgba(255,255,255,${.8*(1-ph)})`,0)}}
+ rr(-W/2,-H,W,H,14,null,9);X.fillStyle='rgba(255,255,255,.25)';X.fillRect(-W/2+18,-H+30,10,H-60);
+ if(o.lid!==0){rr(20,-H-24,W/2+2,28,8,'#3b3f4a',6);rr(60,-H-14,120,10,4,'#fff6c8',0)}
+ if(o.sparkle){const p=o.sparkle;for(let i=0;i<7;i++){const a=(t*2+i)%1,sx=-180+i*60,sy=-60-(i*67)%220;X.save();X.translate(sx,sy);X.rotate(t+i);X.globalAlpha=p*Math.sin(a*Math.PI);X.fillStyle='#fff';X.beginPath();for(let k=0;k<8;k++){const r=k%2?5:18;X.lineTo(Math.cos(k*Math.PI/4)*r,Math.sin(k*Math.PI/4)*r)}X.fill();X.restore()}}
+ X.restore()}
+// fishNet3(x,y,s,{rot}) aquarium net (draw in holdR); bucket3(x,y,s,{murk}) bucket of tank water
+function fishNet3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);rr(-6,-10,12,190,6,'#3fa0d8',5);X.save();X.translate(0,180);ell(0,40,46,44,'rgba(255,255,255,.35)',6);X.strokeStyle='rgba(30,40,60,.5)';X.lineWidth=2;for(let k=-3;k<=3;k++){X.beginPath();X.moveTo(k*12,4);X.lineTo(k*12,80);X.stroke()}X.restore();X.restore()}
+function bucket3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);gshadow(0,0,90,.25);path(()=>{X.moveTo(-70,-120);X.lineTo(70,-120);X.lineTo(55,0);X.lineTo(-55,0);X.closePath()},'#e8505b',7);ell(0,-120,70,16,o.murk?'#5c7a2a':'#7fd6f0',6);path(()=>{X.moveTo(-66,-118);X.quadraticCurveTo(0,-210,66,-118)},null,6);X.restore()}
