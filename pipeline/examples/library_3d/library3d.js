@@ -1,4 +1,4 @@
-// ===== KIT v14 (2026-12-03 16:00 POLICEMAN 'library book returned early'): LIBRARY set + librarian/reader cast + book props =====
+// ===== KIT v15 (2026-12-03 16:00 POLICEMAN 'library book returned early'): LIBRARY set + librarian/reader cast + book props =====
 // LIB set at x=700 (local coords): back wall z=-6 with two tall arched snowy windows, wall-to-wall bookshelves (instanced coloured books),
 // RETURNS desk at z=-2.6 (librarian stands behind at z=-3.3 facing +z, visitor in front at z≈-1.6 facing -z), entrance double door in the LEFT wall (x=-6.9, z=1.2),
 // reading tables with green banker lamps, pendant lights, globe, ladder, book trolley, sleeping library cat on the desk, QUIET PLEASE sign, clock 10:00.
