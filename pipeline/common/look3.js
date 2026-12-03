@@ -4215,3 +4215,38 @@ function stopwatch3(x,y,s,sec,o={}){X.save();X.translate(x,y);X.scale(s,s);rr(-1
 function stopStrip3(n,label,sec,a=1){if(a<=0)return;X.save();X.setTransform(1,0,0,1,0,0);X.globalAlpha=C(a);X.shadowColor='rgba(0,0,0,.35)';X.shadowBlur=20;rr(170,300,740,96,48,'#ffffff',0);X.shadowColor='transparent';
  for(let i=1;i<=4;i++){const x=180+i*58,on=i<=n;circ(x,348,24,on?'#25d366':'#e5e7eb',0);txt(String(i),x,350,28,on?'#ffffff':'#9ca3af',0,'900 ')}
  txt(label,500,350,34,'#1b1b1f',0,'900 ','left');stopwatch3(840,350,.62,sec);X.restore()}
+
+// ===== craft ladder 2026-12-03 22:00 (Christmas wheat kit, example pipeline/examples/wheat_kinetic/) =====
+// wheatDish3(x,y,s,{t,grow:0..1,onion:0|1,ribbon:0|1,seeds:0..1,water:0..1,soil:1}): shallow ceramic dish (x,y = rim centre) with
+// Christmas wheat that grows from bare seeds (grow 0) to a tall green tuft (grow 1); onion = a sad bunch of shop spring onions instead;
+// ribbon = red-white-blue tricolour ribbon tied round the tuft; seeds = seed grains falling in; water = water drops.
+function wheatDish3(x,y,s=1,o={}){const t=o.t||0,g=C(o.grow||0);X.save();X.translate(x,y);X.scale(s,s);
+ X.save();X.globalAlpha=.22;X.fillStyle='#000';X.beginPath();X.ellipse(0,70,230,34,0,0,7);X.fill();X.restore();
+ // dish body
+ X.fillStyle='#f4efe6';X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.moveTo(-200,0);X.quadraticCurveTo(-190,70,-120,72);X.lineTo(120,72);X.quadraticCurveTo(190,70,200,0);X.closePath();X.fill();X.stroke();
+ X.fillStyle='#2e6fb5';for(let k=-3;k<=3;k++){X.beginPath();X.arc(k*50,38,9,0,7);X.fill()}
+ // soil / seeds bed
+ X.fillStyle=o.onion?'#f4efe6':(o.soil===0?'#e8d9a8':'#d9b45a');X.beginPath();X.ellipse(0,0,200,30,0,0,7);X.fill();X.stroke();
+ if(!o.onion){X.fillStyle='#b8862e';for(let k=0;k<70;k++){const a=k*2.399,rr_=Math.sqrt(k/70)*180;X.beginPath();X.ellipse(Math.cos(a)*rr_,Math.sin(a)*rr_*.14,7,4,a,0,7);X.fill()}}
+ // blades
+ if(g>0&&!o.onion){const n=70;for(let k=0;k<n;k++){const u=(k*.6180339)%1,bx=(u-.5)*330,h=(260+((k*37)%90))*g*(o.ribbon?1:1),sw=Math.sin(t*1.6+k*.7)*14*g;
+   X.strokeStyle=k%3?'#4caf50':'#7bd36a';X.lineWidth=7;X.lineCap='round';X.beginPath();X.moveTo(bx,0);X.quadraticCurveTo(bx*0.85+sw*.4,-h*.55,bx*.7+sw,-h);X.stroke()}
+  if(o.ribbon&&g>.6){const ry=-110*g;X.fillStyle='#d8262e';X.fillRect(-150,ry-14,300,12);X.fillStyle='#fff';X.fillRect(-150,ry-2,300,12);X.fillStyle='#1f4fa8';X.fillRect(-150,ry+10,300,12);
+   X.save();X.translate(0,ry+4);for(const sd of[-1,1]){X.fillStyle='#d8262e';X.beginPath();X.moveTo(0,0);X.quadraticCurveTo(sd*70,-60,sd*80,-10);X.quadraticCurveTo(sd*60,20,0,0);X.fill();X.strokeStyle='#151515';X.lineWidth=4;X.stroke()}circ(0,0,14,'#d8262e',4);X.restore()}}
+ // spring onions gag: a shop bunch standing upright, big white bulbs with roots, rubber band, price sticker
+ if(o.onion){X.save();X.translate(0,-10);for(let k=0;k<6;k++){const bx=(k-2.5)*30,lean=(k-2.5)*.07+Math.sin(t*1.2+k)*.02;X.save();X.translate(bx,0);X.rotate(lean);
+   X.strokeStyle='#4d7a22';X.lineWidth=16;X.lineCap='round';X.beginPath();X.moveTo(0,-60);X.lineTo(k%2?14:-14,-330+(k%3)*30);X.stroke();
+   X.strokeStyle='#76a83a';X.lineWidth=6;X.beginPath();X.moveTo(-2,-70);X.lineTo(k%2?10:-12,-300+(k%3)*30);X.stroke();
+   X.strokeStyle='#e9e2c8';X.lineWidth=3;for(let q=-2;q<=2;q++){X.beginPath();X.moveTo(q*3,8);X.lineTo(q*8,30);X.stroke()}
+   X.fillStyle='#fbf8ef';X.strokeStyle='#151515';X.lineWidth=5;X.beginPath();X.moveTo(-12,-70);X.quadraticCurveTo(-24,-10,0,8);X.quadraticCurveTo(24,-10,12,-70);X.closePath();X.fill();X.stroke();X.restore()}
+  rr(-95,-120,190,22,8,'#c0392b',4);
+  X.save();X.translate(110,-170);X.rotate(.2);rr(-62,-32,124,64,14,'#ffd23f',5);txt('€0.99',0,2,30,'#151515',0,'900 ');X.restore();X.restore()}
+ // seeds falling / water
+ if(o.seeds>0&&o.seeds<1){X.fillStyle='#b8862e';for(let k=0;k<26;k++){const u=(o.seeds*2.2+k/26)%1;X.beginPath();X.ellipse(-40+(k%7)*14+Math.sin(k)*10,-300+u*290,6,4,k,0,7);X.fill()}}
+ if(o.water>0&&o.water<1){X.fillStyle='#5ab4ff';for(let k=0;k<14;k++){const u=(o.water*2.6+k/14)%1;X.beginPath();X.ellipse(-60+(k%5)*30,-260+u*250,6,10,0,0,7);X.fill()}}
+ X.restore()}
+// seedBag3(x,y,s,{open,rot}): small paper bag of wheat seeds 'PŠENICA · WHEAT'
+function seedBag3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ X.fillStyle='#e7c98f';X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.moveTo(-70,-90);X.lineTo(70,-90);X.lineTo(80,90);X.lineTo(-80,90);X.closePath();X.fill();X.stroke();
+ X.fillStyle='#c9a768';X.fillRect(-70,-90,140,26);X.strokeRect(-70,-90,140,26);
+ txt('🌾',0,0,56,'#000',0,'');txt('WHEAT',0,58,24,'#5a3a12',0,'900 ');if(o.open){X.fillStyle='#b8862e';for(let k=0;k<6;k++){X.beginPath();X.ellipse(-30+k*12,-96,6,4,k,0,7);X.fill()}}X.restore()}
