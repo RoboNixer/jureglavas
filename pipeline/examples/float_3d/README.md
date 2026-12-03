@@ -1,0 +1,7 @@
+# float_3d: 'IN THIS TOWN' #6 (2026-12-03 12:00): every time you forget something, you FLOAT for an hour. Dad forgets the milk every day.
+Feature shown: plain ONE-OFF reminder for yourself ('Today at 5, remind me: buy milk on the way home') -> 17:00 ping right outside the shop -> he buys it. Kid line (Zoe) at 0.05 s, bright DAY town, ~37 s. Callback: Grandpa floats on purpose with a cup of tea.
+Build: build3d.sh concatenates `lib3d.js stage3d.js home3d.js police3d.js town3d.js cloud3d.js shrink3d.js stone3d.js float3d.js scenes3d.js` (copy three.min.js from npm three@0.149.0).
+- float3d.js (kit v12): `floaty(c,{...P opts, h, ph, calm, sit})` = P() + lift h units with balloon bob, sway/tilt, dangling legs, flailing arms (calm = relaxed, sit = cross-legged in the air); `SHOP3` corner-shop facade on the left house at town z=-20 (front x=793.12 faces +x, green 'SHOP 🥛' sign, striped awning, window of milk cartons, 'MILK €1' A-board, fruit crates); `MILK3` milk carton prop (`pinTo(MILK3,c,'R')`), `mkMilk(par,s)`; cast DAD5 (ginger curls + beard, green raincoat), ZOE (kid, red hoodie, dark bun). begin3d resets the tilt/rotation floaty leaves on characters and hides MILK3.
+- cues.py: `fwip()` our own slide-whistle float-up gag, `thud()` landing, `sip()`.
+- GOTCHA (facing): a character faces its local +z at ry 0; ry ≈ atan2(camX-x, camZ-z) turns it to the camera. Head `hx` positive tilts the face down a little; keep |hx| ≤ .15 for a kid talking to camera.
+- GOTCHA: in cues.py never name a variable `L` (score_core's T() uses it).
