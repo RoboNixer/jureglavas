@@ -1,0 +1,68 @@
+{
+ "total": 35.25,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.225,
+   "text": "Eighty today... and not one phone call.",
+   "tag": "h0",
+   "voice": "him"
+  },
+  {
+   "t0": 3.475,
+   "t1": 6.809,
+   "text": "Same Sunday, twice. The family group chat, or Memopai.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 7.009,
+   "t1": 11.421,
+   "text": "On Friday you wrote in the group: Sunday is Grandpa's eightieth, everyone call him!",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 11.621,
+   "t1": 13.697,
+   "text": "Two hundred memes later, nobody saw it.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 13.897,
+   "t1": 19.31,
+   "text": "Or you text Memopai, a reminder friend in WhatsApp, to remind the kids. Each taps Accept once.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 19.51,
+   "t1": 22.973,
+   "text": "Sunday, ten o'clock. Both kids get a ping... and they call.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 23.172,
+   "t1": 25.624,
+   "text": "Grandpa's phone rings. Then rings again.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 25.924,
+   "t1": 29.94,
+   "text": "A group chat hopes someone reads it. Memopai pings each one, on time.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 30.29,
+   "t1": 33.653,
+   "text": "Stop being the family's reminder. Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
