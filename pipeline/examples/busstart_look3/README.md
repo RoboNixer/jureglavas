@@ -1,0 +1,5 @@
+# busstart_look3: HOW TO START MEMOPAI #2 (2026-12-03 19:00) 'Start Memopai before your stop'
+Direct tutorial (no story opener; copies the owner's own 1,751-view how-to): you on an evening city bus -> phone flies full-screen at 2 s -> 4 numbered steps with Memo pointing + a stopwatch strip -> first message -> next-morning ping -> you call Mum.
+NEW in look3.js: `sitePhone3(t,scr,o)` 2D mock of the memopai.com flow (home/plans/number/pay/done/chat; chat takes o.hi, o.msg typing 0..1 + o.msgText, o.rep + o.repText + o.repY, o.vn), `tapAt()`, `stopStrip3(n,label,sec,a)` (4 dots + label + running stopwatch; keep the label <= ~16 chars), `stopwatch3(x,y,s,sec)`.
+Draw sitePhone3 in screen space (`X.setTransform(1,0,0,1,0,0)` first). Renders 27.7 s in ~3 min (plain `node render.js`).
+Facts (RUNBOOK 0h, memopai.com checked 2026-12-01; this run's fetch was blocked): Start now -> Monthly €3.99 / Yearly €32 -> WhatsApp number -> Continue to payment (Cancel anytime) -> You're all set -> Open WhatsApp -> say hi.

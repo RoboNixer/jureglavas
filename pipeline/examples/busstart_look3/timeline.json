@@ -1,0 +1,68 @@
+{
+ "total": 27.61,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.882,
+   "text": "How to start Memopai, your reminder friend in WhatsApp. Under a minute.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.042,
+   "t1": 6.765,
+   "text": "On the bus? Perfect. The clock starts now.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 6.925,
+   "t1": 9.995,
+   "text": "One. Go to memopai.com and tap Start now.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.155,
+   "t1": 11.988,
+   "text": "Two. Pick monthly or yearly.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.148,
+   "t1": 14.277,
+   "text": "Three. Your WhatsApp number, then pay.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 14.437,
+   "t1": 16.578,
+   "text": "Four. Open WhatsApp and say hi.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 16.778,
+   "t1": 20.282,
+   "text": "Then tell it, like a friend: remind me tomorrow at 8 to call Mum.",
+   "tag": "s6",
+   "voice": "her"
+  },
+  {
+   "t0": 20.582,
+   "t1": 22.952,
+   "text": "Tomorrow at 8, ping. And you call Mum.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.302,
+   "t1": 26.008,
+   "text": "Your stop's next. Start at memopai.com.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

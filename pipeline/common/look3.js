@@ -4168,3 +4168,50 @@ function interTitle3(lines,p,t,o={}){if(p<=0)return;X.save();X.setTransform(1,0,
  X.fillStyle='#f2e8d0';X.textAlign='center';X.textBaseline='middle';let yy=-((lines.length-1)*80)/2-(o.big?40:0);
  lines.forEach((L,i)=>{const big=o.big&&i==0;X.font=(big?'700 150px':'italic 600 58px')+" 'DejaVu Serif',Georgia,serif";X.fillText(L,0,yy);yy+=big?150:80});
  X.globalAlpha=.5;X.lineWidth=2;X.beginPath();X.moveTo(-160,250);X.lineTo(160,250);X.stroke();X.restore()}
+
+// ===== 2026-12-03 19:00 HOW TO START #2 (pipeline/examples/busstart_look3/): 2D sign-up phone kit for look3 =====
+// sitePhone3(t,scr,o): OUR OWN mock of the memopai.com flow (screens home/plans/number/pay/done/chat). chat: o.hi, o.msg (0..1 typing) + o.msgText, o.rep + o.repText + o.repY, o.vn voice note.
+// stopStrip3(n,label,sec,a): top strip with 4 numbered dots + step words + a running STOPWATCH (sec). stopwatch3(x,y,s,sec,{run}) standalone prop.
+if(typeof spring==='undefined'){var spring=k=>1-Math.cos(k*Math.PI*2.5)*Math.exp(-k*5)}
+function tapAt(x,y,p){if(p<=0||p>=1)return;X.save();X.globalAlpha=1-p;X.strokeStyle='rgba(37,211,102,.9)';X.lineWidth=8;X.beginPath();X.arc(x,y,24+p*70,0,7);X.stroke();X.globalAlpha=1;circ(x,y,22*(1-p*.5),'rgba(255,255,255,.75)',0);X.restore()}
+// sitePhone3: our own mock of the sign-up flow (not a screenshot), labelled memopai.com. o:{x,y,s,tap:[x,y,p],type:0..1,sel,typed}
+function sitePhone3(t,scr,o={}){const cx=o.x||540,cy=o.y||905,s=o.s||1;X.save();X.translate(cx,cy);X.scale(s,s);X.translate(-250,-485);
+ X.shadowColor='rgba(0,0,0,.5)';X.shadowBlur=50;rr(-14,-14,528,998,70,'#111317',0);X.shadowColor='transparent';rr(0,0,500,970,58,'#ffffff',0);
+ X.save();X.beginPath();X.roundRect(0,0,500,970,58);X.clip();
+ const G='#25d366',D='#1b1b1f',M='#6b7280';
+ if(scr!='chat'){ // browser chrome
+  X.fillStyle='#f3f4f6';X.fillRect(0,0,500,130);rr(30,62,440,52,26,'#ffffff',0);txt('🔒 memopai.com',250,89,26,D,0,'700 ');
+ }
+ if(scr=='home'){const g=X.createLinearGradient(0,130,0,970);g.addColorStop(0,'#f0fdf4');g.addColorStop(1,'#ffffff');X.fillStyle=g;X.fillRect(0,130,500,840);
+  avatar(250,300,92,6);txt('Memopai',250,440,52,D,0,'900 ');txt('Your reminder friend',250,505,32,M,0,'700 ');txt('in WhatsApp 💬',250,548,32,M,0,'700 ');
+  [['🗣️ Text or voice note',640],['🔁 Repeats if you want',700],['👵 Reminds others too',760]].forEach(([s_,y])=>txt(s_,250,y,28,D,0,'700 '));
+  const pr=o.press||0;rr(70,830-pr*4,360,96,48,G,0);txt('Start now',250,880-pr*4,40,'#fff',0,'900 ')}
+ if(scr=='plans'){X.fillStyle='#fff';X.fillRect(0,130,500,840);txt('Choose your plan',250,210,40,D,0,'900 ');
+  [['Monthly','€3.99','/ month',300],['Yearly','€32','/ year',560]].forEach(([n,p,u,y],i)=>{const sel=o.sel===i;X.lineWidth=6;rr(40,y,420,220,32,sel?'#ecfdf3':'#f9fafb',0);X.strokeStyle=sel?G:'#e5e7eb';X.beginPath();X.roundRect(40,y,420,220,32);X.stroke();
+   txt(n,80,y+56,34,M,0,'800 ','left');txt(p,80,y+128,70,D,0,'900 ','left');txt(u,80+X.measureText(p).width+16,y+138,30,M,0,'700 ','left');if(sel){circ(410,y+56,22,G,0);txt('✓',410,y+58,28,'#fff',0,'900 ')}});
+  txt('Cancel anytime',250,850,28,M,0,'700 ')}
+ if(scr=='number'){X.fillStyle='#fff';X.fillRect(0,130,500,840);txt('Your WhatsApp number',250,240,36,D,0,'900 ');
+  rr(40,300,420,100,24,'#f9fafb',0);X.strokeStyle=G;X.lineWidth=5;X.beginPath();X.roundRect(40,300,420,100,24);X.stroke();
+  const full='+385 91 ••• ••••',n=Math.floor(full.length*C(o.type||0));txt(full.slice(0,n)+(Math.sin(t*8)>0?'|':''),70,352,40,D,0,'800 ','left');
+  txt('Monthly · €3.99 / month',250,470,28,M,0,'700 ');const pr=o.press||0;rr(50,560-pr*4,400,96,48,G,0);txt('Continue to payment',250,610-pr*4,34,'#fff',0,'900 ')}
+ if(scr=='pay'){X.fillStyle='#f9fafb';X.fillRect(0,130,500,840);txt('Secure payment',250,220,38,D,0,'900 ');
+  rr(40,280,420,260,28,'#ffffff',0);txt('💳  Card',70,330,32,D,0,'800 ','left');rr(70,370,360,64,14,'#f3f4f6',0);txt('••••  ••••  ••••  4242',250,403,28,M,0,'700 ');rr(70,450,170,64,14,'#f3f4f6',0);txt('12 / 29',155,483,28,M,0,'700 ');rr(260,450,170,64,14,'#f3f4f6',0);txt('•••',345,483,28,M,0,'700 ');
+  const pr=o.press||0;rr(50,600-pr*4,400,96,48,'#1b1b1f',0);txt('Pay €3.99',250,650-pr*4,38,'#fff',0,'900 ');txt('Cancel anytime',250,750,28,M,0,'700 ')}
+ if(scr=='done'){X.fillStyle='#fff';X.fillRect(0,130,500,840);const k=spring(C(o.pop||1));X.save();X.translate(250,330);X.scale(k,k);circ(0,0,90,G,0);txt('✓',0,6,100,'#fff',0,'900 ');X.restore();
+  txt("You're all set!",250,500,46,D,0,'900 ');txt('Now say hi in WhatsApp',250,560,30,M,0,'700 ');const pr=o.press||0;rr(70,680-pr*4,360,96,48,G,0);txt('Open WhatsApp',250,730-pr*4,38,'#fff',0,'900 ')}
+ if(scr=='chat'){X.fillStyle='#ece5dd';X.fillRect(0,0,500,970);X.fillStyle='#075e54';X.fillRect(0,0,500,150);avatar(80,100,34,4);txt('Memopai',130,86,34,'#fff',0,'800 ','left');txt('online',130,122,24,'#cfe9e4',0,'600 ','left');
+  const B=(y,str,me,a,w=330)=>{if(a<=0)return;X.save();X.globalAlpha=C(a);X.font="600 30px Inter,'Noto Color Emoji'";const lines=wrapT(str,w-40,X.font);const h=lines.length*40+34;const bx=me?470-w:30;rr(bx,y,w,h,22,me?'#dcf8c6':'#ffffff',0);lines.forEach((l,i)=>txt(l,bx+20,y+36+i*40,30,D,0,'600 ','left'));X.restore();return h};
+  B(200,'hi 👋',1,o.hi||0,140);if((o.msg||0)>0){const full=o.msgText||'';const n=Math.max(1,Math.floor(full.length*C(o.msg*1.0)));B(290,full.slice(0,n),1,1,400)}
+  if((o.vn||0)>0){X.save();X.globalAlpha=C(o.vn);rr(170,290,300,90,22,'#dcf8c6',0);circ(212,335,22,'#075e54',0);txt('▶',214,337,22,'#fff',0,'900 ');for(let i=0;i<14;i++){const h=8+Math.abs(Math.sin(i*1.7+(o.vnPlay?t*9:0)))*26;rr(246+i*13,335-h/2,7,h,3,'#5b7a5a',0)}txt('0:04',440,362,20,M,0,'700 ','right');X.restore()}
+  if((o.rep||0)>0)B(o.repY||410,o.repText||'✅ Got it! Every Sat · 10:00 · Call Mia 📞',0,o.rep,400)}
+ X.restore();
+ // notch + home bar
+ rr(190,14,120,30,15,'#111317',0);rr(180,948,140,8,4,'#d1d5db',0);
+ X.restore();
+ if(o.tap)tapAt(cx+(o.tap[0]-250)*s,cy+(o.tap[1]-485)*s,o.tap[2])}
+function stopwatch3(x,y,s,sec,o={}){X.save();X.translate(x,y);X.scale(s,s);rr(-14,-78,28,22,6,'#2b2f38',0);circ(0,0,62,'#2b2f38',0);circ(0,0,52,'#ffffff',0);
+ X.strokeStyle='#ff8a3d';X.lineWidth=10;X.beginPath();X.arc(0,0,40,-Math.PI/2,-Math.PI/2+2*Math.PI*((sec%60)/60));X.stroke();
+ const m=Math.floor(sec/60),ss=Math.floor(sec%60);txt(m+':'+String(ss).padStart(2,'0'),0,4,30,'#1b1b1f',0,'900 ');X.restore()}
+function stopStrip3(n,label,sec,a=1){if(a<=0)return;X.save();X.setTransform(1,0,0,1,0,0);X.globalAlpha=C(a);X.shadowColor='rgba(0,0,0,.35)';X.shadowBlur=20;rr(170,300,740,96,48,'#ffffff',0);X.shadowColor='transparent';
+ for(let i=1;i<=4;i++){const x=180+i*58,on=i<=n;circ(x,348,24,on?'#25d366':'#e5e7eb',0);txt(String(i),x,350,28,on?'#ffffff':'#9ca3af',0,'900 ')}
+ txt(label,500,350,34,'#1b1b1f',0,'900 ','left');stopwatch3(840,350,.62,sec);X.restore()}

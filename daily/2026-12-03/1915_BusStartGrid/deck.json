@@ -1,0 +1,7 @@
+{"slides":[
+ {"type":"hero","img":"img/bus.jpg","pos":"50% 52%","chip":"Memopai = your reminder in WhatsApp","title":"Start it *before your stop* 🚌","stickers":[["⏱️ Under a minute",50,82,"y"]]},
+ {"type":"chatcard","img":"img/chat.jpg","blur":6,"title":"Say hi. *Then tell it.* 💬","me":"Remind me tomorrow at 8 to call Mum 📞","reply":"✅ Got it! Tomorrow · 8:00","when":"Tomorrow · 8:00","ping":"Call Mum 📞"},
+ {"type":"hero","img":"img/call.jpg","pos":"50% 55%","title":"8:00 ping. *\"Hi Mum!\"* 📞","stickers":[["😌 You did the calling",50,82,"y"]]},
+ {"type":"hero","img":"img/plans.jpg","pos":"50% 50%","title":"memopai.com → *Start now*","stickers":[["Cancel anytime ✅",45,86,"y"]]},
+ {"type":"endv","img":"img/home.jpg","title":"Your stop's next. *Your turn.*","button":"memopai.com"}
+]}
