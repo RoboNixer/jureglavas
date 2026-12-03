@@ -1,0 +1,19 @@
+{
+ "total": 11.15,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 4.31,
+   "text": "In this town, when you forget something, you turn upside down. For an hour.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.66,
+   "t1": 9.547,
+   "text": "Mum! Baka's upside down on the driveway again... she forgot the bins!",
+   "tag": "h0",
+   "voice": "kid"
+  }
+ ]
+}

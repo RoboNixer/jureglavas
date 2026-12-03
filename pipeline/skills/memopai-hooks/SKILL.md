@@ -31,9 +31,10 @@ These are the account's "hooks that booked the most calls". Copy the PATTERN, ne
 3. **Present tense, one thing.** No flash-forward the viewer has to decode (Advent "Dec 20" 136 at first), no list (arm list 296), no invoice maths.
 4. **A stake with a clock:** "only today", "since August", "an HOUR", "at four", "tomorrow 07:40". Exact times and numbers make it real.
 5. **The forgotten thing is everyday and universal** (school letter, bill, appointment, a promise to a kid), never niche.
-6. **POLICEMAN exception:** a deadpan absurd claim in the third person ("He forgot X. So Y came to him.") works as well as the kid line.
-7. **Claim, not question to the viewer.** "Your bus pass ran out" > "Do you forget things?" A kid's question inside the story is fine.
-8. **Max ~12 words spoken, max ~6 words on the cover**, one emoji on the label.
+6. **IN THIS TOWN exception (owner, 2026-12-03 22:30):** the narrator's "In this town, when you forget something, <rule>." comes FIRST, over a top-down drone shot of the town where the rule happens below; the kid line comes second. Scan it as ✓ speaker.
+7. **POLICEMAN exception:** a deadpan absurd claim in the third person ("He forgot X. So Y came to him.") works as well as the kid line.
+8. **Claim, not question to the viewer.** "Your bus pass ran out" > "Do you forget things?" A kid's question inside the story is fine.
+9. **Max ~12 words spoken, max ~6 words on the cover**, one emoji on the label.
 
 ## 3. The scan (run it, print it like this)
 ```
