@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "type": "hero",
+   "img": "img/flood2.jpg",
+   "pos": "50% 50%",
+   "chip": "Memopai = your reminder in WhatsApp",
+   "title": "A duck is *surfing* your stairs",
+   "stickers": [
+    [
+     "📞 \"Just 2 minutes\"",
+     44,
+     80,
+     "y"
+    ]
+   ]
+  },
+  {
+   "type": "comic3",
+   "title": "Say it *once* 🎤",
+   "sub": "Memopai = your reminder in WhatsApp",
+   "panels": [
+    {
+     "me": "In 10 minutes: bath off 🛁",
+     "mascot": true,
+     "cap": "Voice-note it 🎤"
+    },
+    {
+     "img": "img/ping_close.jpg",
+     "pos": "50% 50%",
+     "cap": "19:40: ping! ⏰"
+    },
+    {
+     "img": "img/dry_close.jpg",
+     "pos": "50% 50%",
+     "cap": "Tap off. Dry stairs ✅"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "img": "img/dry.jpg",
+   "pos": "50% 60%",
+   "title": "Same call. *Dry stairs.* 😌",
+   "stickers": [
+    [
+     "🛁 Tap off at 19:40",
+     14,
+     40,
+     "y"
+    ]
+   ]
+  },
+  {
+   "type": "endv",
+   "img": "img/bath.jpg",
+   "title": "10 minutes or *10 months*",
+   "button": "memopai.com"
+  }
+ ]
+}
