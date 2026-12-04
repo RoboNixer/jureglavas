@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "type": "hero",
+   "img": "img/cam.jpg",
+   "pos": "50% 50%",
+   "chip": "Memopai = your reminder in WhatsApp",
+   "title": "Your sourdough is *escaping* 😱",
+   "stickers": [
+    [
+     "🍞 Unfed: 5 Sundays",
+     36,
+     82,
+     "y"
+    ]
+   ]
+  },
+  {
+   "type": "chatcard",
+   "img": "img/memo.jpg",
+   "title": "Text it *once* 💬",
+   "me": "Every Sunday at 10, remind me: feed Bob 🍞",
+   "reply": "✅ Got it! Every Sunday · 10:00 🔁",
+   "when": "Every Sunday · 10:00",
+   "ping": "Feed Bob 🍞"
+  },
+  {
+   "type": "hero",
+   "img": "img/fed.jpg",
+   "pos": "50% 85%",
+   "title": "Sunday 10:00: *ping!* ⏰",
+   "stickers": [
+    [
+     "🥄 Bob fed ✅",
+     8,
+     56,
+     "g"
+    ]
+   ]
+  },
+  {
+   "type": "duo",
+   "img_a": "img/cam.jpg",
+   "pos_a": "50% 50%",
+   "img_b": "img/calm.jpg",
+   "pos_b": "50% 50%",
+   "la": "Forgot: Bob escapes 😱",
+   "lb": "Every Sunday: Bob stays 😌"
+  },
+  {
+   "type": "endv",
+   "img": "img/calm.jpg",
+   "title": "Bob stays in the jar. *Mostly.*",
+   "button": "memopai.com"
+  }
+ ]
+}

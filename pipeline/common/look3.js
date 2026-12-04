@@ -4394,3 +4394,52 @@ function pump3(x,y,s=1,o={}){const p=C(o.p||0);X.save();X.translate(x,y);X.scale
  rr(-60,-16,120,22,8,'#2a2a2a',4);rr(-22,-210,44,196,14,'#e53935',5);circ(0,-150,18,'#fff',4);line([[0,-150],[8,-158]],3,'#e53935');
  const hy=-210-lerp(110,10,p);line([[0,-210],[0,hy]],10,'#9aa3ab');rr(-70,hy-16,140,24,12,'#222',4);X.restore();
  if(o.tx!=null){X.save();X.strokeStyle='#1b1b1b';X.lineWidth=9*s;X.lineCap='round';X.beginPath();X.moveTo(x+20*s,y-30*s);X.bezierCurveTo(x+120*s,y+10*s,o.tx-40,o.ty+60,o.tx,o.ty);X.stroke();X.restore()}}
+
+// ===== craft ladder 2026-12-04 13:00 (sourdough kitchen-cam kit, example pipeline/examples/sourdough_cam/) =====
+// sourdough3(x,y,s,{t,ooze:0..1,face:'happy'|'mad'|'sleep'|'wide',lid,bubble,flour}) glass starter jar 'Bob': (x,y) = jar bottom centre.
+// ooze 0 = calm dough inside; 0.3 = domes over the rim; 1 = a bubbling blob spilling down with two crawling tendrils (reach to the left/right)
+function sourdough3(x,y,s=1,o={}){const t=o.t||0,oz=C(o.ooze||0),OUT='#151515',D1='#f1dcae',D2='#d8b77c';X.save();X.translate(x,y);X.scale(s,s);X.lineJoin='round';X.lineCap='round';
+ X.save();X.globalAlpha=.22;X.fillStyle='#000';X.beginPath();X.ellipse(0,6,120+oz*90,16,0,0,7);X.fill();X.restore();
+ const lvl=lerp(-120,-215,Math.min(1,oz*2+ .25));
+ // dough inside the glass
+ X.save();X.beginPath();X.roundRect(-88,-230,176,230,26);X.clip();const g=X.createLinearGradient(0,lvl,0,0);g.addColorStop(0,D1);g.addColorStop(1,D2);X.fillStyle=g;X.fillRect(-90,lvl,180,240);
+ for(let k=0;k<14;k++){const bx=-70+rnd(k)*140,by=lvl+20+rnd(k+5)*(-lvl-30),br=4+rnd(k+9)*9+Math.sin(t*3+k)*2;X.fillStyle='rgba(255,250,235,.75)';X.beginPath();X.arc(bx,by,br,0,7);X.fill();X.strokeStyle='rgba(150,110,60,.5)';X.lineWidth=2;X.stroke()}
+ X.restore();
+ // glass
+ X.fillStyle='rgba(200,235,255,.18)';X.strokeStyle=OUT;X.lineWidth=7;X.beginPath();X.roundRect(-88,-230,176,230,26);X.fill();X.stroke();
+ X.fillStyle='rgba(255,255,255,.45)';X.beginPath();X.roundRect(-70,-205,16,150,8);X.fill();
+ // label 'BOB'
+ rr(-52,-110,104,48,8,'#fff7e0',4);txt('BOB',0,-85,30,'#7a4a1c',0,'900 ');
+ // rim
+ rr(-96,-246,192,22,8,'#c9d6de',6);
+ // lid (pushed up / tilted when oozing)
+ if(o.lid!==0){const lr=oz>.2?-.5*C((oz-.2)/.4):0,ly=-262-oz*120;X.save();X.translate(oz>.2?-60*oz:0,ly);X.rotate(lr);rr(-100,-18,200,34,10,'#e2584a',6);X.restore()}
+ // blob over the rim
+ if(oz>0||o.dome){const h=lerp(20,150,oz),w=lerp(96,150,oz);X.fillStyle=D1;X.strokeStyle=OUT;X.lineWidth=7;X.beginPath();X.moveTo(-96,-236);
+  for(let k=0;k<=12;k++){const a=Math.PI*(1-k/12),wob=Math.sin(t*4+k*1.7)*6*oz;X.lineTo(Math.cos(a)*(w+wob),-236-Math.sin(a)*(h+wob))}X.lineTo(96,-236);X.closePath();X.fill();X.stroke();
+  // drips down the glass
+  for(const[dx,len]of[[-70,.7],[20,1],[78,.5]]){const L=len*oz*(150+Math.sin(t*2+dx)*12);X.fillStyle=D1;X.beginPath();X.moveTo(dx-16,-240);X.lineTo(dx-14,-240+L);X.arc(dx,-240+L,15,Math.PI,0,true);X.lineTo(dx+16,-240);X.fill();X.stroke();X.fillRect(dx-12,-246,24,14)}
+  // crawling tendrils (arms)
+  if(oz>.5){const k2=C((oz-.5)/.5);for(const sd of[-1,1]){X.strokeStyle=OUT;X.lineWidth=36;X.beginPath();X.moveTo(sd*100,-280);const ex=sd*(130+k2*170),ey=-200+k2*190+Math.sin(t*3+sd)*12;X.quadraticCurveTo(sd*(170+k2*60),-330,ex,ey);X.stroke();X.strokeStyle=D1;X.lineWidth=24;X.stroke();X.fillStyle=D1;X.beginPath();X.arc(ex,ey,20,0,7);X.fill();X.strokeStyle=OUT;X.lineWidth=6;X.stroke()}}
+  // bubbles popping on the blob
+  for(let k=0;k<6;k++){const u=(t*.8+k/6)%1;X.globalAlpha=1-u;X.strokeStyle='rgba(120,80,30,.8)';X.lineWidth=3;X.beginPath();X.arc(-60+k*24,-250-h*.5+rnd(k)*30,4+u*10,0,7);X.stroke()}X.globalAlpha=1;
+  // face on the blob
+  const fy=-236-h*.55,fc=o.face||'wide';
+  if(fc==='sleep'){X.strokeStyle=OUT;X.lineWidth=6;for(const ex of[-28,28]){X.beginPath();X.arc(ex,fy,12,.2,Math.PI-.2);X.stroke()}}
+  else{for(const ex of[-30,30]){circ(ex,fy,fc==='wide'?19:15,'#fff',5);circ(ex+(fc==='mad'?0:4),fy+3,fc==='wide'?8:7,OUT,0)}
+   if(fc==='mad'){X.strokeStyle=OUT;X.lineWidth=7;X.beginPath();X.moveTo(-50,fy-30);X.lineTo(-12,fy-18);X.moveTo(50,fy-30);X.lineTo(12,fy-18);X.stroke()}}
+  X.strokeStyle=OUT;X.lineWidth=6;X.beginPath();if(fc==='happy'||fc==='sleep')X.arc(0,fy+22,16,.2,Math.PI-.2);else if(fc==='mad'){X.moveTo(-16,fy+34);X.quadraticCurveTo(0,fy+20,16,fy+34)}else X.ellipse(0,fy+32,12,15,0,0,7);X.stroke()}
+ else if(o.face){const fy=lvl+40,fc=o.face;if(fc==='happy'||fc==='sleep'){X.strokeStyle=OUT;X.lineWidth=5;for(const ex of[-24,24]){X.beginPath();X.arc(ex,fy,10,fc==='sleep'?.2:Math.PI+.2,fc==='sleep'?Math.PI-.2:-.2);X.stroke()}X.beginPath();X.arc(0,fy+16,12,.2,Math.PI-.2);X.stroke()}}
+ if(o.flour){X.fillStyle='rgba(255,255,255,.85)';for(let k=0;k<10;k++){const u=(t*1.4+k/10)%1;X.beginPath();X.arc(-20+rnd(k)*40,-420+u*200,5,0,7);X.fill()}}
+ X.restore()}
+// kitchenCam3(t,{time,cam,a}) screen-space night-vision CCTV overlay: green phosphor grade, scanlines, grain, vignette, REC dot + timestamp chip (y 330), corner brackets. a = 0..1 fade.
+function kitchenCam3(t,o={}){const a=o.a==null?1:o.a;if(a<=0)return;X.save();X.setTransform(1,0,0,1,0,0);X.globalAlpha=a;
+ X.globalCompositeOperation='multiply';X.fillStyle='rgb(90,210,120)';X.fillRect(0,0,1080,1920);
+ X.globalCompositeOperation='screen';X.fillStyle='rgba(20,70,30,.55)';X.fillRect(0,0,1080,1920);
+ X.globalCompositeOperation='source-over';X.fillStyle='rgba(0,0,0,.16)';for(let y=(t*90)%6;y<1920;y+=6)X.fillRect(0,y,1080,2);
+ for(let k=0;k<260;k++){X.fillStyle=`rgba(220,255,220,${.05+rnd(k+Math.floor(t*24)*7)*.12})`;X.fillRect(rnd(k*3+Math.floor(t*24))*1080,rnd(k*5+Math.floor(t*24)*3)*1920,3,3)}
+ const v=X.createRadialGradient(540,960,420,540,960,1150);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,20,0,.75)');X.fillStyle=v;X.fillRect(0,0,1080,1920);
+ if(!o.clean){rr(170,300,740,70,35,'rgba(5,25,10,.75)',0);if(Math.sin(t*6)>-.3){circ(215,335,14,'#ff3b4f',0);glow(215,335,40,'255,60,80',.5)}
+  txt(o.cam||'CAM 2 · KITCHEN',250,337,34,'#d8ffd8',0,'800 ','left');txt(o.time||'03:12',870,337,34,'#d8ffd8',0,'800 ','right')}
+ X.strokeStyle='rgba(220,255,220,.85)';X.lineWidth=7;X.lineCap='round';for(const[bx,by,d,v2]of[[150,420,1,1],[930,420,-1,1],[150,1600,1,-1],[930,1600,-1,-1]]){X.beginPath();X.moveTo(bx,by+v2*60);X.lineTo(bx,by);X.lineTo(bx+d*60,by);X.stroke()}
+ X.restore()}
