@@ -4250,3 +4250,83 @@ function seedBag3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.s
  X.fillStyle='#e7c98f';X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.moveTo(-70,-90);X.lineTo(70,-90);X.lineTo(80,90);X.lineTo(-80,90);X.closePath();X.fill();X.stroke();
  X.fillStyle='#c9a768';X.fillRect(-70,-90,140,26);X.strokeRect(-70,-90,140,26);
  txt('🌾',0,0,56,'#000',0,'');txt('WHEAT',0,58,24,'#5a3a12',0,'900 ');if(o.open){X.fillStyle='#b8862e';for(let k=0;k<6;k++){X.beginPath();X.ellipse(-30+k*12,-96,6,4,k,0,7);X.fill()}}X.restore()}
+
+// craft ladder 2026-12-04 08:00 (freezer_kinetic): GARAGE kit
+// garage3(t,{flick,snow,doorDusk}) family garage at dusk: open up-and-over door onto a snowy dusk street (left, x 120..520), pegboard with tools,
+// shelf with paint tins + XMAS box + blinking fairy lights, hanging bike, winter tyre stack, workbench, flickering fluorescent tube, concrete floor (y>1450) with oil stain
+function garage3(t,o={}){const fl=o.flick?(Math.sin(t*37)>.93?.55:1):1;
+ let g=X.createLinearGradient(0,200,0,1460);g.addColorStop(0,'#3e4a58');g.addColorStop(1,'#5f6d7b');X.fillStyle=g;X.fillRect(-600,-600,2400,2060);
+ X.save();X.globalAlpha=.10;X.strokeStyle='#0d1520';X.lineWidth=3;for(let y=200;y<1460;y+=56){X.beginPath();X.moveTo(-600,y);X.lineTo(1800,y);X.stroke();for(let x=-600+((y/56)%2)*60;x<1800;x+=120){X.beginPath();X.moveTo(x,y);X.lineTo(x,y+56);X.stroke()}}X.restore();
+ // open garage door -> dusk street
+ X.save();X.beginPath();X.rect(110,690,430,760);X.clip();
+ g=X.createLinearGradient(0,690,0,1300);g.addColorStop(0,'#1c2a5a');g.addColorStop(.6,'#7a4a8a');g.addColorStop(1,'#f0a060');X.fillStyle=g;X.fillRect(110,690,430,760);
+ for(let k=0;k<12;k++){X.globalAlpha=.5+.5*Math.sin(t*2+k);circ(130+rnd(k)*400,710+rnd(k+3)*220,2,'#fff',0)}X.globalAlpha=1;
+ const hs=[[100,1180,170,'#2a2f45'],[250,1150,150,'#33395a'],[380,1190,190,'#2a2f45']];for(const[hx,hy,hw,hc]of hs){X.fillStyle=hc;X.beginPath();X.moveTo(hx,hy);X.lineTo(hx+hw/2,hy-80);X.lineTo(hx+hw,hy);X.lineTo(hx+hw,1330);X.lineTo(hx,1330);X.fill();for(let w=0;w<2;w++){X.fillStyle=(Math.sin(t*.7+hx+w)>-.6)?'#ffd27a':'#3a3f5a';X.fillRect(hx+22+w*(hw-70),hy+30,30,36)}}
+ glow(250,1190,160,'255,190,110',.35);
+ X.fillStyle='#e9eef5';X.fillRect(110,1300,430,40);X.fillStyle='#9aa3ad';X.fillRect(110,1340,430,120);// snowy verge + drive
+ X.fillStyle='#1d2030';X.fillRect(470,960,10,360);circ(475,955,16,'#ffe9a8',0);glow(475,960,120,'255,220,140',.5);
+ for(let k=0;k<40;k++){const sx=110+((rnd(k)*430+Math.sin(t+k)*20)%430),sy=690+((rnd(k+9)*760+t*(60+rnd(k)*60))%760);circ(sx,sy,2+rnd(k+2)*3,'rgba(255,255,255,.85)',0)}
+ X.restore();
+ // door frame + rolled-up door panel
+ rr(96,676,458,40,6,'#c9ced6',6);for(let i=0;i<3;i++)line([[110,690+i*10],[540,690+i*10]],2,'#8c939c');
+ line([[104,716],[104,1460]],14,'#2a323c');line([[546,716],[546,1460]],14,'#2a323c');
+ // shelf (top left over the door) with tins, XMAS box, fairy lights
+ rr(80,560,520,22,4,'#8a5a34',5);
+ rr(110,470,90,90,10,'#d9443a',5);txt('XMAS',155,515,24,'#fff',0);rr(215,500,70,60,8,'#3f7fbf',5);rr(300,488,80,72,8,'#e2c044',5);rr(395,455,150,105,8,'#c7a07a',5);txt('LIGHTS',470,508,24,'#5a3a1a',0,'800 ');
+ for(let k=0;k<9;k++){const lx=100+k*58,ly=598+Math.sin(k*1.3)*10;const on=Math.sin(t*3+k*1.7)>-.3;circ(lx,ly,9,on?['#ff5a5a','#ffd23f','#5ad1ff','#7dff8a'][k%4]:'#555',3);if(on)glow(lx,ly,40,'255,220,150',.35)}
+ // pegboard + tools (right wall)
+ rr(600,560,380,380,10,'#b78d5e',6);X.fillStyle='rgba(60,35,10,.35)';for(let y=590;y<930;y+=30)for(let x=625;x<970;x+=30)X.fillRect(x,y,5,5);
+ rr(640,600,26,150,6,'#7a5a3a',4);rr(612,600,82,36,8,'#8a9aa8',4);// hammer
+ line([[740,600],[740,760]],14,'#9aa6b2');circ(740,600,22,'#9aa6b2',5);circ(740,600,9,'#b78d5e',0);// wrench
+ X.save();X.translate(830,620);X.rotate(.08);rr(0,0,110,180,8,'#c8d0d8',5);rr(-30,-10,50,60,12,'#d9443a',5);for(let i=0;i<9;i++)line([[110,10+i*19],[124,18+i*19]],4,'#8a939c');X.restore();
+ txt('🔧',690,860,54,'#000',0);rr(780,830,170,80,12,'#2f8f5a',5);txt('TOOLS',865,870,28,'#fff',0);
+ // hanging bike (right) + tyre stack
+ X.save();X.globalAlpha=.95;circ(700,1110,85,null,12);circ(900,1110,85,null,12);circ(700,1110,10,'#555',0);circ(900,1110,10,'#555',0);line([[700,1110],[780,1030],[880,1030],[900,1110]],12,'#e2533d');line([[780,1030],[800,1110],[700,1110]],12,'#e2533d');line([[800,1110],[880,1030]],12,'#e2533d');line([[870,1030],[860,990],[890,985]],8,'#222');rr(760,1012,50,16,8,'#222',0);X.restore();
+ line([[700,1020],[700,960]],5,'#888');line([[900,1020],[900,960]],5,'#888');
+ // floor
+ g=X.createLinearGradient(0,1450,0,1960);g.addColorStop(0,'#7c838b');g.addColorStop(1,'#565c63');X.fillStyle=g;X.fillRect(-600,1450,2400,800);
+ line([[-600,1452],[1800,1452]],8,'#2a323c');
+ X.save();X.globalAlpha=.25;ell(260,1700,170,34,'#20262c',0);X.restore();
+ X.save();X.globalAlpha=.12;for(let i=-4;i<10;i++)line([[540+i*40,1452],[540+i*180,1960]],3,'#000');X.restore();
+ for(let i=0;i<3;i++){ell(990,1560-i*58,92,34,'#1f2328',7);ell(990,1560-i*58,44,15,'#444b52',4)}
+ // fluorescent tube + light cone
+ rr(330,230,420,30,14,fl>.9?'#f4fbff':'#9aa6b0',6);line([[400,200],[400,232]],4,'#333');line([[680,200],[680,232]],4,'#333');
+ X.save();X.globalAlpha=.16*fl;X.fillStyle='#e8f6ff';X.beginPath();X.moveTo(330,260);X.lineTo(750,260);X.lineTo(1100,1500);X.lineTo(-20,1500);X.fill();X.restore();
+ glow(540,250,300,'220,240,255',.5*fl);
+ if(o.moth!==0){const mx=540+Math.sin(t*2.3)*120,my=330+Math.sin(t*3.7)*40;circ(mx,my,6,'#c9b48a',0);X.save();X.globalAlpha=.6;ell(mx-7,my-3,8,4,'#e8dcc0',0,Math.sin(t*40));ell(mx+7,my-3,8,4,'#e8dcc0',0,-Math.sin(t*40));X.restore()}
+}
+// chestFreezer3(x,y,s,{open:0..1,fog:0..1,t,glow}) white chest freezer, (x,y) = centre of the floor line under it; lid hinges at the back and swings up
+function chestFreezer3(x,y,s=1,o={}){const t=o.t||0,op=C(o.open||0),W=440,H=300;X.save();X.translate(x,y);X.scale(s,s);
+ gshadow(0,0,260,.35);
+ // inside (when open): dark icy well
+ if(op>0){rr(-W/2+10,-H-70,W-20,74,14,'#0d3a4f',6);glow(0,-H-30,220,'120,220,255',.55*op*(o.glow??1));
+  X.save();X.globalAlpha=.8;rr(-W/2+30,-H-58,90,40,10,'#7fd36a',3);rr(-W/2+130,-H-62,80,44,10,'#e9f4ff',3);rr(W/2-130,-H-56,100,36,10,'#ff9a6a',3);X.restore()}
+ // body
+ rr(-W/2,-H,W,H,22,'#eef3f6',8);rr(-W/2+16,-H+18,W-32,8,4,'#d4dde3',0);
+ rr(-W/2+30,-H+60,100,28,10,'#c9d3da',4);txt('❄️',W/2-60,-H+74,36,'#000',0);
+ line([[-W/2+20,-24],[W/2-20,-24]],5,'#c9d3da');rr(-W/2+10,-14,40,14,4,'#888',0);rr(W/2-50,-14,40,14,4,'#888',0);
+ // lid
+ X.save();X.translate(0,-H-4);const ang=-op*1.9;X.save();X.scale(1,Math.cos(Math.min(1.57,op*1.57))*1+0.0001);X.restore();
+ if(op<.05){rr(-W/2-6,-30,W+12,40,16,'#f7fafc',8);rr(-60,-6,120,18,8,'#9aa6b0',4)}
+ else{const lh=lerp(40,380,C(op*1.2));rr(-W/2-6,-lh-70,W+12,lh,18,'#dfe8ee',8);rr(-W/2+20,-lh-50,W-40,lh-40,14,'#c7d3db',4);}
+ X.restore();
+ // fog spilling over the front
+ const fg=C(o.fog||0);if(fg>0){for(let k=0;k<16;k++){const ph=(t*.35+rnd(k))%1;const fx=-W/2+rnd(k+4)*W+Math.sin(t+k)*20,fy=-H-60+ph*260+Math.max(0,ph-.3)*0;X.save();X.globalAlpha=Math.min(.7,fg*.45)*(1-ph)*(ph<.1?ph*10:1);ell(fx,fy,70+ph*60,34+ph*20,'#eef8ff',0);X.restore()}}
+ X.restore()}
+// colaBottle3(x,y,s,{frozen:0..1,erupt:0..1,cold:0..1,rot,t}) plastic fizzy-drink bottle, (x,y) = grip point (middle); erupt = brown ice column bursting out of the neck, cap on top
+function colaBottle3(x,y,s=1,o={}){const fz=C(o.frozen||0),er=C(o.erupt||0),cd=C(o.cold||0),t=o.t||0;X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ const bw=74*(1+fz*.12);const liq=fz>0?hexmix('#4a2412','#8a5a3a',fz*.6):'#4a2412';
+ X.save();X.globalAlpha=.92;rr(-bw/2,-80,bw,200,30,liq,7);X.restore();
+ X.beginPath();X.moveTo(-bw/2+6,-70);X.quadraticCurveTo(-24,-120,-18,-150);X.lineTo(18,-150);X.quadraticCurveTo(24,-120,bw/2-6,-70);X.closePath();X.fillStyle=liq;X.fill();X.lineWidth=7;X.strokeStyle='#151515';X.stroke();
+ rr(-bw/2-2,-20,bw+4,56,8,'#d9443a',6);txt('FIZZ',0,8,26,'#fff',0,'900 ');
+ X.save();X.globalAlpha=.35;rr(-bw/2+10,-70,12,180,6,'#fff',0);X.restore();
+ if(fz>0){X.save();X.globalAlpha=fz*.7;for(let k=0;k<7;k++){line([[-bw/2+8+rnd(k)*(bw-16),-60+rnd(k+3)*150],[-bw/2+14+rnd(k+1)*(bw-20),-50+rnd(k+5)*150]],3,'#e9f6ff')}X.restore()}
+ if(er>0){const hgt=er*170;// ice column
+  for(let k=0;k<9;k++){const u=k/8,yy=-150-u*hgt,rad=(18+Math.sin(k*2.1)*6+u*26)*(.6+er*.4);circ(Math.sin(k*1.7)*12*u,yy,rad,k%2?'#7a4a2a':'#9a6a44',5)}
+  X.save();X.globalAlpha=.8;for(let k=0;k<6;k++)circ(Math.sin(k*2.9)*28,-150-hgt*rnd(k+11),6,'#f3fbff',0);X.restore();
+  X.save();X.translate(10,-150-hgt-30);X.rotate(.5);rr(-22,-14,44,28,6,'#d9443a',6);X.restore();}
+ else{rr(-22,-176,44,28,6,'#d9443a',6)}
+ if(cd>0){X.save();X.globalAlpha=cd;for(let k=0;k<12;k++){const dy=((t*30+rnd(k)*200)%200)-80;ell(-bw/2+6+rnd(k+2)*(bw-12),dy,4,6,'rgba(220,245,255,.9)',0)}glow(0,0,140,'150,220,255',.25*cd);X.restore()}
+ X.restore()}
+// pizzaBox3(x,y,s,{n}) stack of n pizza boxes, (x,y) = centre of the stack top
+function pizzaBox3(x,y,s=1,o={}){const n=o.n||2;X.save();X.translate(x,y);X.scale(s,s);for(let i=n-1;i>=0;i--){rr(-130,i*34,260,36,6,'#d8b27a',6);line([[-120,i*34+12],[120,i*34+12]],3,'#b48a52')}txt('🍕',0,18,34,'#000',0);rr(40,6,70,22,6,'#d9443a',0);txt('HOT',75,17,16,'#fff',0);X.restore()}
