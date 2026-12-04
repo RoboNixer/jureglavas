@@ -38,6 +38,11 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
   X.restore()}
  // craft ladder 2026-11-17: o.dress (colour) = A-line dress over the body; o.bow (colour) = bow tie at the neck
  if(o.dress&&!o.crawl){const d1=P(neck[0]-46,neck[1]+40),d2=P(neck[0]+46,neck[1]+40),d3=P(hip[0]+150,hip[1]+190),d4=P(hip[0]-150,hip[1]+190);X.fillStyle=o.dress;X.strokeStyle=OUT;X.lineWidth=8*s;X.beginPath();X.moveTo(...d1);X.lineTo(...d2);X.quadraticCurveTo(...P(hip[0]+70,hip[1]-40),...d3);X.quadraticCurveTo(...P(hip[0],hip[1]+215),...d4);X.quadraticCurveTo(...P(hip[0]-70,hip[1]-40),...d1);X.fill();X.stroke();X.fillStyle='rgba(0,0,0,.06)';X.beginPath();X.moveTo(...P(hip[0]+20,hip[1]-60));X.lineTo(...d3);X.quadraticCurveTo(...P(hip[0]+60,hip[1]+205),...P(hip[0]+40,hip[1]+200));X.fill()}
+// craft ladder 2026-12-04 22:00: o.tutu (colour) = layered ballet tutu at the hips (3 frilly tulle layers + waistband), wear over o.tee
+ if(o.tutu&&!o.crawl){const tc=o.tutu===1?'#ff8fc8':o.tutu;X.save();const[hx,hy]=P(hip[0],hip[1]+10);X.translate(hx,hy);X.scale(s,s);X.lineJoin='round';
+  for(let L=0;L<3;L++){const w=250-L*40,yy=L*-14,dy=54-L*9;X.fillStyle=L%2?'#ffd1ea':tc;X.strokeStyle=OUT;X.lineWidth=6;X.beginPath();X.moveTo(-w*.45,yy-20);
+   for(let k=0;k<=12;k++){const a=k/12,px=lerp(-w,w,a),py=yy+dy+(k%2?14:-6)+Math.sin(t*6+k)*3;X.lineTo(px,py)}X.lineTo(w*.45,yy-20);X.closePath();X.fill();X.stroke()}
+  rr(-92,-40,184,30,14,'#ff5c9e',6);X.fillStyle='rgba(255,255,255,.7)';for(let k=0;k<6;k++){X.beginPath();X.arc(-140+k*56,30+(k%2)*10,4,0,7);X.fill()}X.restore()}
 // craft ladder 2026-11-19: o.pj (true or colour) = striped pyjama top (neck to below the hip, pocket, collar) + thick pale sleeves/legs
  if(o.pj&&!o.crawl){const pc=o.pj===1?'#9fc0ec':o.pj;const a=P(neck[0]-70,neck[1]+20),b=P(neck[0]+70,neck[1]+20),c=P(hip[0]+95,hip[1]+70),d=P(hip[0]-95,hip[1]+70);X.save();X.fillStyle=pc;X.strokeStyle=OUT;X.lineWidth=8*s;X.beginPath();X.moveTo(...a);X.lineTo(...b);X.lineTo(...c);X.lineTo(...d);X.closePath();X.fill();X.save();X.clip();X.strokeStyle='rgba(255,255,255,.8)';X.lineWidth=12*s;for(let k=-4;k<=4;k++){X.beginPath();X.moveTo(...P(neck[0]+k*30,neck[1]));X.lineTo(...P(hip[0]+k*40,hip[1]+90));X.stroke()}X.restore();X.beginPath();X.moveTo(...a);X.lineTo(...b);X.lineTo(...c);X.lineTo(...d);X.closePath();X.stroke();
   X.fillStyle='#ffffff';X.beginPath();X.moveTo(...P(neck[0]-46,neck[1]+16));X.lineTo(...P(neck[0],neck[1]+70));X.lineTo(...P(neck[0]+46,neck[1]+16));X.closePath();X.fill();X.stroke();
@@ -4486,3 +4491,60 @@ function newsDesk3(t){const g=X.createRadialGradient(540,800,100,540,1000,1500);
  X.strokeStyle='rgba(30,15,5,.35)';X.lineWidth=3;for(let k=-20;k<60;k++){X.beginPath();X.moveTo(-1000,k*60+Math.sin(k)*20);X.bezierCurveTo(0,k*60+30,1000,k*60-30,2100,k*60+10);X.stroke()}
  for(let i=0;i<6;i++){X.save();X.translate(lerp(-150,1230,rnd(i+70)),lerp(150,1900,rnd(i+80)));X.rotate(rnd(i+90)*1.4-.7);rr(-120,-150,240,300,4,'#e6dcc2',0);X.fillStyle='rgba(40,30,20,.35)';for(let l=0;l<9;l++)X.fillRect(-100,-120+l*28,200-(l%3)*40,8);X.restore()}
  glow(540,500,1100,'255,220,150',.22+Math.sin(t*2)*.01)}
+
+// ---- craft ladder 2026-12-04 22:00 (Forgot it Friday tutu): SATURDAY-MORNING football pitch kit ----
+// pitchDay3(t,{frost,sun,goal,parents,cx,cy,z,amp,flags}) bright frosty morning grass pitch: pale winter sky + low sun, far tree line with
+//   bare trees + red clubhouse 'FC' with a flag, parents' sideline behind a rail (coffee cups, steam, scarves, one waving), corner flags,
+//   goal with net, mowing stripes, frost sparkle, breath puffs; world floor y≈1240 front line, goal at y 1010.
+function treeBare3(x,y,s,t){X.save();X.translate(x,y);X.scale(s,s);X.strokeStyle='#5b4a52';X.lineCap='round';
+ const br=(l,a,w,d)=>{if(d>4)return;X.lineWidth=w;const ex=Math.sin(a)*l,ey=-Math.cos(a)*l;X.beginPath();X.moveTo(0,0);X.lineTo(ex,ey);X.stroke();X.save();X.translate(ex,ey);br(l*.72,a-.45+Math.sin(t*.8+d)*.03,w*.65,d+1);br(l*.7,a+.4,w*.65,d+1);X.restore()};br(120,0,18,0);X.restore()}
+function pitchDay3(t,o={}){X.setTransform(1,0,0,1,0,0);
+ const g=X.createLinearGradient(0,0,0,1000);g.addColorStop(0,'#8ec5ff');g.addColorStop(.7,'#d8ecff');g.addColorStop(1,'#fff1d6');X.fillStyle=g;X.fillRect(0,0,1080,1000);
+ glow(820,520,360,'255,236,180',.7);circ(820,520,70,'#fff6d8',0);
+ for(let i=0;i<4;i++){const cx=((i*330+t*14)%1500)-200;X.fillStyle='rgba(255,255,255,.75)';X.beginPath();X.ellipse(cx,260+i*70,120,30,0,0,7);X.ellipse(cx+70,245+i*70,80,34,0,0,7);X.fill()}
+ // birds
+ X.strokeStyle='#3a3f55';X.lineWidth=4;for(let k=0;k<4;k++){const bx=((t*60+k*90)%1300)-100,by=330+k*24+Math.sin(t*3+k)*8,f=Math.sin(t*12+k)*10;X.beginPath();X.moveTo(bx-16,by-f);X.quadraticCurveTo(bx-6,by-6,bx,by);X.quadraticCurveTo(bx+6,by-6,bx+16,by-f);X.stroke()}
+ cam(o.cx||540,o.cy||1000,o.z||1,t,o.amp??.12);
+ ((fn)=>fn())(()=>{X.globalAlpha=.8;X.fillStyle='#9fb6a8';X.beginPath();X.moveTo(-400,900);for(let i=0;i<=20;i++)X.lineTo(-400+i*100,850+Math.sin(i*1.7)*40);X.lineTo(1500,960);X.lineTo(-400,960);X.fill();
+  for(let i=0;i<8;i++)treeBare3(-300+i*240+rnd(i)*80,960,.9+rnd(i+5)*.5,t);X.globalAlpha=1});
+ // clubhouse
+ rr(640,760,330,200,10,'#c8553d',6);X.fillStyle='#8a3a2a';X.beginPath();X.moveTo(620,770);X.lineTo(805,690);X.lineTo(990,770);X.closePath();X.fill();
+ for(let k=0;k<3;k++)rr(670+k*95,800,60,56,6,'#ffe6a8',4);rr(840,880,60,80,6,'#5a2a1e',4);txt('FC',805,740,34,'#fff',6);
+ line([[980,770],[980,600]],6,'#555');const fw=Math.sin(t*4)*8;X.fillStyle='#2f7de1';X.beginPath();X.moveTo(980,600);X.quadraticCurveTo(1030,610+fw,1070,600+fw*.5);X.lineTo(1066,650+fw*.5);X.quadraticCurveTo(1030,656+fw,980,646);X.fill();
+ const tg=X.createLinearGradient(0,950,0,2100);tg.addColorStop(0,o.frost?'#9cc9a2':'#5aa860');tg.addColorStop(.3,'#4f9e55');tg.addColorStop(1,'#3f8a46');X.fillStyle=tg;X.fillRect(-400,950,1900,1300);
+ for(let i=0;i<9;i++){X.fillStyle=i%2?'rgba(255,255,255,.07)':'rgba(0,40,0,.05)';const x0=-400+i*210;X.beginPath();X.moveTo(x0,950);X.lineTo(x0+210,950);X.lineTo(x0+210+(x0+105-540)*1.4,2200);X.lineTo(x0+(x0+105-540)*1.4,2200);X.fill()}
+ if(o.frost){X.fillStyle='rgba(255,255,255,.8)';for(let k=0;k<60;k++){const fx=rnd(k)*1600-260,fy=980+rnd(k+9)*1000,a=.5+.5*Math.sin(t*5+k);if(a>.8){X.globalAlpha=a;X.fillRect(fx,fy,5,5)}}X.globalAlpha=1}
+ // sideline rail + parents
+ if(o.parents!==0){line([[-400,958],[1500,958]],8,'#e9edf2');for(let i=-4;i<20;i++)line([[i*90,958],[i*90,1000]],6,'#e9edf2');
+  const P=[[60,'#e2508a','bun'],[200,'#ffc531','cap'],[330,'#7bc86c','curl'],[760,'#5ad1ff','beanie'],[880,'#ff7a45','bob'],[1010,'#c4b2ff','afro']];
+  for(const[i,[px,pc,ph]]of P.entries()){const bob=Math.sin(t*3+i)*4,wave=(i===3||o.cheer)?Math.sin(t*8+i)*30:0;
+   sm(px,1000+bob,.36,{t,hair:ph==='cap'?null:ph,cap:ph==='cap'?'#1f2f4f':null,beanie:ph==='beanie'?'#d23c3c':null,puffer:pc,armR:o.cheer?160+wave:(i===3?150+wave:60),bendR:o.cheer?-20:-80,armL:o.cheer?-160-wave:20,mouth:o.cheer?'grin':(i%2?'smile':'o'),noshadow:1,
+    holdR:(i%3===1&&!o.cheer)?(hx,hy)=>{rr(hx-14,hy-30,28,36,6,'#fff',4);X.globalAlpha=.4;circ(hx+Math.sin(t*2+i)*6,hy-50-((t*30)%30),8,'#fff',0);X.globalAlpha=1}:null});
+   X.globalAlpha=.35*(.5+.5*Math.sin(t*2+i));circ(px+30,840+bob,12,'#fff',0);X.globalAlpha=1}}
+ X.save();X.strokeStyle='rgba(255,255,255,.85)';X.lineWidth=8;X.beginPath();X.moveTo(-400,1010);X.lineTo(1500,1010);X.stroke();X.beginPath();X.moveTo(150,1010);X.lineTo(60,1240);X.lineTo(1020,1240);X.lineTo(930,1010);X.stroke();X.restore();
+ if(o.flags!==0)for(const fx of[-120,1200]){line([[fx,1012],[fx,880]],5,'#333');const w2=Math.sin(t*5+fx)*6;X.fillStyle='#ffd23f';X.beginPath();X.moveTo(fx,880);X.lineTo(fx+(fx<540?50:-50),895+w2);X.lineTo(fx,912);X.fill()}
+ if(o.goal!==0)goal3d(540,1010,1.0,t,o.net||0);
+}
+// goal with a net that bulges (net 0..1) when the ball goes in
+function goal3d(x,y,s=1,t=0,net=0){X.save();X.translate(x,y);X.scale(s,s);X.save();X.globalAlpha=.45;X.strokeStyle='#fff';X.lineWidth=2;const b=net*40*Math.max(0,Math.sin(net*Math.PI));
+ for(let i=-250;i<=250;i+=26){X.beginPath();X.moveTo(i,-300);X.quadraticCurveTo(i*.9,-160-b,i*.86,-20);X.stroke()}for(let j=-300;j<=-20;j+=26){X.beginPath();X.moveTo(-250,j);X.quadraticCurveTo(0,j-b*.6,250,j);X.stroke()}X.restore();
+ line([[-260,0],[-260,-320],[260,-320],[260,0]],22,'#151515');line([[-260,0],[-260,-320],[260,-320],[260,0]],12,'#ffffff');X.restore()}
+function ballK(x,y,s=1,rot=0){X.save();X.translate(x,y);X.scale(s,s);X.rotate(rot);circ(0,0,34,'#fff',6);
+ X.fillStyle='#151515';X.beginPath();for(let k=0;k<5;k++){const a=k*1.2566-1.57;X.lineTo(Math.cos(a)*12,Math.sin(a)*12)}X.closePath();X.fill();
+ for(let k=0;k<5;k++){const a=k*1.2566-1.57;line([[Math.cos(a)*12,Math.sin(a)*12],[Math.cos(a)*30,Math.sin(a)*30]],4,'#151515')}X.restore()}
+// kitBag3(x,y,s,{t,open,mud,name,rot}) zip-up sports holdall; open = the muddy blue kit pokes out, mud = brown splats + stink cloud
+function kitBag3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ X.globalAlpha=.22;X.fillStyle='#000';X.beginPath();X.ellipse(0,6,250,26,0,0,7);X.fill();X.globalAlpha=1;
+ line([[-120,-230],[-60,-330],[60,-330],[120,-230]],18,'#151515');line([[-120,-230],[-60,-330],[60,-330],[120,-230]],8,'#2a2a33');
+ rr(-240,-240,480,240,90,'#24365a',8);rr(-240,-150,480,40,0,'#2f7de1',0);rr(-90,-210,180,60,14,'#fff',5);txt(o.name||'EMA',0,-178,40,'#24365a',0);
+ if(o.open){const k=C(o.open);X.save();X.translate(40,-240);X.rotate(-.3);rr(-110,-120*k,220,150*k,24,'#2f7de1',7);
+  if(k>.5){txt('7',0,-50*k,80*k,'#fff',8);X.fillStyle='#6b4a2a';for(let i=0;i<7;i++){X.beginPath();X.arc(-80+rnd(i)*160,-110*k+rnd(i+4)*120*k,10+rnd(i+2)*14,0,7);X.fill()}}X.restore();
+  // muddy sock
+  X.save();X.translate(-130,-240);X.rotate(-.9);rr(-20,-120*k,40,130*k,18,'#f2f2f2',6);X.fillStyle='#6b4a2a';X.beginPath();X.arc(0,-90*k,16,0,7);X.fill();X.restore()}
+ if(o.mud){X.fillStyle='#6b4a2a';for(let i=0;i<9;i++){X.beginPath();X.arc(-200+rnd(i+11)*400,-200+rnd(i+3)*180,8+rnd(i)*16,0,7);X.fill()}}
+ X.restore();if(o.mud)stink(x,y-320*s,t,o.mud,s*1.2)}
+// hairdryer3(x,y,s,{rot,on,t}) hand-held hairdryer (draw in holdR), on = air lines + wobble
+function hairdryer3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ rr(-24,0,48,120,14,'#151515',0);rr(-18,6,36,108,10,'#ff5c8a',0);rr(-60,-60,170,90,40,'#151515',0);rr(-54,-54,158,78,34,'#ff5c8a',0);circ(-40,-15,30,'#151515',0);circ(-40,-15,22,'#ffd1e0',0);rr(104,-46,30,62,8,'#151515',0);
+ if(o.on){X.strokeStyle='rgba(255,255,255,.8)';X.lineWidth=6;for(let k=0;k<4;k++){const ph=(t*3+k/4)%1;X.globalAlpha=1-ph;X.beginPath();X.moveTo(140+ph*160,-40+k*18);X.quadraticCurveTo(170+ph*160,-50+k*18+Math.sin(t*20+k)*8,200+ph*160,-40+k*18);X.stroke()}X.globalAlpha=1}
+ X.restore()}
