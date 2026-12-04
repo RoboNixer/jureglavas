@@ -1,0 +1,68 @@
+{
+ "total": 40.97,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 4.365,
+   "text": "In this town, when you forget something, your house leans over. Until you do it.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.665,
+   "t1": 9.639,
+   "text": "Mum! Our house is leaning on Mrs Novak's again... Dad forgot to call Gran!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 9.839,
+   "t1": 15.108,
+   "text": "Dad promised Gran a call every Friday. Then he forgot. Creak... creak... creak.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.308,
+   "t1": 20.388,
+   "text": "So he texted Memopai, a reminder friend in WhatsApp. No app. Just one message.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.588,
+   "t1": 24.674,
+   "text": "Friday, eight o'clock: ping. Hands full of shopping? He typed snooze.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 24.874,
+   "t1": 28.596,
+   "text": "Ten minutes later, ping again. He called Gran, and the house stood up straight.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 28.796,
+   "t1": 32.01,
+   "text": "Now the whole town texts Memopai. Every house stands straight.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 32.31,
+   "t1": 35.769,
+   "text": "Well... except the pizza place. The tourists love it.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 36.119,
+   "t1": 39.366,
+   "text": "Got a Friday call to make? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
