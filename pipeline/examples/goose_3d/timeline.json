@@ -1,0 +1,68 @@
+{
+ "total": 37.52,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 5.077,
+   "text": "In this town, when you forget something, a goose follows you. Honking. Until you do it.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.377,
+   "t1": 9.876,
+   "text": "Mum! Dad forgot my pocket money again... now he's got three geese!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 10.076,
+   "t1": 14.904,
+   "text": "Pocket money's due on the first. September, October, November... honk, honk, honk.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.104,
+   "t1": 19.403,
+   "text": "So Dad texted Memopai, a reminder friend in your WhatsApp. Just once.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.603,
+   "t1": 21.578,
+   "text": "December first, nine o'clock: ping.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 21.778,
+   "t1": 23.947,
+   "text": "He paid Nika, and the geese waddled off.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 24.147,
+   "t1": 27.183,
+   "text": "Now the whole town texts Memopai. The geese are out of work.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 27.483,
+   "t1": 32.485,
+   "text": "Well... except Mr Horvat. He forgets on purpose. He likes the company.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 32.835,
+   "t1": 35.922,
+   "text": "New month, same goose? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
