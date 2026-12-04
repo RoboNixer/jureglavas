@@ -89,6 +89,11 @@ def creak(t0,d=1.0): k=int(d*SR);tt=np.arange(k)/SR;add(sfx,bp(np.sign(np.sin(2*
 def bubbles(t0,n=6):
     for k in range(n): f=500+rng.random()*900;kk=int(.08*SR);tt=np.arange(kk)/SR;add(sfx,np.sin(2*np.pi*np.cumsum(f+f*3*tt/.08)/SR)*env(kk,.002,.03)*.35,t0+k*.09)
 import os
+# craft ladder 2026-12-04 (parrot reel): squawk() parrot squawk SFX
+def squawk(t0,g=.3,d=.34):
+  k=int(d*SR);tt=np.arange(k)/SR;f=1500+700*np.sin(2*np.pi*11*tt)*np.exp(-tt*3)-600*tt
+  s=np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))*.35+np.sin(2*np.pi*np.cumsum(f*1.5)/SR)*.45
+  s=bp(s,700,5200)*env(k,.006,.14);add(sfx,s,t0,g)
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'music2.py')).read())   # MUSIC v2: beat() + legacy beds redirected to it
 exec(open('cues.py').read())
 _finish_music()

@@ -393,3 +393,30 @@ function octopus(x,y,s=1,o={}){const t=o.t||0,col=o.col||'#e0604f',dk='#9e3236',
 // keeperStick3(x,y,s) a bristly scrub stick (hold in holdR); keeperFish3(x,y,s) a herring held by the tail
 function keeperStick3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);rr(-6,-10,12,200,6,'#8a5a34',5);X.translate(0,190);rr(-30,0,60,26,6,'#5a3a22',5);X.strokeStyle='#2a2a2a';X.lineWidth=4;for(let k=-5;k<=5;k++){X.beginPath();X.moveTo(k*5,26);X.lineTo(k*6,58);X.stroke()}X.restore()}
 function keeperFish3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate((o.rot||0)+Math.sin((o.t||0)*6)*.15);X.scale(s,s);path(()=>{X.moveTo(0,0);X.lineTo(-18,-20);X.lineTo(18,-20);X.closePath()},'#9fb4c4',5);ell(0,60,22,62,'#b9cbd8',6);circ(-6,100,5,'#111',0);X.restore()}
+
+// ---- look4doc v8 (2026-12-04 10:00 parrot reel): docJungle() rainforest at dawn (canopy layers, god rays, swaying vines, mist, big foreground leaves, a perch branch), docSound() sound-wave arcs ----
+// docJungle(t,{branchY,dawn}) : world set; the perch branch runs from x -200 to 1300 at about y=branchY (default 1250), draw birds after it with feet at ~branchY-6
+function docJungle(t,o={}){const by=o.branchY||1250;docBg('#1d3b2a','#3f6b3a','#b7a24a');
+ X.save();X.setTransform(1,0,0,1,0,0);const sg=X.createRadialGradient(700,520,0,700,520,900);sg.addColorStop(0,'rgba(255,220,140,.55)');sg.addColorStop(1,'rgba(255,220,140,0)');X.fillStyle=sg;X.fillRect(0,0,1080,1920);X.restore();
+ // distant canopy layers
+ docRidge(820,'#4f7a45',{amp:140,seed:3,step:90});docRidge(980,'#3b6436',{amp:160,seed:7,step:110});
+ // god rays
+ X.save();X.globalCompositeOperation='screen';for(let k=0;k<5;k++){const x0=500+k*120+Math.sin(t*.3+k)*20;const g=X.createLinearGradient(x0,0,x0-300,1700);g.addColorStop(0,'rgba(255,230,160,.22)');g.addColorStop(1,'rgba(255,230,160,0)');X.fillStyle=g;X.beginPath();X.moveTo(x0-30,-200);X.lineTo(x0+30,-200);X.lineTo(x0-260,1800);X.lineTo(x0-420,1800);X.closePath();X.fill()}X.restore();
+ // trunks
+ for(const[tx,w,c]of[[-120,90,'#2a3d24'],[230,60,'#33492b'],[880,110,'#2a3d24'],[1180,70,'#33492b']]){X.fillStyle=c;X.fillRect(tx-w/2,-400,w,2600);X.fillStyle='rgba(255,255,255,.05)';X.fillRect(tx-w/2+8,-400,8,2600)}
+ docRidge(1120,'#2d4f2a',{amp:90,seed:11,step:70});
+ // mist band
+ X.save();for(let k=0;k<3;k++){const my=1050+k*90;const g=X.createLinearGradient(0,my-60,0,my+60);g.addColorStop(0,'rgba(230,240,220,0)');g.addColorStop(.5,`rgba(230,240,220,${.16-k*.03})`);g.addColorStop(1,'rgba(230,240,220,0)');X.fillStyle=g;X.fillRect(-1600,my-60,4800,120)}X.restore();
+ // hanging vines
+ for(let k=0;k<9;k++){const vx=-100+k*160+rnd(k)*60,len=500+rnd(k+4)*600,sw=Math.sin(t*1.1+k)*18;X.strokeStyle=k%2?'#1f3a1c':'#2b4a25';X.lineWidth=7;X.beginPath();X.moveTo(vx,-300);X.quadraticCurveTo(vx+sw,-300+len*.5,vx+sw*1.6,-300+len);X.stroke();
+  for(let j=0;j<6;j++){const ly=-300+len*(j+1)/7,lx=vx+sw*1.6*(j+1)/7;X.fillStyle='#3d6b32';X.beginPath();X.ellipse(lx+(j%2?14:-14),ly,16,8,j%2?.6:-.6,0,7);X.fill()}}
+ // the perch branch
+ path(()=>{X.moveTo(-300,by+30);X.bezierCurveTo(200,by-20,700,by+40,1400,by-10);X.lineTo(1400,by+40);X.bezierCurveTo(700,by+90,200,by+30,-300,by+80);X.closePath()},'#5a3d24',6);
+ X.strokeStyle='rgba(255,255,255,.12)';X.lineWidth=5;X.beginPath();X.moveTo(-300,by+40);X.bezierCurveTo(200,by-6,700,by+52,1400,by);X.stroke();
+ for(const[mx,my]of[[60,by+10],[480,by+22],[980,by+8]]){X.fillStyle='#4f8a3a';X.beginPath();X.ellipse(mx,my,40,14,0,0,7);X.fill()}
+ // motes
+ X.fillStyle='rgba(255,240,190,.6)';for(let k=0;k<30;k++){const d=rnd(k*7),xx=-100+rnd(k*3)*1300+Math.sin(t*.5+k)*30,yy=300+((rnd(k*5)*1300-t*25*d)%1300+1300)%1300;X.beginPath();X.arc(xx,yy,2+d*3,0,7);X.fill()}
+ // big foreground leaves (edges)
+ for(const[lx,ly,r,rot]of[[-40,1500,260,.5],[1120,1420,240,-.6],[-60,500,200,-.4],[1140,640,220,.7]]){X.save();X.translate(lx,ly);X.rotate(rot+Math.sin(t*.9+lx)*.04);X.fillStyle='#16301a';X.beginPath();X.ellipse(0,0,r*.45,r,0,0,7);X.fill();X.strokeStyle='#244a27';X.lineWidth=6;X.beginPath();X.moveTo(0,-r);X.lineTo(0,r);X.stroke();X.restore()}}
+// docSound(x,y,p,{n,col,dir}) : expanding sound-wave arcs from a beak at (x,y), dir 1 = right, -1 = left
+function docSound(x,y,p=1,o={}){if(p<=0)return;const n=o.n||3,dir=o.dir||1;X.save();X.strokeStyle=o.col||'#fff';X.lineCap='round';for(let i=0;i<n;i++){const ph=((o.t||0)*1.6+i/n)%1,r=30+ph*90;X.globalAlpha=C(p)*(1-ph);X.lineWidth=8;X.beginPath();X.arc(x,y,r,dir>0?-.7:Math.PI-.7,dir>0?.7:Math.PI+.7);X.stroke()}X.restore();}

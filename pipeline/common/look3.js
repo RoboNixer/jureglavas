@@ -4330,3 +4330,67 @@ function colaBottle3(x,y,s=1,o={}){const fz=C(o.frozen||0),er=C(o.erupt||0),cd=C
  X.restore()}
 // pizzaBox3(x,y,s,{n}) stack of n pizza boxes, (x,y) = centre of the stack top
 function pizzaBox3(x,y,s=1,o={}){const n=o.n||2;X.save();X.translate(x,y);X.scale(s,s);for(let i=n-1;i>=0;i--){rr(-130,i*34,260,36,6,'#d8b27a',6);line([[-120,i*34+12],[120,i*34+12]],3,'#b48a52')}txt('🍕',0,18,34,'#000',0);rr(40,6,70,22,6,'#d9443a',0);txt('HOT',75,17,16,'#fff',0);X.restore()}
+
+// ---- craft ladder 2026-12-04 10:00 (parrot FUN FACT): parrot3() grey parrot (pet at home AND documentary hero), parrotSay3() squawk bubble, bike3() kid's bike with a flat tyre, pump3() floor pump ----
+// parrot3(x,y,s,{t,flip,talk,flap:0..1,bob,look:[x,y],tail,col,fly}) : African grey, feet at (x,y), ~260 px tall at s=1, faces right (flip:1 = left). talk = time -> beak flaps; flap = wing raised; fly:1 = wings out, no feet
+function parrot3(x,y,s=1,o={}){const t=o.t||0,fl=o.flip?-1:1,G=o.col||'#9ea4ab',GD='#6c737b',GL='#c9cdd2',RED=o.tail||'#d8262e';
+ const bob=o.bob?Math.sin(t*9)*6:Math.sin(t*2.2)*2,fly=o.fly?1:0,fp=C(o.flap||0)+(fly?(Math.sin(t*16)*.5+.5):0);
+ X.save();X.translate(x,y);X.scale(fl*s,s);
+ if(!fly)gshadow(0,0,60,.22);
+ // tail
+ X.save();X.translate(-26,-40);X.rotate(.35+Math.sin(t*3)*.04);path(()=>{X.moveTo(-14,0);X.lineTo(-30,78);X.quadraticCurveTo(-8,92,14,80);X.lineTo(14,0);X.closePath()},RED,5);X.restore();
+ // far wing when flying
+ if(fly){X.save();X.translate(0,-130);X.rotate(-1.2-fp*.8);path(()=>X.ellipse(0,-60,30,74,0,0,7),GD,5);X.restore()}
+ // body
+ X.save();X.translate(0,bob*.3);ell(0,-84,50,80,G,5,-.22);
+ X.save();X.globalAlpha=.55;for(let i=0;i<4;i++)for(let j=0;j<3;j++){path(()=>X.arc(14+j*12-i*4,-120+i*20,9,0,Math.PI),null,3,'#f0f2f4')}X.restore();
+ // near wing (flap rotates around the shoulder)
+ X.save();X.translate(-4,-132);X.rotate(lerp(.1,-1.5,fp));path(()=>X.ellipse(-8,46,32,66,-.25,0,7),GD,5);
+ X.strokeStyle='rgba(255,255,255,.25)';X.lineWidth=3;for(let k=0;k<3;k++){X.beginPath();X.arc(-8,30+k*22,18,.2,2.6);X.stroke()}X.restore();
+ // head
+ const hx=24+(o.look?o.look[0]*4:0),hy=-176+bob;circ(hx,hy,44,GL,5);
+ ell(hx+12,hy-2,24,20,'#f6f6f4',0);const eyeX=hx+14+(o.look?o.look[0]*3:0),eyeY=hy-4+(o.look?o.look[1]*3:0);circ(eyeX,eyeY,11,'#fbf1c4',3);circ(eyeX+2,eyeY,5,'#111',0);circ(eyeX+4,eyeY-3,2,'#fff',0);
+ // beak (upper hook + lower mandible that opens when talking)
+ const op=o.talk!=null&&o.talk!==false?C(Math.abs(Math.sin((o.talk||t)*13)))*.5:0;
+ X.save();X.translate(hx+38,hy+4);X.rotate(op*.5);path(()=>{X.moveTo(0,8);X.quadraticCurveTo(14,10,20,20);X.quadraticCurveTo(8,22,0,16);X.closePath()},'#2a2a2a',4);X.restore();
+ path(()=>{X.moveTo(hx+34,hy-14);X.quadraticCurveTo(hx+70,hy-14,hx+64,hy+22);X.quadraticCurveTo(hx+56,hy+8,hx+38,hy+10);X.closePath()},'#1f1f1f',4);
+ X.restore();
+ // feet
+ if(!fly){for(const fx of[-12,16]){line([[fx,-14],[fx,-2]],8,'#3c3c3c');line([[fx-10,0],[fx+12,0]],7,'#3c3c3c')}}
+ X.restore();}
+// parrotSay3(text,x,y,p,{tx,ty,size,col,bg}) : chunky squawk bubble in WORLD coords, centred at (x,y), tail pointing to (tx,ty) (the beak)
+function parrotSay3(text,x,y,p=1,o={}){if(p<=0)return;const k=sp(p*1.4,11,.42),sz=o.size||64;X.save();X.font=`900 ${sz}px 'Inter Display',Inter,'Noto Color Emoji'`;const w=X.measureText(text).width+70,h=sz*1.55;
+ X.translate(x,y);X.rotate((o.rot||-.04)+Math.sin((o.t||0)*9)*.02);X.scale(Math.max(0,k),Math.max(0,k));
+ const tx=(o.tx??x-40)-x,ty=(o.ty??y+h)-y;path(()=>{X.moveTo(-26,h/2-6);X.lineTo(tx,ty);X.lineTo(26,h/2-6);X.closePath()},o.bg||'#fff',6);
+ rr(-w/2,-h/2,w,h,h/2,o.bg||'#fff',7);X.fillStyle=o.bg||'#fff';X.fillRect(-24,h/2-12,48,12);
+ X.fillStyle=o.col||'#151515';X.textAlign='center';X.textBaseline='middle';X.fillText(text,0,4);
+ for(let i=0;i<3;i++){const a=-2.4+i*.5;line([[Math.cos(a)*(w/2+14),Math.sin(a)*(h/2+14)],[Math.cos(a)*(w/2+40),Math.sin(a)*(h/2+40)]],7,'#151515')}
+ X.restore();}
+// bike3(x,y,s,{flat:0..1 front tyre,roll:angle,col,rot,basket}) : kid's bike side view, wheels on the ground at y, faces right. returns {bar:[x,y] handlebar top, seat:[x,y]} in world coords
+function bike3(x,y,s=1,o={}){const fl=C(o.flat||0),col=o.col||'#2bb3a3',roll=o.roll||0,R=92;
+ X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);gshadow(0,0,250,.25);
+ const wheel=(cx,cy,flat)=>{const ry=R-38*flat,rx=R+14*flat,cyy=cy+38*flat*.9;
+  path(()=>X.ellipse(cx,cyy+ (R-ry)*.1,rx,ry,0,0,7),'#1b1b1b',4);path(()=>X.ellipse(cx,cyy+(R-ry)*.1,rx-16,ry-16,0,0,7),'#dfe3e6',0);
+  path(()=>X.arc(cx,cy-4*flat,R-28,0,7),null,5,'#9aa3ab');X.save();X.strokeStyle='#b8c0c7';X.lineWidth=3;for(let k=0;k<12;k++){const a=roll+k*Math.PI/6;X.beginPath();X.moveTo(cx,cy-4*flat);X.lineTo(cx+Math.cos(a)*(R-30),cy-4*flat+Math.sin(a)*(R-30));X.stroke()}X.restore();circ(cx,cy-4*flat,10,'#555',3);
+  if(flat>.3){X.save();X.globalAlpha=flat;line([[cx-rx+20,cy+R-6],[cx+rx-20,cy+R-6]],10,'#111');X.restore()}};
+ const RH=[-160,-R],FH=[160,-R+22*fl],BB=[-10,-96],ST=[-70,-250],HT=[112,-238];
+ wheel(RH[0],RH[1],0);wheel(FH[0],FH[1]+(-22*fl),fl);
+ // chain + chainring
+ path(()=>{X.moveTo(RH[0],RH[1]-14);X.lineTo(BB[0],BB[1]-22);X.arc(BB[0],BB[1],22,-Math.PI/2,Math.PI/2);X.lineTo(RH[0],RH[1]+14)},null,4,'#444');circ(BB[0],BB[1],24,'#9aa3ab',4);
+ // frame tubes
+ for(const[a,b]of[[RH,BB],[RH,ST],[BB,ST],[ST,HT],[BB,HT]])line([a,b],18,'#151515');for(const[a,b]of[[RH,BB],[RH,ST],[BB,ST],[ST,HT],[BB,HT]])line([a,b],11,col);
+ line([HT,FH],14,'#151515');line([HT,FH],8,'#c9ced3');
+ // seat + post
+ line([ST,[ST[0]-8,ST[1]-30]],10,'#333');ell(ST[0]-14,ST[1]-38,48,15,'#2a2a2a',4);
+ // stem + bars + grips + bell
+ const BR=[HT[0]-14,HT[1]-62];line([HT,BR],12,'#333');line([[BR[0]-30,BR[1]+6],[BR[0]+20,BR[1]-4]],12,'#333');rr(BR[0]-56,BR[1]-4,34,20,9,'#e2508a',4);circ(BR[0]+12,BR[1]+18,10,'#ffd23f',3);
+ if(o.basket){rr(HT[0]+10,HT[1]-40,90,70,10,'#c98c4a',5);for(let k=0;k<4;k++)line([[HT[0]+22+k*20,HT[1]-36],[HT[0]+22+k*20,HT[1]+26]],3,'#8a5a2a')}
+ // pedal
+ const pa=roll*.6;line([BB,[BB[0]+Math.cos(pa)*38,BB[1]+Math.sin(pa)*38]],8,'#444');rr(BB[0]+Math.cos(pa)*38-16,BB[1]+Math.sin(pa)*38-6,32,12,4,'#222',2);
+ X.restore();const W=(p)=>{const c=Math.cos(o.rot||0),si=Math.sin(o.rot||0);return[x+(p[0]*c-p[1]*si)*s,y+(p[0]*si+p[1]*c)*s]};
+ return{bar:W([BR[0]-10,BR[1]-6]),seat:W([ST[0]-14,ST[1]-52]),front:W(FH)};}
+// pump3(x,y,s,{p:0..1 stroke,tx,ty}) : floor pump standing at (x,y), handle pushed down by p; hose curves to (tx,ty) (the valve)
+function pump3(x,y,s=1,o={}){const p=C(o.p||0);X.save();X.translate(x,y);X.scale(s,s);
+ rr(-60,-16,120,22,8,'#2a2a2a',4);rr(-22,-210,44,196,14,'#e53935',5);circ(0,-150,18,'#fff',4);line([[0,-150],[8,-158]],3,'#e53935');
+ const hy=-210-lerp(110,10,p);line([[0,-210],[0,hy]],10,'#9aa3ab');rr(-70,hy-16,140,24,12,'#222',4);X.restore();
+ if(o.tx!=null){X.save();X.strokeStyle='#1b1b1b';X.lineWidth=9*s;X.lineCap='round';X.beginPath();X.moveTo(x+20*s,y-30*s);X.bezierCurveTo(x+120*s,y+10*s,o.tx-40,o.ty+60,o.tx,o.ty);X.stroke();X.restore()}}
