@@ -156,7 +156,7 @@ const mix3=(a,b,p)=>a.map((v,i)=>v+(b[i]-v)*p);
 const SUS=mkChar({shirt:0x3aa66b,pants:0x34495e,hood:1,hair:0x6b3e1f,style:'spiky',skin:0xf0c49a,shoes:0xf2f2f2});
 const BOSS=mkChar({shirt:0x6d7480,pants:0x3b3f48,tie:0x2b4a8a,hair:0x8a8a8a,style:'bald',glasses:1,skin:0xf6d7b4});
 const CHIEF=mkChar({shirt:0x1f3566,pants:0x14213f,badge:1,cap:1,chiefcap:1,belly:1,belt:1,hair:0x4a3020,mus:'#4a3020',skin:0xe8b48a});
-const ROOK=mkChar({shirt:0x5d8fd6,pants:0x1d2b4f,badge:1,cap:1,capc:0x2b4f8f,hair:0xd2691e,freck:1,skin:0xf8dcc0});
+const ROOK3=mkChar({shirt:0x5d8fd6,pants:0x1d2b4f,badge:1,cap:1,capc:0x2b4f8f,hair:0xd2691e,freck:1,skin:0xf8dcc0});
 const COP2=mkChar({shirt:0x1f3566,pants:0x14213f,badge:1,cap:1,belt:1,hair:0x1a1a1a,stubble:1,skin:0x8d5a3b});
 const COWK=mkChar({shirt:0xc0392b,pants:0x2c3e50,hair:0x2a1a10,style:'bun',skin:0xd9a47a});
 const PHONES=[mkPhone3()];const EPH=PHONES[0];

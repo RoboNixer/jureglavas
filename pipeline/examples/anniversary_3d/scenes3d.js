@@ -23,7 +23,7 @@ sh(T('s1'),(t,r)=>{begin3d('house');houseNight(t,{door:1});
 sh(T('s2'),(t,r)=>{begin3d('house');houseNight(t,{door:1,cops:1,tape:r>1.6});
  const s1=eo(C(r/1.3)),s2=eo(C((r-.3)/1.3));placeCops([lerp(-26,-4.3,s1),7.2,.12],[lerp(26,4.4,s2),7.6,PI-.1],OX);
  const out=C((r-1.2)/.6);P(CHIEF,{t,x:OX-.4,z:lerp(4.9,2.6,eo(out)),ry:.12,walk:out>0&&out<1?t:null,face:r>2?'angry:shout':'angry:flat',talk:r>2,aR:-1.45,zR:.05,aL:-.3});pinTo(MEGA,CHIEF,'R',-.85,.3);MEGA.rotation.set(0,.12,0);
- P(ROOK,{t,x:OX+1.6,z:lerp(5.5,3.9,eo(C((r-1.6)/.6))),ry:-.3,walk:r>1.6&&r<2.2?t:null,face:'wide:o'});
+ P(ROOK3,{t,x:OX+1.6,z:lerp(5.5,3.9,eo(C((r-1.6)/.6))),ry:-.3,walk:r>1.6&&r<2.2?t:null,face:'wide:o'});
  P(HUSB,{t,x:OX+.3,z:-2.3,ry:.2,face:'wide:o',aR:-1.0,zR:.1});holdFlowers(HUSB);P(WIFE,{t,x:OX-.4,z:-3.3,ry:.2,face:'angry:flat',hold:'phone',aR:-2.7,zR:-.75});
  const k=eio(C(r/2.4));cam3(t,mix3([OX+.5,11,17],[OX+.7,1.75,7.6],k),mix3([OX,0,2],[OX-.35,1.75,2.4],k),lerp(48,40,k),.4);
  UI();if(r>2.1){const s=scr3(OX-.15,1.8,3.2);X.save();X.strokeStyle='rgba(255,255,255,.85)';X.lineWidth=8;for(let i=0;i<3;i++){const q=((t*2+i/3)%1);X.globalAlpha=1-q;X.beginPath();X.arc(s[0],s[1],30+q*120,-.6,.6);X.stroke()}X.restore()}});
@@ -32,12 +32,12 @@ sh(T('s3'),(t,r)=>{begin3d('home');homeMood('grey',t);const fl=Math.floor(t*6)%2
  const op=eo(C((r-1.3)/.6));fridge(op);
  P(COP2,{t,x:HO+5.95,z:-1.9,ry:PI-.35+(r>2.6?.9:0),face:r>2.6?'sleepy:flat':'angry:flat',aR:-1.5,zR:.05});const hp=handPos(COP2,'R');TORCH.visible=true;TORCH.position.set(hp.x+.05,hp.y+.05,hp.z-1.1);TORCH.scale.set(.6,.8,.6);TORCH.rotation.set(-PI/2+.15,0,0);
  P(CHIEF,{t,x:HO-2.4,z:-1.6,ry:PI-.3,face:'angry:flat',lean:.5,aR:-1.2,aL:-1.2,zR:.2+Math.sin(t*9)*.1,zL:-.2});
- P(ROOK,{t,x:HO+2.4,z:-.4,ry:-PI/2,walk:t,face:'sleepy:flat',aR:-1.3});
+ P(ROOK3,{t,x:HO+2.4,z:-.4,ry:-PI/2,walk:t,face:'sleepy:flat',aR:-1.3});
  const k=eio(r/4.2);cam3(t,mix3([HO+2.4,2.1,2.8],[HO+3.3,1.9,1.7],k),mix3([HO+5.1,1.15,-2.5],[HO+5.6,1.2,-2.8],k),42,.6);
  UI();pill2('SEARCHING: THE REAL HUSBAND 🔦',345,'#ffe14d','rgba(14,18,34,.88)',C(sp(r-.2,10,.5)));if(op>.6&&r>2.6)pill2('FRIDGE: NO HUSBAND ✗',1240,'#ff8a80','rgba(14,18,34,.88)',C(sp(r-2.7,12,.5)))});
 // E: the rookie holds up the husband's phone to the chief (two-shot on the lawn, lights flashing)
 sh(T('s4'),(t,r)=>{begin3d('house');houseNight(t,{door:1,cops:1,tape:1});placeCops([-4.3,7.2,.12],[4.4,7.6,PI-.1],OX);
- P(ROOK,{t,x:OX+.6,z:1.6,ry:-.55,face:'wide:open',talk:1,aR:-1.2,zR:.35});pinTo(EPH,ROOK,'R',-.82,.12);EPH.rotation.set(0,-.55+PI*.15,0);EPH.visible=true;EPH.cuff.visible=false;EPH.scr.material.color.setHex(0x25d366);
+ P(ROOK3,{t,x:OX+.6,z:1.6,ry:-.55,face:'wide:open',talk:1,aR:-1.2,zR:.35});pinTo(EPH,ROOK3,'R',-.82,.12);EPH.rotation.set(0,-.55+PI*.15,0);EPH.visible=true;EPH.cuff.visible=false;EPH.scr.material.color.setHex(0x25d366);
  P(CHIEF,{t,x:OX-.65,z:1.4,ry:.75,face:'angry:flat',lean:lerp(0,.15,eo(C(r/1.5))),aR:-.3});
  P(HUSB,{t,x:OX+.2,z:-1.6,ry:.1,face:'sleepy:flat',aR:-1.0});holdFlowers(HUSB);
  const k=eio(r/2.1);cam3(t,mix3([OX+.5,1.8,6.6],[OX+.4,1.85,5.6],k),mix3([OX+.3,1.6,1.5],[OX+.35,1.7,1.5],k),40,.5)});
@@ -63,7 +63,7 @@ sh(T('s6'),(t,r)=>{begin3d('house');houseNight(t,{door:1,cops:1,tape:1});placeCo
 // I: TWIST. Close on the chief: his phone buzzes, his wife asks what day it is; he sweats; the rookie slides in with the Memopai phone
 sh(T('s7'),(t,r)=>{begin3d('house');houseNight(t,{door:1,cops:1,tape:1});placeCops([-4.3,7.2,.12],[4.4,7.6,PI-.1],OX);
  P(CHIEF,{t,x:OX,z:1.5,ry:-.15,face:r>1.0?'wide:o':'smug:smile',hold:'phone',aR:-1.75,zR:.15,hx:.12,shake:r>1.2?.008:0});CHIEF.phone.children[1].material.color.setHex(0x25d366);
- const rk=C((r-2.1)/.5);P(ROOK,{t,x:OX+lerp(2.6,1.1,eo(rk)),z:1.9,ry:-.7,face:'smug:smile',aR:-1.6,zR:.2,walk:rk>0&&rk<1?t:null});pinTo(EPH,ROOK,'R',-.85,.18);EPH.rotation.set(0,-.4,0);EPH.visible=true;EPH.cuff.visible=false;
+ const rk=C((r-2.1)/.5);P(ROOK3,{t,x:OX+lerp(2.6,1.1,eo(rk)),z:1.9,ry:-.7,face:'smug:smile',aR:-1.6,zR:.2,walk:rk>0&&rk<1?t:null});pinTo(EPH,ROOK3,'R',-.85,.18);EPH.rotation.set(0,-.4,0);EPH.visible=true;EPH.cuff.visible=false;
  const k=eio(r/3.3);cam3(t,mix3([OX+.6,2.0,6.4],[OX+.4,2.05,5.0],k),mix3([OX+.3,2.05,1.5],[OX+.35,2.1,1.5],k),40,.4);
  UI();waBubble('Wife','Do you know what day it is? 🙂',C((r-.5)/.35),440);if(r>1.4){const h=scr3(OX+.25,2.5,1.6);sweat(h[0],h[1],t,C((r-1.4)/.3))}});
 sh(T('cta'),(t,r)=>{endcard(t,r)});

@@ -25,7 +25,7 @@ sh(T('s1'),(t,r)=>{begin3d('lib');libMood(t);
 sh(T('s2'),(t,r)=>{begin3d('lib');libMood(t,{cops:1});
  const a=C(r/1.6),cx=LX+lerp(-6.4,-2.6,eo(a)),cz=lerp(1.2,.5,eo(a));
  P(CHIEF,{t,x:cx,z:cz,ry:PI/2-.35,walk:a<1?t:null,face:r>1.6?'angry:shout':'angry:flat',talk:r>1.6,aR:-1.45,zR:.05,aL:-.3});pinTo(MEGA,CHIEF,'R',-.85,.3);MEGA.rotation.set(0,PI/2-.35,0);
- const b=C((r-.5)/1.7);P(ROOK,{t,x:LX+lerp(-6.6,-3.6,eo(b)),z:lerp(1.6,1.7,b),ry:PI/2,walk:b>0&&b<1?t:null,face:'wide:o'});
+ const b=C((r-.5)/1.7);P(ROOK3,{t,x:LX+lerp(-6.6,-3.6,eo(b)),z:lerp(1.6,1.7,b),ry:PI/2,walk:b>0&&b<1?t:null,face:'wide:o'});
  const c2=C((r-.9)/1.7);P(COP2,{t,x:LX+lerp(-6.6,-4.1,eo(c2)),z:lerp(.8,-.2,c2),ry:PI/2-.3,walk:c2>0&&c2<1?t:null,face:'angry:flat'});
  P(READER,{t,x:LX-.25,z:-1.55,ry:PI-lerp(.3,1.6,eo(C((r-1)/.6))),face:r>1.4?'wide:o':'happy:smile'});
  librAt(t,{face:'wide:o',aR:-2.6,zR:-.55});pinTo(HANDSET,LIBR,'R',-.8,.12);HANDSET.rotation.set(0,0,.3);DESKPH.h.visible=false;
@@ -36,14 +36,14 @@ sh(T('s2'),(t,r)=>{begin3d('lib');libMood(t,{cops:1});
 // D: forensics: the rookie with a magnifier, the second cop dusting, pages flipping; counter runs to 400
 sh(T('s3'),(t,r)=>{begin3d('lib');libMood(t,{cops:1});
  openBook(LX-.1,1.06,-2.45,t,1);
- P(ROOK,{t,x:LX-1.15,z:-1.8,ry:PI-.9,lean:.35,face:'sleepy:flat',aR:-1.35,zR:.25});pinTo(MAG3,ROOK,'R',-.8,.2);MAG3.rotation.set(-.6,0,0);
+ P(ROOK3,{t,x:LX-1.15,z:-1.8,ry:PI-.9,lean:.35,face:'sleepy:flat',aR:-1.35,zR:.25});pinTo(MAG3,ROOK3,'R',-.8,.2);MAG3.rotation.set(-.6,0,0);
  P(COP2,{t,x:LX+1.1,z:-1.85,ry:PI+.8,lean:.3,face:'angry:flat',aR:-1.25+Math.sin(t*14)*.12,zR:-.2});pinTo(BRUSH3,COP2,'R',-.8,.2);BRUSH3.rotation.set(1.1,0,0);
  librAt(t,{face:'wide:flat',hx:.15});
  const k=eio(C(r/3.8));cam3(t,mix3([LX-.1,3.9,-.4],[LX-.1,3.1,-1.3],k),[LX-.1,1.05,-2.45],lerp(52,46,k),.3);
  UI();const n=Math.max(1,Math.floor(lerp(1,400,eio(C((r-.3)/3.2)))));pill2('🔍 PRINTS · PAGE '+n+' / 400',345,'#ffe14d',DARK,C(sp(r-.2,10,.5)))});
 // E: the rookie holds up HIS phone to the chief (two-shot by the reading table, cop lights)
 sh(T('s4'),(t,r)=>{begin3d('lib');libMood(t,{cops:1});
- P(ROOK,{t,x:LX+1.25,z:.6,ry:-.85,face:'wide:open',talk:1,aR:-1.25,zR:.35});pinTo(EPH,ROOK,'R',-.82,.12);EPH.rotation.set(0,-.85+PI*.12,0);EPH.visible=true;EPH.cuff.visible=false;EPH.scr.material.color.setHex(0x25d366);
+ P(ROOK3,{t,x:LX+1.25,z:.6,ry:-.85,face:'wide:open',talk:1,aR:-1.25,zR:.35});pinTo(EPH,ROOK3,'R',-.82,.12);EPH.rotation.set(0,-.85+PI*.12,0);EPH.visible=true;EPH.cuff.visible=false;EPH.scr.material.color.setHex(0x25d366);
  P(CHIEF,{t,x:LX-.1,z:.45,ry:.85,face:'angry:flat',lean:lerp(0,.15,eo(C(r/1.2))),aR:-.3});
  P(READER,{t,x:LX+.4,z:-1.4,ry:.2,face:'sleepy:flat'});librAt(t,{face:'wide:flat'});BOOK3.visible=true;BOOK3.position.set(LX-.15,1.07,-2.35);
  const k=eio(r/1.9);cam3(t,mix3([LX+.7,1.8,5.6],[LX+.6,1.85,4.8],k),mix3([LX+.55,1.55,.3],[LX+.55,1.65,.3],k),48,.5)});
@@ -62,7 +62,7 @@ sh(T('s5b'),(t,r)=>{begin3d('lib');libMood(t);
 // H: 'Arrest the phone!' the chief points, the rookie cuffs the phone, he shrugs; ARRESTED stamp
 sh(T('s6'),(t,r)=>{begin3d('lib');libMood(t,{cops:1});
  P(CHIEF,{t,x:LX-.6,z:.5,ry:.55,face:r>2.9?'smug:smile':'angry:open',talk:r<2.8,aR:r>2.0?-1.55:-.4,zR:r>2.0?.25:.06,aL:-.3});
- P(ROOK,{t,x:LX+.8,z:.75,ry:-.6,face:'sleepy:flat',aR:-1.25,zR:.3});pinTo(EPH,ROOK,'R',-.82,.12);EPH.rotation.set(0,-.4,0);EPH.visible=true;EPH.cuff.visible=r>2.5;EPH.scr.material.color.setHex(0x25d366);
+ P(ROOK3,{t,x:LX+.8,z:.75,ry:-.6,face:'sleepy:flat',aR:-1.25,zR:.3});pinTo(EPH,ROOK3,'R',-.82,.12);EPH.rotation.set(0,-.4,0);EPH.visible=true;EPH.cuff.visible=r>2.5;EPH.scr.material.color.setHex(0x25d366);
  P(READER,{t,x:LX+.1,z:-1.45,ry:.05,face:r>2.8?'sleepy:flat':'wide:o',aR:r>2.8?-.9:-.2,aL:r>2.8?-.9:-.2,zR:r>2.8?.8:.06,zL:r>2.8?-.8:-.06});
  librAt(t,{face:'wide:flat'});BOOK3.visible=true;BOOK3.position.set(LX-.15,1.07,-2.35);
  const k=eio(r/4.3);cam3(t,mix3([LX+1.6,1.8,5.8],[LX+.4,1.75,4.7],k),mix3([LX+.1,1.5,-.2],[LX+.15,1.55,-.1],k),48,.5);
@@ -77,7 +77,7 @@ sh(T('s7'),(t,r)=>{begin3d('lib');libMood(t,{cops:1,mon:r>1.4});
 // J: the rookie texts Memopai FOR the chief; the invite pops on the chief's phone; he taps Accept
 sh(T('s8'),(t,r)=>{begin3d('lib');libMood(t,{cops:1});
  const inv=r>1.75;
- P(ROOK,{t,x:LX+.95,z:.6,ry:-.7,face:inv?'smug:smile':'sleepy:smile',hold:'phone',aR:-1.3,zR:.25,hx:.12});
+ P(ROOK3,{t,x:LX+.95,z:.6,ry:-.7,face:inv?'smug:smile':'sleepy:smile',hold:'phone',aR:-1.3,zR:.25,hx:.12});
  P(CHIEF,{t,x:LX-.35,z:.4,ry:.55,face:r>2.6?'sleepy:smile':'wide:o',hold:inv?'phone':null,aR:inv?-1.35:-.3,zR:.2,hx:inv?.12:0});
  const k=eio(r/3.5);cam3(t,mix3([LX+.4,2.1,5.4],[LX+.35,2.05,4.6],k),mix3([LX+.3,2.15,.4],[LX+.3,2.1,.4],k),46,.4);
  UI();if(!inv)outBubble('Rookie → Memopai','Remind the Chief tomorrow at 9: return his book 📕',C((r-.15)/.35),440);
