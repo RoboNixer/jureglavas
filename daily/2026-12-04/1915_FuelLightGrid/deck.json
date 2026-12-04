@@ -1,0 +1,46 @@
+{
+ "slides": [
+  {
+   "type": "chatcard",
+   "img": "img/night.jpg",
+   "pos": "50% 40%",
+   "blur": 6,
+   "chip": "Memopai = your reminder in WhatsApp",
+   "title": "Fuel light? *Text it*",
+   "me": "Tomorrow at 7:30, remind me: petrol before school ⛽",
+   "reply": "✅ Got it! Tue · 7:30 ⛽",
+   "when": "Tue · 7:30",
+   "ping": "Petrol before school ⛽"
+  },
+  {
+   "type": "duo",
+   "img_a": "img/push.jpg",
+   "pos_a": "50% 30%",
+   "img_b": "img/pump.jpg",
+   "pos_b": "50% 33%",
+   "la": "Said 'tomorrow': pushing 😩",
+   "lb": "Told Memopai: full tank 😌"
+  },
+  {
+   "type": "hero",
+   "img": "img/pump.jpg",
+   "pos": "50% 0%",
+   "at": "top",
+   "title": "7:30 ping. *Full tank* ✅",
+   "stickers": [
+    [
+     "⛽ 2 minutes at the pump",
+     10,
+     80,
+     "g"
+    ]
+   ]
+  },
+  {
+   "type": "endv",
+   "img": "img/push.jpg",
+   "title": "No more *pushing* 🚗",
+   "button": "memopai.com"
+  }
+ ]
+}

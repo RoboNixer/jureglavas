@@ -1,0 +1,61 @@
+{
+ "total": 26.91,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.493,
+   "text": "Dad! We're pushing the car to school... again?!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 3.743,
+   "t1": 6.906,
+   "text": "The fuel light came on Monday. Every night, you said: tomorrow.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 7.106,
+   "t1": 8.712,
+   "text": "Same week. Take two.",
+   "tag": "r1",
+   "voice": "her"
+  },
+  {
+   "t0": 8.912,
+   "t1": 13.313,
+   "text": "Monday night, parked at home, you text Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.513,
+   "t1": 15.106,
+   "text": "Tuesday, 7:30: ping.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 15.306,
+   "t1": 17.728,
+   "text": "Two minutes at the pump. School, with time to spare.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 18.028,
+   "t1": 22.178,
+   "text": "Friday, you drive past the school gate... and wave at someone else pushing.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 22.528,
+   "t1": 25.311,
+   "text": "Fuel light on? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
