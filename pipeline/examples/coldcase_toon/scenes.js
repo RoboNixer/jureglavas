@@ -1,11 +1,11 @@
 // 2026-12-04 16:00 POLICEMAN — "He borrowed a ladder in 2014. The police opened a cold case." (Officer Gary toon, cold-case noir parody)
-const TOM={hair:'cap',hairc:'#e2574c',skin:'#e8b48a',hand:'#e8b48a',shirt:'#f2a03d',pants:'#34507a',shoes:'#f4f4f4'};
+const TOM={hair:'buzz',hairc:'#4a2a18',cap:'#e2574c',skin:'#e8b48a',hand:'#e8b48a',shirt:'#f2a03d',pants:'#34507a',shoes:'#f4f4f4'};
 const KOS={hair:'bun',hairc:'#d9d9d9',skin:'#f2c49c',hand:'#f2c49c',shirt:'#c96aa0',cardigan:1,glasses:1,pants:'#5a4a7a'};
 function tom(x,y,s,o={}){toon(x,y,s,Object.assign({},TOM,o))}
 function kos(x,y,s,o={}){toon(x,y,s,Object.assign({},KOS,o))}
 function desk(t,steam=1){rr(-200,1330,1480,60,10,'#5a3a22',8);rr(-200,1390,1480,600,0,'#3e2816',0);
  rr(150,1250,150,90,8,'#e7c47c',5);rr(170,1235,150,90,8,'#d8b26a',5);
- rr(760,1235,60,90,10,'#f4f4f4',5);if(steam)for(let k=0;k<3;k++){X.globalAlpha=.35;line([[775+k*15,1225-((t*60+k*30)%60)],[785+k*15,1180-((t*60+k*30)%60)]],5,'#fff');X.globalAlpha=1}
+ rr(350,1235,60,90,10,'#f4f4f4',5);if(steam)for(let k=0;k<3;k++){X.globalAlpha=.35;line([[365+k*15,1225-((t*60+k*30)%60)],[375+k*15,1180-((t*60+k*30)%60)]],5,'#fff');X.globalAlpha=1}
  line([[930,1330],[930,1180],[880,1150]],10,'#222');path(()=>{X.moveTo(820,1150);X.lineTo(940,1150);X.lineTo(920,1110);X.lineTo(840,1110);X.closePath()},'#2d6a4a',6);
  X.save();X.globalCompositeOperation='screen';X.globalAlpha=.25;ell(880,1300,130,30,'#ffe2a0',0);X.restore()}
 function heldLadder(x,y,s,t){X.save();X.translate(x,y);X.rotate(-1.45+Math.sin(t*10)*.03);ladderT(0,260*s,s,{});X.restore()}
@@ -66,7 +66,7 @@ sh(T('s4'),(t,r)=>{const pb=eo(C(r/2.6));cam(lerp(560,600,pb),lerp(1080,1040,pb)
  X.setTransform(1,0,0,1,0,0)});
 // I — close: the next file: MUM'S LUNCHBOX · BORROWED BY: GARY · 2009; he sweats, then reaches for his phone
 sh(T('g4'),(t,r)=>{const op=eo(C(r/.6));cam(lerp(520,530,r/4),lerp(1000,1040,r/4),lerp(1.15,1.35,eo(C(r/3))),t,.2);coldRoom(t,{});
- gary(720,1520,.62,{t,eyes:r>1.2?'wide':'squint',mouth:r>1.2?'o':'flat',sweat:r>1.6,talk:r<3.8?t:null,flip:1,armR:r>3?-170:-60,holdR:r>3?(x,y)=>{glow(x,y-30,100,'130,240,160',.5);rr(x-22,y-70,44,76,10,'#1b1b1f',3);rr(x-17,y-64,34,62,5,'#bff3c8',0)}:null});
+ gary(680,1520,.62,{t,eyes:r>1.2?'wide':'squint',mouth:r>1.2?'o':'flat',sweat:r>1.6,talk:r<3.8?t:null,flip:1,armR:r>3?-170:-60,holdR:r>3?(x,y)=>{glow(x,y-30,100,'130,240,160',.5);rr(x-22,y-70,44,76,10,'#1b1b1f',3);rr(x-17,y-64,34,62,5,'#bff3c8',0)}:null});
  caseFile(430,1000,1.0,{open:op,title:'COLD CASE #2009',lines:["MUM'S LUNCHBOX",'BORROWED BY:','GARY 😳','2009'],photo:()=>lunchbox(0,-10,.9)});
  X.setTransform(1,0,0,1,0,0)});
 sh(T('cta'),(t,r)=>endcard(t,r));
