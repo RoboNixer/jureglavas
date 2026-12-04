@@ -498,3 +498,83 @@ function medal(x,y,s,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale(s,s)
  glow(0,110,90,'255,220,90',.5);circ(0,110,46,'#f2c94c',6);circ(0,110,32,null,4,'#c9962a');txt(o.txt||'★',0,124,36,'#c9962a',0,'900 ');X.globalAlpha=.6;ell(-14,94,10,6,'#fff',0,-.5);X.globalAlpha=1;X.restore()}
 // copWash(t,a) red/blue police light wash over the whole frame (screen space)
 function copWash(t,a=.18){const b=Math.floor(t*8)%2;X.save();X.setTransform(1,0,0,1,0,0);X.globalCompositeOperation='screen';const g=X.createRadialGradient(b?250:830,600,50,b?250:830,600,1100);g.addColorStop(0,b?`rgba(255,60,60,${a})`:`rgba(60,110,255,${a})`);g.addColorStop(1,'rgba(0,0,0,0)');X.fillStyle=g;X.fillRect(0,0,1080,1920);X.restore()}
+// ===== 2026-12-04 16:00 POLICEMAN 'cold case' kit (Gary toon): noir cold-case room, evidence board + red string, ladder, garage, case file, sepia flashback =====
+// coldRoom(t,{lamp,blinds}) dark teal precinct room at night: rainy window with venetian blinds + amber light stripes on the wall, cork evidence board (call evidenceBoard on top), COLD CASES box stack, fan shadow. Floor y>=1300.
+function coldRoom(t,o={}){const g=X.createLinearGradient(0,200,0,1300);g.addColorStop(0,'#16323a');g.addColorStop(1,'#24494f');X.fillStyle=g;X.fillRect(-2000,-2000,5000,3300);
+ X.fillStyle='#2b1d16';X.fillRect(-2000,1300,5000,2000);for(let i=-10;i<20;i++){line([[i*130,1300],[i*130-260,1900]],4,'rgba(0,0,0,.35)')}
+ X.fillStyle='#1d3a40';X.fillRect(-2000,1250,5000,50);
+ // window + rain + blinds (left)
+ rr(60,470,300,520,10,'#0b1a2e',8);for(let k=0;k<26;k++){const rx=70+((k*53+t*40)%280),ry=480+((k*97+t*900)%500);line([[rx,ry],[rx-6,ry+34]],3,'rgba(160,200,255,.45)')}
+ circ(250,560,34,'#f2f0d8',0);X.globalAlpha=.25;circ(250,560,70,'#f2f0d8',0);X.globalAlpha=1;
+ for(let k=0;k<13;k++)rr(66,480+k*39,288,14,4,'#8a8f84',2);line([[210,470],[210,990]],4,'#555');
+ // light stripes through the blinds onto the wall (amber, slanted)
+ X.save();X.globalCompositeOperation='screen';for(let k=0;k<9;k++){X.globalAlpha=.10+.03*Math.sin(t*2+k);path(()=>{const y0=430+k*58;X.moveTo(360,y0);X.lineTo(1300,y0+260);X.lineTo(1300,y0+290);X.lineTo(360,y0+22);X.closePath()},'#ffb85a',0)}X.restore();
+ // box stack (right)
+ for(let k=0;k<3;k++){rr(850+(k%2)*20,1290-(k+1)*110,200,104,6,'#b08a5a',6);rr(900+(k%2)*20,1290-(k+1)*110+34,100,34,4,'#efe2c4',3);txt('COLD CASES',950+(k%2)*20,1290-(k+1)*110+58,18,'#5a3a1a',0)}
+ // ceiling fan shadow sweeping
+ X.save();X.globalAlpha=.10;X.translate(560,300);X.rotate(t*1.4);for(let k=0;k<4;k++){X.rotate(Math.PI/2);ell(150,0,150,26,'#000',0)}X.restore();
+ if(o.lamp!==0){ // hanging lamp cone
+  line([[600,-200],[600,330]],5,'#111');path(()=>{X.moveTo(555,330);X.lineTo(645,330);X.lineTo(675,390);X.lineTo(525,390);X.closePath()},'#2d5a3a',6);
+  X.save();X.globalCompositeOperation='screen';X.globalAlpha=.16;path(()=>{X.moveTo(530,390);X.lineTo(670,390);X.lineTo(980,1300);X.lineTo(220,1300);X.closePath()},'#ffe2a0',0);X.restore()}}
+// ladder sketch in a box (for polaroids)
+function miniLadder(x,y,s,col='#7d8a96'){X.save();X.translate(x,y);X.scale(s,s);line([[-22,40],[-12,-40]],6,col);line([[22,40],[12,-40]],6,col);for(let k=0;k<4;k++){const yy=30-k*22;line([[-20+k*2.5,yy],[20-k*2.5,yy]],5,col)}X.restore()}
+// polaroid(x,y,s,rot,draw,cap)
+function polaroid(x,y,s,rot,draw,cap){X.save();X.translate(x,y);X.rotate(rot);X.scale(s,s);rr(-60,-70,120,140,4,'#f7f4ea',4);rr(-50,-60,100,96,2,'#cfd8dc',2);X.save();X.beginPath();X.rect(-50,-60,100,96);X.clip();draw&&draw();X.restore();if(cap)txt(cap,0,56,17,'#333',0,'700 ');circ(0,-62,8,'#d33',3);X.restore()}
+// evidence board: pins 0..N appear with p, red strings drawn with str 0..1, out=1 shows the empty last link
+const EVP=[[-200,-130,'2014','lad'],[0,-150,'MISSING','big'],[205,-120,'MRS KOS','lady'],[-215,90,'"TOMORROW"','txt'],[-10,110,'GARAGE?','gar'],[200,95,'2019','spool']];
+function evidenceBoard(x,y,s,o={}){const n=o.n==null?6:o.n,str=o.str==null?1:o.str;X.save();X.translate(x,y);X.scale(s,s);
+ rr(-330,-260,660,500,10,'#6b4426',10);rr(-310,-240,620,460,6,'#c08d5a',3);for(let k=0;k<40;k++){circ(-300+(k*137)%600,-230+(k*71)%440,3,'rgba(90,50,20,.35)',0)}
+ txt('CASE #2014: THE LADDER',0,-205,30,'#fff',6);
+ const pts=EVP.slice(0,n);
+ // strings
+ const links=[[0,1],[1,2],[1,4],[3,4],[4,5],[0,3],[2,5]];let L=links.length*str;
+ links.forEach(([a,b],i)=>{if(a>=n||b>=n)return;const k=C(L-i);if(k<=0)return;const A=EVP[a],B=EVP[b];line([[A[0],A[1]-62],[lerp(A[0],B[0],k),lerp(A[1]-62,B[1]-62,k)]],4,'#d42a2a')});
+ pts.forEach((q,i)=>{const pp=o.pin?C((o.pin-i*.18)/.2):1;if(pp<=0)return;X.save();X.translate(q[0],q[1]);X.scale(lerp(1.6,1,eo(pp)),lerp(1.6,1,eo(pp)));
+  polaroid(0,0,q[3]=='big'?1.35:1,(i%2?.08:-.07),()=>{if(q[3]=='lad'||q[3]=='big')miniLadder(0,-10,q[3]=='big'?1.0:.8);
+   else if(q[3]=='lady'){circ(0,-14,26,'#f2c49c',3);circ(0,-44,18,'#d9d9d9',3);rr(-30,14,60,30,10,'#c96aa0',3)}
+   else if(q[3]=='txt'){txt('BACK',0,-26,22,'#c0392b',0);txt('TMRW!',0,6,22,'#c0392b',0)}
+   else if(q[3]=='gar'){rr(-36,-30,72,60,4,'#9aa5ad',3);for(let k=0;k<4;k++)line([[-34,-20+k*14],[34,-20+k*14]],3,'#6e7880')}
+   else if(q[3]=='spool'){circ(0,-12,26,'#a7774a',3);circ(0,-12,9,'#5a3a1a',0);txt('0 m',0,26,18,'#c0392b',0)}},q[2]);X.restore()});
+ if(o.big){X.globalAlpha=C(o.big);txt('MISSING SINCE 2014',0,215,30,'#ffe14d',8);X.globalAlpha=1}
+ X.restore()}
+// ladderT(x,y,s,{rot,col,tag}) aluminium step ladder, y = feet, 560 units tall; tag = 'PROPERTY OF MRS KOS' sticker
+function ladderT(x,y,s,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);const c=o.col||'#b9c4cc';
+ line([[-80,0],[-40,-560]],22,O);line([[80,0],[40,-560]],22,O);line([[-80,0],[-40,-560]],12,c);line([[80,0],[40,-560]],12,c);
+ for(let k=1;k<7;k++){const yy=-k*80,w=80-k*80*40/560;line([[-w,yy],[w,yy]],18,O);line([[-w,yy],[w,yy]],9,c)}
+ rr(-58,-596,116,40,8,'#8e9aa3',6);if(o.tag){rr(-70,-250,140,46,6,'#ffe14d',4);txt('MRS KOS',0,-219,22,'#222',0)}X.restore()}
+// garage(t,{day}) single garage seen from inside: breeze-block walls, pegboard tools (drill), shelves of paint tins, bike on the wall, open door with sunny street + passing car
+function garage(t,o={}){X.fillStyle='#8d949a';X.fillRect(-2000,-2000,5000,3500);for(let r=0;r<26;r++)for(let c=-6;c<14;c++){X.strokeStyle='rgba(0,0,0,.18)';X.lineWidth=3;X.strokeRect(c*120+(r%2)*60,r*60-100,120,60)}
+ X.fillStyle='#5f666b';X.fillRect(-2000,1460,5000,800);ell(560,1700,420,80,'rgba(60,40,20,.25)',0);
+ // open door (back wall) with sunny street
+ rr(330,560,460,620,6,'#3b3f44',10);X.save();X.beginPath();X.rect(340,570,440,600);X.clip();const g=X.createLinearGradient(0,570,0,1170);g.addColorStop(0,'#8fd3ff');g.addColorStop(1,'#d9f2ff');X.fillStyle=g;X.fillRect(340,570,440,600);
+  rr(300,820,250,260,6,'#e9a07a',5);rr(580,860,260,220,6,'#f2d27a',5);for(const hx of [360,460,630,730])rr(hx,890,50,60,4,'#9fd6f2',3);path(()=>{X.moveTo(280,830);X.lineTo(425,720);X.lineTo(570,830);X.closePath()},'#b5533c',5);
+  X.fillStyle='#7a7f86';X.fillRect(340,1080,440,90);X.fillStyle='#88c46a';X.fillRect(340,1060,440,22);
+  const cx=((t*260)%900)-150+340;rr(cx,1095,150,50,14,'#d9534f',4);circ(cx+30,1148,16,'#222',3);circ(cx+120,1148,16,'#222',3);X.restore();
+ line([[330,580],[790,580]],16,'#cfd3d6');for(let k=0;k<3;k++)line([[340,600+k*14],[780,600+k*14]],4,'#aab0b5');
+ // light from the door onto the floor
+ X.save();X.globalCompositeOperation='screen';X.globalAlpha=.18;path(()=>{X.moveTo(340,1170);X.lineTo(780,1170);X.lineTo(1000,1900);X.lineTo(120,1900);X.closePath()},'#fff3c4',0);X.restore();
+ // pegboard + tools (left)
+ rr(-40,600,330,380,6,'#c9a06a',6);for(let r=0;r<9;r++)for(let c=0;c<8;c++)circ(-10+c*40,630+r*40,3,'#8a6a40',0);
+ drill(60,760,.5,{});line([[180,660],[180,820]],8,'#555');rr(165,820,30,40,4,'#c0392b',3);line([[240,670],[230,860]],10,'#777');ell(232,672,24,12,'#999',4);
+ // shelves of paint tins (right)
+ for(let k=0;k<3;k++){rr(830,700+k*190,260,16,4,'#7a5a3a',4);for(let j=0;j<3;j++){const cc=['#e2574c','#4aa3e0','#f2c94c','#6abf69','#b07ad8'][(k+j)%5];rr(845+j*80,700+k*190-90,64,88,8,cc,5);rr(845+j*80,700+k*190-90,64,18,6,'#ccc',4)}}
+ // bike on the wall
+ X.save();X.translate(560,420);circ(-90,0,56,null,8);circ(90,0,56,null,8);line([[-90,0],[-20,-60],[60,-60],[90,0]],8,'#2f7d4f');line([[-20,-60],[10,0],[-90,0]],8,'#2f7d4f');X.restore();
+ // bare bulb socket (ceiling)
+ line([[560,-300],[560,300]],5,'#222')}
+// caseFile(x,y,s,{open,title,lines:[...],photo:fn,stamp}) manila folder, opens with open 0..1
+function caseFile(x,y,s,o={}){X.save();X.translate(x,y);X.scale(s,s);const op=o.open||0;
+ rr(-230,-160,460,320,10,'#d8b26a',8);rr(-230,-190,150,40,8,'#d8b26a',8);
+ X.save();X.transform(1,0,0,lerp(1,-.06,op),0,0);rr(-230,-160,460,320,10,'#e7c47c',8);txt(o.title||'COLD CASE',0,-90,30,'#5a3a1a',0);X.restore();
+ if(op>.5){X.globalAlpha=C((op-.5)/.3);rr(-210,-150,420,300,6,'#fbf8ef',4);(o.lines||[]).forEach((l,i)=>txt(l,75,-90+i*58,i==0?30:26,i==0?'#c0392b':'#222',0,'800 '));o.photo&&polaroid(-150,-10,1.1,-.08,o.photo);X.globalAlpha=1}
+ if(o.stamp){X.save();X.rotate(-.2);X.globalAlpha=C(o.stamp);rr(-200,-50,400,100,10,null,10,'#c0392b');X.strokeStyle='#c0392b';txt('CASE CLOSED',0,22,56,'#c0392b',0);X.restore()}
+ X.restore()}
+// lunchbox(x,y,s) pink plastic tub with a lid
+function lunchbox(x,y,s){X.save();X.translate(x,y);X.scale(s,s);rr(-46,-20,92,46,10,'#ff9ccf',4);rr(-50,-32,100,18,8,'#e24f9a',4);txt('MUM',0,16,18,'#8a1f55',0);X.restore()}
+// sepia(a) flashback grade + vignette + film flicker (screen space)
+function sepia(t,a=1){X.save();X.setTransform(1,0,0,1,0,0);X.globalCompositeOperation='color';X.globalAlpha=.85*a;X.fillStyle='#a8834f';X.fillRect(0,0,1080,1920);
+ X.globalCompositeOperation='multiply';X.globalAlpha=.25*a;X.fillStyle='#e8c89a';X.fillRect(0,0,1080,1920);X.globalCompositeOperation='source-over';
+ const v=X.createRadialGradient(540,960,500,540,960,1150);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,`rgba(40,25,10,${.6*a})`);X.globalAlpha=1;X.fillStyle=v;X.fillRect(0,0,1080,1920);
+ X.globalAlpha=.25*a;for(let k=0;k<3;k++){const lx=(Math.sin(t*7+k*3)*.5+.5)*1080;X.fillStyle='#fff';X.fillRect(lx,0,2,1920)}X.restore()}
+// rookie: young officer with notepad (reusable cast)
+const ROOK={hair:'buzz',hairc:'#3a2516',skin:'#c68a5e',hand:'#c68a5e',shirt:'#3c5a9a',pants:'#22304f',badge:1,hat:'cop'};
