@@ -4443,3 +4443,46 @@ function kitchenCam3(t,o={}){const a=o.a==null?1:o.a;if(a<=0)return;X.save();X.s
   txt(o.cam||'CAM 2 · KITCHEN',250,337,34,'#d8ffd8',0,'800 ','left');txt(o.time||'03:12',870,337,34,'#d8ffd8',0,'800 ','right')}
  X.strokeStyle='rgba(220,255,220,.85)';X.lineWidth=7;X.lineCap='round';for(const[bx,by,d,v2]of[[150,420,1,1],[930,420,-1,1],[150,1600,1,-1],[930,1600,-1,-1]]){X.beginPath();X.moveTo(bx,by+v2*60);X.lineTo(bx,by);X.lineTo(bx+d*60,by);X.stroke()}
  X.restore()}
+// ===== craft ladder 2026-12-04 18:00 FUN FACT 2: VINTAGE NEWSPAPER look + voucher/lottery props =====
+// voucher3(x,y,s,{rot,fold,expired,used,title,val,until}): gift voucher card (ribbon corner, gold border); fold 0..1 squashes it into a folded wedge; expired = red EXPIRED stamp; used = green USED ✓
+function voucher3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s*lerp(1,.28,o.fold||0));
+ X.globalAlpha=.22;rr(-150,-86,312,186,16,'#000',0);X.globalAlpha=1;rr(-160,-96,320,192,16,'#fff4e6',6);
+ X.strokeStyle='#d4a43a';X.lineWidth=5;X.strokeRect(-144,-80,288,160);
+ X.fillStyle='#e8507a';X.beginPath();X.moveTo(70,-96);X.lineTo(110,-96);X.lineTo(160,-46);X.lineTo(160,-6);X.closePath();X.fill();
+ X.fillStyle='#2a1a12';X.textAlign='center';X.textBaseline='middle';X.font="900 44px Inter,'Noto Color Emoji'";X.fillText(o.title||'SPA DAY 💆',-6,-34);
+ X.font="900 54px Inter";X.fillStyle='#c0392b';X.fillText(o.val||'€50',-6,18);X.font="700 22px Inter";X.fillStyle='#7a6050';X.fillText(o.until||'valid until 31 March',-6,60);
+ if(o.expired){X.save();X.rotate(-.22);X.globalAlpha=Math.min(1,o.expired);X.strokeStyle='#d62828';X.lineWidth=7;rr(-138,-40,276,80,10,'rgba(255,255,255,0)',0);X.strokeRect(-138,-40,276,80);X.fillStyle='#d62828';X.font="900 56px Inter";X.fillText('EXPIRED',0,4);X.restore()}
+ if(o.used){X.save();X.rotate(-.18);X.globalAlpha=Math.min(1,o.used);X.strokeStyle='#1f9a4a';X.lineWidth=7;X.strokeRect(-120,-40,240,80);X.fillStyle='#1f9a4a';X.font="900 54px Inter,'Noto Color Emoji'";X.fillText('USED ✓',0,4);X.restore()}
+ X.restore()}
+// lottoTicket3(x,y,s,{rot,glow}): lottery ticket (5 numbers + 2 stars, barcode, perforated edge); generic, no brand
+function lottoTicket3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);if(o.glow)glow(0,0,320,'255,220,120',o.glow*.5);
+ X.globalAlpha=.25;rr(-130,-200,272,412,14,'#000',0);X.globalAlpha=1;rr(-140,-210,280,420,14,'#fffdf4',6);
+ X.fillStyle='#f2c230';X.fillRect(-134,-204,268,70);X.fillStyle='#2a1a12';X.font="900 40px Inter";X.textAlign='center';X.textBaseline='middle';X.fillText('JACKPOT',0,-168);
+ const N=[7,14,23,38,45];N.forEach((n,i)=>{const cx=-100+i*50,cy=-90;X.beginPath();X.arc(cx,cy,22,0,7);X.fillStyle='#fff';X.fill();X.strokeStyle='#2a1a12';X.lineWidth=3;X.stroke();X.fillStyle='#2a1a12';X.font="800 22px Inter";X.fillText(n,cx,cy+1)});
+ for(const[i,n]of[[0,3],[1,9]]){const cx=-30+i*60,cy=-30;X.fillStyle='#f2c230';X.beginPath();for(let k=0;k<10;k++){const a=-Math.PI/2+k*Math.PI/5,r=k%2?11:24;X.lineTo(cx+Math.cos(a)*r,cy+Math.sin(a)*r)}X.closePath();X.fill();X.stroke();X.fillStyle='#2a1a12';X.font="800 16px Inter";X.fillText(n,cx,cy+2)}
+ X.fillStyle='#8a7a6a';for(let k=0;k<5;k++)X.fillRect(-110,20+k*22,220-(k%3)*40,8);
+ for(let k=0;k<34;k++){X.fillStyle='#151515';X.fillRect(-110+k*6.5,140,k%3?3:5,46)}
+ X.fillStyle='#e9e2d0';for(let k=0;k<14;k++){X.beginPath();X.arc(-140,-190+k*28,5,0,7);X.fill()}X.restore()}
+// newsPaper3(t,{spin,head:[l1,l2],kick,date,pic:fn,picH,cap,mast,tilt}): full-screen vintage newspaper page (world coords, page 900x1360 centred on 540,1000).
+// spin 0..1 = the classic movie spin-in (from tiny + 2 turns to flat); pic(x,y,w,h) draws the photo, turned to halftone newsprint automatically
+function newsPaper3(t,o={}){const sp=o.spin==null?1:o.spin,k=eo(C(sp));X.save();X.translate(540,1000);X.rotate((1-k)*Math.PI*4+(o.tilt||-.03));X.scale(lerp(.05,1,k),lerp(.05,1,k));
+ X.globalAlpha=.35;rr(-440,-660,900,1360,6,'#000',0);X.globalAlpha=1;
+ const pg=X.createLinearGradient(-450,-680,450,680);pg.addColorStop(0,'#f1e7cf');pg.addColorStop(1,'#e2d3b0');X.fillStyle=pg;X.fillRect(-450,-680,900,1360);
+ for(let i=0;i<70;i++){X.globalAlpha=.06;X.fillStyle=i%2?'#8a6a3a':'#fff';X.fillRect(-450+rnd(i)*900,-680+rnd(i+9)*1360,2+rnd(i+3)*60,1.5)}X.globalAlpha=1;
+ X.fillStyle='#1a1410';X.textAlign='center';X.textBaseline='middle';X.font="900 76px 'DejaVu Serif',Georgia,serif";X.fillText(o.mast||'The Evening Post',0,-600);
+ X.fillRect(-410,-552,820,5);X.fillRect(-410,-540,820,2);X.font="italic 600 24px 'DejaVu Serif',Georgia,serif";X.fillText(o.date||'',0,-518);X.fillRect(-410,-498,820,2);
+ if(o.kick){X.font="800 34px Inter";X.fillStyle='#b8261e';X.fillText(o.kick,0,-458)}
+ X.fillStyle='#1a1410';const H=o.head||[];H.forEach((L,i)=>{X.font="900 "+(L.length>12?84:104)+"px 'DejaVu Serif',Georgia,serif";let w=X.measureText(L).width;X.save();if(w>700)X.scale(700/w,1);X.fillText(L,0,-380+i*104);X.restore()});
+ const py=-380+H.length*104-20,ph=o.picH||460;X.save();X.beginPath();X.rect(-410,py,820,ph);X.clip();X.fillStyle='#cfc4ab';X.fillRect(-410,py,820,ph);if(o.pic)o.pic(0,py+ph/2,820,ph);
+ X.globalCompositeOperation='saturation';X.fillStyle='#808080';X.fillRect(-410,py,820,ph);X.globalCompositeOperation='multiply';X.fillStyle='#e8dcc0';X.fillRect(-410,py,820,ph);X.globalCompositeOperation='source-over';
+ X.fillStyle='rgba(20,14,10,.16)';for(let yy=py;yy<py+ph;yy+=9)for(let xx=-410+((yy/9)%2)*4.5;xx<410;xx+=9){X.beginPath();X.arc(xx,yy,1.6,0,7);X.fill()}X.restore();
+ X.strokeStyle='#1a1410';X.lineWidth=3;X.strokeRect(-410,py,820,ph);
+ if(o.cap){X.font="italic 600 24px 'DejaVu Serif',Georgia,serif";X.fillStyle='#3a2e24';X.fillText(o.cap,0,py+ph+28)}
+ const by=py+ph+60;for(let c=0;c<3;c++)for(let l=0;l<Math.max(0,Math.floor((620-by)/22));l++){X.fillStyle='rgba(40,30,20,.42)';X.fillRect(-410+c*280,by+l*22,(l%7==6?150:256)-rnd(c*40+l)*20,7)}
+ X.globalAlpha=.10;X.fillStyle='#000';X.fillRect(-4,-680,8,1360);X.globalAlpha=1;
+ const vg=X.createRadialGradient(0,0,300,0,0,900);vg.addColorStop(0,'rgba(90,60,20,0)');vg.addColorStop(1,'rgba(90,60,20,.28)');X.fillStyle=vg;X.fillRect(-450,-680,900,1360);X.restore()}
+// newsDesk3(t): the world behind the paper = an old wooden desk under a green banker's lamp, coffee ring, pencil, scattered clippings (fills the frame edges)
+function newsDesk3(t){const g=X.createRadialGradient(540,800,100,540,1000,1500);g.addColorStop(0,'#7a5232');g.addColorStop(1,'#2a160a');X.fillStyle=g;X.fillRect(-2000,-2000,5000,6000);
+ X.strokeStyle='rgba(30,15,5,.35)';X.lineWidth=3;for(let k=-20;k<60;k++){X.beginPath();X.moveTo(-1000,k*60+Math.sin(k)*20);X.bezierCurveTo(0,k*60+30,1000,k*60-30,2100,k*60+10);X.stroke()}
+ for(let i=0;i<6;i++){X.save();X.translate(lerp(-150,1230,rnd(i+70)),lerp(150,1900,rnd(i+80)));X.rotate(rnd(i+90)*1.4-.7);rr(-120,-150,240,300,4,'#e6dcc2',0);X.fillStyle='rgba(40,30,20,.35)';for(let l=0;l<9;l++)X.fillRect(-100,-120+l*28,200-(l%3)*40,8);X.restore()}
+ glow(540,500,1100,'255,220,150',.22+Math.sin(t*2)*.01)}

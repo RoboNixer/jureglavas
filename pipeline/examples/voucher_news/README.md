@@ -1,0 +1,3 @@
+2026-12-04 18:00 FUN FACT 2 'Gran's spa voucher is holding up the table' — look3 dining room + NEW VINTAGE NEWSPAPER look.
+Kit added to look3.js: newsPaper3(t,{spin,head,kick,date,mast,pic,picH,cap,tilt}) (classic movie spin-in, halftone photo, columns), newsDesk3(t) (desk + lamp + clippings behind the paper), voucher3(x,y,s,{fold,expired,used,title,val,until}), lottoTicket3(). Scene file: dining(t,{tilt,wedge}) wobbly-table dining room at night.
+Tips: newsPaper3 headline is capped at 700 px; keep cam zoom <= 1.04 on paper shots so the page stays inside the safe box; draw stamps yourself at scale .72 (stampBig 'UNCLAIMED' is wider than the safe box).
