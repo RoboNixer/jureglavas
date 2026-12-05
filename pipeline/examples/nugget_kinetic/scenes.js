@@ -65,3 +65,5 @@ sh(2000,(t,r)=>{cam(545,1160,1.3,2,0);tableA(2,5,{lid:1});});
 sh(2001,(t,r)=>{cam(545,1130,1.08,2,0);tableA(2,5,{ok:1});});
 sh(2002,(t,r)=>{cam(520,1120,1.12,2,0);butcherStall3(2,{sold:2,behind:()=>BUT(560,1600,.78,2,{armR:140,bendR:-60,armL:40,mouth:'grin',noshadow:1})});IVO(330,1790,.84,2,{armL:150,bendL:-10,armR:60,bendR:-60,mouth:'grin',eyes:'happy',brow:'up',look:[.7,-.2]});orderTicket3(720,1160,.85,{p:1,name:'IVO'});notif(338,1,'Memopai','⏰ 10:00 · From Ana: order the Christmas turkey 🦃');});
 sh(2003,(t,r)=>{cam(540,1000,1.0,2,0);butcherStall3(2,{sold:3});});
+sh(2004,(t,r)=>{cam(545,1000,1.05,2,0);tableA(2,5,{lid:1});});
+sh(2005,(t,r)=>{cam(545,1000,1.05,2,0);tableA(2,5,{ok:1});});
