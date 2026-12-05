@@ -4854,3 +4854,61 @@ function frog3(x,y,s=1,o={}){const t=o.t||0,hop=Math.sin(C(o.hop||0)*Math.PI)*60
  X.restore()}
 // fly3(x,y,t,k) a buzzing fly doing loops (stink/old-food gag)
 function fly3(x,y,t,k=0){const a=t*6+k*2.3,px=x+Math.cos(a)*40+Math.sin(a*2.1)*16,py=y+Math.sin(a*1.3)*26;X.save();X.translate(px,py);circ(0,0,7,'#151515',0);X.globalAlpha=.6;ell(-6,-8,8,5,'#dff',2,Math.sin(t*60));ell(6,-8,8,5,'#dff',2,-Math.sin(t*60));X.restore()}
+// craft ladder 2026-12-05 22:00 (frying-pan tennis, pipeline/examples/pan_kinetic/):
+// tennisHall3(t,{cx,cy,z,amp,cheer,dusk}) indoor tennis club hall: arched steel roof trusses + hanging lights, high window strip with drifting clouds,
+//   TENNIS CLUB banner, scoreboard, green back curtain, bench with sports bags, ball basket, ball machine, terracotta court with perspective lines,
+//   net at world y≈1200 (posts x 40/1040), a coach at the back; floor y 1050..; kids stand with feet at y 1690..1790. Calls cam() itself.
+// racket3(x,y,s,{rot,col,t,swing}) tennis racket, (x,y) = bottom of the grip, head points up (-y); draw in holdL/holdR.
+// fryPan3(x,y,s,{rot,egg,shine,t}) frying pan, (x,y) = end of the handle, pan points up; egg = a fried egg stuck in it (the sight gag).
+// tball3(x,y,s,rot) tennis ball with seam.
+function tball3(x,y,s=1,rot=0){X.save();X.translate(x,y);X.rotate(rot);X.scale(s,s);circ(0,0,26,'#d7f04a',5);X.strokeStyle='#fff';X.lineWidth=4;
+ X.beginPath();X.arc(-30,0,22,-.9,.9);X.stroke();X.beginPath();X.arc(30,0,22,Math.PI-.9,Math.PI+.9);X.stroke();X.globalAlpha=.35;circ(-8,-9,8,'#fff',0);X.globalAlpha=1;X.restore()}
+function racket3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);const c=o.col||'#2f7de1';
+ rr(-13,-100,26,100,10,'#151515',0);rr(-9,-96,18,92,8,'#f4f4f4',0);for(let k=0;k<5;k++)line([[-9,-90+k*18],[9,-80+k*18]],3,'#c9c9c9');
+ X.strokeStyle='#151515';X.lineWidth=16;X.beginPath();X.moveTo(-8,-100);X.lineTo(-40,-130);X.moveTo(8,-100);X.lineTo(40,-130);X.stroke();X.strokeStyle=c;X.lineWidth=8;X.stroke();
+ X.save();X.beginPath();X.ellipse(0,-205,62,84,0,0,7);X.clip();X.strokeStyle='rgba(255,255,255,.85)';X.lineWidth=2.5;for(let i=-60;i<=60;i+=14){X.beginPath();X.moveTo(i,-300);X.lineTo(i,-110);X.stroke()}for(let j=-290;j<=-120;j+=14){X.beginPath();X.moveTo(-70,j);X.lineTo(70,j);X.stroke()}X.restore();
+ X.strokeStyle='#151515';X.lineWidth=18;X.beginPath();X.ellipse(0,-205,64,86,0,0,7);X.stroke();X.strokeStyle=c;X.lineWidth=9;X.stroke();
+ X.globalAlpha=.5;X.strokeStyle='#fff';X.lineWidth=3;X.beginPath();X.ellipse(0,-205,64,86,0,3.6,4.6);X.stroke();X.globalAlpha=1;
+ if(o.swing){X.globalAlpha=.35*o.swing;X.strokeStyle='#fff';X.lineWidth=6;for(let k=1;k<4;k++){X.beginPath();X.arc(0,0,200+k*22,-2.2,-1.2);X.stroke()}X.globalAlpha=1}X.restore()}
+function fryPan3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ rr(-12,-120,24,120,10,'#151515',0);rr(-8,-116,16,112,8,'#5a3a22',0);circ(0,-12,5,'#151515',0);rr(-10,-140,20,30,4,'#7d8590',4);
+ circ(0,-220,92,'#151515',0);circ(0,-220,84,'#4a4f58',0);circ(0,-220,70,'#2c3038',0);
+ X.globalAlpha=.35;X.strokeStyle='#fff';X.lineWidth=6;X.beginPath();X.arc(0,-220,76,3.5,4.4);X.stroke();X.globalAlpha=1;
+ if(o.egg){X.fillStyle='#fffdf4';X.strokeStyle='#151515';X.lineWidth=4;X.beginPath();for(let k=0;k<=12;k++){const a=k/12*6.283,r=44+Math.sin(a*3+1)*9;X.lineTo(Math.cos(a)*r+6,-222+Math.sin(a)*r*.9)}X.closePath();X.fill();X.stroke();circ(10,-226,19,'#ffc21a',4);X.globalAlpha=.6;circ(4,-232,6,'#fff',0);X.globalAlpha=1}
+ if(o.shine){X.globalAlpha=o.shine;X.strokeStyle='#ffd23f';X.lineWidth=6;for(let k=0;k<8;k++){const a=k/8*6.283;line([[Math.cos(a)*105,-220+Math.sin(a)*105],[Math.cos(a)*140,-220+Math.sin(a)*140]],6,'#ffd23f')}X.globalAlpha=1}
+ X.restore()}
+function tennisHall3(t,o={}){X.setTransform(1,0,0,1,0,0);const g=X.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#1f4c5c');g.addColorStop(1,'#163742');X.fillStyle=g;X.fillRect(0,0,1080,1920);
+ cam(o.cx||540,o.cy||1000,o.z||1,t,o.amp??.12);
+ // back wall + window strip with sky
+ const wg=X.createLinearGradient(0,200,0,1060);wg.addColorStop(0,'#2b6a7a');wg.addColorStop(1,'#3d8a8f');X.fillStyle=wg;X.fillRect(-500,-200,2080,1270);
+ const sk=X.createLinearGradient(0,380,0,560);sk.addColorStop(0,o.dusk?'#ff9e6b':'#9fd8ff');sk.addColorStop(1,o.dusk?'#ffd29a':'#e6f6ff');X.fillStyle=sk;X.fillRect(-500,380,2080,180);
+ for(let i=0;i<5;i++){const cx=((i*420+t*18)%2300)-600;X.fillStyle='rgba(255,255,255,.85)';X.beginPath();X.ellipse(cx,470+(i%2)*30,110,24,0,0,7);X.ellipse(cx+60,455+(i%2)*30,70,26,0,0,7);X.fill()}
+ for(let i=-6;i<=16;i++)rr(i*110-6,375,12,190,0,'#1d3f49',0);rr(-500,370,2080,14,0,'#1d3f49',0);rr(-500,560,2080,14,0,'#1d3f49',0);
+ // roof trusses
+ X.strokeStyle='#cfd8dc';X.lineWidth=10;for(let i=-2;i<=4;i++){const bx=i*300-60;X.beginPath();X.moveTo(bx-160,370);X.quadraticCurveTo(bx,120,bx+160,370);X.stroke();X.lineWidth=4;for(let k=0;k<6;k++){X.beginPath();X.moveTo(bx-140+k*56,350-Math.sin(k/5*Math.PI)*170);X.lineTo(bx-112+k*56,370);X.stroke()}X.lineWidth=10}
+ // hanging lights
+ for(let i=-1;i<=4;i++){const lx=i*260-20+Math.sin(t*.8+i)*4;line([[lx,120],[lx,250]],3,'#9aa');rr(lx-50,250,100,22,8,'#e9edf2',4);glow(lx,300,200,'255,244,210',.35)}
+ // banner + scoreboard
+ rr(60,620,520,96,14,'#ffd23f',6);txt('🎾 TENNIS CLUB',320,668,52,'#151515',0,'900 ');
+ rr(660,605,300,130,12,'#151515',6);txt('HOME',735,640,22,'#9aa',0,'800 ');txt('AWAY',885,640,22,'#9aa',0,'800 ');txt(String(15+((t*.3|0)%2)*15),735,690,46,'#ff5c5c',0,'900 ');txt('0',885,690,46,'#ff5c5c',0,'900 ');
+ // green back curtain
+ X.fillStyle='#2f6b4a';X.fillRect(-500,760,2080,300);X.fillStyle='rgba(0,0,0,.12)';for(let i=-12;i<36;i++){const sx=i*60+Math.sin(t*1.2+i)*3;X.fillRect(sx,760,22,300)}
+ rr(-500,752,2080,14,0,'#1d3f49',0);
+ // bench + bags + basket + ball machine
+ rr(-120,980,380,22,6,'#8a5a32',4);line([[-100,1002],[-100,1050]],8,'#151515');line([[240,1002],[240,1050]],8,'#151515');
+ rr(-60,925,110,58,20,'#e2508a',4);rr(70,935,120,48,20,'#7bc86c',4);
+ rr(820,950,120,100,12,'rgba(40,40,40,.9)',4);for(let k=0;k<9;k++)tball3(842+(k%4)*26,960+(k/4|0)*-16+Math.sin(k)*4,.55);
+ rr(960,930,90,120,16,'#5ad1ff',5);circ(1005,950,24,'#151515',0);
+ // court floor
+ const fg=X.createLinearGradient(0,1050,0,2200);fg.addColorStop(0,'#c86a3f');fg.addColorStop(1,'#a8522c');X.fillStyle=fg;X.fillRect(-500,1050,2080,1250);
+ X.fillStyle='#2a7f8f';X.fillRect(-500,1050,2080,24);
+ X.strokeStyle='rgba(255,255,255,.92)';X.lineWidth=8;X.beginPath();X.moveTo(110,1090);X.lineTo(970,1090);X.lineTo(1240,2200);X.moveTo(110,1090);X.lineTo(-160,2200);X.moveTo(260,1090);X.lineTo(130,2200);X.moveTo(820,1090);X.lineTo(950,2200);X.moveTo(540,1090);X.lineTo(540,1200);X.stroke();
+ X.globalAlpha=.08;for(let k=0;k<30;k++)circ(rnd(k)*1300-100,1150+rnd(k+3)*900,40+rnd(k+1)*60,'#fff',0);X.globalAlpha=1;
+ // coach at the back (feet at net level)
+ const cw=Math.sin(t*2.4);sm(540+cw*30,1160,.4,{t,hair:'bald',beard:1,cap:'#ff7a45',puffer:'#ff7a45',armR:o.cheer?160+Math.sin(t*9)*20:70+cw*20,bendR:-40,armL:o.cheer?-160:-20,mouth:o.cheer?'grin':'smile',noshadow:1,
+  holdR:o.cheer?null:(hx,hy)=>tball3(hx,hy-10-Math.abs(Math.sin(t*4))*50,.6)});
+ // net
+ line([[40,1210],[40,1100]],12,'#151515');line([[1040,1210],[1040,1100]],12,'#151515');
+ X.save();X.globalAlpha=.55;X.strokeStyle='#151515';X.lineWidth=2;for(let i=40;i<=1040;i+=18){X.beginPath();X.moveTo(i,1110);X.lineTo(i,1205);X.stroke()}for(let j=1110;j<=1205;j+=16){X.beginPath();X.moveTo(40,j);X.lineTo(1040,j);X.stroke()}X.restore();
+ rr(40,1102,1000,14,4,'#fff',3);
+}
