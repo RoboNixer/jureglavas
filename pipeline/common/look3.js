@@ -4548,3 +4548,104 @@ function hairdryer3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.rot
  rr(-24,0,48,120,14,'#151515',0);rr(-18,6,36,108,10,'#ff5c8a',0);rr(-60,-60,170,90,40,'#151515',0);rr(-54,-54,158,78,34,'#ff5c8a',0);circ(-40,-15,30,'#151515',0);circ(-40,-15,22,'#ffd1e0',0);rr(104,-46,30,62,8,'#151515',0);
  if(o.on){X.strokeStyle='rgba(255,255,255,.8)';X.lineWidth=6;for(let k=0;k<4;k++){const ph=(t*3+k/4)%1;X.globalAlpha=1-ph;X.beginPath();X.moveTo(140+ph*160,-40+k*18);X.quadraticCurveTo(170+ph*160,-50+k*18+Math.sin(t*20+k)*8,200+ph*160,-40+k*18);X.stroke()}X.globalAlpha=1}
  X.restore()}
+// ===== 2026-12-05 08:00 TURKEY/NUGGET kit (example pipeline/examples/nugget_kinetic) =====
+// xmasDining3(t,{dusk}) Christmas-Day dining room: bottle-green damask wallpaper, big window onto a snowy daytime street (kids sledging, lit houses), garland with bulbs, framed picture, wall clock 13:00, tree with presents on the right, sideboard + candles. Floor line y≈1460; table goes in front (xmasTable3 at y≈1380).
+function xmasDining3(t,o={}){const du=o.dusk?1:0;
+ let g=X.createLinearGradient(0,-200,0,1460);g.addColorStop(0,'#1f4a3a');g.addColorStop(1,'#2d6650');X.fillStyle=g;X.fillRect(-600,-600,2400,2060);
+ X.save();X.globalAlpha=.16;for(let y=-160;y<1460;y+=110)for(let x=-560+((y/110)%2)*70;x<1800;x+=140){X.fillStyle='#e9c46a';X.beginPath();X.moveTo(x,y-26);X.quadraticCurveTo(x+22,y,x,y+26);X.quadraticCurveTo(x-22,y,x,y-26);X.fill()}X.restore();
+ rr(-600,1080,2400,26,4,'#7a4a2a',5);X.fillStyle='#5a2e22';X.fillRect(-600,1106,2400,354);// wainscot
+ X.save();X.globalAlpha=.25;for(let x=-560;x<1800;x+=160)rr(x,1140,120,280,10,null,4);X.restore();
+ // window
+ rr(200,330,520,660,18,'#f4ead8',10);X.save();X.beginPath();X.rect(222,352,476,616);X.clip();
+ g=X.createLinearGradient(0,352,0,968);g.addColorStop(0,du?'#2a3570':'#9fd0ff');g.addColorStop(1,du?'#e89a70':'#e8f4ff');X.fillStyle=g;X.fillRect(222,352,476,616);
+ for(const[hx,hy,hw,hc]of[[210,760,170,'#c4523f'],[390,730,150,'#3f7fbf'],[540,770,190,'#e2a03a']]){X.fillStyle=hc;X.beginPath();X.moveTo(hx,hy);X.lineTo(hx+hw/2,hy-80);X.lineTo(hx+hw,hy);X.lineTo(hx+hw,980);X.lineTo(hx,980);X.fill();X.fillStyle='#fff';X.beginPath();X.moveTo(hx-6,hy+2);X.lineTo(hx+hw/2,hy-86);X.lineTo(hx+hw+6,hy+2);X.lineTo(hx+hw/2,hy-60);X.fill();for(let w=0;w<2;w++){X.fillStyle=(Math.sin(t*.8+hx+w)>-.5)?'#ffd27a':'#33395a';X.fillRect(hx+24+w*(hw-74),hy+30,26,32)}}
+ X.fillStyle='#f6fbff';X.fillRect(222,880,476,100);
+ // sledging kid crossing the window
+ const sx=222+((t*90)%620)-60;rr(sx-30,868,70,14,6,'#c8323c',4);circ(sx,846,16,'#fff',4);rr(sx-12,852,26,18,6,'#3f7fbf',3);
+ for(let k=0;k<36;k++){const fx=222+((rnd(k)*476+Math.sin(t+k)*18)%476),fy=352+((rnd(k+5)*616+t*(50+rnd(k)*50))%616);circ(fx,fy,2+rnd(k+1)*3,'rgba(255,255,255,.9)',0)}
+ X.restore();line([[460,352],[460,968]],10,'#f4ead8');line([[222,640],[698,640]],10,'#f4ead8');
+ rr(180,980,560,30,8,'#f4ead8',8);
+ glow(460,640,420,du?'255,170,110':'210,235,255',.28);
+ // curtains
+ for(const[cx,f]of[[150,1],[770,-1]]){X.fillStyle='#a8323a';X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.moveTo(cx-60*f,300);X.lineTo(cx+60*f,300);X.quadraticCurveTo(cx+40*f,700,cx+70*f,1060);X.lineTo(cx-60*f,1060);X.closePath();X.fill();X.stroke();for(let i=0;i<3;i++)line([[cx-30*f+i*28*f,320],[cx-20*f+i*30*f,1040]],3,'rgba(0,0,0,.25)')}
+ rr(60,286,860,26,12,'#c9a24a',6);
+ // garland with bulbs across the top
+ X.save();X.strokeStyle='#1d5a32';X.lineWidth=26;X.beginPath();X.moveTo(40,240);X.quadraticCurveTo(460,330,900,240);X.stroke();X.restore();
+ for(let k=0;k<12;k++){const u=k/11,lx=lerp(40,900,u),ly=240+Math.sin(u*Math.PI)*45;const on=Math.sin(t*3+k*1.9)>-.3;circ(lx,ly+10,9,on?['#ff5a5a','#ffd23f','#5ad1ff','#ff9be0'][k%4]:'#555',3);if(on)glow(lx,ly+10,36,'255,220,150',.4)}
+ // wall clock
+ circ(860,520,58,'#f7efe0',7);for(let i=0;i<12;i++){const a=i*Math.PI/6;line([[860+Math.cos(a)*46,520+Math.sin(a)*46],[860+Math.cos(a)*52,520+Math.sin(a)*52]],4,'#151515')}line([[860,520],[860,478]],6,'#151515');line([[860,520],[860+Math.sin(t*.5)*40,520-Math.cos(t*.5)*40]],3,'#c8323c');
+ // framed picture
+ rr(-60,420,170,210,8,'#c9a24a',7);rr(-44,436,138,178,4,'#9fc4e8',3);ell(25,560,60,30,'#5a8a4a',0);
+ // tree on the right
+ X.save();X.translate(1010,1460);for(let i=0;i<4;i++){X.fillStyle=['#1d6a3a','#227a42','#2a8a4a','#33994f'][i];X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.moveTo(-170+i*30,-160-i*170);X.lineTo(0,-360-i*170);X.lineTo(170-i*30,-160-i*170);X.closePath();X.fill();X.stroke()}
+ for(let k=0;k<14;k++){const bx=(rnd(k)-.5)*240*(1-k/16),by=-220-k*48;circ(bx,by,13,['#c8323c','#ffd23f','#5ad1ff'][k%3],4);if(Math.sin(t*2+k)>.4)glow(bx,by,30,'255,230,160',.5)}
+ txt('⭐',0,-880,70,'#000',0);rr(-200,-90,120,90,8,'#c8323c',6);rr(-60,-70,110,70,8,'#3f7fbf',6);line([[-140,-90],[-140,0]],6,'#ffd23f');X.restore();
+ // floor
+ g=X.createLinearGradient(0,1460,0,1960);g.addColorStop(0,'#8a5634');g.addColorStop(1,'#5e3620');X.fillStyle=g;X.fillRect(-600,1460,2400,800);
+ X.save();X.globalAlpha=.18;for(let i=-6;i<14;i++)line([[i*120,1460],[i*120-200+i*20,1960]],3,'#2a1408');X.restore();line([[-600,1460],[1800,1460]],8,'#3a2010');
+ X.save();X.globalAlpha=.35;ell(540,1720,520,90,'#7a1f2a',0);X.restore();
+}
+// nugget3(x,y,s,{crown,t,face}) one golden chicken nugget (optionally with a tiny paper crown + sad face); (x,y)=centre
+function nugget3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);gshadow(0,40,70,.25);
+ X.fillStyle='#e0a347';X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.moveTo(-70,10);X.bezierCurveTo(-80,-40,-20,-52,10,-40);X.bezierCurveTo(60,-56,86,-10,70,22);X.bezierCurveTo(60,50,-50,52,-70,10);X.closePath();X.fill();X.stroke();
+ X.save();X.globalAlpha=.55;for(let k=0;k<14;k++)circ(-55+rnd(k)*110,-30+rnd(k+7)*60,4,'#b8782a',0);X.restore();
+ ell(-20,-22,26,9,'rgba(255,240,190,.6)',0,-.3);
+ if(o.face){circ(-18,0,5,'#151515',0);circ(18,0,5,'#151515',0);X.lineWidth=4;X.strokeStyle='#151515';X.beginPath();X.arc(0,22,12,Math.PI*1.15,Math.PI*1.85);X.stroke()}
+ if(o.crown){X.save();X.translate(6,-46);X.rotate(-.12+Math.sin(t*3)*.04);X.fillStyle='#ffd23f';X.beginPath();X.moveTo(-34,8);X.lineTo(-34,-16);X.lineTo(-20,-4);X.lineTo(-8,-24);X.lineTo(4,-6);X.lineTo(18,-24);X.lineTo(30,-4);X.lineTo(34,-16);X.lineTo(34,8);X.closePath();X.fill();X.stroke();X.restore()}
+ X.restore()}
+// turkey3(x,y,s,{t,steam}) big roast turkey on its back, drumsticks with paper frills; (x,y)=centre bottom on the platter
+function turkey3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);
+ for(const f of[-1,1]){X.save();X.scale(f,1);X.fillStyle='#b8642a';X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.moveTo(70,-60);X.quadraticCurveTo(170,-150,190,-200);X.quadraticCurveTo(200,-230,175,-232);X.quadraticCurveTo(120,-150,40,-100);X.fill();X.stroke();
+  X.fillStyle='#fff';X.beginPath();X.moveTo(172,-226);X.lineTo(190,-262);X.lineTo(200,-232);X.lineTo(214,-256);X.lineTo(206,-214);X.closePath();X.fill();X.stroke();X.restore()}
+ X.fillStyle='#c8742e';X.strokeStyle='#151515';X.lineWidth=8;X.beginPath();X.ellipse(0,-90,190,120,0,Math.PI,0);X.lineTo(190,-20);X.quadraticCurveTo(0,20,-190,-20);X.closePath();X.fill();X.stroke();
+ X.save();X.globalAlpha=.5;ell(-60,-150,70,30,'#f0b066',0,-.3);X.restore();ell(60,-120,40,16,'rgba(255,230,170,.5)',0,.4);
+ for(let k=0;k<5;k++)ell(-150+k*75,-8,26,12,['#5a9a3a','#e65a3a','#ffd23f','#5a9a3a','#e65a3a'][k],4);
+ if(o.steam){X.save();for(let k=0;k<3;k++){const ph=(t*.6+k/3)%1;X.globalAlpha=.5*(1-ph);X.strokeStyle='#fff';X.lineWidth=10;X.beginPath();X.moveTo(-60+k*60,-220-ph*120);X.bezierCurveTo(-90+k*60,-260-ph*120,-30+k*60,-290-ph*120,-60+k*60,-330-ph*120);X.stroke()}X.restore()}
+ X.restore()}
+// xmasTable3(x,y,s,{t,dish:'nugget'|'turkey'|null,lid:0..1}) long Christmas table: red cloth with gold runner, plates, crackers, glasses, candles + a big silver platter in the middle (y = table top). lid = dome cloche lifting up off the platter.
+function xmasTable3(x,y,s=1,o={}){const t=o.t||0,lid=C(o.lid??1);X.save();X.translate(x,y);X.scale(s,s);
+ X.globalAlpha=.25;ell(0,330,650,40,'#000',0);X.globalAlpha=1;for(const lx of[-560,560])rr(lx-14,40,28,290,6,'#5e3620',5);
+ X.fillStyle='#b5262f';X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.moveTo(-640,-30);X.lineTo(640,-30);X.lineTo(650,170);X.quadraticCurveTo(0,200,-650,170);X.closePath();X.fill();X.stroke();
+ rr(-640,-40,1280,60,14,'#c52f38',7);rr(-140,-38,280,56,6,'#e9c46a',4);
+ for(let k=-1;k<=1;k+=2){for(let i=0;i<2;i++){const px=k*(250+i*230);ell(px,-14,90,20,'#fff',5);ell(px,-16,60,12,'#eef1f6',0);
+  X.save();X.translate(px+70*k,-36);rr(-12,-60,24,60,8,'rgba(220,240,255,.7)',4);X.restore();
+  X.save();X.translate(px-10,-30);X.rotate(.15*k);rr(-55,-12,110,24,10,['#3f7fbf','#ffd23f'][i],4);line([[-30,-12],[-30,12]],4,'#151515');line([[30,-12],[30,12]],4,'#151515');X.restore()}}
+ for(const cx of[-170,170]){rr(cx-10,-130,20,100,6,'#fff6e0',4);const fl=1+Math.sin(t*14+cx)*.12;ell(cx,-148,8,16*fl,'#ffb52a',3);glow(cx,-148,60,'255,200,120',.6)}
+ // platter
+ ell(0,-24,190,34,'#cfd6de',7);ell(0,-28,150,24,'#e9eef3',0);
+ if(o.dish==='turkey')turkey3(0,-30,.62,{t,steam:1});
+ if(o.dish==='nugget')nugget3(0,-62,.85,{crown:1,t,face:1});
+ // cloche
+ if(lid<1){X.save();X.translate(lid*60,-30-lid*260);X.rotate(lid*.5);X.globalAlpha=1-C((lid-.7)/.3);X.fillStyle='#dfe5eb';X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.ellipse(0,0,170,150,0,Math.PI,0);X.closePath();X.fill();X.stroke();ell(-50,-90,40,22,'rgba(255,255,255,.7)',0,-.5);circ(0,-160,18,'#c9ced6',6);X.restore()}
+ X.restore()}
+// butcherStall3(t,{sold:0..4,behind:fn}) Saturday Christmas-market butcher stall: red/white striped awning, chalkboard 'CHRISTMAS ORDERS 🦃', glass counter with 4 turkeys (sold k = SOLD tags), hanging sausage strings, market lights, other stalls + shoppers behind, snowy morning sky. Counter top y≈1180.
+function butcherStall3(t,o={}){
+ let g=X.createLinearGradient(0,-300,0,900);g.addColorStop(0,'#bfe0ff');g.addColorStop(1,'#fff3e2');X.fillStyle=g;X.fillRect(-600,-600,2400,1600);
+ // far stalls + shoppers
+ for(let i=0;i<5;i++){const bx=-260+i*330,bc=['#2f7a52','#3f6fbf','#c4523f','#7b4fc9','#e2a03a'][i];rr(bx,620,260,330,8,'#f2e6d2',5);X.fillStyle=bc;X.fillRect(bx-10,580,280,60);for(let k=0;k<6;k++)ell(bx+k*46,640,23,16,bc,3);
+  for(let k=0;k<5;k++){const on=Math.sin(t*3+k+i)>-.2;circ(bx+20+k*55,600,6,on?'#ffd23f':'#777',2)}}
+ for(let k=0;k<6;k++){const px=((k*230+t*(k%2?40:-35))%1600+1600)%1600-260;sm(px,980,.34,{t,walk:t*1.2+k,hair:['bun','curl','bob','afro','pixie','long'][k],hairc:'#3a2a1a',jumper:['#c8323c','#3f7fbf','#2f8f5a','#7b4fc9','#e2a03a','#e2508a'][k],flip:k%2,noshadow:1})}
+ X.fillStyle='#eef3f8';X.fillRect(-600,960,2400,60);
+ // main stall frame + awning
+ rr(60,300,960,880,10,'#7a4a2a',8);rr(90,330,900,850,6,'#f6efe3',5);
+ for(let k=0;k<10;k++){X.fillStyle=k%2?'#fff':'#c8323c';X.fillRect(30+k*102,180,102,140)}rr(30,180,1020,140,4,null,8);
+ for(let k=0;k<10;k++){X.fillStyle=k%2?'#fff':'#c8323c';X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.moveTo(30+k*102,320);X.lineTo(132+k*102,320);X.quadraticCurveTo(81+k*102,370,30+k*102,320);X.fill();X.stroke()}
+ rr(330,210,420,80,14,'#151515',0);txt('BUTCHER · MESAR',540,250,40,'#ffd23f',0,'900 ');
+ // hanging sausage strings + hooks
+ for(let s2=0;s2<3;s2++){const hx=150+s2*90;line([[hx,340],[hx,380]],4,'#666');for(let k=0;k<4;k++){const sy=400+k*58+Math.sin(t*2+s2)*4;ell(hx+Math.sin(t*2+s2+k)*3,sy,16,30,'#a8452a',5)}}
+ // chalkboard
+ X.save();X.translate(700,560);X.rotate(.04+Math.sin(t)*.01);rr(-180,-160,360,300,12,'#2a2f2a',8);rr(-180,-160,360,300,12,null,12);txt('CHRISTMAS',0,-96,44,'#fff',0,"700 ");txt('ORDERS',0,-44,44,'#fff',0,"700 ");txt('OPEN 🦃',0,12,44,'#ffd23f',0,"700 ");txt('big ones go first!',0,80,28,'#9fe0b0',0,"600 ");X.restore();
+ if(o.behind)o.behind();// e.g. the butcher standing behind the counter
+ // glass counter with turkeys
+ rr(80,1180,920,300,10,'#e6e9ee',8);rr(100,1000,880,190,10,'rgba(210,235,255,.55)',6);
+ const sold=o.sold||0;for(let k=0;k<4;k++){const tx=210+k*220;ell(tx,1170,90,14,'#d7dde3',4);turkey3(tx,1166,.36);
+  if(k<sold){X.save();X.translate(tx,1080);X.rotate(-.2);rr(-62,-24,124,48,8,'#c8323c',5);txt('SOLD',0,1,30,'#fff',0);X.restore()}}
+ line([[100,1000],[980,1000]],5,'rgba(255,255,255,.8)');
+ g=X.createLinearGradient(0,1480,0,1960);g.addColorStop(0,'#d9dde2');g.addColorStop(1,'#a9b0b8');X.fillStyle=g;X.fillRect(-600,1480,2400,600);
+ for(let k=0;k<40;k++){const fx=((rnd(k)*1400+Math.sin(t+k)*20)%1400)-160,fy=((rnd(k+9)*1900+t*(60+rnd(k)*50))%1900);circ(fx,fy,2+rnd(k+2)*3,'rgba(255,255,255,.85)',0)}
+}
+// orderTicket3(x,y,s,{p,name,date}) butcher's paper order ticket being written: '🦃 1 x TURKEY · <name> · 24 DEC ✓'; p = how much is written 0..1
+function orderTicket3(x,y,s=1,o={}){const p=C(o.p??1);X.save();X.translate(x,y);X.rotate(-.06);X.scale(s,s);gshadow(0,150,130,.2);
+ rr(-140,-150,280,300,10,'#fffbea',7);for(let i=0;i<5;i++)line([[-120,-80+i*48],[120,-80+i*48]],2,'rgba(80,120,200,.35)');rr(-140,-150,280,46,10,'#c8323c',0);txt('ORDER',0,-127,30,'#fff',0);
+ const L=['🦃 1 x TURKEY',o.name||'IVO','24 DEC ✓'];for(let i=0;i<3;i++){const k=C(p*3-i);if(k>0){X.save();X.beginPath();X.rect(-130,-100+i*60,260*k,56);X.clip();txt(L[i],0,-72+i*60,34,i==2?'#1f8a4a':'#1d2a5a',0,"700 ");X.restore()}}
+ X.restore()}
