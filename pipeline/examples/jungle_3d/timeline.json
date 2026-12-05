@@ -1,0 +1,75 @@
+{
+ "total": 40.43,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.82,
+   "text": "He watered his neighbours' plants. They came home... and called the police.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.02,
+   "t1": 8.687,
+   "text": "Two weeks of skiing. Their plants had never survived a holiday. Now? A jungle.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 8.867,
+   "t1": 12.854,
+   "text": "Plants don't do this on their own! This is a crime scene!",
+   "tag": "s2",
+   "voice": "him"
+  },
+  {
+   "t0": 13.054,
+   "t1": 17.405,
+   "text": "Forensics measured the ficus. Two metres taller. And the soil? Still damp.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 17.605,
+   "t1": 21.102,
+   "text": "So they raided the neighbour. Watering can in one hand, phone in the other.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 21.262,
+   "t1": 26.273,
+   "text": "Memopai, a reminder friend in his WhatsApp, had pinged him: Monday at six, water the plants.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 26.473,
+   "t1": 31.217,
+   "text": "Then the rookie checked who set it up. Mr Horvat, before the trip. Luka just tapped Accept.",
+   "tag": "s6",
+   "voice": "her"
+  },
+  {
+   "t0": 31.377,
+   "t1": 32.954,
+   "text": "Oh. That was me.",
+   "tag": "s7",
+   "voice": "him"
+  },
+  {
+   "t0": 33.154,
+   "t1": 35.839,
+   "text": "Case closed. Arrest the ficus!",
+   "tag": "s8",
+   "voice": "him"
+  },
+  {
+   "t0": 36.189,
+   "t1": 38.832,
+   "text": "Going away? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
