@@ -1,0 +1,61 @@
+{
+ "total": 31.15,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.436,
+   "text": "Dad! I know! Times tables! You've said it forty times!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 4.686,
+   "t1": 7.935,
+   "text": "Same dad. Same week. Two very different evenings.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 8.135,
+   "t1": 12.678,
+   "text": "Her test is on Friday. So you nag. At four. At five. At six.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 12.878,
+   "t1": 16.247,
+   "text": "Or you text Memopai once. It's a reminder friend in your WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 16.447,
+   "t1": 20.02,
+   "text": "Every day at five, it reminds Lara. She taps Accept, just once.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 20.22,
+   "t1": 23.488,
+   "text": "Five o'clock. Her phone pings... and she practises.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 23.788,
+   "t1": 26.343,
+   "text": "You're her dad again. Not her alarm clock.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.693,
+   "t1": 29.553,
+   "text": "Tired of nagging? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
