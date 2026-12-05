@@ -73,6 +73,12 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
   if(o.xmas){xmasKnit3(P,neck,hip,s,t,o,OUT);X.restore()}else{
   X.strokeStyle=OUT;X.lineWidth=7*s;X.fillStyle='#ffffff';X.beginPath();X.moveTo(...P(neck[0]-50,neck[1]+20));X.lineTo(...P(neck[0],neck[1]+110));X.lineTo(...P(neck[0]+50,neck[1]+20));X.closePath();X.fill();X.stroke();
   X.fillStyle=o.tie||'#c8323c';X.beginPath();X.moveTo(...P(neck[0]-10,neck[1]+40));X.lineTo(...P(neck[0]+10,neck[1]+40));X.lineTo(...P(neck[0]+6,neck[1]+100));X.lineTo(...P(neck[0]-6,neck[1]+100));X.closePath();X.fill();X.restore()}}
+ // craft ladder 2026-12-05 18:00 (latefee_vhs): o.santasuit=1 with o.jumper (red) = Santa suit: white fur hem + fur strip down the front + black belt with gold buckle
+ if(o.santasuit&&o.jumper&&!o.crawl){X.save();X.strokeStyle=OUT;X.lineWidth=6*s;const fur='#fbfbf6';
+  X.fillStyle=fur;X.beginPath();X.moveTo(...P(hip[0]-96,hip[1]+30));X.lineTo(...P(hip[0]+96,hip[1]+30));X.lineTo(...P(hip[0]+98,hip[1]+66));X.lineTo(...P(hip[0]-98,hip[1]+66));X.closePath();X.fill();X.stroke();
+  X.beginPath();X.moveTo(...P(neck[0]-14,neck[1]+60));X.lineTo(...P(neck[0]+14,neck[1]+60));X.lineTo(...P(hip[0]+14,hip[1]+30));X.lineTo(...P(hip[0]-14,hip[1]+30));X.closePath();X.fill();X.stroke();
+  X.fillStyle='#1b1b1f';X.beginPath();X.moveTo(...P(hip[0]-92,hip[1]-26));X.lineTo(...P(hip[0]+92,hip[1]-26));X.lineTo(...P(hip[0]+92,hip[1]+2));X.lineTo(...P(hip[0]-92,hip[1]+2));X.closePath();X.fill();X.stroke();
+  const[bx,by]=P(hip[0],hip[1]-12);X.fillStyle='#ffc93a';X.lineWidth=5*s;X.beginPath();X.rect(bx-26*s,by-20*s,52*s,40*s);X.fill();X.stroke();X.fillStyle='#1b1b1f';X.fillRect(bx-12*s,by-8*s,24*s,16*s);X.restore()}
  // craft ladder 2026-12-01 14:00 (suit_split): o.suit=1 with o.jumper (jacket colour) + o.tie = suit jacket (lapels + 2 buttons); o.suit='tight' = an outgrown suit: jacket stops at the belly, white shirt bulges out, strain lines, the button pops when o.pop>0 (hide it; draw the flying button yourself)
  if(o.suit&&o.jumper&&!o.crawl){X.save();X.strokeStyle=OUT;X.lineWidth=7*s;const sh0='rgba(0,0,0,.22)';for(const d of[-1,1]){X.fillStyle=sh0;X.beginPath();X.moveTo(...P(neck[0]+d*50,neck[1]+20));X.lineTo(...P(neck[0]+d*86,neck[1]+40));X.lineTo(...P(neck[0]+d*40,neck[1]+170));X.lineTo(...P(neck[0]+d*8,neck[1]+118));X.closePath();X.fill();X.stroke()}
   if(o.suit==='tight'){const g1=P(hip[0]-74,hip[1]-40),g2=P(hip[0]+74,hip[1]-40),g3=P(hip[0]+96,hip[1]+62),g4=P(hip[0]-96,hip[1]+62);X.fillStyle='#ffffff';X.beginPath();X.moveTo(...P(neck[0]-30,neck[1]+150));X.lineTo(...P(neck[0]+30,neck[1]+150));X.quadraticCurveTo(...P(hip[0]+140,hip[1]+10),...g3);X.quadraticCurveTo(...P(hip[0],hip[1]+92),...g4);X.quadraticCurveTo(...P(hip[0]-140,hip[1]+10),...P(neck[0]-30,neck[1]+150));X.closePath();X.fill();X.stroke();
@@ -187,6 +193,10 @@ function sm(x,y,s,o={}){const t=o.t||0,OUT=o.out||'#151515',col=o.col||'#ffffff'
   X.strokeStyle='rgba(0,0,0,.18)';X.lineWidth=7;for(let k=0;k<3;k++){X.beginPath();X.moveTo(-R*.95+k*R*.25,-R*.45-k*R*.05);X.quadraticCurveTo(-R*.1+k*R*.2,-R*(1.2+k*.12),R*.85,-R*(.9+k*.18));X.stroke()}
   X.fillStyle=tc;X.strokeStyle=OUT;X.lineWidth=8;X.beginPath();X.ellipse(R*.3,-R*1.62,R*.34,R*.22,-.35,0,7);X.fill();X.stroke();X.strokeStyle='rgba(0,0,0,.2)';X.lineWidth=6;X.beginPath();X.arc(R*.3,-R*1.62,R*.15,0,4);X.stroke();
   X.fillStyle='rgba(255,255,255,.3)';X.beginPath();X.ellipse(-R*.55,-R*.95,R*.18,R*.08,-.7,0,7);X.fill();X.restore()}
+ // craft ladder 2026-12-05 18:00 (latefee_vhs): o.sbeard = big fluffy white Santa beard pulled DOWN under the chin (mouth stays visible: the costume is 'off duty'); o.sbeard='up' = worn over the jaw
+ if(o.sbeard){X.save();const up=o.sbeard==='up',y0=up?R*.42:R*.95;X.fillStyle='#fbfbf6';X.strokeStyle=OUT;X.lineWidth=7;X.beginPath();for(let k=0;k<=16;k++){const a=Math.PI*(k/16),rx=R*1.02,ry=R*(up?1.0:.78);const w=1+.08*Math.sin(k*2.1+t*2);X.lineTo(Math.cos(a)*rx*w,y0+Math.sin(a)*ry*w)}X.lineTo(-R*1.02,y0);X.quadraticCurveTo(0,y0-R*.22,R*1.02,y0);X.closePath();X.fill();X.stroke();
+  X.strokeStyle='rgba(0,0,0,.12)';X.lineWidth=5;for(let k=-3;k<=3;k++){X.beginPath();X.moveTo(k*R*.22,y0+R*.12);X.quadraticCurveTo(k*R*.26,y0+R*.45,k*R*.18,y0+R*.62);X.stroke()}
+  X.strokeStyle='rgba(255,255,255,.9)';X.lineWidth=3;X.beginPath();X.moveTo(-R*.95,y0-2);X.lineTo(-R*1.25,-R*.25);X.moveTo(R*.95,y0-2);X.lineTo(R*1.25,-R*.25);X.stroke();X.restore()}
  if(o.blush){X.fillStyle='rgba(255,110,140,.35)';X.beginPath();X.ellipse(-78,38,24,14,0,0,7);X.ellipse(78,38,24,14,0,0,7);X.fill()}
  // eyes
  const E=o.eyes||'wide',lk=o.look||[0,0],lid=C(o.lid||0);const blink=(o.blink!==0)&&((t*1.0+(o.seed||0))%3.7)<.12;
@@ -4724,3 +4734,57 @@ function nightRoom3(t,o={}){const d=C(o.dawn||0);
  line([[-1500,1452],[2700,1452]],8,'#151515');ell(560,1720,470,90,hexmix3('#5a4a8a','#e7b25a',d),7);ell(560,1720,380,66,null,4);
  // moonlight / sunlight patch from the window
  X.save();X.globalCompositeOperation='screen';X.globalAlpha=lerp(.10,.22,d);X.fillStyle=d>.5?'#ffd28a':'#9ab6ff';X.beginPath();X.moveTo(WX,WY+WH);X.lineTo(WX+WW,WY+WH);X.lineTo(WX+WW-120,1900);X.lineTo(WX-360,1900);X.closePath();X.fill();X.restore()}
+
+// ---------- craft ladder 2026-12-05 18:00 FUN FACT 2 (latefee_vhs): VHS RETRO look kit ----------
+// vhsFX(t,{osd:'PLAY ▶',date:'JUN 1997',glitch:0..1,warm}) screen-space VHS pass: scanlines, chroma fringe, wobbling tracking band, noise, OSD text in the safe box
+function vhsFX(t,o={}){X.save();X.setTransform(1,0,0,1,0,0);
+ X.globalCompositeOperation='multiply';X.fillStyle=o.warm===0?'rgba(200,220,255,.18)':'rgba(255,214,170,.22)';X.fillRect(0,0,1080,1920);
+ X.globalCompositeOperation='source-over';X.fillStyle='rgba(0,0,0,.13)';for(let y=0;y<1920;y+=6)X.fillRect(0,y,1080,2);
+ const g=o.glitch||0,by=((t*260)%2300)-200;X.globalCompositeOperation='screen';
+ X.fillStyle=`rgba(255,255,255,${.06+.18*g})`;X.fillRect(0,by,1080,26+60*g);for(let k=0;k<60;k++){X.fillStyle=`rgba(255,255,255,${.25*rnd(k+Math.floor(t*24)*7)})`;X.fillRect(rnd(k*3+Math.floor(t*24))*1080,by+rnd(k+9)*(30+60*g),20+rnd(k)*80,2)}
+ X.fillStyle='rgba(255,40,80,.05)';X.fillRect(4,0,1080,1920);X.fillStyle='rgba(40,200,255,.05)';X.fillRect(-4,0,1080,1920);
+ X.globalCompositeOperation='source-over';for(let k=0;k<140;k++){X.fillStyle=`rgba(255,255,255,${.12*rnd(k+Math.floor(t*30)*13)})`;X.fillRect(rnd(k*7+Math.floor(t*30))*1080,rnd(k*11+Math.floor(t*30))*1920,2,2)}
+ const vg=X.createRadialGradient(540,960,500,540,960,1250);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.55)');X.fillStyle=vg;X.fillRect(0,0,1080,1920);
+ X.font="700 46px 'Courier New', monospace";X.textBaseline='top';X.lineWidth=6;X.strokeStyle='rgba(0,0,0,.5)';
+ if(o.osd||o.date){X.fillStyle='rgba(12,10,24,.94)';X.fillRect(150,284,740,76)}
+ if(o.osd){X.textAlign='left';X.strokeText(o.osd,170,300);X.fillStyle='#f2f6ff';X.fillText(o.osd,170,300)}
+ if(o.date){X.textAlign='right';X.strokeText(o.date,880,300);X.fillStyle='#ffe680';X.fillText(o.date,880,300)}
+ X.restore()}
+// vhsTape3(x,y,s,{rot,label,col,late,t}) black VHS cassette with two reels + paper label; late = red 'LATE' sticker
+function vhsTape3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);X.globalAlpha=.25;rr(-182,-92,376,200,16,'#000',0);X.globalAlpha=1;
+ rr(-188,-100,376,200,16,'#1d1d22',6);rr(-150,-80,300,62,8,o.col||'#f4efe4',4);X.fillStyle='#151515';X.font="900 30px Inter";X.textAlign='center';X.textBaseline='middle';X.fillText(o.label||'MOVIE NIGHT',0,-49);
+ rr(-110,0,220,70,10,'#2c2c33',4);for(const d of[-1,1]){circ(d*62,35,26,'#e8e8ea',3);X.save();X.translate(d*62,35);X.rotate((o.t||0)*3*d);for(let k=0;k<6;k++){X.rotate(Math.PI/3);X.fillStyle='#1d1d22';X.fillRect(-3,-22,6,12)}X.restore()}
+ X.fillStyle='rgba(255,255,255,.12)';X.fillRect(-180,-96,360,10);
+ if(o.late){X.save();X.translate(120,-70);X.rotate(.25);circ(0,0,44,'#e0262b',4);X.fillStyle='#fff';X.font="900 24px Inter";X.fillText('LATE',0,2);X.restore()}X.restore()}
+// crtTV3(x,y,s,{t,fn,on:0..1}) chunky 90s CRT TV on a stand; fn() draws inside a 520x400 screen centred at (0,0) local; on = power-on line animation
+function crtTV3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);X.globalAlpha=.25;ell(0,330,330,30,'#000',0);X.globalAlpha=1;
+ rr(-80,250,160,80,10,'#3a3a42',5);rr(-340,-280,680,560,46,'#5d5a63',7);rr(-322,-262,644,524,40,'#4b4851',0);
+ X.save();rr(-270,-215,540,430,60,'#0d1014',6);X.beginPath();X.roundRect?X.roundRect(-262,-207,524,414,54):X.rect(-262,-207,524,414);X.clip();
+ const on=o.on==null?1:o.on;if(on>0&&o.fn){X.save();X.scale(1,Math.max(.01,C(on*2)));o.fn(o.t||0);X.restore()}
+ if(on<1){X.fillStyle='rgba(255,255,255,.9)';X.fillRect(-262*(1-C(on*2-1)),-3,524*(1-C(on*2-1)),6)}
+ X.fillStyle='rgba(0,0,0,.18)';for(let yy=-210;yy<210;yy+=5)X.fillRect(-270,yy,540,2);
+ const gl=X.createRadialGradient(-120,-120,10,-120,-120,320);gl.addColorStop(0,'rgba(255,255,255,.22)');gl.addColorStop(1,'rgba(255,255,255,0)');X.fillStyle=gl;X.fillRect(-270,-215,540,430);X.restore();
+ for(let k=0;k<3;k++)circ(250,232-k*0+0,0,'#000',0);rr(180,224,110,22,8,'#2c2a30',3);circ(-250,236,10,on>0?'#ff4d4d':'#552222',3);X.restore()}
+// videoStore3(t,{clerk:fn,counter:1,neon}) 1990s video rental shop: neon VIDEO sign, wall of tape boxes with coloured spines, NEW RELEASES header, posters, checkered floor; draw people after, counter via o.counter
+function videoStore3(t,o={}){const hz=1360;const g=X.createLinearGradient(0,-300,0,hz);g.addColorStop(0,'#2b1f4f');g.addColorStop(1,'#43306e');X.fillStyle=g;X.fillRect(-2000,-2000,5000,hz+2000);
+ for(let r=0;r<2;r++)for(let c=-6;c<12;c++){const cx=c*190,cy=-120+r*90;}
+ // shelves
+ const cols=['#e94f37','#3a86ff','#ffbe0b','#8338ec','#06d6a0','#ff006e','#fb5607','#4cc9f0'];
+ for(let sh=0;sh<4;sh++){const sy=560+sh*190;rr(-300,sy+130,1680,22,4,'#2a1b12',3);for(let k=0;k<44;k++){const bx=-300+k*38+((sh*13)%20),h=120+((k*7+sh*3)%3)*6;X.fillStyle=cols[(k*3+sh*5)%8];X.fillRect(bx,sy+130-h,32,h);X.fillStyle='rgba(255,255,255,.55)';X.fillRect(bx+6,sy+150-h,20,8);X.fillStyle='rgba(0,0,0,.25)';X.fillRect(bx+26,sy+130-h,6,h)}}
+ rr(80,410,920,90,14,'#ffe14d',6);X.fillStyle='#2b1f4f';X.font="900 60px Inter";X.textAlign='center';X.textBaseline='middle';X.fillText('NEW RELEASES',540,457);
+ // neon sign
+ const fl=(Math.sin(t*23)>.92)?.4:1;X.save();X.shadowColor='#ff3fd0';X.shadowBlur=40*fl;X.strokeStyle=`rgba(255,120,230,${fl})`;X.lineWidth=12;X.font="900 130px Inter";X.strokeText('VIDEO',540,250);X.restore();X.fillStyle=`rgba(255,220,250,${.9*fl})`;X.font="900 130px Inter";X.fillText('VIDEO',540,250);
+ glow(540,250,420,'255,80,220',.25*fl);
+ // floor
+ const fg=X.createLinearGradient(0,hz,0,2100);fg.addColorStop(0,'#2a2340');fg.addColorStop(1,'#16121f');X.fillStyle=fg;X.fillRect(-2000,hz,5000,1200);
+ X.save();for(let r=0;r<10;r++)for(let c=-10;c<20;c++){if((r+c)%2)continue;const y0=hz+r*r*9+r*30,y1=hz+(r+1)*(r+1)*9+(r+1)*30;const xa=540+(c*70-540)*(1+r*.25),xb=540+((c+1)*70-540)*(1+r*.25),xc=540+((c+1)*70-540)*(1+(r+1)*.25),xd=540+(c*70-540)*(1+(r+1)*.25);X.fillStyle='rgba(255,255,255,.06)';X.beginPath();X.moveTo(xa,y0);X.lineTo(xb,y0);X.lineTo(xc,y1);X.lineTo(xd,y1);X.fill()}X.restore();
+ bokeh(t,'255,120,220',6,150,600);
+ if(o.counter)vsCounter()}
+// vsCounter(): the shop counter on its own, so a clerk can stand BEHIND it (draw the clerk, then vsCounter())
+function vsCounter(){rr(-200,1430,1480,60,10,'#c8553d',6);rr(-200,1490,1480,500,0,'#8f3a2a',6);X.fillStyle='rgba(255,255,255,.1)';for(let k=0;k<12;k++)X.fillRect(-200+k*130,1500,60,500)}
+// lateFee3(x,y,s,{amt,cur,title,rot,p}) receipt/letter with a big LATE FEE line; p = how much has printed out (0..1)
+function lateFee3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);const p=o.p==null?1:C(o.p),H=440*p;X.globalAlpha=.25;rr(-146,-6,300,H+12,6,'#000',0);X.globalAlpha=1;
+ X.fillStyle='#fffdf4';X.strokeStyle='#151515';X.lineWidth=5;X.beginPath();X.moveTo(-150,-10);X.lineTo(150,-10);X.lineTo(150,H);for(let k=0;k<=12;k++)X.lineTo(150-k*25,H+(k%2?12:0));X.closePath();X.fill();X.stroke();
+ X.save();X.beginPath();X.rect(-150,-10,300,H);X.clip();X.fillStyle='#151515';X.textAlign='center';X.textBaseline='middle';X.font="700 30px 'Courier New', monospace";X.fillText(o.title||'RECEIPT',0,40);
+ X.fillStyle='rgba(0,0,0,.35)';for(let k=0;k<3;k++)X.fillRect(-110,90+k*34,220-k*40,8);
+ X.fillStyle='#d62828';X.font="900 34px Inter";X.fillText('LATE FEE',0,250);X.font="900 84px Inter";X.fillText(o.amt||'$40.00',0,330);X.restore();X.restore()}
