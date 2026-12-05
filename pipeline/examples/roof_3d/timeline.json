@@ -1,0 +1,68 @@
+{
+ "total": 37.35,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 4.63,
+   "text": "In this town, when you forget something, your roof lights up and tells the whole street.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.93,
+   "t1": 8.459,
+   "text": "Mum! Our roof says SWIMMING... Dad forgot me again!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 8.659,
+   "t1": 13.079,
+   "text": "Every Monday, Dad forgot Nina's swimming. And every Monday, the whole street could read it.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.279,
+   "t1": 17.395,
+   "text": "So Mum stopped nagging and texted Memopai, a reminder friend in WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.595,
+   "t1": 21.749,
+   "text": "Dad tapped Accept, just once. Monday, 4:30: ping, in his own WhatsApp.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 21.949,
+   "t1": 24.772,
+   "text": "Goggles on, into the car... and the roof went dark.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 24.972,
+   "t1": 27.982,
+   "text": "Now the whole town texts Memopai. Every roof is dark.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 28.282,
+   "t1": 32.246,
+   "text": "Well... except Mr Kos. Those are just his Christmas lights.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 32.596,
+   "t1": 35.747,
+   "text": "Tired of nagging? Let Memopai remind them, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
