@@ -4788,3 +4788,69 @@ function lateFee3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.s
  X.save();X.beginPath();X.rect(-150,-10,300,H);X.clip();X.fillStyle='#151515';X.textAlign='center';X.textBaseline='middle';X.font="700 30px 'Courier New', monospace";X.fillText(o.title||'RECEIPT',0,40);
  X.fillStyle='rgba(0,0,0,.35)';for(let k=0;k<3;k++)X.fillRect(-110,90+k*34,220-k*40,8);
  X.fillStyle='#d62828';X.font="900 34px Inter";X.fillText('LATE FEE',0,250);X.font="900 84px Inter";X.fillText(o.amt||'$40.00',0,330);X.restore();X.restore()}
+// ===== craft ladder 2026-12-05 19:00 HOW TO START #3 (pipeline/examples/frogwash_look3/): UTILITY ROOM + FROG kit =====
+// utilityRoom3(t,{murk:0..1 green stale tint, warm:0..1 sorted glow, bulb:1 swinging bulb, rack:1 drying rack, dusk:1}) laundry room:
+// tiled teal wall, rainy dusk window with plants, detergent shelf, pegboard (scissors, pegs, clock), swinging bulb, drying rack with socks,
+// washer on a wooden plinth at x 560 (plinth top y 1440 -> draw washer(560,1440,.9,...) yourself), overflowing basket at x 840, floor y 1560.
+function utilityRoom3(t,o={}){const mk=C(o.murk||0),wm=C(o.warm||0);
+ const g=X.createLinearGradient(0,0,0,1600);g.addColorStop(0,hexmix('#2f6f73','#3a5a3a',mk));g.addColorStop(1,hexmix('#4f9a96','#5b7a4a',mk));X.fillStyle=g;X.fillRect(-2000,-2000,5200,3600);
+ // subway tiles
+ X.fillStyle='rgba(255,255,255,.10)';for(let r=0;r<22;r++)for(let c=-6;c<20;c++)X.fillRect(c*96+(r%2)*48,700+r*44,90,38);
+ X.fillStyle='rgba(255,255,255,.05)';for(let r=0;r<12;r++)for(let c=-6;c<20;c++){X.beginPath();X.arc(c*110+(r%2)*55,r*60+40,5,0,7);X.fill()}
+ // window (rainy dusk) with plants on the sill
+ const wx0=150,wx1=430,wy0=470,wy1=860;X.save();X.beginPath();X.rect(wx0,wy0,wx1-wx0,wy1-wy0);X.clip();
+ const sg=X.createLinearGradient(0,wy0,0,wy1);sg.addColorStop(0,o.day?'#9fd6ff':'#2a3a6e');sg.addColorStop(1,o.day?'#e8f6ff':'#c27a8a');X.fillStyle=sg;X.fillRect(wx0,wy0,400,400);
+ X.fillStyle=o.day?'#9ab0c8':'#22284a';for(let k=0;k<5;k++){const bx=wx0+k*62-10,bh=120+(k*53)%110;X.fillRect(bx,wy1-bh,54,bh);if(!o.day){X.fillStyle='#ffd27a';for(let j=0;j<3;j++)if((k+j)%2)X.fillRect(bx+10+(j%2)*22,wy1-bh+20+j*30,12,14);X.fillStyle='#22284a'}}
+ X.strokeStyle='rgba(220,235,255,.55)';X.lineWidth=3;for(let k=0;k<30;k++){const rx=wx0+((k*37)%300),ry=wy0+((k*91+t*700)%420);X.beginPath();X.moveTo(rx,ry);X.lineTo(rx-6,ry+26);X.stroke()}
+ X.restore();X.lineWidth=18;X.strokeStyle='#f4efe6';X.strokeRect(wx0,wy0,wx1-wx0,wy1-wy0);X.lineWidth=9;X.beginPath();X.moveTo((wx0+wx1)/2,wy0);X.lineTo((wx0+wx1)/2,wy1);X.stroke();
+ rr(wx0-26,wy1,wx1-wx0+52,24,6,'#f4efe6',5);
+ [[200,'#c8603a'],[300,'#5a8fe8'],[390,'#e2b04a']].forEach(([px,pc],i)=>{rr(px-26,wy1-44,52,46,8,pc,5);const sw=Math.sin(t*1.4+i)*.08;X.save();X.translate(px,wy1-44);X.rotate(sw);for(let j=0;j<5;j++){X.save();X.rotate(-.9+j*.45);ell(0,-34,12,30,j%2?'#3d8a3a':'#57a84a',4);X.restore()}X.restore()});
+ // pegboard with tools + clock
+ rr(620,430,330,250,10,'#c9a06a',6);X.fillStyle='rgba(60,40,20,.35)';for(let r=0;r<6;r++)for(let c=0;c<9;c++){X.beginPath();X.arc(645+c*35,455+r*38,4,0,7);X.fill()}
+ X.save();X.translate(700,520);X.rotate(Math.sin(t*1.1)*.05);line([[0,-30],[0,60]],8,'#151515');ell(0,80,22,30,'#e2353a',5);X.restore();
+ ['#ff5a5a','#ffd23f','#4fd1ff','#7dff8a'].forEach((c,i)=>{rr(760+i*26,500,14,44,5,c,3)});
+ circ(880,600,46,'#fffaf0',6);const hh=(o.clock||[19,10]);line([[880,600],[880+Math.sin(hh[0]/12*Math.PI*2)*24,600-Math.cos(hh[0]/12*Math.PI*2)*24]],7,'#151515');line([[880,600],[880+Math.sin(hh[1]/60*Math.PI*2)*34,600-Math.cos(hh[1]/60*Math.PI*2)*34]],5,'#151515');
+ // shelf with detergent bottles + folded towels
+ rr(120,1000,330,18,4,'#8a5a34',5);[['#3fa9f5',1],['#ff7aa8',.9],['#7bd389',.8]].forEach(([c,s],i)=>{const bx=150+i*70;rr(bx,1000-110*s,52,110*s,14,c,5);rr(bx+12,1000-126*s,28,20,5,'#f4f4f4',3);rr(bx+8,1000-80*s,36,30,6,'rgba(255,255,255,.75)',0)});
+ [['#f2c94c'],['#e86a5a'],['#5a8fe8']].forEach(([c],i)=>rr(360,982-i*26,80,24,8,mk>.5&&!wm?hexmix(c,'#7a8a6a',.5):c,4));
+ // swinging bulb
+ const sw=Math.sin(t*1.6)*.12;X.save();X.translate(560,-200);X.rotate(sw);line([[0,0],[0,520]],5,'#151515');rr(-16,520,32,30,6,'#555',3);X.globalAlpha=.25+.15*wm;circ(0,575,140,'#ffe9a8',0);X.globalAlpha=1;circ(0,575,34,'#fff3c4',5);X.restore();
+ // floor
+ const fg=X.createLinearGradient(0,1560,0,2000);fg.addColorStop(0,'#c7b39a');fg.addColorStop(1,'#8f7a62');X.fillStyle=fg;X.fillRect(-2000,1560,5200,800);
+ X.strokeStyle='rgba(80,60,40,.3)';X.lineWidth=4;for(let k=-8;k<18;k++){X.beginPath();X.moveTo(540+(k-5)*90,1560);X.lineTo(540+(k-5)*190,2000);X.stroke()}line([[-2000,1600],[3200,1600]],3,'rgba(80,60,40,.25)');line([[-2000,1680],[3200,1680]],3,'rgba(80,60,40,.25)');
+ rr(-200,1540,1480,24,0,'#e8e0d0',0);
+ // plinth for the washer
+ rr(330,1440,460,120,10,'#8a5a34',6);rr(345,1455,430,16,4,'rgba(255,255,255,.18)',0);
+ // drying rack with socks (left)
+ if(o.rack!==0){X.save();X.translate(150,1560);line([[-60,0],[40,-330]],8,'#c0c8d0');line([[100,0],[0,-330]],8,'#c0c8d0');for(let k=0;k<3;k++)line([[-40+k*6,-260+k*80],[80-k*6,-260+k*80]],6,'#c0c8d0');
+  ['#ff5a5a','#ffd23f','#4fd1ff','#c77ddb'].forEach((c,i)=>{const bx=-30+i*30,by=-252+(i%2)*80,s2=Math.sin(t*2+i)*.1;X.save();X.translate(bx,by);X.rotate(s2);rr(-10,0,20,46,6,c,4);rr(-10,36,30,14,6,c,4);X.restore()});X.restore()}
+ if(mk>0){X.save();X.globalAlpha=mk*.18;X.fillStyle='#6a8a2a';X.fillRect(-2000,-2000,5200,4000);X.restore()}
+ if(wm>0){X.save();X.globalAlpha=wm*.12;X.fillStyle='#ffd27a';X.fillRect(-2000,-2000,5200,4000);X.restore()}
+}
+// laundryBasket3(x,floorY,s,{fresh:0..1, t}) wicker basket with towels (fresh = fluffy + sparkles)
+function laundryBasket3(x,y,s=1,o={}){const f=C(o.fresh||0),t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);X.globalAlpha=.22;ell(0,4,130,18,'#000',0);X.globalAlpha=1;
+ [['#f2c94c',-60],['#e86a5a',0],['#5a8fe8',60]].forEach(([c,dx],i)=>{ell(dx,-150-(i%2)*14-f*16,62+f*8,40+f*6,c,5)});
+ X.beginPath();X.moveTo(-120,-150);X.lineTo(-96,0);X.lineTo(96,0);X.lineTo(120,-150);X.closePath();X.fillStyle='#c9925a';X.fill();X.lineWidth=6;X.strokeStyle='#151515';X.stroke();
+ X.strokeStyle='rgba(90,50,20,.5)';X.lineWidth=4;for(let k=1;k<5;k++){X.beginPath();X.moveTo(-120+k*5,-150+k*30);X.lineTo(120-k*5,-150+k*30);X.stroke()}
+ if(f>.3)sparkles(0,-200,((t*.7)%1),8,140,'#fffbe0');X.restore()}
+// frog3(x,y,s,{t,croak:0..1 throat sac, blink, wave:0..1 (lifts a hand), towel:1 tiny towel on its head, look:[x,y], hop:0..1})
+function frog3(x,y,s=1,o={}){const t=o.t||0,hop=Math.sin(C(o.hop||0)*Math.PI)*60;X.save();X.translate(x,y-hop);X.scale(s,s);
+ X.globalAlpha=.25;ell(0,8,70,12,'#000',0);X.globalAlpha=1;
+ // back legs
+ ell(-52,-10,30,18,'#4caf50',5,-.3);ell(52,-10,30,18,'#4caf50',5,.3);ell(-70,2,22,8,'#3e9442',4);ell(70,2,22,8,'#3e9442',4);
+ // body
+ ell(0,-40,66,48,'#5cc45a',6);ell(0,-24,44,26,'#d8f0a0',0);
+ // throat sac
+ const cr=C(o.croak||0);if(cr>0)ell(0,-12+cr*6,22+cr*22,14+cr*18,'#f2f7c0',5);
+ // front legs
+ line([[-30,-14],[-36,4]],8,'#3e9442');line([[30,-14],[36,4]],8,'#3e9442');
+ if(o.wave){const a=-1.2-Math.sin(t*10)*.4*C(o.wave);X.save();X.translate(38,-30);X.rotate(a);line([[0,0],[44,0]],8,'#3e9442');circ(48,0,9,'#3e9442',0);X.restore()}
+ // eyes on top
+ const lk=o.look||[0,0],bl=o.blink||(Math.sin(t*1.7)>.97?1:0);[-28,28].forEach(ex=>{circ(ex,-84,24,'#5cc45a',6);circ(ex,-86,16,'#fff',4);if(bl)line([[ex-12,-86],[ex+12,-86]],5,'#151515');else circ(ex+lk[0]*6,-86+lk[1]*6,8,'#151515',0)});
+ // mouth
+ X.strokeStyle='#151515';X.lineWidth=5;X.beginPath();X.moveTo(-34,-50);X.quadraticCurveTo(0,o.sad?-56:-36,34,-50);X.stroke();
+ circ(-40,-56,6,'rgba(255,120,140,.5)',0);circ(40,-56,6,'rgba(255,120,140,.5)',0);
+ if(o.towel){X.save();X.translate(0,-104);rr(-44,-16,88,28,12,'#ff9ad5',5);rr(20,-6,26,34,8,'#ff9ad5',4);X.strokeStyle='rgba(255,255,255,.7)';X.lineWidth=3;X.beginPath();X.moveTo(-36,0);X.lineTo(36,0);X.stroke();X.restore()}
+ X.restore()}
+// fly3(x,y,t,k) a buzzing fly doing loops (stink/old-food gag)
+function fly3(x,y,t,k=0){const a=t*6+k*2.3,px=x+Math.cos(a)*40+Math.sin(a*2.1)*16,py=y+Math.sin(a*1.3)*26;X.save();X.translate(px,py);circ(0,0,7,'#151515',0);X.globalAlpha=.6;ell(-6,-8,8,5,'#dff',2,Math.sin(t*60));ell(6,-8,8,5,'#dff',2,-Math.sin(t*60));X.restore()}

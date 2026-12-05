@@ -1,0 +1,65 @@
+{
+ "slides": [
+  {
+   "type": "hero",
+   "img": "img/frog.jpg",
+   "pos": "50% 45%",
+   "chip": "Memopai = your reminder in WhatsApp",
+   "title": "A frog moved into our *washer* 🐸"
+  },
+  {
+   "type": "comic3",
+   "title": "Never again in *3 steps*",
+   "sub": "Your reminder friend in WhatsApp",
+   "panels": [
+    {
+     "img": "img/frog.jpg",
+     "pos": "52% 62%",
+     "cap": "Forgot the towels 😬"
+    },
+    {
+     "me": "In 1 hour, remind Leo: hang up the towels 🧺",
+     "reply": "✅ Got it! Leo · 19:10",
+     "mascot": true,
+     "cap": "Tell Memopai 💬"
+    },
+    {
+     "img": "img/fresh.jpg",
+     "pos": "52% 62%",
+     "cap": "19:10 ping. Fresh ✅"
+    }
+   ]
+  },
+  {
+   "type": "duo",
+   "img_a": "img/frog.jpg",
+   "pos_a": "50% 52%",
+   "img_b": "img/fresh.jpg",
+   "pos_b": "50% 38%",
+   "la": "Forgot it: frog towels 😩",
+   "lb": "Leo got pinged: fresh 😌"
+  },
+  {
+   "type": "hero",
+   "img": "img/bye.jpg",
+   "pos": "50% 55%",
+   "at": "top",
+   "title": "Bye, *frog* 👋",
+   "stickers": [
+    [
+     "Leo tapped Accept once ✓",
+     10,
+     74,
+     "g"
+    ]
+   ]
+  },
+  {
+   "type": "endv",
+   "img": "img/fresh.jpg",
+   "pos": "50% 62%",
+   "title": "Start in *under a minute* ⏱️",
+   "button": "memopai.com"
+  }
+ ]
+}

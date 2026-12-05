@@ -1,0 +1,75 @@
+{
+ "total": 33.11,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.978,
+   "text": "Dad! A frog moved into the washing machine! Since Tuesday!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 4.228,
+   "t1": 8.964,
+   "text": "Never again? Set up Memopai, a reminder friend in your WhatsApp. Under a minute.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 9.124,
+   "t1": 12.137,
+   "text": "One. Go to memopai.com and tap Start now.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 12.297,
+   "t1": 14.107,
+   "text": "Two. Pick monthly or yearly.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 14.267,
+   "t1": 16.386,
+   "text": "Three. Your WhatsApp number, then pay.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 16.546,
+   "t1": 18.663,
+   "text": "Four. Open WhatsApp and say hi.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 18.863,
+   "t1": 22.359,
+   "text": "Then just tell it: in one hour, remind Leo to hang up the towels.",
+   "tag": "s6",
+   "voice": "her"
+  },
+  {
+   "t0": 22.659,
+   "t1": 27.231,
+   "text": "One hour later, Leo's phone pings... and this time, the towels come out fresh.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.391,
+   "t1": 28.359,
+   "text": "Bye, frog!",
+   "tag": "p2",
+   "voice": "kid"
+  },
+  {
+   "t0": 28.709,
+   "t1": 31.507,
+   "text": "Your wash is waiting. Start at memopai.com.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
