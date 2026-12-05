@@ -1,0 +1,68 @@
+{
+ "total": 36.13,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 4.651,
+   "text": "In this town, when you forget something, you turn into a snowman. Until you do it.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.951,
+   "t1": 9.062,
+   "text": "Mum! Grandpa's a snowman again... he forgot to walk Rex!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 9.262,
+   "t1": 13.68,
+   "text": "Rex needs a walk every day at four. And every day, Grandpa forgot. Poof.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.88,
+   "t1": 18.416,
+   "text": "Grandpa doesn't type. So he voice-noted Memopai, a reminder friend in WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 18.616,
+   "t1": 21.252,
+   "text": "Four o'clock: ping. Rex was already at the door.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 21.452,
+   "t1": 24.391,
+   "text": "Lead on, out the gate... and not one snowflake on him.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 24.591,
+   "t1": 27.564,
+   "text": "Now the whole town texts Memopai. The snowmen are gone.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 27.864,
+   "t1": 30.916,
+   "text": "Well... except one. That's just a snowman.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 31.266,
+   "t1": 34.534,
+   "text": "Something to do every day? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
