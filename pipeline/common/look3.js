@@ -4649,3 +4649,24 @@ function orderTicket3(x,y,s=1,o={}){const p=C(o.p??1);X.save();X.translate(x,y);
  rr(-140,-150,280,300,10,'#fffbea',7);for(let i=0;i<5;i++)line([[-120,-80+i*48],[120,-80+i*48]],2,'rgba(80,120,200,.35)');rr(-140,-150,280,46,10,'#c8323c',0);txt('ORDER',0,-127,30,'#fff',0);
  const L=['🦃 1 x TURKEY',o.name||'IVO','24 DEC ✓'];for(let i=0;i<3;i++){const k=C(p*3-i);if(k>0){X.save();X.beginPath();X.rect(-130,-100+i*60,260*k,56);X.clip();txt(L[i],0,-72+i*60,34,i==2?'#1f8a4a':'#1d2a5a',0,"700 ");X.restore()}}
  X.restore()}
+
+// ===== craft ladder 2026-12-05 10:00 FUN FACT (scrub-jay / coffee kit, example pipeline/examples/jay_doc/) =====
+// coffeeJar3(x,y,s,{fill:0..1,rot,lid:0|1,beans:n falling beans,t,label}): glass coffee jar with a brown label; x,y = bottom centre (in holdR: y = hand)
+function coffeeJar3(x,y,s=1,o={}){const t=o.t||0,f=C(o.fill==null?1:o.fill);X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ X.fillStyle='rgba(220,235,245,.55)';X.beginPath();X.roundRect(-62,-190,124,190,22);X.fill();
+ if(f>0){const top=-12-166*f;X.save();X.beginPath();X.roundRect(-58,-186,116,182,20);X.clip();X.fillStyle='#4a2c18';X.fillRect(-60,top,120,-top);for(let k=0;k<40*f;k++){X.fillStyle=k%2?'#6b3f22':'#2e1a0d';X.beginPath();X.ellipse(-50+rnd(k)*100,top+8+rnd(k+3)*(-top-14),9,6,rnd(k+5)*3,0,7);X.fill()}X.restore()}
+ else{X.fillStyle='#4a2c18';X.beginPath();X.ellipse(-14,-14,8,5,.4,0,7);X.fill()}
+ X.lineWidth=7;X.strokeStyle='#151515';X.beginPath();X.roundRect(-62,-190,124,190,22);X.stroke();
+ X.strokeStyle='rgba(255,255,255,.7)';X.lineWidth=7;X.beginPath();X.moveTo(-44,-160);X.lineTo(-44,-40);X.stroke();
+ rr(-56,-128,112,62,8,'#c98a3e',5);X.save();X.translate(0,-97);X.rotate(-(o.rot||0));txt(o.label||'COFFEE',0,0,26,'#fff',0);X.restore();
+ if(o.lid!==0){rr(-68,-214,136,30,10,'#d64545',6)}
+ const n=o.beans||0;for(let k=0;k<n;k++){const u=((t*.9+k/n)%1);X.save();X.translate(Math.sin(k*2.3)*14,-220-u*-260);X.rotate(u*6+k);X.fillStyle='#4a2c18';X.beginPath();X.ellipse(0,0,10,7,0,0,7);X.fill();X.strokeStyle='#151515';X.lineWidth=3;X.stroke();line([[-6,0],[6,0]],2,'#c98a3e');X.restore()}
+ X.restore()}
+// toaster3(x,y,s,{pop:0..1}) promoted from the bus_kinetic scene file; y = bottom
+function toaster3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);const pop=o.pop||0;
+ for(const dx of[-38,38]){rr(dx-30,-150-pop*90,60,80,14,'#e6b36a',5);rr(dx-24,-150-pop*90,48,20,8,'#c98a3e',0)}
+ rr(-110,-130,220,140,34,'#d9dde2',8);rr(-96,-118,192,30,14,'rgba(255,255,255,.5)',0);for(const dx of[-38,38])rr(dx-34,-138,68,14,6,'#2b2f38',3);rr(96,-80,22,40,6,'#e53935',4);
+ if(o.face){circ(-40,-70,9,'#151515',0);circ(40,-70,9,'#151515',0);X.lineWidth=5;X.strokeStyle='#151515';X.beginPath();X.arc(0,-56,14,.3,Math.PI-.3);X.stroke()}
+ X.restore()}
+// zzzWords3(x,y,text,p,t): sleepy mumble letters drifting up from a mouth (e.g. 'mmmorning...')
+function zzzWords3(x,y,text,p,t){if(p<=0)return;X.save();for(let i=0;i<text.length;i++){const u=((t*.5+i*.06)%1);X.globalAlpha=C(p)*(1-u)*.95;X.font="italic 800 38px Inter";X.fillStyle='#ffffff';X.strokeStyle='#151515';X.lineWidth=6;X.textAlign='center';const xx=x+i*24+Math.sin(t*2+i)*6,yy=y-u*90-i*6;X.strokeText(text[i],xx,yy);X.fillText(text[i],xx,yy)}X.restore()}

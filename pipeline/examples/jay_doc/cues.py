@@ -1,0 +1,12 @@
+beat(0,DUR,turn=T('s1'),seed=1205,key=57)
+add(sfx,whoosh(.35),T('f1')-.2,.3)
+add(sfx,whoosh(.45),T('b1')-.25,.4)
+add(sfx,whoosh(.35),T('b2')-.2,.3)
+add(sfx,impact(.5),T('b2')+2.2,.3)
+add(sfx,whoosh(.45),T('s1')-.2,.35)
+add(sfx,whoosh(.35),T('s2')-.2,.3)
+buzz(T('s2')+.1,.5);chime(T('s2')+.25)
+add(sfx,whoosh(.35),T('p1')-.2,.3)
+chime(T('cta'))
+# toaster pop on the payoff
+add(sfx,bp(noise(.08),600,3000)*env(int(.08*SR),.002,.05),T('p1')+.5,.35)
