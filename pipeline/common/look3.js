@@ -4974,3 +4974,57 @@ function flyJunk3(x,y,t,o={}){const n=o.n||5,dir=o.dir||1,sp_=o.spread||1;for(le
   const px=x+vx*u*1.6,py=y+vy*u*1.6+900*u*u*1.6*1.6/2.2;X.save();X.translate(px,py);X.rotate(u*7*dir+i);X.globalAlpha=C((1-u)*5);
   const k=i%4;if(k==0)rr(-34,-14,68,28,10,'#ff7aa8',5);else if(k==1){rr(-40,-30,80,60,10,'#f2c14e',5);X.fillStyle='#151515';}
   else if(k==2)rr(-36,-26,72,52,6,'#c9a37a',5);else ell(0,0,38,18,'#4a8fe0',5);X.restore()}}
+
+// craft ladder 2026-12-06 13:00 (WHAT IS, Christmas photo + groomer): 
+// fluffDog3(x,floorY,s,{t,fluff:0..1,wag,hat,col,flip}) = a poodle-ish dog; fluff 1 = one giant untrimmed curly CLOUD with only a nose + eye shine peeking
+//   (cloud r≈250*s centred ~230*s above the floor), fluff 0 = freshly trimmed: face, topknot pom, legs, pom tail. hat = Santa hat (on the cloud or the head).
+// selfTimer3(p) = screen-space camera viewfinder for a self-timer photo: corner brackets, blinking red dot + '3..2..1' chip (p 0..1 = countdown), flash at p=1.
+// appPhone3(x,y,s,{t,n:5,badges,shake,names}) = a phone showing a grid of generic reminder apps, each with a red badge that ticks up (no brands).
+function fluffDog3(x,y,s=1,o={}){const t=o.t||0,f=C(o.fluff==null?1:o.fluff),col=o.col||'#f4e7d0',sh=o.shade||'#d6bf98',OUT='#151515';
+ X.save();X.translate(x,y);X.scale(s*(o.flip?-1:1),s);X.lineCap='round';X.lineJoin='round';
+ X.save();X.globalAlpha=.22;X.fillStyle='#1a1020';X.beginPath();X.ellipse(0,6,lerp(150,260,f),26,0,0,7);X.fill();X.restore();
+ const wg=o.wag?Math.sin(t*14):Math.sin(t*2)*.2,bob=Math.abs(Math.sin(t*(o.wag?7:1.5)))*(o.wag?10:3);
+ // trimmed dog underneath
+ if(f<.97){X.save();X.translate(0,-bob*.5);
+  for(const lx of[-95,-55,55,95]){X.strokeStyle=OUT;X.lineWidth=40;X.beginPath();X.moveTo(lx,-150);X.lineTo(lx+(lx>0?6:-6),-14);X.stroke();X.strokeStyle=col;X.lineWidth=26;X.stroke();circ(lx+(lx>0?6:-6),-14,24,col,6)}
+  X.save();X.translate(-150,-205);X.rotate(-.5+wg*.5);X.strokeStyle=OUT;X.lineWidth=18;X.beginPath();X.moveTo(0,0);X.lineTo(-30,-60);X.stroke();X.strokeStyle=col;X.lineWidth=8;X.stroke();circ(-34,-72,28,col,6);X.restore();
+  X.fillStyle=col;X.strokeStyle=OUT;X.lineWidth=7;X.beginPath();X.ellipse(0,-180,150,72,0,0,7);X.fill();X.stroke();
+  X.beginPath();X.ellipse(80,-235,48,70,.5,0,7);X.fill();X.stroke();
+  const hy=-320;X.beginPath();X.ellipse(-8+95,hy,42,64,.15,0,7);X.fill();X.stroke();
+  for(const ex of[30,160]){X.fillStyle=sh;X.beginPath();X.ellipse(ex,hy+20,26,52,ex<90?.2:-.2,0,7);X.fill();X.stroke()}
+  circ(95,hy-6,78,col,7);circ(95,hy-88,36,col,6);
+  circ(70,hy-14,13,OUT,0);circ(122,hy-14,13,OUT,0);circ(74,hy-18,4,'#fff',0);circ(126,hy-18,4,'#fff',0);
+  X.fillStyle=OUT;X.beginPath();X.ellipse(96,hy+16,16,12,0,0,7);X.fill();
+  X.strokeStyle=OUT;X.lineWidth=5;X.beginPath();X.arc(96,hy+30,26,.25,Math.PI-.25);X.stroke();
+  X.fillStyle='#ff7a8a';X.beginPath();X.ellipse(100,hy+56,12,15+Math.sin(t*9)*3,0,0,7);X.fill();X.stroke();
+  if(o.hat&&f<.5){X.save();X.translate(95,hy-110);X.rotate(-.2);path(()=>{X.moveTo(-60,10);X.quadraticCurveTo(0,-110,70,-60);X.lineTo(50,10);X.closePath()},'#d8303a',6);rr(-70,-4,140,34,17,'#fff',6);circ(76,-62,20,'#fff',5);X.restore()}
+  X.restore()}
+ // the fluff cloud
+ if(f>0){const R=260*f,cy=-235-bob;X.save();X.translate(0,cy);X.rotate(wg*.035);X.globalAlpha=C(f*1.6);
+  const B=[];for(let k=0;k<34;k++){const a=k/34*Math.PI*2,rr2=R*(.78+rnd(k)*.18);B.push([Math.cos(a)*rr2*1.08,Math.sin(a)*rr2*.92+(Math.sin(a)>0?R*.05:0),R*(.24+rnd(k+5)*.1)])}
+  for(let k=0;k<10;k++){const a=rnd(k+40)*7,d=rnd(k+60)*R*.5;B.push([Math.cos(a)*d,Math.sin(a)*d,R*.4])}
+  X.fillStyle=OUT;for(const[bx,by,br]of B){X.beginPath();X.arc(bx,by,br+7,0,7);X.fill()}
+  X.fillStyle=col;for(const[bx,by,br]of B){X.beginPath();X.arc(bx,by,br,0,7);X.fill()}
+  X.strokeStyle=sh;X.lineWidth=5;for(let k=0;k<46;k++){const a=rnd(k+90)*7,d=rnd(k+120)*R*.86,cx=Math.cos(a)*d*1.05,cy2=Math.sin(a)*d*.9;X.beginPath();X.arc(cx,cy2,10+rnd(k)*8,rnd(k+7)*6,rnd(k+7)*6+3.4);X.stroke()}
+  if(f>.5){// peeking face: eye shines + nose
+   const k2=C((f-.5)*2);X.globalAlpha=k2;const blink=(Math.sin(t*1.7)>.97)?.1:1;
+   for(const ex of[-R*.12,R*.2]){X.fillStyle=OUT;X.beginPath();X.ellipse(ex+R*.12,-R*.12,9,9*blink,0,0,7);X.fill();circ(ex+R*.12+3,-R*.12-3,3,'#fff',0)}
+   X.fillStyle=OUT;X.beginPath();X.ellipse(R*.16,R*.08,22,16,0,0,7);X.fill();circ(R*.16-6,R*.08-5,5,'rgba(255,255,255,.7)',0);
+   X.save();X.globalAlpha=k2*.8;X.fillStyle=col;for(let k=0;k<5;k++){X.beginPath();X.arc(R*(-0.08+k*.08),-R*.2+Math.sin(t*3+k)*3,R*.07,0,7);X.fill()}X.restore();
+   if(o.hat){X.save();X.translate(R*.05,-R*.9);X.rotate(-.18+wg*.05);path(()=>{X.moveTo(-80,14);X.quadraticCurveTo(0,-150,96,-80);X.lineTo(70,14);X.closePath()},'#d8303a',7);rr(-92,-6,184,44,22,'#fff',7);circ(102,-82,26,'#fff',6);X.restore()}}
+  X.restore()}
+ X.restore()}
+function selfTimer3(p,o={}){if(p<=0)return;X.save();X.setTransform(1,0,0,1,0,0);const c=o.col||'rgba(255,255,255,.92)';X.strokeStyle=c;X.lineWidth=8;X.lineCap='round';
+ const x0=150,x1=930,y0=330,y1=1560,L=70;for(const[x,y,dx,dy]of[[x0,y0,1,1],[x1,y0,-1,1],[x0,y1,1,-1],[x1,y1,-1,-1]]){X.beginPath();X.moveTo(x+dx*L,y);X.lineTo(x,y);X.lineTo(x,y+dy*L);X.stroke()}
+ if(p<1){const n=3-Math.floor(p*3);const on=(p*12)%1<.55;circ(250,420,16,on?'#ff3b3b':'rgba(255,59,59,.3)',0);rr(290,388,150,64,32,'rgba(0,0,0,.55)',0);txt('⏱ '+n,365,420,40,'#fff',0,'900 ')}
+ else{const k=C((p-1)/.35);X.globalAlpha=1-k;X.fillStyle='#fff';X.fillRect(0,0,1080,1920)}
+ X.restore()}
+function appPhone3(x,y,s=1,o={}){const t=o.t||0,n=o.n||5;X.save();X.translate(x+(o.shake?Math.sin(t*60)*o.shake*8:0),y);X.scale(s,s);X.rotate(o.rot||0);
+ gshadow(0,470,240,.3);rr(-230,-440,460,880,60,'#151515',0);rr(-208,-410,416,820,44,'#22324f',0);
+ const g=X.createLinearGradient(0,-410,0,410);g.addColorStop(0,'#3a5a8f');g.addColorStop(1,'#7b5aa6');X.fillStyle=g;X.beginPath();X.roundRect(-208,-410,416,820,44);X.fill();
+ rr(-60,-398,120,26,13,'#151515',0);txt('9:41',-140,-370,24,'#fff',0,'800 ');
+ const A=o.names||[['✅','ToDo+','#3ec46d'],['📅','Planner','#ff6b5a'],['📝','Notes','#ffcf3f'],['⏰','Alarms','#5aa8ff'],['🗒️','Lists','#b06bff'],['🔔','Remind','#ff8a3d']];
+ for(let k=0;k<n;k++){const c=k%3,r=Math.floor(k/3),ax=-130+c*130,ay=-250+r*190,pop=eo(C((o.p==null?1:o.p)*n-k));if(pop<=0)continue;X.save();X.translate(ax,ay);X.scale(pop,pop);
+  rr(-52,-52,104,104,26,A[k][2],5);txt(A[k][0],0,0,52,'#fff',0,'400 ');txt(A[k][1],0,82,22,'#fff',0,'800 ');
+  const b=o.badges?Math.floor(3+k*4+t*2*(k+1))%99:0;if(b){circ(46,-46,24,'#ff2d2d',4);txt(String(b),46,-46,22,'#fff',0,'900 ')}X.restore()}
+ X.restore()}

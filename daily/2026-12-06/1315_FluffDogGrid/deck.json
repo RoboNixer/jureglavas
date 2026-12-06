@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "type": "hero",
+   "img": "img/fluff2.jpg",
+   "pos": "50% 100%",
+   "chip": "Memopai = your reminder in WhatsApp",
+   "title": "Our Christmas photo: *no dog face* 🐶",
+   "stickers": [
+    [
+     "📲 5 reminder apps. Still no groomer.",
+     8,
+     78,
+     "y"
+    ]
+   ]
+  },
+  {
+   "type": "chatcard",
+   "img": "img/memo.jpg",
+   "pos": "50% 85%",
+   "blur": 6,
+   "title": "No new app. Just *WhatsApp* 💬",
+   "me": "Remind me tomorrow at 9: book Max's groomer ✂️",
+   "reply": "✅ Got it! Mon 7 Dec · 09:00 ✂️",
+   "when": "Mon 7 Dec · 09:00",
+   "ping": "Book Max's groomer ✂️"
+  },
+  {
+   "type": "duo",
+   "img_a": "img/fluff.jpg",
+   "pos_a": "50% 52%",
+   "img_b": "img/face.jpg",
+   "pos_b": "50% 52%",
+   "la": "Forgot the groomer: fluff cloud 😩",
+   "lb": "Memopai pinged at 9: booked 😌"
+  },
+  {
+   "type": "hero",
+   "img": "img/face2.jpg",
+   "pos": "50% 100%",
+   "at": "top",
+   "title": "Max has a *face* again 📸",
+   "stickers": [
+    [
+     "✂️ One message. No download.",
+     20,
+     80,
+     "g"
+    ]
+   ]
+  },
+  {
+   "type": "endv",
+   "img": "img/face2.jpg",
+   "title": "Already got *5 apps*? 📲",
+   "button": "memopai.com",
+   "pos": "50% 100%"
+  }
+ ]
+}
