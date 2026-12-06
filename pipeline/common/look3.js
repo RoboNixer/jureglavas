@@ -5068,3 +5068,40 @@ function bankCard3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.
  txt('•••• •••• •••• 4821',-10,40,26,'#fff',0,'800 ');txt('EXP '+(o.exp||'11/26'),70,80,24,'#fff',0,'900 ');txt(o.name||'DAD',-110,80,20,'#dfe0ff',0,'800 ');
  const e=C(o.expired||0);if(e>0){X.save();X.rotate(-.18);X.scale(lerp(1.8,1,eo(e)),lerp(1.8,1,eo(e)));X.globalAlpha=C(e*3);X.strokeStyle='#e0453a';X.lineWidth=8;rr(-150,-40,300,80,10,null,0);X.stroke();txt('EXPIRED',0,14,56,'#e0453a',0,'900 ');X.restore()}
  X.restore()}
+// ===== craft ladder 2026-12-06 22:00 (show-and-tell potato, example pipeline/examples/spud_kinetic/) =====
+// spud3(x,y,s,{rot,face:0..1 marker face draws on,eyes:2|1|0 googly eyes left,wink,smile,t}) potato with a marker face; (x,y) = centre. eyes=1 = one googly eye fell off.
+// toyRocket3(x,y,s,{rot,flame,t}) toy rocket, (x,y) = bottom centre, points up. teddy3(x,y,s,{rot,t}) teddy bear, (x,y)=centre. robotToy3(x,y,s,{rot,t}) tin robot, (x,y)=bottom.
+// fruitBowl3(x,y,s,{t,spud:{...}}) fruit bowl with apples/banana and optionally the potato sitting on top; (x,y) = bottom centre.
+// showRug3(x,y,s,{t}) round classroom carpet with stars (ellipse on the floor). googlyFall3(x,y,p) a falling googly eye.
+function googly3(x,y,r,t,look){circ(x,y,r,'#fff',4);circ(x+Math.cos(t*5)*r*.25+(look||0)*r*.3,y+r*.3+Math.sin(t*7)*r*.1,r*.48,'#151515',0)}
+function spud3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ X.fillStyle='#c8955a';X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();for(let k=0;k<=24;k++){const a=k/24*6.283,r=1+Math.sin(a*3+.6)*.06+Math.sin(a*5)*.04;X.lineTo(Math.cos(a)*110*r,Math.sin(a)*80*r)}X.closePath();X.fill();X.stroke();
+ X.save();X.clip();X.globalAlpha=.25;circ(-30,-35,60,'#f0c88a',0);X.globalAlpha=.35;circ(30,40,70,'#9a6a38',0);X.restore();X.globalAlpha=1;
+ for(const[a,b]of[[-70,30],[60,-40],[80,30],[-20,55]]){circ(a,b,5,'#7a5230',0)}
+ const f=o.face==null?1:C(o.face);
+ if(f>0){X.strokeStyle='#151515';X.lineWidth=7;X.lineCap='round';X.beginPath();if(o.smile===0){X.moveTo(-34,30);X.lineTo(34,30*1)}else X.arc(0,8,40,.35,.35+(Math.PI-.7)*f);X.stroke()}
+ const e=o.eyes==null?2:o.eyes;if(e>=1)googly3(-34,-20,24,t,o.look);if(e>=2){if(o.wink){X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.arc(34,-18,18,3.4,6.0);X.stroke()}else googly3(34,-20,24,t+1,o.look)}
+ if(e<2&&!o.wink){X.globalAlpha=.6;circ(34,-20,16,'#e8d6a8',0);X.globalAlpha=1}
+ X.restore()}
+function googlyFall3(x,y,p,t){if(p<=0||p>=1)return;const yy=y+p*p*420,xx=x+p*90;X.save();X.translate(xx,yy);X.rotate(p*9);googly3(0,0,24,t||0);X.restore()}
+function toyRocket3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ if(o.flame){const fl=1+Math.sin(t*30)*.15;X.fillStyle='#ffb02e';X.beginPath();X.moveTo(-26,0);X.quadraticCurveTo(0,90*fl,26,0);X.fill();X.fillStyle='#fff3a0';X.beginPath();X.moveTo(-13,0);X.quadraticCurveTo(0,50*fl,13,0);X.fill()}
+ X.fillStyle='#e8584a';X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.moveTo(-40,-20);X.lineTo(-80,10);X.lineTo(-40,-70);X.closePath();X.fill();X.stroke();X.beginPath();X.moveTo(40,-20);X.lineTo(80,10);X.lineTo(40,-70);X.closePath();X.fill();X.stroke();
+ X.fillStyle='#f4f6fb';X.beginPath();X.moveTo(-40,0);X.lineTo(-40,-170);X.quadraticCurveTo(0,-280,40,-170);X.lineTo(40,0);X.closePath();X.fill();X.stroke();
+ X.save();X.clip();X.fillStyle='#e8584a';X.fillRect(-50,-300,100,70);X.globalAlpha=.18;X.fillStyle='#000';X.fillRect(15,-300,40,300);X.restore();
+ circ(0,-130,22,'#4dabf7',6);X.globalAlpha=.6;circ(-7,-137,7,'#fff',0);X.globalAlpha=1;rr(-44,-12,88,16,6,'#ffd23f',5);X.restore()}
+function teddy3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);const c='#b07a48',c2='#e6c49a';
+ for(const sx of[-1,1]){circ(sx*55,-95,24,c,5);circ(sx*55,-95,11,c2,0)}circ(0,-50,70,c,6);ell(0,-28,32,24,c2,4);circ(0,-38,10,'#151515',0);circ(-24,-62,8,'#151515',0);circ(24,-62,8,'#151515',0);
+ ell(0,60,62,70,c,6);ell(0,66,34,40,c2,0);for(const sx of[-1,1]){ell(sx*62,30,20,34,c,5);ell(sx*38,122,26,20,c,5)}rr(-30,0,60,14,6,'#e8584a',3);X.restore()}
+function robotToy3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ rr(-34,-40,24,40,6,'#8a96a8',5);rr(10,-40,24,40,6,'#8a96a8',5);rr(-50,-140,100,104,12,'#aab6c8',6);circ(-20,-100,9,'#ff6b6b',0);circ(0,-100,9,'#ffd23f',0);circ(20,-100,9,'#69db7c',0);
+ rr(-42,-230,84,80,14,'#c9d3e2',6);circ(-17,-192,12,'#151515',0);circ(17,-192,12,'#151515',0);X.globalAlpha=.5+.5*Math.sin(t*6);circ(-17,-192,6,'#7cf0ff',0);circ(17,-192,6,'#7cf0ff',0);X.globalAlpha=1;
+ line([[0,-230],[0,-262]],5,'#151515');circ(0,-268,10,'#ff6b6b',4);X.restore()}
+function fruitBowl3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);gshadow(0,0,190,.25);
+ circ(-80,-110,46,'#e8584a',5);circ(70,-112,44,'#7bc86c',5);X.fillStyle='#ffd23f';X.strokeStyle='#151515';X.lineWidth=5;X.beginPath();X.moveTo(-120,-120);X.quadraticCurveTo(0,-40,120,-150);X.quadraticCurveTo(0,-70,-120,-120);X.fill();X.stroke();
+ if(o.spud)spud3(0,-170,.62,Object.assign({t},o.spud));
+ X.fillStyle='#4dabf7';X.beginPath();X.moveTo(-180,-90);X.quadraticCurveTo(-170,0,-60,0);X.lineTo(60,0);X.quadraticCurveTo(170,0,180,-90);X.closePath();X.fill();X.stroke();
+ X.globalAlpha=.3;X.strokeStyle='#fff';X.lineWidth=6;X.beginPath();X.moveTo(-150,-70);X.quadraticCurveTo(-140,-25,-90,-15);X.stroke();X.globalAlpha=1;X.restore()}
+function showRug3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);ell(0,0,520,120,'#4a7fd0',6);ell(0,0,440,96,'#5a90e0',0);
+ for(let k=0;k<9;k++){const a=k/9*6.283;X.save();X.translate(Math.cos(a)*380,Math.sin(a)*78);X.scale(1,.3);txt('★',0,20,70,['#ffd23f','#ff8fab','#7cf0a0'][k%3],0,'900 ');X.restore()}
+ ell(0,0,170,36,'#ffd23f',0);X.restore()}
