@@ -1,0 +1,61 @@
+{
+ "total": 31.15,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.813,
+   "text": "Dad! I can't find the sofa... it's under the boxes!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 4.063,
+   "t1": 9.177,
+   "text": "December parcels. The recycling goes out Monday night. And every Monday, you said: next week.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 9.377,
+   "t1": 11.119,
+   "text": "Same December. Take two.",
+   "tag": "r1",
+   "voice": "her"
+  },
+  {
+   "t0": 11.319,
+   "t1": 16.059,
+   "text": "Sunday, you text Memopai, a reminder friend in your WhatsApp, to remind Mia for you.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 16.259,
+   "t1": 18.576,
+   "text": "Monday, 8 PM: Mia's phone pings.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 18.776,
+   "t1": 22.142,
+   "text": "Five minutes. Flat boxes, bin out. Every single week.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 22.442,
+   "t1": 26.131,
+   "text": "Saturday, you find the sofa. And the remote you lost in November.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.481,
+   "t1": 29.547,
+   "text": "Boxes piling up? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "type": "hero",
+   "img": "img/pile2.jpg",
+   "pos": "50% 72%",
+   "chip": "Memopai = your reminder in WhatsApp",
+   "title": "Where's the sofa? *Under the boxes* 📦",
+   "stickers": [
+    [
+     "♻️ 6 Mondays missed",
+     46,
+     46,
+     "y"
+    ]
+   ]
+  },
+  {
+   "type": "chatcard",
+   "img": "img/text.jpg",
+   "pos": "50% 60%",
+   "blur": 6,
+   "title": "Text it *once* 💬",
+   "me": "Every Monday at 8 PM, remind Mia: recycling out ♻️",
+   "reply": "✅ Got it! I'll remind Mia every Monday · 20:00 🔁",
+   "when": "Every Monday · 20:00",
+   "ping": "♻️ Recycling out, Mia!"
+  },
+  {
+   "type": "hero",
+   "img": "img/kerb.jpg",
+   "pos": "50% 28%",
+   "at": "top",
+   "title": "Mon 8 PM: *ping*. Bin out ✅",
+   "stickers": [
+    [
+     "👧 Mia tapped Accept once",
+     20,
+     80,
+     "g"
+    ]
+   ]
+  },
+  {
+   "type": "duo",
+   "img_a": "img/pile2.jpg",
+   "pos_a": "50% 52%",
+   "img_b": "img/sofa.jpg",
+   "pos_b": "50% 50%",
+   "la": "Next week, every week 😩",
+   "lb": "Memopai pings Mia: sofa's back 😌"
+  },
+  {
+   "type": "endv",
+   "img": "img/sofa.jpg",
+   "pos": "50% 55%",
+   "title": "Stop being the *reminder* 🙌",
+   "button": "memopai.com"
+  }
+ ]
+}
