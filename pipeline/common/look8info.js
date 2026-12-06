@@ -132,3 +132,27 @@ function infoBrain(x,y,s=1,o={}){const t=o.t||0,p=o.p==null?1:o.p,g=o.grow||0;if
  const hs=1+g*.55;X.save();X.translate(20,20);X.scale(hs,hs);glow(0,0,110*(.6+g),'62,224,138',.35+.4*g+.08*Math.sin(t*5));
  X.strokeStyle=g>0?INFO_G:'#c06080';X.lineWidth=20;X.lineCap='round';X.beginPath();X.moveTo(-70,10);X.bezierCurveTo(-40,40,30,40,55,5);X.bezierCurveTo(70,-20,40,-40,25,-18);X.stroke();X.restore();
  X.restore()}
+
+// 2026-12-06 18:00 FUN FACT 2 v3 (pipeline/examples/cardpen_info/)
+// infoCert(x,y,s,{title,valid,day,p,expired:0..1,t}) a digital certificate document with a seal, a flip calendar ticking towards the expiry day, and an EXPIRED stamp
+function infoCert(x,y,s=1,o={}){const p=o.p==null?1:o.p;if(p<=0)return;const t=o.t||0;X.save();X.translate(x,y);const k=eo(C(p));X.scale(s*k,s*k);
+ X.globalAlpha=.35;rr(-300,-372,620,760,26,'#000',0);X.globalAlpha=1;rr(-310,-380,620,760,26,'#f7f3e8',6);
+ X.strokeStyle='#c9b98a';X.lineWidth=4;rr(-286,-356,572,712,18,null,0);X.stroke();
+ txt('🔒',0,-290,60,'#000',0,'');txt(o.title||'NETWORK CERTIFICATE',0,-210,34,'#1d2a40',0,'900 ');
+ for(let i=0;i<4;i++){rr(-220,-150+i*40,440-(i%2)*80,14,7,'#d8d0bc',0)}
+ txt('VALID UNTIL',0,60,28,'#6a6a6a',0,'800 ');
+ // flip calendar
+ const day=o.day||6;rr(-110,90,220,200,18,'#fff',5);rr(-110,90,220,60,18,'#e0453a',0);X.fillStyle='#e0453a';X.fillRect(-110,130,220,20);txt('DEC 2018',0,130,30,'#fff',0,'900 ');
+ txt(String(day).padStart(2,'0'),0,248,110,'#151515',0,'900 ');
+ // seal
+ X.save();X.translate(220,250);X.rotate(t*.6);for(let i=0;i<16;i++){X.rotate(Math.PI/8);rr(-10,-62,20,24,4,'#e8b23a',0)}X.restore();circ(220,250,46,'#e8b23a',4);txt('✓',220,268,48,'#fff',0,'900 ');
+ const e=C(o.expired||0);if(e>0){X.save();X.translate(0,-30);X.rotate(-.2);X.scale(lerp(2,1,eo(e)),lerp(2,1,eo(e)));X.globalAlpha=C(e*3);X.strokeStyle='#e0453a';X.lineWidth=12;rr(-250,-70,500,140,16,null,0);X.stroke();txt('EXPIRED',0,26,104,'#e0453a',0,'900 ');X.restore()}
+ X.restore()}
+// infoPhones(x,y,{cols,rows,gap,s,dead:0..1 wave,t}) a grid of phones whose signal bars die in a wave (left->right, top->bottom), red cross when dead
+// infoPhones(x,y,{cols,rows,gap,s,dead:0..1 wave,t}) a grid of phones whose signal bars die in a wave (left->right, top->bottom), red cross when dead
+function infoPhones(x,y,o={}){const c=o.cols||6,rw=o.rows||5,g=o.gap||120,s=o.s||1,t=o.t||0,d=o.dead||0;
+ for(let j=0;j<rw;j++)for(let i=0;i<c;i++){const px=x+(i-(c-1)/2)*g,py=y+(j-(rw-1)/2)*g*1.45,idx=(i+j*1.3)/(c+rw*1.3),dead=d>idx;
+  X.save();X.translate(px,py+Math.sin(t*2+i+j)*3);X.scale(s,s);rr(-34,-62,68,124,12,'#1b1b1f',4);rr(-27,-52,54,100,7,dead?'#2a2f3a':'#3a7fd0',0);
+  if(!dead){for(let b=0;b<4;b++)rr(-18+b*10,-8-b*8,7,10+b*8,2,'#fff',0);txt('4G',0,30,18,'#fff',0,'900 ')}
+  else{X.strokeStyle='#ff4d5e';X.lineWidth=7;X.lineCap='round';X.beginPath();X.moveTo(-14,-14);X.lineTo(14,14);X.moveTo(14,-14);X.lineTo(-14,14);X.stroke();txt('NO DATA',0,34,11,'#ff8a96',0,'900 ')}
+  X.restore()}}

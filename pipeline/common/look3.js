@@ -5028,3 +5028,43 @@ function appPhone3(x,y,s=1,o={}){const t=o.t||0,n=o.n||5;X.save();X.translate(x+
   rr(-52,-52,104,104,26,A[k][2],5);txt(A[k][0],0,0,52,'#fff',0,'400 ');txt(A[k][1],0,82,22,'#fff',0,'800 ');
   const b=o.badges?Math.floor(3+k*4+t*2*(k+1))%99:0;if(b){circ(46,-46,24,'#ff2d2d',4);txt(String(b),46,-46,22,'#fff',0,'900 ')}X.restore()}
  X.restore()}
+
+// 2026-12-06 18:00 FUN FACT 2 (pipeline/examples/cardpen_info/)
+// flatTV3(x,y,s,{t,run:0..1 penalty run-up,frozen,expired:0..1 panel,goal:0..1}) wall/stand flat TV showing a football penalty
+function flatTV3(x,y,s=1,o={}){const t=o.t||0,W=520,H=300;X.save();X.translate(x,y);X.scale(s,s);
+ X.globalAlpha=.3;ell(0,H/2+140,300,22,'#000',0);X.globalAlpha=1;
+ rr(-150,H/2+20,300,110,10,'#3a2a20',5);rr(-130,H/2+40,120,70,6,'#4a3628',0);rr(10,H/2+40,120,70,6,'#4a3628',0);circ(100,H/2+75,5,'#3ef0ff',0);
+ rr(-30,H/2,60,28,6,'#222',0);
+ rr(-W/2-16,-H/2-16,W+32,H+32,14,'#151518',5);
+ X.save();X.beginPath();X.rect(-W/2,-H/2,W,H);X.clip();
+ for(let i=0;i<8;i++){X.fillStyle=i%2?'#3fa34d':'#4bb85a';X.fillRect(-W/2,-H/2+i*H/8,W,H/8)}
+ X.fillStyle='#2b2b40';X.fillRect(-W/2,-H/2,W,46);for(let i=0;i<40;i++){circ(-W/2+8+i*13.5,-H/2+14+(i%3)*10,5,['#e0453a','#fff','#ffd23f','#3a7fd0'][i%4],0)}
+ X.strokeStyle='#fff';X.lineWidth=4;X.strokeRect(-110,-H/2+50,220,70);X.beginPath();X.arc(0,60,30,0,7);X.stroke();
+ // goal net
+ X.strokeStyle='#fff';X.lineWidth=6;X.strokeRect(-80,-H/2+40,160,44);X.lineWidth=1.5;for(let i=-80;i<=80;i+=12){X.beginPath();X.moveTo(i,-H/2+40);X.lineTo(i,-H/2+84);X.stroke()}
+ const run=o.frozen?.7:C(o.run==null?1:o.run),g=C(o.goal||0);
+ // keeper
+ const kx=o.frozen?0:(g>0?lerp(0,-60,g):Math.sin(t*6)*14);rr(kx-12,-H/2+60,24,30,6,'#ffd23f',0);circ(kx,-H/2+54,9,'#f0c49a',0);
+ // player running up + ball
+ const px=lerp(-40,-8,run),py=lerp(120,70,run);rr(px-11,py-30,22,30,6,'#e0453a',0);circ(px,py-38,9,'#8a5a3c',0);
+ const bx=g>0?lerp(10,50,g):10,by=g>0?lerp(56,-H/2+60,g):56;circ(bx,by,8,'#fff',2);
+ X.fillStyle='rgba(0,0,0,.55)';rr(-W/2+12,H/2-44,150,32,8,'rgba(0,0,0,.6)',0);txt(g>0?'2 - 1':'1 - 1',-W/2+87,H/2-22,22,'#fff',0,'900 ');
+ if(o.frozen){X.fillStyle='rgba(20,20,30,.45)';X.fillRect(-W/2,-H/2,W,H)}
+ const e=C(o.expired||0);if(e>0){X.save();X.translate(0,10);X.scale(eo(e),eo(e));rr(-200,-78,400,156,18,'#fff',0);rr(-200,-78,400,52,18,'#e0453a',0);X.fillStyle='#e0453a';X.fillRect(-200,-40,400,14);
+  txt('⚠ CARD EXPIRED',0,-50,30,'#fff',0,'900 ');txt('Update your payment',0,6,26,'#333',0,'700 ');rr(-90,30,180,36,18,'#3a7fd0',0);txt('Update',0,49,22,'#fff',0,'800 ');X.restore()}
+ if(g>.3){X.globalAlpha=C((g-.3)/.2)*(.6+.4*Math.sin(t*14));txt('GOAL!',0,10,96,'#ffd23f',0,'900 ');X.globalAlpha=1}
+ X.restore();
+ X.globalAlpha=.12;X.fillStyle='#fff';X.beginPath();X.moveTo(-W/2,-H/2);X.lineTo(-W/2+140,-H/2);X.lineTo(-W/2+40,H/2);X.lineTo(-W/2,H/2);X.fill();X.globalAlpha=1;
+ if(!o.frozen||e<.5)glow(0,0,320,o.expired?'255,80,90':'120,220,140',.18);
+ X.restore()}
+// bankCard3(x,y,s,{exp,name,expired:0..1 stamp,rot,col}) bank card with chip, contactless arcs, expiry date and an EXPIRED stamp
+// bankCard3(x,y,s,{exp,name,expired:0..1 stamp,rot,col}) bank card with chip, contactless arcs, expiry date and an EXPIRED stamp
+function bankCard3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ X.globalAlpha=.3;rr(-158,-92,330,200,22,'#000',0);X.globalAlpha=1;
+ const g=X.createLinearGradient(-170,-100,170,100);g.addColorStop(0,o.col||'#3a4fd0');g.addColorStop(1,'#7a3ad0');X.fillStyle=g;rr(-170,-104,340,208,22,null,0);X.fill();X.lineWidth=5;X.strokeStyle='#151515';X.stroke();
+ X.globalAlpha=.15;circ(110,-60,90,'#fff',0);circ(150,40,70,'#fff',0);X.globalAlpha=1;
+ rr(-130,-40,62,48,8,'#e8c45a',3);X.strokeStyle='#a8892a';X.lineWidth=2;X.beginPath();X.moveTo(-130,-16);X.lineTo(-68,-16);X.moveTo(-99,-40);X.lineTo(-99,8);X.stroke();
+ X.strokeStyle='#fff';X.lineWidth=4;for(let i=0;i<3;i++){X.beginPath();X.arc(-40,-16,10+i*9,-.8,.8);X.stroke()}
+ txt('•••• •••• •••• 4821',-10,40,26,'#fff',0,'800 ');txt('EXP '+(o.exp||'11/26'),70,80,24,'#fff',0,'900 ');txt(o.name||'DAD',-110,80,20,'#dfe0ff',0,'800 ');
+ const e=C(o.expired||0);if(e>0){X.save();X.rotate(-.18);X.scale(lerp(1.8,1,eo(e)),lerp(1.8,1,eo(e)));X.globalAlpha=C(e*3);X.strokeStyle='#e0453a';X.lineWidth=8;rr(-150,-40,300,80,10,null,0);X.stroke();txt('EXPIRED',0,14,56,'#e0453a',0,'900 ');X.restore()}
+ X.restore()}
