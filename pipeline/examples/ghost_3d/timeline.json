@@ -1,0 +1,68 @@
+{
+ "total": 38.06,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 4.268,
+   "text": "In this town, when you forget something, you turn invisible. Until you do it.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.568,
+   "t1": 8.341,
+   "text": "Mum?! I can only see your hat... you forgot me again!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 8.541,
+   "t1": 13.67,
+   "text": "Every Tuesday, Mum forgot to pick Teo up from football. And every Tuesday, only her hat turned up.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.87,
+   "t1": 16.941,
+   "text": "So she texted Memopai, a reminder friend in WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.141,
+   "t1": 22.596,
+   "text": "Tuesday, 4:15: ping. Busy? She typed snooze... and ten minutes later, ping again.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 22.796,
+   "t1": 25.947,
+   "text": "Coat on, out the door... and there she was. All of her.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 26.147,
+   "t1": 29.365,
+   "text": "Now the whole town texts Memopai. You can see everyone again.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 29.665,
+   "t1": 33.23,
+   "text": "Well... almost everyone. That's just Rex, in a hat.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 33.58,
+   "t1": 36.455,
+   "text": "Busy Tuesdays? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
