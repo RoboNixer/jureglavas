@@ -3925,8 +3925,8 @@ function feltCal3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale
  X.restore()}
 // lounge3(t,{night,dawn,cal:{...feltCal3 opts},tree:1,lampOn}) = festive living room: rose wallpaper (plum at night), garland with bulbs, window right
 //   (snowy street + lamp posts), Christmas tree left with blinking lights + presents, floor lamp, frames, sofa at the back, rug; calendar on the wall at (540,520) s .95.
-function lounge3(t,o={}){const n=o.night,d=o.dawn,hz=1440;
- const g=X.createLinearGradient(0,-300,0,hz);g.addColorStop(0,n?'#3b2a4c':d?'#e8b9b0':'#f0b6aa');g.addColorStop(1,n?'#2a1d38':d?'#d4948c':'#dc8f86');X.fillStyle=g;X.fillRect(-3000,-3000,8000,6000);
+function lounge3(t,o={}){const n=o.night,d=o.dawn,hz=1440;const SG=o.wall==='sage';
+ const g=X.createLinearGradient(0,-300,0,hz);g.addColorStop(0,SG?(n?'#1f3a3a':'#c9dcc0'):n?'#3b2a4c':d?'#e8b9b0':'#f0b6aa');g.addColorStop(1,SG?(n?'#142828':'#9fbd98'):n?'#2a1d38':d?'#d4948c':'#dc8f86');X.fillStyle=g;X.fillRect(-3000,-3000,8000,6000);
  X.fillStyle=n?'rgba(255,255,255,.04)':'rgba(255,255,255,.12)';for(let k=-12;k<26;k++){X.fillRect(k*70,-3000,26,6000)}
  for(let k=-8;k<20;k++){X.fillStyle=n?'rgba(255,220,180,.06)':'rgba(255,255,255,.22)';const xx=k*140+35,yy=200+(k%2)*70;X.beginPath();X.moveTo(xx,yy-14);X.lineTo(xx+10,yy);X.lineTo(xx,yy+14);X.lineTo(xx-10,yy);X.fill()}
  // window right
@@ -3958,7 +3958,7 @@ function lounge3(t,o={}){const n=o.night,d=o.dawn,hz=1440;
  path(()=>{X.moveTo(880,830);X.lineTo(980,830);X.lineTo(960,750);X.lineTo(900,750);X.closePath()},'#f6e2b8',5);
  if(n||o.lampOn){glow(930,830,330,'255,200,120',n?.55:.3);X.save();X.globalCompositeOperation='screen';X.globalAlpha=n?.18:.08;X.fillStyle='#ffd9a0';X.beginPath();X.moveTo(885,832);X.lineTo(975,832);X.lineTo(1200,1500);X.lineTo(660,1500);X.fill();X.restore()}
  // calendar
- feltCal3(540,500,.95,Object.assign({t},o.cal||{}));
+ if(o.cal!==0)feltCal3(540,500,.95,Object.assign({t},o.cal||{}));
  if(n){X.save();X.fillStyle='rgba(20,10,40,.18)';X.fillRect(-3000,-3000,8000,6000);X.restore()}}
 
 // ---- Fish-tank kit (2026-12-03 10:00 FUN FACT octopus, pipeline/examples/octopus_doc/) ----
@@ -4912,3 +4912,39 @@ function tennisHall3(t,o={}){X.setTransform(1,0,0,1,0,0);const g=X.createLinearG
  X.save();X.globalAlpha=.55;X.strokeStyle='#151515';X.lineWidth=2;for(let i=40;i<=1040;i+=18){X.beginPath();X.moveTo(i,1110);X.lineTo(i,1205);X.stroke()}for(let j=1110;j<=1205;j+=16){X.beginPath();X.moveTo(40,j);X.lineTo(1040,j);X.stroke()}X.restore();
  rr(40,1102,1000,14,4,'#fff',3);
 }
+
+// ---- Real-Christmas-tree kit (2026-12-06 08:00 REMINDER OF THE DAY, pipeline/examples/baldtree_kinetic/) ----
+// lounge3 now takes {wall:'sage'} (sage-green morning / deep teal night walls) and {cal:0} (no felt calendar).
+// xmasTree3(x,y,s,{t,needles:0..1,lights,star,fall:0..1,baubles}) big real fir on a red stand, (x,y) = floor under the trunk; needles 0 = bare brown
+//   branches with the baubles still hanging off the sticks (sight gag), fall = needles raining down; treeStand3 draws the water bowl ({water:0..1, crack}).
+// needlePile3(x,y,s,{amt:0..1,t}) needle mountain on the floor; needleSpecks(x,y,w,h,n,seed) green needles stuck on anything (the 'sparkly' dog).
+function treeStand3(x,y,s=1,o={}){const w=C(o.water??1);X.save();X.translate(x,y);X.scale(s,s);gshadow(0,6,120,.28);
+ path(()=>{X.moveTo(-110,0);X.lineTo(-86,-62);X.lineTo(86,-62);X.lineTo(110,0);X.closePath()},'#c4372f',6);ell(0,-62,86,16,'#8f2a24',5);
+ if(w>0){ell(0,-62,74*(.6+.4*w),11*(.6+.4*w),'rgba(110,190,240,.9)',0);X.globalAlpha=.6;ell(-20,-65,20,4,'#fff',0);X.globalAlpha=1}
+ else if(o.crack){X.strokeStyle='#5a1a14';X.lineWidth=3;for(const[a,b,c,d]of[[-50,-62,-20,-58],[-20,-58,0,-66],[10,-60,45,-64]]){X.beginPath();X.moveTo(a,b);X.lineTo(c,d);X.stroke()}}
+ X.fillStyle='rgba(255,255,255,.25)';X.fillRect(-70,-48,14,40);X.restore()}
+function needleSpecks(x,y,w,h,n=40,seed=1,col='#2f7a3a'){X.save();X.strokeStyle=col;X.lineWidth=4;X.lineCap='round';for(let i=0;i<n;i++){const px=x+(rnd(i+seed)-.5)*w,py=y+(rnd(i*3+seed)-.5)*h,a=rnd(i*7+seed)*6.3;X.beginPath();X.moveTo(px,py);X.lineTo(px+Math.cos(a)*16,py+Math.sin(a)*16);X.stroke()}X.restore()}
+function needlePile3(x,y,s=1,o={}){const a=C(o.amt??1);if(a<=0)return;X.save();X.translate(x,y);X.scale(s,s);
+ const W=260*(.4+.6*a),H=70*a;X.fillStyle='#4f7f3a';X.beginPath();X.moveTo(-W,0);X.quadraticCurveTo(-W*.5,-H*1.1,0,-H);X.quadraticCurveTo(W*.5,-H*1.1,W,0);X.closePath();X.fill();X.lineWidth=5;X.strokeStyle='#151515';X.stroke();
+ needleSpecks(0,-H*.45,W*1.7,H*.8,Math.round(70*a),3,'#2d5f24');needleSpecks(0,-H*.4,W*1.6,H*.7,Math.round(40*a),9,'#8ab35a');
+ needleSpecks(0,6,W*2.4,30,Math.round(30*a),17,'#3f7a30');X.restore()}
+function xmasTree3(x,y,s=1,o={}){const t=o.t||0,nd=C(o.needles??1);X.save();X.translate(x,y);X.scale(s,s);
+ const tiers=[[-160,300],[-330,250],[-490,200],[-640,150],[-770,100]];
+ rr(-22,-820,44,770,10,'#6b4426',5);
+ // branches (always): brown sticks drooping out of the trunk
+ X.lineCap='round';const tips=[];
+ tiers.forEach(([ty,hw],i)=>{for(let k=-3;k<=3;k++){if(!k)continue;const sw=Math.sin(t*1.3+i+k)*3;const ex=k/3*hw,ey=ty+Math.abs(k)/3*60+sw;X.strokeStyle='#151515';X.lineWidth=13;X.beginPath();X.moveTo(0,ty-40);X.quadraticCurveTo(ex*.5,ty-30,ex,ey);X.stroke();X.strokeStyle='#7a4f2c';X.lineWidth=7;X.stroke();tips.push([ex,ey,i,k])}});
+ // foliage tufts scale with needles
+ if(nd>0){tiers.forEach(([ty,hw],i)=>{const g=X.createLinearGradient(0,ty-150,0,ty+60);g.addColorStop(0,'#3f9a52');g.addColorStop(1,'#1f5e33');
+  X.save();X.globalAlpha=Math.min(1,nd*1.6);X.fillStyle=g;X.strokeStyle='#151515';X.lineWidth=6;
+  const H=150,ww=hw*(.55+.45*nd);X.beginPath();X.moveTo(0,ty-H-30);for(let j=0;j<=8;j++){const px=-ww+j*ww/4*1,jj=j%2?18:0;}
+  X.moveTo(0,ty-H-40);X.lineTo(ww,ty+40);for(let j=6;j>=0;j--){const px=-ww+j*ww/3;X.quadraticCurveTo(px+ww/6,ty+70,px,ty+40)}X.closePath();X.fill();X.stroke();
+  X.strokeStyle='rgba(160,230,150,.45)';X.lineWidth=4;for(let j=0;j<14;j++){const px=(rnd(j+i*20)-.5)*ww*1.4,py=ty-rnd(j*5+i)*H*.8+20;X.beginPath();X.moveTo(px,py);X.lineTo(px+12,py+14);X.stroke()}X.restore()})}
+ // star
+ if(o.star!==0){X.save();X.translate(0,-860);X.rotate(Math.sin(t*1.5)*.06);path(()=>{for(let k=0;k<10;k++){const a=-Math.PI/2+k*Math.PI/5,r=k%2?22:52;X.lineTo(Math.cos(a)*r,Math.sin(a)*r)}X.closePath()},'#ffd23f',6);X.restore();if(o.lights)glow(0,-860,120,'255,220,120',.5)}
+ // lights (only if foliage) + baubles at the tips (always)
+ if(o.lights&&nd>.3){const bc=['#ffd23f','#ff5a7a','#7cd0ff','#ffffff'];tiers.forEach(([ty,hw],i)=>{for(let k=0;k<6;k++){const px=-hw*.8+k*hw*.32,py=ty-20+Math.abs(px)/hw*40,on=.5+.5*Math.sin(t*3+k*1.7+i);X.globalAlpha=on*nd;circ(px,py,8,bc[(k+i)%4],0);X.globalAlpha=1;glow(px,py,34,'255,220,140',.25*on*nd)}})}
+ if(o.baubles!==0){const cols=['#d8343f','#ffd23f','#3e8fd0','#c06bd8','#ff8a3d'];tips.forEach(([ex,ey,i,k],j)=>{if((i+k+9)%2)return;const sw=Math.sin(t*2+j)*(nd<.3?.25:.06);X.save();X.translate(ex,ey);X.rotate(sw);X.strokeStyle='#151515';X.lineWidth=3;X.beginPath();X.moveTo(0,0);X.lineTo(0,26);X.stroke();circ(0,46,22,cols[j%5],5);X.fillStyle='rgba(255,255,255,.55)';X.beginPath();X.arc(-7,38,6,0,7);X.fill();rr(-7,22,14,8,2,'#d9b26a',3);X.restore()})}
+ // falling needles
+ if(o.fall>0){X.strokeStyle='#3c7a34';X.lineWidth=4;for(let i=0;i<34;i++){const ph=(t*.9+rnd(i))%1,px=(rnd(i*3)-.5)*560+Math.sin(t*2+i)*14,py=-760+rnd(i*5)*300+ph*900;X.globalAlpha=C(o.fall)*(1-ph*.6);X.beginPath();X.moveTo(px,py);X.lineTo(px+10,py+12);X.stroke()}X.globalAlpha=1}
+ X.restore();treeStand3(x,y,s,{water:o.water??1,crack:o.crack})}
