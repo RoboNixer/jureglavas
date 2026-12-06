@@ -4948,3 +4948,29 @@ function xmasTree3(x,y,s=1,o={}){const t=o.t||0,nd=C(o.needles??1);X.save();X.tr
  // falling needles
  if(o.fall>0){X.strokeStyle='#3c7a34';X.lineWidth=4;for(let i=0;i<34;i++){const ph=(t*.9+rnd(i))%1,px=(rnd(i*3)-.5)*560+Math.sin(t*2+i)*14,py=-760+rnd(i*5)*300+ph*900;X.globalAlpha=C(o.fall)*(1-ph*.6);X.beginPath();X.moveTo(px,py);X.lineTo(px+10,py+12);X.stroke()}X.globalAlpha=1}
  X.restore();treeStand3(x,y,s,{water:o.water??1,crack:o.crack})}
+
+// ===== 2026-12-06 hidden-presents kit (pipeline/examples/sealion_doc/) =====
+// wardrobe3(x,feetY,s,o): tall double wardrobe. o: open 0..1 (doors swing out), t, gifts 0..1 (presents behind a suitcase on top, slide forward with gifts>.5),
+// mess (clothes hanging half out), rail colours swing; width ~460, height ~1000 (top of the case at feetY-1000).
+function wardrobe3(x,y,s=1,o={}){const t=o.t||0,op=C(o.open||0),W='#9a6a43',D='#6e4a2c';X.save();X.translate(x,y);X.scale(s,s);gshadow(0,0,300,.3);
+ // presents + suitcase on top
+ const gp=C(o.gifts||0),gx=lerp(-60,0,C((gp-.5)*2));
+ if(gp>0){gift(-110+gx,-1000,.55,{col:'#e8483b',rib:'#ffd23f'});gift(20+gx,-1000,.45,{col:'#2bb673',rib:'#fff'});gift(120+gx,-1000,.5,{col:'#7b5cd6',rib:'#ffd23f'});}
+ rr(-170+lerp(0,90,C((gp-.5)*2)),-1095,260,95,16,'#3c5a8a',6);rr(-60+lerp(0,90,C((gp-.5)*2)),-1118,40,26,8,null,6);
+ // body
+ rr(-230,-1000,460,980,18,W,8);rr(-230,-1000,460,60,14,D,8);rr(-210,-30,40,30,6,D,6);rr(170,-30,40,30,6,D,6);
+ // inside (visible as doors open)
+ X.save();X.beginPath();X.rect(-215,-930,430,890);X.clip();X.fillStyle='#3a2616';X.fillRect(-215,-930,430,890);X.fillStyle='#8a8a8a';X.fillRect(-215,-880,430,10);
+ const cols=['#e86a8a','#4a8fe0','#f2c14e','#2bb673','#ff8a3d','#ffffff'];for(let i=0;i<6;i++){const hx=-170+i*68,sw=Math.sin(t*2.4+i)*(o.mess?.18:.04);X.save();X.translate(hx,-875);X.rotate(sw);
+  X.strokeStyle='#bbb';X.lineWidth=4;X.beginPath();X.moveTo(0,-8);X.lineTo(-26,16);X.lineTo(26,16);X.closePath();X.stroke();rr(-30,14,60,o.mess&&i%2?420:300,12,cols[i],5);X.restore();}
+ if(o.mess){X.save();X.translate(60,-120);X.rotate(.5);rr(-60,-30,120,60,14,'#4a8fe0',5);X.restore();rr(-150,-110,90,80,10,'#c9a37a',5);}
+ X.restore();
+ // doors: each scales from its hinge
+ [[-230,1],[230,-1]].forEach(([hx,dir])=>{X.save();X.translate(hx,0);X.scale(dir*(1-op*.85),1);X.globalAlpha=1;rr(0,-940,226,920,12,op>.05?'#b07c50':W,7);
+  rr(26,-900,174,380,10,null,5);rr(26,-470,174,400,10,null,5);circ(200,-480,10,'#e6c46a',4);X.restore();});
+ X.restore()}
+// flyJunk3(x,y,t,o): stuff tossed out of a hiding place in arcs (socks, shirts, boxes, a shoe) = 'someone is searching' loop. o: n, dir (1 right / -1 left), spread
+function flyJunk3(x,y,t,o={}){const n=o.n||5,dir=o.dir||1,sp_=o.spread||1;for(let i=0;i<n;i++){const u=((t*.9+i/n)%1),vx=dir*(160+(i*53)%140)*sp_,vy=-(380+(i*71)%200);
+  const px=x+vx*u*1.6,py=y+vy*u*1.6+900*u*u*1.6*1.6/2.2;X.save();X.translate(px,py);X.rotate(u*7*dir+i);X.globalAlpha=C((1-u)*5);
+  const k=i%4;if(k==0)rr(-34,-14,68,28,10,'#ff7aa8',5);else if(k==1){rr(-40,-30,80,60,10,'#f2c14e',5);X.fillStyle='#151515';}
+  else if(k==2)rr(-36,-26,72,52,6,'#c9a37a',5);else ell(0,0,38,18,'#4a8fe0',5);X.restore()}}

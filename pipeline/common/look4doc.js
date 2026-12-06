@@ -482,3 +482,74 @@ function docAviary(t,o={}){const n=C(o.night||0);
  X.fillStyle=hexmix('#8a96a3','#0b1220',n);X.fillRect(-2000,AV.floor+30,5000,2000);X.fillStyle='rgba(0,0,0,.15)';X.fillRect(-2000,AV.floor+30,5000,24);
  if(n>.3){X.save();X.globalAlpha=(n-.3)*.5;X.fillStyle='#0a1430';X.fillRect(-2000,-2000,5000,5000);X.restore()}
  if(o.sun!==0&&n<.5)glow(470,440,300,'255,220,140',.25*(1-n*2));}
+
+// ===== v10 (2026-12-06 sea-lion reel, pipeline/examples/sealion_doc/) =====
+// seaLion(x,y,s,o): upright California sea lion sitting on a deck, (x,y) = where the belly meets the floor, faces right (flip:1 = left).
+// o: t, nod (0..1 strength of a head bob), look [x,y] pupil, tilt (rad, whole body), happy (open mouth), bark (0..1 mouth + head up), wet (sheen)
+function seaLion(x,y,s=1,o={}){const t=o.t||0,fl=o.flip?-1:1,B=o.col||'#7a5638',D='#4b331f',L='#a27a55',OUT='#151515';
+ X.save();X.translate(x,y);X.scale(s*fl,s);X.globalAlpha=.25;ell(-10,6,190,22,'#000',0);X.globalAlpha=1;X.rotate(o.tilt||0);
+ const br=Math.sin(t*2.2)*4; // breathing
+ ell(-150,-8,80,20,D,6,.15);ell(-110,-4,70,18,D,6,-.1); // rear flippers
+ ell(-30,-110-br*.3,105,135,B,7,-.28); // body
+ X.save();X.globalAlpha=.35;ell(10,-120,45,95,L,0,-.25);X.restore(); // belly light
+ ell(45,-235-br,62,95,B,7,-.18); // chest/neck
+ // front flipper planted
+ X.save();X.translate(60,-150);X.rotate(-.35+Math.sin(t*1.7)*.03);ell(25,70,24,88,D,6,-.25);X.restore();
+ // head (bobs)
+ const nod=(o.nod||0)*Math.sin(t*9)*.18,up=(o.bark||0)*-.35;X.save();X.translate(55,-318-br);X.rotate(nod+up);
+ ell(20,-12,58,46,B,7);ell(72,4,38,25,L,6);circ(104,-2,8,OUT,0); // head, snout, nose
+ if(o.happy||o.bark){X.fillStyle='#5a1e22';X.beginPath();X.ellipse(76,20,22,9+((o.bark||0)*8),0,0,Math.PI);X.fill();}
+ else{X.strokeStyle=OUT;X.lineWidth=4;X.beginPath();X.moveTo(58,18);X.quadraticCurveTo(76,26,96,16);X.stroke();}
+ const lk=o.look||[1,0];circ(32,-26,12,'#fff',4);circ(32+lk[0]*4,-26+lk[1]*4,7,OUT,0);circ(30+lk[0]*4,-29+lk[1]*4,2.5,'#fff',0);
+ ell(-12,-44,7,10,D,4); // tiny ear
+ X.strokeStyle='rgba(255,255,255,.75)';X.lineWidth=2.5;for(let k=-1;k<=1;k++){X.beginPath();X.moveTo(82,6+k*6);X.lineTo(128,k*12+4);X.stroke()}
+ X.restore();
+ if(o.wet){X.save();X.globalAlpha=.25+.1*Math.sin(t*3);ell(-60,-170,14,40,'#fff',0,-.3);ell(30,-280,10,26,'#fff',0,-.2);X.restore()}
+ X.restore()}
+// symbol card for memory/matching tests: sym 'circle'|'tri'|'star'|'square'|'moon'|'crab'; o: hi (glow 0..1), ok (green tick 0..1), rot
+function symCard(x,y,s,sym,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ if(o.hi){X.save();X.globalAlpha=C(o.hi)*.8;X.shadowColor='#ffd23f';X.shadowBlur=50;rr(-75,-95,150,190,22,'#ffd23f',0);X.restore()}
+ rr(-70,-90,140,180,20,'#fbf7ee',6);X.fillStyle='#151515';X.strokeStyle='#151515';X.lineWidth=7;
+ const c={circle:'#2f7de1',tri:'#e8483b',star:'#f2b51c',square:'#2bb673',moon:'#7b5cd6',crab:'#ff6b3d'}[sym]||'#333';X.fillStyle=c;X.beginPath();
+ if(sym==='circle')X.arc(0,0,44,0,7);else if(sym==='tri'){X.moveTo(0,-48);X.lineTo(46,36);X.lineTo(-46,36);X.closePath()}
+ else if(sym==='square')X.rect(-40,-40,80,80);else if(sym==='moon'){X.arc(0,0,46,.6,5.7);X.arc(18,-4,36,5.2,1.1,true);X.closePath()}
+ else{for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,r=i%2?22:50;X.lineTo(Math.cos(a)*r,Math.sin(a)*r)}X.closePath()}
+ X.fill();X.stroke();
+ if(o.ok>0){const k=sp(C(o.ok)*1.6,12,.45);X.save();X.translate(52,-70);X.scale(k,k);circ(0,0,30,'#2bb673',5);X.strokeStyle='#fff';X.lineWidth=9;X.lineCap='round';X.beginPath();X.moveTo(-13,1);X.lineTo(-3,12);X.lineTo(15,-11);X.stroke();X.restore()}
+ X.restore()}
+// testBoard: wooden research stand with a sample card on top and two choice cards below. o: sample, choices:[a,b], pick (index or -1), ok (0..1), hi
+function testBoard(x,y,s,o={}){X.save();X.translate(x,y);X.scale(s,s);X.globalAlpha=.25;ell(0,8,240,24,'#000',0);X.globalAlpha=1;
+ rr(-16,-520,32,520,8,'#6b4426',6);rr(-250,-560,500,30,10,'#8a5a32',6);rr(-250,-330,500,26,10,'#8a5a32',6);
+ symCard(0,-680,.9,o.sample||'circle',{});const ch=o.choices||['tri','circle'];
+ ch.forEach((c,i)=>symCard(i?140:-140,-430,.9,c,{hi:o.pick===i?(o.hi??1):0,ok:o.pick===i?(o.ok||0):0}));
+ X.restore()}
+// docPool(t,o): outdoor marine-lab pool deck at sunset (sky, low sun, ocean horizon with shimmer, cliff, gulls, fence, MARINE LAB sign, pool with ripples, wet deck).
+// Deck/floor line y≈1380 (sea lion + board stand there); pool front-left x -300..420, y 1440..1760. o: dusk 0..1 (deeper purple), sign text
+function docPool(t,o={}){const d=C(o.dusk||0);X.save();
+ const g=X.createLinearGradient(0,-400,0,960);g.addColorStop(0,hexmix('#5a4fa8','#2a2160',d));g.addColorStop(.6,hexmix('#ff8f6b','#c4527a',d));g.addColorStop(1,hexmix('#ffd08a','#ff9a6b',d));X.fillStyle=g;X.fillRect(-1600,-1600,4300,2560);
+ X.save();X.globalCompositeOperation='lighter';const sg=X.createRadialGradient(700,860,10,700,860,420);sg.addColorStop(0,'rgba(255,230,160,.9)');sg.addColorStop(.25,'rgba(255,190,120,.45)');sg.addColorStop(1,'rgba(255,150,100,0)');X.fillStyle=sg;X.fillRect(200,400,1000,900);X.restore();
+ circ(700,880,70,'#fff1c4',0);
+ for(let i=0;i<5;i++){const cx=-300+i*420+Math.sin(t*.1+i)*30+(t*12)%200,cy=300+(i%3)*90;X.fillStyle='rgba(255,220,200,.35)';X.beginPath();X.ellipse(cx,cy,170,26,0,0,7);X.ellipse(cx+80,cy-18,110,24,0,0,7);X.fill()}
+ // cliff left
+ X.fillStyle=hexmix('#6b4a6e','#3a2647',d);X.beginPath();X.moveTo(-1600,960);X.lineTo(-200,960);X.lineTo(-60,780);X.lineTo(80,830);X.lineTo(160,960);X.lineTo(-1600,960);X.fill();
+ // ocean
+ const og=X.createLinearGradient(0,940,0,1400);og.addColorStop(0,hexmix('#e88a7a','#a34d73',d));og.addColorStop(1,hexmix('#3a5f9a','#24325f',d));X.fillStyle=og;X.fillRect(-1600,950,4300,500);
+ X.fillStyle='rgba(255,230,170,.55)';for(let k=0;k<26;k++){const yy=980+k*14,w=180-k*5;X.fillRect(700-w/2+Math.sin(t*2+k)*14,yy,w,4)}
+ X.strokeStyle='rgba(255,255,255,.25)';X.lineWidth=3;for(let k=0;k<5;k++){X.beginPath();for(let x=-1600;x<2700;x+=60){const yy=1040+k*70+Math.sin(x*.01+t*1.5+k)*6;x==-1600?X.moveTo(x,yy):X.lineTo(x,yy)}X.stroke()}
+ // gulls
+ for(let i=0;i<3;i++){const gx=((t*70+i*380)%1800)-400,gy=520+i*70+Math.sin(t*2+i)*20,f=Math.sin(t*8+i)*14;X.strokeStyle='#2a1d3a';X.lineWidth=5;X.lineCap='round';X.beginPath();X.moveTo(gx-28,gy-f);X.quadraticCurveTo(gx-12,gy-10,gx,gy);X.quadraticCurveTo(gx+12,gy-10,gx+28,gy-f);X.stroke()}
+ // fence along the deck edge
+ X.fillStyle=hexmix('#e9e2da','#9f93a8',d);X.fillRect(-1600,1200,4300,14);X.fillRect(-1600,1290,4300,10);for(let k=-20;k<40;k++)X.fillRect(k*70,1200,10,180);
+ // sign
+ rr(820,1050,230,90,14,'#1f4e79',6);X.font="900 34px Inter";X.fillStyle='#fff';X.textAlign='center';X.textBaseline='middle';X.fillText(o.sign||'MARINE LAB',935,1096);X.fillStyle='#6b6b6b';X.fillRect(925,1140,20,240);
+ // deck
+ const dg=X.createLinearGradient(0,1380,0,2000);dg.addColorStop(0,hexmix('#d9cfc6','#8e7f8f',d));dg.addColorStop(1,hexmix('#b8aaa0','#5f5264',d));X.fillStyle=dg;X.fillRect(-1600,1380,4300,900);
+ X.strokeStyle='rgba(0,0,0,.08)';X.lineWidth=3;for(let k=-20;k<40;k++){X.beginPath();X.moveTo(540+(k*90-540)*.6,1380);X.lineTo(540+(k*90-540)*1.6,2000);X.stroke()}
+ // pool
+ X.save();X.beginPath();X.roundRect(-400,1470,820,330,30);X.clip();const pg=X.createLinearGradient(0,1470,0,1800);pg.addColorStop(0,'#3fb6c9');pg.addColorStop(1,'#16708a');X.fillStyle=pg;X.fillRect(-400,1470,820,330);
+ X.strokeStyle='rgba(255,255,255,.45)';X.lineWidth=4;for(let k=0;k<7;k++){X.beginPath();for(let x=-400;x<430;x+=30){const yy=1500+k*45+Math.sin(x*.03+t*3+k*1.7)*7;x==-400?X.moveTo(x,yy):X.lineTo(x,yy)}X.stroke()}
+ for(let k=0;k<3;k++){const ph=(t*.7+k/3)%1;X.strokeStyle=`rgba(255,255,255,${.5*(1-ph)})`;X.beginPath();X.ellipse(260,1600,40+ph*160,12+ph*48,0,0,7);X.stroke()}
+ X.restore();rr(-400,1470,820,330,30,null,10);X.strokeStyle='#e9e2da';X.lineWidth=14;X.beginPath();X.roundRect(-408,1462,836,346,34);X.stroke();
+ // bucket of fish on the deck
+ X.save();X.translate(860,1470);rr(-50,-90,100,90,14,'#4a90c8',6);X.fillStyle='#c8d6e0';for(let k=0;k<3;k++){X.beginPath();X.ellipse(-24+k*24,-96,10,26,-.4+k*.4,0,7);X.fill()}X.restore();
+ X.restore()}
