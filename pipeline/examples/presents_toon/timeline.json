@@ -1,0 +1,82 @@
+{
+ "total": 42.67,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.93,
+   "text": "Every year, this man forgot Christmas until the 24th. Then he shopped at the petrol station.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.09,
+   "t1": 8.209,
+   "text": "This year, it's December 6th. And every present is wrapped.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.369,
+   "t1": 11.13,
+   "text": "His wife got suspicious. So she called the police.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 11.29,
+   "t1": 13.997,
+   "text": "Nobody's ready on the sixth! Step away from the tree!",
+   "tag": "g1",
+   "voice": "gary"
+  },
+  {
+   "t0": 14.157,
+   "t1": 18.034,
+   "text": "Gary checked last year's evidence. One tyre gauge, wrapped in a receipt.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.194,
+   "t1": 19.945,
+   "text": "Talk! Who reminded you?",
+   "tag": "g2",
+   "voice": "gary"
+  },
+  {
+   "t0": 20.105,
+   "t1": 24.307,
+   "text": "He played Gary his voice note to Memopai, a reminder friend in his WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 25.907,
+   "t1": 28.903,
+   "text": "This morning at ten, it pinged. He did the shopping himself.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 29.153,
+   "t1": 32.476,
+   "text": "His wife dropped the charges. And Gary got his phone out.",
+   "tag": "s4",
+   "voice": "her_w"
+  },
+  {
+   "t0": 32.636,
+   "t1": 37.151,
+   "text": "Memopai. Tomorrow at nine, remind me: a present for my mum. Not a tyre gauge.",
+   "tag": "g3",
+   "voice": "gary"
+  },
+  {
+   "t0": 37.601,
+   "t1": 41.074,
+   "text": "Still shopping on the 24th? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

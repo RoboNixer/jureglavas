@@ -46,6 +46,7 @@ function toon(x,y,s,o={}){X.save();X.translate(x,y);X.scale(s*(o.flip?-1:1),s);c
  if(o.glasses){circ(-42,ey,40,null,8);circ(44,ey,38,null,8);line([[-2,ey],[6,ey]],6);X.globalAlpha=.25;circ(-42,ey,36,'#bfe6ff',0);circ(44,ey,34,'#bfe6ff',0);X.globalAlpha=1}
  X.globalAlpha=.45;ell(-76,34,24,14,'#ff8a8a',0);ell(78,34,24,14,'#ff8a8a',0);X.globalAlpha=1;
  circ(0,22,o.nose||34,'#f59a8e',7);circ(-10,12,9,'#fff',0);
+ if(o.beard){const bc=o.beardc||'#2a1a12';const bw=(o.hw||110)*.92;path(()=>{X.moveTo(-bw,-10);X.quadraticCurveTo(-bw-6,120,0,150);X.quadraticCurveTo(bw+6,120,bw,-10);X.quadraticCurveTo(bw-14,70,40,50);X.quadraticCurveTo(0,40,-40,50);X.quadraticCurveTo(-bw+14,70,-bw,-10);X.closePath()},bc,6);ell(0,100,30,20,o.skin||'#f2c49c',0)}
  const M=o.mouth||'flat';const my=70;const tk=o.talk!=null?Math.abs(Math.sin(o.talk*17)):0;
  if(o.talk!=null&&M!='scream'){ell(0,my,20+tk*10,8+tk*22,'#6b1d1d',7);if(o.teeth)rr(-14,my-8-tk*20,28,16,3,'#fff',4)}
  else if(M=='grin'){path(()=>{X.moveTo(-46,my-10);X.quadraticCurveTo(0,my+38,46,my-10);X.closePath()},'#6b1d1d',7);rr(-18,my-12,17,22,3,'#fff',4);rr(1,my-12,17,22,3,'#fff',4)}
@@ -62,6 +63,7 @@ function toon(x,y,s,o={}){X.save();X.translate(x,y);X.scale(s*(o.flip?-1:1),s);c
  if(o.mustache)path(()=>{X.moveTo(-40,my-18);X.quadraticCurveTo(0,my-36,40,my-18);X.quadraticCurveTo(0,my-6,-40,my-18)},'#3a2a1a',5);
  if(o.sweat){ell(hw-10,-60+((t*60)%30),10,16,'#7fd1ff',4)}
  if(o.tear){ell(-40,10+((t*70)%60),10,15,'#7fd1ff',4)}
+ if(o.hat=='santa'){X.save();X.translate(0,-hh+16);X.rotate(.12);path(()=>{X.moveTo(-hw-6,0);X.quadraticCurveTo(-20,-150,hw*1.3,-60+Math.sin(t*3)*8);X.quadraticCurveTo(30,-60,hw+6,0);X.closePath()},'#d62f2f',8);circ(hw*1.32,-58+Math.sin(t*3)*8,22,'#fff',6);rr(-hw-16,-18,2*hw+32,36,18,'#fff',7);X.restore()}
  if(o.hat=='cop'){X.save();X.translate(10,-hh+20);X.rotate(-.18);path(()=>{X.moveTo(-hw-20,10);X.quadraticCurveTo(-hw,-70,0,-80);X.quadraticCurveTo(hw,-70,hw+20,10);X.closePath()},'#1d2b4f',8);rr(-hw-24,-6,2*hw+48,30,10,'#111a33',7);path(()=>{X.moveTo(-40,-60);X.lineTo(-20,-40);X.lineTo(-40,-20);X.lineTo(-60,-40);X.closePath()},'#f2c94c',5);path(()=>{X.moveTo(-hw-10,24);X.quadraticCurveTo(-hw*.3,70,hw*.6,30)},'#0b1222',7);X.restore()}
  if(o.lightbulb){const fl=o.lightbulb;X.save();X.translate(0,-hh-120);X.globalAlpha=fl;circ(0,0,70,'rgba(255,240,150,.35)',0);X.globalAlpha=1;circ(0,0,40,fl>.5?'#ffe866':'#888',7);rr(-18,34,36,26,4,'#999',5);X.restore()}
  X.restore();X.restore()}
@@ -578,3 +580,63 @@ function sepia(t,a=1){X.save();X.setTransform(1,0,0,1,0,0);X.globalCompositeOper
  X.globalAlpha=.25*a;for(let k=0;k<3;k++){const lx=(Math.sin(t*7+k*3)*.5+.5)*1080;X.fillStyle='#fff';X.fillRect(lx,0,2,1920)}X.restore()}
 // rookie: young officer with notepad (reusable cast)
 const ROOK={hair:'buzz',hairc:'#3a2516',skin:'#c68a5e',hand:'#c68a5e',shirt:'#3c5a9a',pants:'#22304f',badge:1,hat:'cop'};
+
+// ===== 2026-12-06 16:00 POLICEMAN 'presents on Dec 6' kit (Gary toon): festive living room, gift boxes + wrapped mountain, petrol-station night kiosk, tyre gauge, shopping bags; toon o.beard (+beardc), o.hat:'santa' =====
+// giftBox(x,y,s,{w,h,col,rib,rot,bow,open}) wrapped present standing on y (bottom centre). open 0..1 lifts the lid.
+function giftBox(x,y,s,o={}){const w=o.w||120,h=o.h||100,c=o.col||'#d63c3c',rb=o.rib||'#ffd23f';X.save();X.translate(x,y);X.scale(s,s);if(o.rot)X.rotate(o.rot);
+ X.globalAlpha=.22;ell(0,4,w*.62,12,'#000',0);X.globalAlpha=1;rr(-w/2,-h,w,h,8,c,6);X.globalAlpha=.18;rr(-w/2,-h,w*.32,h,8,'#fff',0);X.globalAlpha=1;
+ for(let k=0;k<4;k++){X.globalAlpha=.25;circ(-w/2+18+k*(w-36)/3,-h*.55+(k%2)*22,7,'#fff',0)}X.globalAlpha=1;
+ rr(-11,-h,22,h,3,rb,4);const lid=C(o.open||0)*60;X.save();X.translate(0,-h-lid);X.rotate(C(o.open||0)*-.4);rr(-w/2-8,-26,w+16,30,8,c,6);rr(-11,-26,22,30,3,rb,4);
+ if(o.bow!==0){ell(-26,-34,26,16,rb,6);ell(26,-34,26,16,rb,6);circ(0,-32,11,rb,6)}X.restore();X.restore()}
+// giftPile(x,y,s,{t,n,drop,tags}) a towering mountain of wrapped presents (bottom centre at y). n = how many (max 16); drop 0..1 = boxes fall in one by one.
+const GP=[[-230,0,170,130,'#d63c3c','#ffd23f'],[-40,0,190,150,'#2f8f5a','#fff'],[170,0,160,120,'#3c6fd6','#ffd23f'],[300,0,120,100,'#f2a03d','#d63c3c'],[-330,0,110,90,'#8a5ac9','#fff'],
+ [-150,-135,150,120,'#f4f4f4','#d63c3c'],[50,-155,170,130,'#d63c3c','#2f8f5a'],[220,-125,120,110,'#2f8f5a','#ffd23f'],[-280,-95,100,80,'#ffd23f','#d63c3c'],
+ [-60,-290,140,110,'#3c6fd6','#fff'],[110,-290,120,100,'#f2a03d','#3c6fd6'],[-200,-260,110,90,'#2f8f5a','#d63c3c'],[30,-405,120,100,'#d63c3c','#fff'],[-110,-405,100,80,'#ffd23f','#2f8f5a'],[-30,-510,90,80,'#8a5ac9','#ffd23f'],[-40,-595,60,55,'#d63c3c','#ffd23f']];
+function giftPile(x,y,s,o={}){const n=Math.min(16,o.n==null?16:o.n),t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);
+ for(let i=0;i<n;i++){const g=GP[i];const drop=o.drop!=null?C(o.drop*16-i):1;if(drop<=0)continue;const yy=g[1]-(1-eo(drop))*500;giftBox(g[0],yy,1,{w:g[2],h:g[3],col:g[4],rib:g[5],rot:Math.sin(i*1.7)*.03})}
+ if(o.tags){[[-230,-60],[170,-50],[50,-215]].forEach(([tx,ty],k)=>{X.save();X.translate(tx+40,ty);X.rotate(.3+Math.sin(t*2+k)*.1);rr(-30,-16,60,32,6,'#fff8e1',4);txt(['HER','MUM','KIDS'][k],0,8,18,'#333',0);X.restore()})}
+ X.restore()}
+// xmasTree(x,y,s,{t,lights}) toon Christmas tree with blinking bulbs + star (pot bottom at y).
+function xmasTree(x,y,s,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);rr(-70,-90,140,90,14,'#b5523b',6);rr(-22,-150,44,70,6,'#6b4423',5);
+ [[-260,-140,-420],[-210,-400,-640],[-150,-610,-830]].forEach(([w,y0,y1])=>{path(()=>{X.moveTo(w,y0);X.quadraticCurveTo(0,y0+40,-w,y0);X.lineTo(0,y1);X.closePath()},'#2f7d4f',7);X.globalAlpha=.18;path(()=>{X.moveTo(-w,y0);X.lineTo(0,y1);X.lineTo(0,y0+20);X.closePath()},'#000',0);X.globalAlpha=1});
+ X.save();X.beginPath();X.moveTo(0,-830);X.lineTo(270,-140);X.lineTo(-270,-140);X.closePath();X.clip();for(let k=0;k<4;k++){const yy=-250-k*150;X.lineWidth=6;X.strokeStyle='#e9c46a';X.beginPath();X.moveTo(-280,yy+40);X.quadraticCurveTo(0,yy+110,280,yy-10);X.stroke()}X.restore();
+ const B=[['#d63c3c',-160,-200],['#ffd23f',80,-230],['#3c6fd6',-40,-330],['#d63c3c',130,-420],['#f2a03d',-120,-470],['#ffd23f',40,-560],['#3c6fd6',-60,-660],['#d63c3c',90,-260],['#f4f4f4',-200,-170],['#ffd23f',170,-180]];
+ B.forEach(([c,bx,by])=>{circ(bx,by,20,c,5);X.globalAlpha=.5;circ(bx-6,by-6,6,'#fff',0);X.globalAlpha=1});
+ if(o.lights!==0)for(let k=0;k<22;k++){const bx=Math.sin(k*2.3)*(40+k*7),by=-190-(k*29)%600;const on=Math.sin(t*4+k*1.9)>0,cc=['#ff5a5a','#7dff8a','#ffe14d','#7cc8ff'][k%4];circ(bx,by,8,on?cc:'#555',0);if(on){X.globalAlpha=.35;circ(bx,by,20,cc,0);X.globalAlpha=1}}
+ X.save();X.translate(0,-850);X.rotate(Math.sin(t*2)*.08);path(()=>{for(let i=0;i<10;i++){const a=i*Math.PI/5-Math.PI/2,r=i%2?22:52;X[i?'lineTo':'moveTo'](Math.cos(a)*r,Math.sin(a)*r)}X.closePath()},'#ffd23f',6);X.restore();glow(0,-850,120,'255,220,90',.35);X.restore()}
+// xmasRoom(t,{night,cal}) festive living room: red wallpaper stripes, snowy window (falling snow, street), fireplace with flickering fire + 3 swinging stockings,
+// garland with blinking bulbs, wall calendar (cal = day number or null), framed photo, rug. Floor y>=1300. Draw tree/pile/people on top.
+function xmasRoom(t,o={}){const N=o.night;X.fillStyle=N?'#5a2a2e':'#b8473f';X.fillRect(-2000,-2000,5000,3300);for(let i=-20;i<30;i++){X.fillStyle=N?'#4c2327':'#a63d36';X.fillRect(i*90,-2000,40,3300)}
+ X.fillStyle=N?'#3a2a22':'#7a5034';X.fillRect(-2000,1290,5000,40);const fg=X.createLinearGradient(0,1300,0,2000);fg.addColorStop(0,N?'#4a3326':'#a8754a');fg.addColorStop(1,N?'#2a1c14':'#6e4a2c');X.fillStyle=fg;X.fillRect(-2000,1300,5000,800);
+ for(let i=-10;i<20;i++){X.globalAlpha=.12;line([[i*160,1330],[i*160-300,2000]],4,'#000')}X.globalAlpha=1;
+ rr(80,420,360,460,12,'#f4ead8',10);X.save();X.beginPath();X.rect(100,440,320,420);X.clip();const sg=X.createLinearGradient(0,440,0,860);sg.addColorStop(0,N?'#1b2550':'#9fc6e8');sg.addColorStop(1,N?'#3a4a80':'#e6f2fb');X.fillStyle=sg;X.fillRect(100,440,320,420);
+ for(let k=0;k<4;k++){rr(110+k*85,690-k%2*40,70,180,4,N?'#2a2f55':'#d9c3a8',3);rr(125+k*85,720-k%2*40,22,26,3,N?'#ffd98a':'#fff',0)}rr(100,800,320,60,0,'#fff',0);
+ for(let k=0;k<26;k++){const sx=100+((rnd(k)*320+t*20*(rnd(k+3)-.5))%320+320)%320,sy=440+((rnd(k+9)*420+t*(60+rnd(k+5)*50))%420);circ(sx,sy,3+rnd(k+2)*3,'#fff',0)}X.restore();
+ line([[260,440],[260,860]],10,'#f4ead8');line([[100,650],[420,650]],10,'#f4ead8');rr(70,860,380,30,6,'#e8dcc4',6);
+ if(o.cal!=null){rr(520,470,170,200,8,'#fff',6);rr(520,470,170,56,8,'#c0392b',6);txt('DEC',605,510,30,'#fff',0);txt(String(o.cal),605,630,90,'#151515',0)}
+ rr(760,520,150,120,6,'#c9a36a',7);rr(774,534,122,92,4,'#9fd0e8',0);circ(810,590,18,'#f2c49c',0);circ(860,590,18,'#8a5a3c',0);
+ rr(560,1000,420,300,6,'#e8dcc8',8);rr(540,980,460,40,6,'#cbbca4',7);rr(650,1090,240,210,10,'#2a1a14',6);
+ for(let k=0;k<5;k++){const fl=Math.sin(t*12+k*2)*16;path(()=>{X.moveTo(680+k*40,1290);X.quadraticCurveTo(690+k*40,1200+fl,705+k*40,1170-fl*.6);X.quadraticCurveTo(720+k*40,1220,730+k*40,1290);X.closePath()},['#ff7a2a','#ffb02e','#ffd23f'][k%3],0)}
+ glow(770,1220,220,'255,170,80',.35);[[620,'#d63c3c'],[770,'#2f8f5a'],[920,'#f4f4f4']].forEach(([sx,c],k)=>{X.save();X.translate(sx,1015);X.rotate(Math.sin(t*1.5+k)*.05);path(()=>{X.moveTo(-26,0);X.lineTo(26,0);X.lineTo(26,90);X.quadraticCurveTo(26,120,56,120);X.lineTo(56,150);X.lineTo(-10,150);X.quadraticCurveTo(-26,150,-26,120);X.closePath()},c,5);rr(-32,-6,64,26,8,'#fff',5);X.restore()});
+ X.lineWidth=14;X.strokeStyle='#2f7d4f';X.beginPath();X.moveTo(-200,330);for(let i=1;i<=14;i++)X.quadraticCurveTo(-200+i*120-60,400,-200+i*120,330);X.stroke();
+ for(let i=0;i<28;i++){const bx=-170+i*60,by=355+Math.abs(Math.sin(i*1.57))*18;const on=Math.sin(t*3+i)>0;circ(bx,by,9,on?['#ff5a5a','#ffe14d','#7cc8ff','#7dff8a'][i%4]:'#777',0)}
+ X.globalAlpha=.9;ell(560,1600,520,120,N?'#2f4f3a':'#3f7a55',0);ell(560,1600,440,90,N?'#3d5f47':'#54946a',0);X.globalAlpha=1;
+ if(N){X.save();X.setTransform(1,0,0,1,0,0);X.globalCompositeOperation='multiply';X.fillStyle='rgba(60,70,140,.35)';X.fillRect(0,0,1080,1920);X.restore()}}
+// petrolNight(t) night petrol station: green 24/7 shop with glowing shelves, canopy with lights, two red pumps, snowy forecourt, falling snow. Ground y≈1450.
+function petrolNight(t,o={}){const g=X.createLinearGradient(0,-400,0,1400);g.addColorStop(0,'#070b22');g.addColorStop(1,'#1b2450');X.fillStyle=g;X.fillRect(-2000,-2000,5000,3500);
+ for(let k=0;k<40;k++){X.globalAlpha=.3+.5*Math.abs(Math.sin(t+k));circ(-400+rnd(k)*1900,-200+rnd(k+4)*700,2+rnd(k+1)*2,'#fff',0)}X.globalAlpha=1;
+ X.fillStyle='#e9eef7';X.fillRect(-2000,1440,5000,700);X.globalAlpha=.25;for(let k=0;k<12;k++)ell(-300+k*160,1520+(k%3)*60,90,14,'#9aa9c8',0);X.globalAlpha=1;
+ rr(-150,820,1400,630,6,'#d9dde6',8);rr(-150,780,1400,70,6,'#2f8f5a',8);txt('24/7 SHOP',540,830,46,'#fff',0);
+ X.save();rr(40,900,700,440,8,'#ffe9a8',7);X.beginPath();X.rect(40,900,700,440);X.clip();for(let r=0;r<3;r++){rr(60,1000+r*110,660,14,3,'#b08a5a',0);for(let k=0;k<14;k++)rr(70+k*46,955+r*110,32,45,4,['#d63c3c','#3c6fd6','#2f8f5a','#f2a03d','#8a5ac9'][(k+r)%5],0)}X.restore();glow(390,1120,500,'255,230,150',.35);
+ rr(820,960,200,480,6,'#8fb4d8',7);line([[920,960],[920,1440]],6,'#5a6a80');
+ rr(-300,560,1700,110,10,'#f4f4f4',8);rr(-300,650,1700,26,4,'#d63c3c',0);for(let k=0;k<6;k++){X.globalAlpha=.6;ell(-150+k*260,680,60,12,'#fffbe0',0)}X.globalAlpha=1;
+ [60,1000].forEach(px=>rr(px-14,670,28,780,4,'#c8ccd6',5));
+ [150,930].forEach(px=>{rr(px-60,1180,120,270,12,'#d63c3c',7);rr(px-44,1210,88,60,6,'#1b2a3a',0);rr(px-20,1300,40,60,6,'#f4f4f4',0)});
+ for(let k=0;k<30;k++){const sx=-100+((rnd(k)*1300+t*15)%1300),sy=((rnd(k+7)*1500+t*(70+rnd(k+3)*40))%1500);circ(sx,sy,3+rnd(k+1)*3,'#fff',0)}}
+// tyreGauge(x,y,s,rot,{wrapped}) pencil tyre-pressure gauge (the classic petrol-station gift); wrapped = strips of receipt round it.
+function tyreGauge(x,y,s,rot=0,o={}){X.save();X.translate(x,y);X.rotate(rot);X.scale(s,s);rr(-14,-110,28,200,10,'#c8ccd6',6);rr(-10,-150,20,50,6,'#f4f4f4',5);for(let k=0;k<5;k++)line([[-6,-140+k*9],[6,-140+k*9]],2,'#d63c3c');rr(-20,80,40,30,8,'#2a2a2a',5);
+ if(o.wrapped){for(let k=0;k<4;k++){X.save();X.translate(0,-70+k*45);X.rotate(-.25);rr(-34,-14,68,26,3,'#fbfbf2',3);for(let j=0;j<3;j++)line([[-24,-6+j*6],[20,-6+j*6]],2,'#bbb');X.restore()}}X.restore()}
+// shopBags(x,y,s,{t,n}) paper shopping bags (🎁) with wrapping-paper rolls sticking out; bottom at y. Swing with t.
+function shopBags(x,y,s,o={}){X.save();X.translate(x,y);X.scale(s,s);X.rotate(Math.sin((o.t||0)*8)*.05);
+ [[-60,'#c0392b'],[40,'#2f8f5a']].slice(0,o.n||2).forEach(([bx,c])=>{line([[bx-30,-150],[bx-20,-200],[bx+20,-200],[bx+30,-150]],6,'#5a3a22');rr(bx-55,-150,110,150,6,c,6);rr(bx-20,-100,40,34,4,'#ffd23f',0);rr(bx-4,-100,8,34,0,'#d63c3c',0)});
+ X.save();X.rotate(-.3);rr(-20,-260,26,140,6,'#ffd23f',4);rr(10,-250,26,130,6,'#7cc8ff',4);X.restore();X.restore()}
