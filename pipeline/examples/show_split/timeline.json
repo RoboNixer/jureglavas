@@ -1,0 +1,61 @@
+{
+ "total": 29.49,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.479,
+   "text": "Dad?! I'm the star... and your seat's empty!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 3.729,
+   "t1": 6.943,
+   "text": "Same dad. Same school show. Only one of him came.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 7.143,
+   "t1": 10.71,
+   "text": "Monday. You write it on the calendar... then never look at it again.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 10.91,
+   "t1": 14.279,
+   "text": "Or you text Memopai once. It's a reminder friend in your WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 14.479,
+   "t1": 17.273,
+   "text": "Thursday at five, it pings you. So you grab your coat.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 17.473,
+   "t1": 21.437,
+   "text": "The other you? On the sofa. Nobody flipped the calendar past November.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 21.737,
+   "t1": 24.892,
+   "text": "Your kid looks for one face in the crowd. And there you are.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 25.242,
+   "t1": 27.893,
+   "text": "Busy week? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
