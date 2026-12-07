@@ -1,0 +1,68 @@
+{
+ "total": 42.17,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 4.875,
+   "text": "In this town, when you forget something, your hair grows. And grows. Until you do it.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.175,
+   "t1": 9.795,
+   "text": "Mum! Grandpa's beard is across the whole road... he forgot choir again!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 9.995,
+   "t1": 15.23,
+   "text": "Choir is every Monday at six. Grandpa forgot every week. And every week, the beard got longer.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.43,
+   "t1": 21.421,
+   "text": "So he texted Memopai, a reminder friend in WhatsApp: every Monday at five thirty, remind me: choir.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.621,
+   "t1": 24.568,
+   "text": "Monday, five thirty: ping! Scarf on, out the door.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 24.768,
+   "t1": 27.926,
+   "text": "The second he started singing, the beard zipped back. Boing!",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 28.126,
+   "t1": 31.349,
+   "text": "Now the whole town texts Memopai. Short hair on every street.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 31.649,
+   "t1": 36.727,
+   "text": "Well... almost. Mr Horvat didn't forget anything. That's just his hair.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 37.077,
+   "t1": 40.565,
+   "text": "Forget the same thing every week? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
