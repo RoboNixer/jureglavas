@@ -1,0 +1,54 @@
+{
+ "total": 28.23,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.112,
+   "text": "Dad! The garden's an ice rink... and the tap's a fountain!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 4.362,
+   "t1": 8.246,
+   "text": "Same dad. Same frosty night. Only one forgot the garden hose.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 8.446,
+   "t1": 12.913,
+   "text": "Friday morning: frost tonight. 'I'll unhook it later,' you said. Your memory said nothing.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.113,
+   "t1": 16.482,
+   "text": "Or you text Memopai once. It's a reminder friend in your WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 16.682,
+   "t1": 19.876,
+   "text": "Four o'clock, it pings. Hose off, tap shut, before dark.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 20.176,
+   "t1": 23.47,
+   "text": "Same frost. Only one dad's skating in his slippers.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.82,
+   "t1": 26.628,
+   "text": "Frost tonight? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
