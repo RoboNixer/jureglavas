@@ -5190,3 +5190,60 @@ function snowIn3(t,k=1,o={}){if(k<=0)return;const {wx:WX,wy:WY,ww:WW,wh:WH}=WR3,
  X.globalAlpha=1}
 // breath3(x,y,t,k) frosty breath puffs from a mouth (x,y), drifting left/up
 function breath3(x,y,t,k=1,dir=1){if(k<=0)return;for(let j=0;j<3;j++){const ph=(t*.9+j/3)%1;X.globalAlpha=k*(1-ph)*.7;circ(x+dir*ph*70,y-ph*40,10+ph*26,'#ffffff',0)}X.globalAlpha=1}
+
+// craft ladder 2026-12-07 10:00 FUN FACT (collie boots chase): collie3(x,groundY,s,{t,pose:'run'|'sit'|'lie',speed,look,happy,flip,carry:fn(wx,wy),zzz,tongue,col,patch})
+// side-view black-and-white border collie (front = +x): gallop cycle with body bounce, flapping ears, plume tail, white blaze/collar/chest, sit + sleep poses;
+// carry draws an object in the mouth at WORLD coords (like holdR). boots3(x,y,s,{rot,mud,col,swing,t}) a pair of football boots dangling by their tied laces (y = lace knot).
+function collie3(x,y,s=1,o={}){const t=o.t||0,pose=o.pose||'run',sp=o.speed||1,OUT='#151515',B=o.col||'#1d1d24',W='#f6f3ee',fl=o.flip?-1:1;
+ const ph=t*9*sp,bob=pose==='run'?Math.abs(Math.sin(ph))*-26:0;let mouth=null;
+ X.save();X.translate(x,y);X.scale(s*fl,s);X.lineCap='round';X.lineJoin='round';
+ X.save();X.globalAlpha=.22;X.fillStyle='#10101a';X.beginPath();X.ellipse(0,6,pose==='lie'?230:200,22,0,0,7);X.fill();X.restore();
+ const leg=(x0,y0,a,len,col)=>{const ex=x0+Math.sin(a)*len,ey=y0+Math.cos(a)*len;X.strokeStyle=OUT;X.lineWidth=30;X.beginPath();X.moveTo(x0,y0);X.lineTo(ex,ey);X.stroke();X.strokeStyle=col;X.lineWidth=18;X.stroke();X.fillStyle=W;X.strokeStyle=OUT;X.lineWidth=5;X.beginPath();X.ellipse(ex+8,ey,20,12,0,0,7);X.fill();X.stroke()};
+ if(pose==='run'){X.translate(0,bob);const by=-150,str=Math.sin(ph);
+  // tail plume streaming back
+  X.save();X.translate(-150,by-20);X.rotate(-.35+Math.sin(ph*.5)*.25);path(()=>{X.moveTo(0,-14);X.quadraticCurveTo(-90,-40,-170,10+Math.sin(ph)*12);X.quadraticCurveTo(-120,26,-60,28);X.quadraticCurveTo(-20,24,0,16);X.closePath()},B,8);path(()=>{X.moveTo(-170,10+Math.sin(ph)*12);X.quadraticCurveTo(-150,0,-125,16);X.quadraticCurveTo(-150,26,-170,10+Math.sin(ph)*12)},W,0);X.restore();
+  // far legs (darker)
+  leg(-105,by+40,.9*str+.2,120,'#2a2a33');leg(95,by+40,-.9*str-.1,118,'#2a2a33');
+  // body
+  ell(0,by,175,72,B,9,-.04);path(()=>{X.ellipse(60,by+30,90,38,-.1,0,7)},W,0);
+  // near legs
+  leg(-115,by+40,-.95*str+.2,124,B);leg(110,by+40,.95*str-.1,120,B);
+  // neck + head
+  const hx=185,hy=by-70+Math.sin(ph*2)*4;path(()=>{X.moveTo(110,by-40);X.quadraticCurveTo(150,by-110,hx,hy-10);X.lineTo(hx+30,hy+60);X.quadraticCurveTo(150,by+20,120,by+30);X.closePath()},B,8);
+  path(()=>{X.moveTo(135,by-10);X.quadraticCurveTo(165,by-60,hx+5,hy+40);X.lineTo(hx+30,hy+60);X.quadraticCurveTo(150,by+20,128,by+28);X.closePath()},W,0);
+  mouth=_collieHead(hx,hy,t,o,ph,1);}
+ else if(pose==='sit'){const wa=o.happy?Math.sin(t*14)*.4:Math.sin(t*2)*.1;
+  X.save();X.translate(-110,-30);X.rotate(-1.2+wa);path(()=>{X.moveTo(0,-12);X.quadraticCurveTo(-60,-30,-130,0);X.quadraticCurveTo(-80,24,0,14);X.closePath()},B,8);X.restore();
+  ell(-60,-70,95,72,B,9);ell(-10,-12,46,18,W,6);
+  path(()=>{X.moveTo(-60,-120);X.quadraticCurveTo(-10,-290,60,-300);X.lineTo(95,-220);X.quadraticCurveTo(80,-60,40,-20);X.lineTo(-40,-30);X.closePath()},B,9);
+  path(()=>{X.moveTo(20,-270);X.quadraticCurveTo(70,-240,70,-130);X.quadraticCurveTo(60,-50,30,-30);X.quadraticCurveTo(0,-150,20,-270)},W,0);
+  for(const lx of[30,70]){X.strokeStyle=OUT;X.lineWidth=26;X.beginPath();X.moveTo(lx,-120);X.lineTo(lx+6,-12);X.stroke();X.strokeStyle=W;X.lineWidth=14;X.stroke();X.fillStyle=W;X.strokeStyle=OUT;X.lineWidth=5;X.beginPath();X.ellipse(lx+16,-8,22,12,0,0,7);X.fill();X.stroke()}
+  mouth=_collieHead(80,-320,t,o,0,0);}
+ else{// lie: asleep on its side-front, chin on paws
+  X.save();X.translate(-170,-40);X.rotate(.25+Math.sin(t*1.5)*.05);path(()=>{X.moveTo(0,-12);X.quadraticCurveTo(-70,-10,-120,30);X.quadraticCurveTo(-60,30,0,14);X.closePath()},B,8);X.restore();
+  const br=1+Math.sin(t*2.2)*.025;X.save();X.translate(-30,-62);X.scale(1,br);ell(0,0,165,62,B,9);path(()=>X.ellipse(50,24,90,28,0,0,7),W,0);X.restore();
+  for(const lx of[120,165]){rr(lx-40,-34,110,30,15,W,5)}
+  mouth=_collieHead(150,-90,t,Object.assign({},o,{sleep:1}),0,0);
+  if(o.zzz!==0){X.save();X.scale(fl,1);for(let k=0;k<3;k++){const q=(t*.5+k/3)%1;X.globalAlpha=Math.sin(q*Math.PI);X.font=`900 ${34+k*10}px Inter`;X.fillStyle='#fff';X.strokeStyle=OUT;X.lineWidth=6;X.strokeText('z',fl*(200+q*60+k*14),-170-q*120);X.fillText('z',fl*(200+q*60+k*14),-170-q*120)}X.restore()}}
+ let mw=null;if(mouth){const m=X.getTransform();mw={x:m.a*mouth[0]+m.c*mouth[1]+m.e,y:m.b*mouth[0]+m.d*mouth[1]+m.f}}
+ X.restore();
+ if(o.carry&&mw){const inv=X.getTransform().inverse();const wx=inv.a*mw.x+inv.c*mw.y+inv.e,wy=inv.b*mw.x+inv.d*mw.y+inv.f;o.carry(wx,wy)}}
+function _collieHead(hx,hy,t,o,ph,run){const OUT='#151515',B=o.col||'#1d1d24',W='#f6f3ee';X.save();X.translate(hx,hy);X.rotate((o.tilt||0)*Math.PI/180);
+ // ears (flap when running)
+ for(const d of[-1,1]){X.save();X.translate(-20+d*22,-62);X.rotate(-.3+d*.25+(run?Math.sin(ph*2+d)*.35:0));path(()=>{X.moveTo(-18,8);X.quadraticCurveTo(-6,-60,10,-66);X.quadraticCurveTo(26,-40,22,10);X.closePath()},B,7);path(()=>{X.moveTo(-6,2);X.quadraticCurveTo(2,-40,10,-48);X.quadraticCurveTo(16,-30,12,2);X.closePath()},'#d98f8f',0);X.restore()}
+ ell(0,0,74,66,B,8);
+ // muzzle + white blaze
+ path(()=>{X.moveTo(-6,-64);X.quadraticCurveTo(10,-20,20,10);X.quadraticCurveTo(60,4,104,22);X.quadraticCurveTo(116,44,96,58);X.quadraticCurveTo(40,70,0,50);X.quadraticCurveTo(-14,0,-6,-64)},W,8);
+ circ(108,30,13,OUT,0);
+ const lk=o.look||[1,0];if(o.sleep){X.strokeStyle=OUT;X.lineWidth=6;X.beginPath();X.arc(34,-8,13,.2,Math.PI-.2);X.stroke()}
+ else{ell(34,-12,15,18,'#fff',5);circ(37+lk[0]*5,-12+lk[1]*5,8,OUT,0);circ(40+lk[0]*5,-16+lk[1]*5,3,'#fff',0);if(o.happy){X.strokeStyle=OUT;X.lineWidth=6;X.beginPath();X.arc(34,-32,14,Math.PI+.4,-.4);X.stroke()}}
+ let m=[96,58];if(o.tongue&&!o.carry){path(()=>{X.ellipse(70,70,14,24,.2,0,7)},'#ff7a8a',5)}
+ X.restore();return [hx+m[0]*Math.cos((o.tilt||0)*Math.PI/180),hy+m[1]]}
+function boots3(x,y,s=1,o={}){const t=o.t||0,sw=(o.swing??1)*Math.sin(t*9)*.35,col=o.col||'#16161c',OUT='#151515';X.save();X.translate(x,y);X.scale(s,s);X.rotate(o.rot||0);
+ for(const d of[-1,1]){X.save();X.rotate(sw*d*.6+d*.18);X.strokeStyle='#f6f3ee';X.lineWidth=6;X.beginPath();X.moveTo(0,0);X.lineTo(d*14,90);X.stroke();X.translate(d*14,90);
+  path(()=>{X.moveTo(-26,0);X.lineTo(22,0);X.lineTo(26,70);X.quadraticCurveTo(80,78,96,104);X.quadraticCurveTo(98,120,80,122);X.lineTo(-30,122);X.quadraticCurveTo(-40,60,-26,0)},col,7);
+  rr(-24,8,46,14,6,'#e8483b',0);path(()=>{X.moveTo(-10,60);X.lineTo(60,90)},null,6,'#ffd23f');
+  for(let k=0;k<4;k++)rr(-24+k*30,122,12,14,3,'#f6f3ee',4);
+  if(o.mud){X.globalAlpha=.75;ell(30,112,40,10,'#7a5230',0);ell(-10,100,16,8,'#7a5230',0);X.globalAlpha=1}
+  X.restore()}
+ circ(0,0,10,'#f6f3ee',5);X.restore()}

@@ -553,3 +553,29 @@ function docPool(t,o={}){const d=C(o.dusk||0);X.save();
  // bucket of fish on the deck
  X.save();X.translate(860,1470);rr(-50,-90,100,90,14,'#4a90c8',6);X.fillStyle='#c8d6e0';for(let k=0;k<3;k++){X.beginPath();X.ellipse(-24+k*24,-96,10,26,-.4+k*.4,0,7);X.fill()}X.restore();
  X.restore()}
+
+// look4doc v11 (2026-12-07 collie reel): docToyRoom(t,{spot,count}) cinematic dark study room with a MOUNTAIN of plush toys (procedural, ~150, each with eyes), shelves of toy bins, a warm spotlight cone on the floor (spot = x), drifting dust; plushToy(x,y,s,i) one toy of 6 kinds (bear, duck, ball, moose, octo, bone) from an index.
+function plushToy(x,y,s,i,o={}){const k=Math.floor(rnd(i*3.1)*6),c=['#e8483b','#ffd23f','#4a8fe0','#2bb673','#ff7aa8','#9b6bd6','#ff9a3c','#7fd0d8'][Math.floor(rnd(i*7.7)*8)],OUT='#151515';
+ X.save();X.translate(x,y);X.scale(s,s);X.rotate((rnd(i*5.3)-.5)*.8);
+ if(k===0){circ(-28,-58,16,c,5);circ(28,-58,16,c,5);ell(0,-30,42,38,c,6);ell(0,10,46,40,c,6)}
+ else if(k===1){ell(0,0,50,36,c,6);circ(30,-34,24,c,6);path(()=>{X.moveTo(50,-34);X.lineTo(74,-28);X.lineTo(52,-22);X.closePath()},'#ff9a3c',4)}
+ else if(k===2){circ(0,0,40,c,6);path(()=>{X.moveTo(-40,0);X.quadraticCurveTo(0,20,40,0)},null,5,'#fff')}
+ else if(k===3){ell(0,0,46,34,c,6);circ(36,-30,22,c,6);path(()=>{X.moveTo(26,-50);X.lineTo(10,-80);X.moveTo(18,-66);X.lineTo(0,-70);X.moveTo(46,-50);X.lineTo(60,-82);X.moveTo(54,-66);X.lineTo(72,-72)},null,7,'#8a5a32')}
+ else if(k===4){circ(0,-14,36,c,6);for(let l=0;l<4;l++){path(()=>{X.moveTo(-24+l*16,10);X.quadraticCurveTo(-30+l*20,40,-20+l*16,52)},null,9,c)}}
+ else{rr(-46,-12,92,24,12,'#f4ead8',5);circ(-46,-10,13,'#f4ead8',5);circ(-46,10,13,'#f4ead8',5);circ(46,-10,13,'#f4ead8',5);circ(46,10,13,'#f4ead8',5)}
+ if(k<5){const ex=k===1||k===3?30:0,ey=k===1||k===3?-36:(k===4?-20:-30);circ(ex-10,ey,5,OUT,0);circ(ex+10,ey,5,OUT,0)}
+ X.restore()}
+function docToyRoom(t,o={}){docBg('#120d1e','#2a1b33','#3d2633');
+ // back wall shelves with toy bins (blurred = depth)
+ pblur(3,()=>{for(let r=0;r<3;r++){rr(40,560+r*230,1000,22,6,'#5a3a2a',0);for(let b=0;b<6;b++){const bx=70+b*165;rr(bx,470+r*230,130,90,10,['#3a5a8a','#8a3a4a','#3a7a5a','#8a6a2a'][(b+r)%4],0);for(let q=0;q<3;q++)circ(bx+30+q*36,468+r*230,16,['#e8483b','#ffd23f','#4a8fe0','#ff7aa8'][(b+q+r)%4],0)}}});
+ // window with night sky + moon (left)
+ rr(-40,300,170,240,10,'#0d1430',6);circ(60,360,22,'#fdf3c8',0);
+ // floor
+ const g=X.createLinearGradient(0,1300,0,1920);g.addColorStop(0,'#4a3028');g.addColorStop(1,'#24161a');X.fillStyle=g;X.fillRect(-500,1300,2100,900);
+ // spotlight cone
+ const sx=o.spot??540;X.save();X.globalCompositeOperation='lighter';const sg=X.createRadialGradient(sx,1560,20,sx,1560,420);sg.addColorStop(0,'rgba(255,214,140,.32)');sg.addColorStop(1,'rgba(255,214,140,0)');X.fillStyle=sg;X.beginPath();X.ellipse(sx,1560,440,130,0,0,7);X.fill();
+ const cg=X.createLinearGradient(sx,0,sx,1560);cg.addColorStop(0,'rgba(255,220,150,.0)');cg.addColorStop(1,'rgba(255,220,150,.14)');X.fillStyle=cg;X.beginPath();X.moveTo(sx-60,-200);X.lineTo(sx+60,-200);X.lineTo(sx+400,1560);X.lineTo(sx-400,1560);X.closePath();X.fill();X.restore();
+ // toy mountain (back to front)
+ const n=o.n||150;for(let i=0;i<n;i++){const a=rnd(i*1.7),row=rnd(i*2.9);const px=-80+a*1240,h=Math.max(0,1-Math.pow(Math.abs(a-.62)*2.1,1.6));const py=1380-h*row*560+row*60;plushToy(px,py,.75+rnd(i*4.4)*.5,i)}
+ // dust motes
+ for(let k=0;k<26;k++){const q=(t*.04+rnd(k))%1;X.save();X.globalAlpha=.35*Math.sin(q*Math.PI);circ(sx-300+rnd(k+3)*600,1500-q*1100,3,'#ffe6b0',0);X.restore()}}
