@@ -5105,3 +5105,88 @@ function fruitBowl3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.sca
 function showRug3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);ell(0,0,520,120,'#4a7fd0',6);ell(0,0,440,96,'#5a90e0',0);
  for(let k=0;k<9;k++){const a=k/9*6.283;X.save();X.translate(Math.cos(a)*380,Math.sin(a)*78);X.scale(1,.3);txt('★',0,20,70,['#ffd23f','#ff8fab','#7cf0a0'][k%3],0,'900 ');X.restore()}
  ell(0,0,170,36,'#ffd23f',0);X.restore()}
+
+// ---------- craft ladder 2026-12-07 08:00 REMINDER (window_kinetic): WINTER BEDROOM / OPEN-WINDOW kit ----------
+// winterRoom3(t,{open:0..1,cold:0..1,drift:0..1,temp:'12°',sill:0..1,outMan:0..1,frost:0..1}) kid's bedroom with a big casement window
+// (glass x 300..780, y 380..980) onto a snowy morning street (roofs, smoking chimneys, lamp post, snowy fir, a walker with a sledge);
+// open = both sashes swing INTO the room + curtains blow; cold tints the room icy blue (0 = warm peach); drift = snow heap under the window;
+// temp = wall thermometer (x 190) text; outMan = little snowman sitting on the OUTSIDE sill looking in; frost = frost ferns on closed glass.
+const WR3={wx:300,wy:380,ww:480,wh:600,floor:1450};
+function winterRoom3(t,o={}){const cold=C(o.cold??0),op=C(o.open??0),{wx:WX,wy:WY,ww:WW,wh:WH}=WR3;
+ const g=X.createLinearGradient(0,0,0,1450);g.addColorStop(0,hexmix3('#ffdcc0','#d6e8f6',cold));g.addColorStop(1,hexmix3('#f2b48c','#a8c8e4',cold));X.fillStyle=g;X.fillRect(-1500,-1500,4200,2960);
+ X.fillStyle=`rgba(255,255,255,${lerp(.18,.28,cold)})`;for(let i=-12;i<30;i++)X.fillRect(i*60,-200,18,1650);
+ // little stars wallpaper border
+ X.fillStyle=hexmix3('#e08a5a','#7fa6d0',cold);for(let i=-10;i<28;i++){X.save();X.translate(i*70+20,300);X.rotate(i);X.beginPath();for(let k=0;k<5;k++){const a=k*1.2566-1.57;X.lineTo(Math.cos(a)*12,Math.sin(a)*12);X.lineTo(Math.cos(a+.628)*5,Math.sin(a+.628)*5)}X.closePath();X.fill();X.restore()}
+ // OUTSIDE
+ X.save();X.beginPath();X.roundRect(WX,WY,WW,WH,16);X.clip();
+ const sg=X.createLinearGradient(0,WY,0,WY+WH);sg.addColorStop(0,'#9fc3e6');sg.addColorStop(1,'#eaf2fa');X.fillStyle=sg;X.fillRect(WX,WY,WW,WH);
+ // far roofs
+ for(let i=0;i<6;i++){const hx=WX-40+i*100,hw=110,hh=150+rnd(i+4)*90,hy=WY+WH-90-hh;X.fillStyle=['#c98a7a','#9fb0c8','#d8b48a','#b9a0c0','#a8c4b0','#d0a090'][i];X.fillRect(hx,hy,hw,hh+120);
+  path(()=>{X.moveTo(hx-12,hy);X.lineTo(hx+hw/2,hy-60);X.lineTo(hx+hw+12,hy);X.closePath()},'#f7fbff',4,'#8aa0b8');
+  rr(hx+hw*.65,hy-70,18,40,3,'#8a6a5a',3);for(let k=0;k<4;k++){const ph=(t*.4+k*.25+i*.13)%1;X.globalAlpha=(1-ph)*.6;circ(hx+hw*.65+9+Math.sin(t+k)*6+ph*30,hy-80-ph*90,8+ph*16,'#ffffff',0);X.globalAlpha=1}
+  for(let r=0;r<2;r++)for(let c=0;c<2;c++){X.fillStyle=rnd(i*7+r*3+c)>.4?'#ffd88a':'#6a7f9a';X.fillRect(hx+18+c*46,hy+30+r*55,26,30)}}
+ // snowy ground + fence + fir + lamp + walker with sledge
+ X.fillStyle='#ffffff';X.fillRect(WX,WY+WH-95,WW,120);X.fillStyle='rgba(150,180,215,.35)';X.fillRect(WX,WY+WH-95,WW,10);
+ for(let i=0;i<10;i++){rr(WX+10+i*50,WY+WH-140,12,60,3,'#e8eef6',3)}line([[WX,WY+WH-120],[WX+WW,WY+WH-120]],6,'#d8e2ee');
+ const fx=WX+80,fy=WY+WH-90;for(let k=0;k<4;k++){const w=90-k*18,yy=fy-40-k*55;path(()=>{X.moveTo(fx-w,yy);X.lineTo(fx,yy-80);X.lineTo(fx+w,yy);X.closePath()},'#2f6a4a',4);path(()=>{X.moveTo(fx-w*.8,yy-8);X.quadraticCurveTo(fx,yy-30,fx+w*.8,yy-8);X.lineTo(fx+w*.5,yy-30);X.lineTo(fx-w*.5,yy-30);X.closePath()},'#ffffff',0)}
+ const lx=WX+WW-90;line([[lx,WY+WH-90],[lx,WY+250]],8,'#2b3446');circ(lx,WY+245,16,'#ffe9a8',4);glow(lx,WY+245,70,'255,230,160',.35);rr(lx-22,WY+222,44,10,5,'#ffffff',0);
+ const wk=((t*55)%(WW+200))-100;X.save();X.translate(WX+wk,WY+WH-70);circ(0,-70,14,'#f3d0b0',3);rr(-14,-56,28,40,8,'#d8343f',3);line([[-6,-16],[-10,0]],5,'#151515');line([[6,-16],[10,0]],5,'#151515');rr(-18,-86,36,12,6,'#2a6fd0',0);line([[-14,-40],[-60,-6]],3,'#6a4a2a');rr(-90,-10,46,10,4,'#c0392b',3);X.restore();
+ // falling snow outside
+ for(let i=0;i<70;i++){const sx=WX+((rnd(i)*WW+t*(20+rnd(i+3)*30)+Math.sin(t+i)*10)%WW),sy=WY+((rnd(i+9)*WH+t*(60+rnd(i+5)*70))%WH);circ(sx,sy,2+rnd(i+1)*3.5,'#ffffff',0)}
+ X.restore();
+ // little snowman sitting on the OUTSIDE sill (payoff)
+ if(o.outMan){X.save();X.globalAlpha=C(o.outMan);miniSnowman3(WX+WW*.66,WY+WH-6,.62,{t,look:[-.4,0],sad:1,hat:'#e0484f'});X.restore()}
+ // frost ferns on the glass (closed only)
+ if(o.frost){X.save();X.beginPath();X.roundRect(WX,WY,WW,WH,16);X.clip();X.globalAlpha=.55*C(o.frost);X.strokeStyle='#ffffff';X.lineWidth=3;
+  for(let k=0;k<14;k++){const bx=WX+(k%2?WW:0),by=WY+rnd(k+2)*WH,dir=k%2?-1:1;X.beginPath();X.moveTo(bx,by);let px=bx,py=by;for(let j=0;j<7;j++){const nx=px+dir*(18+rnd(k*9+j)*14),ny=py-8+rnd(k+j)*16;X.lineTo(nx,ny);X.moveTo(nx,ny);X.lineTo(nx-dir*8,ny-12);X.moveTo(nx,ny);X.lineTo(nx-dir*8,ny+12);X.moveTo(nx,ny);px=nx;py=ny}X.stroke()}X.restore()}
+ // frame + sill + sashes
+ X.lineJoin='round';X.strokeStyle='#151515';X.lineWidth=40;X.beginPath();X.roundRect(WX-10,WY-10,WW+20,WH+20,20);X.stroke();X.strokeStyle='#ffffff';X.lineWidth=28;X.stroke();X.strokeStyle='#151515';X.lineWidth=5;X.beginPath();X.roundRect(WX+4,WY+4,WW-8,WH-8,14);X.stroke();
+ const a=op*1.2,hw=WW/2,pw=hw*Math.cos(a),sk=Math.sin(a)*46;
+ for(const side of[-1,1]){const hx=side<0?WX:WX+WW,ex=hx-side*pw;
+  X.fillStyle=op>0?'rgba(200,225,250,.28)':'rgba(220,235,250,.18)';X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.moveTo(hx,WY);X.lineTo(ex,WY-sk);X.lineTo(ex,WY+WH+sk);X.lineTo(hx,WY+WH);X.closePath();X.fill();X.stroke();
+  X.strokeStyle='#ffffff';X.lineWidth=13;X.beginPath();X.moveTo(hx,WY);X.lineTo(ex,WY-sk);X.lineTo(ex,WY+WH+sk);X.lineTo(hx,WY+WH);X.closePath();X.stroke();X.strokeStyle='#151515';X.lineWidth=4;X.stroke();
+  X.strokeStyle='#ffffff';X.lineWidth=9;X.beginPath();X.moveTo(hx,WY+WH*.5);X.lineTo(ex,WY+WH*.5);X.stroke();
+  X.globalAlpha=.5;X.strokeStyle='#ffffff';X.lineWidth=6;X.beginPath();X.moveTo(lerp(hx,ex,.25),WY+40);X.lineTo(lerp(hx,ex,.45),WY+140);X.stroke();X.globalAlpha=1;
+  rr(ex-side*14-6,WY+WH*.5-30,12,60,6,'#c9a24a',3)}
+ // sill + snow on it
+ rr(WX-50,WY+WH+14,WW+100,34,10,'#ffffff',7);const sl=C(o.sill??op);if(sl>0){path(()=>{X.moveTo(WX-40,WY+WH+16);for(let k=0;k<=12;k++){const xx=WX-40+k*(WW+80)/12;X.lineTo(xx,WY+WH+16-sl*(18+Math.sin(k*1.7)*10))}X.lineTo(WX+WW+40,WY+WH+16);X.closePath()},'#f7fbff',4,'#9ab4d0')}
+ // curtains (blow inward when open)
+ const cc=hexmix3('#e8735a','#6f8fc8',cold);for(const side of[-1,1]){const cx=side<0?WX-70:WX+WW+70,sw=Math.sin(t*1.2+side)*10+op*side*-1*(40+Math.sin(t*5+side)*25);X.fillStyle=cc;X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.moveTo(cx-55,WY-70);X.lineTo(cx+55,WY-70);X.quadraticCurveTo(cx+40+sw,WY+320,cx+60+sw*1.6,WY+WH+80);X.lineTo(cx-50+sw*1.4,WY+WH+80);X.quadraticCurveTo(cx-40+sw*.5,WY+300,cx-55,WY-70);X.closePath();X.fill();X.stroke();
+  X.strokeStyle='rgba(255,255,255,.35)';X.lineWidth=4;for(let k=-1;k<=1;k++){X.beginPath();X.moveTo(cx+k*25,WY-60);X.quadraticCurveTo(cx+k*25+sw*.6,WY+300,cx+k*25+sw*1.4,WY+WH+70);X.stroke()}}
+ line([[WX-150,WY-70],[WX+WW+150,WY-70]],12,'#8a6a4a');circ(WX-150,WY-70,12,'#8a6a4a',4);circ(WX+WW+150,WY-70,12,'#8a6a4a',4);
+ // radiator under the window (icicles when cold, heat shimmer when warm)
+ const RX=WX+30,RY=WY+WH+80;rr(RX,RY,WW-60,150,14,hexmix3('#f4f4f4','#e2ecf6',cold),6);for(let k=1;k<9;k++)line([[RX+k*(WW-60)/9,RY+14],[RX+k*(WW-60)/9,RY+136]],4,'rgba(0,0,0,.18)');
+ if(cold>.5){for(let k=0;k<8;k++){const ix=RX+20+k*52,il=20+rnd(k+3)*26;path(()=>{X.moveTo(ix-7,RY+150);X.lineTo(ix,RY+150+il);X.lineTo(ix+7,RY+150)},'#dff2ff',3,'#8ab0d8')}}
+ else{X.strokeStyle='rgba(255,170,90,.35)';X.lineWidth=4;for(let k=0;k<5;k++){X.beginPath();const bx=RX+50+k*85;for(let j=0;j<6;j++){X.lineTo(bx+Math.sin(t*4+j+k)*8,RY-10-j*22)}X.stroke()}}
+ // thermometer (left wall)
+ const TX=200,TY=560;rr(TX-40,TY-120,80,300,30,'#ffffff',6);rr(TX-10,TY-95,20,220,10,'#eef2f6',3);const lvl=lerp(150,60,cold);rr(TX-10,TY+125-lvl-20,20,lvl+20,10,cold>.5?'#3a8be0':'#e0483f',0);circ(TX,TY+132,22,cold>.5?'#3a8be0':'#e0483f',5);
+ for(let k=0;k<6;k++)line([[TX+12,TY-80+k*36],[TX+24,TY-80+k*36]],3,'#151515');if(o.temp)txt(o.temp,TX,TY-160,44,cold>.5?'#1f5fae':'#c0392b',10);
+ // shelf with toys + poster (left / right walls)
+ rr(120,820,190,22,6,'#9a6a40',5);rr(140,740,40,80,6,'#3a8be0',4);rr(185,760,36,60,6,'#ffd23f',4);path(()=>{X.moveTo(250,820);X.lineTo(250,750);X.quadraticCurveTo(270,700,290,750);X.lineTo(290,820);X.closePath()},'#e0483f',4);circ(270,770,9,'#bfe6ff',3);
+ rr(850,430,120,170,8,'#fff6e0',6);path(()=>{X.moveTo(870,570);X.quadraticCurveTo(900,470,950,520);X.lineTo(955,570);X.closePath()},'#5aa86a',3);circ(935,500,8,'#151515',0);
+ // floor + rug
+ const fg=X.createLinearGradient(0,1450,0,1950);fg.addColorStop(0,hexmix3('#c88f62','#a9a6b6',cold));fg.addColorStop(1,hexmix3('#a46c46','#8a8aa0',cold));X.fillStyle=fg;X.fillRect(-1500,1450,4200,1500);
+ X.strokeStyle='rgba(0,0,0,.15)';X.lineWidth=3;for(let k=0;k<12;k++){X.beginPath();X.moveTo(-200+k*130,1452);X.lineTo(-700+k*230,1950);X.stroke()}line([[-1500,1452],[2700,1452]],8,'#151515');
+ ell(560,1760,440,85,hexmix3('#3fa39a','#8fb8d8',cold),7);ell(560,1760,350,62,null,4);
+ // cold light shaft + drift
+ X.save();X.globalCompositeOperation='screen';X.globalAlpha=lerp(.14,.26,cold);X.fillStyle=cold>.5?'#cfe6ff':'#ffd8a0';X.beginPath();X.moveTo(WX,WY+WH);X.lineTo(WX+WW,WY+WH);X.lineTo(WX+WW+160,1950);X.lineTo(WX-160,1950);X.closePath();X.fill();X.restore();
+ if(o.drift)snowDrift3(540,1500,330*C(o.drift),70*C(o.drift),t);}
+// snowDrift3(x,y,w,h,t) soft snow heap (x,y = bottom centre) with blue shading + twinkles
+function snowDrift3(x,y,w,h,t=0){if(w<4)return;path(()=>{X.moveTo(x-w,y);X.bezierCurveTo(x-w*.8,y-h*.9,x-w*.3,y-h*1.2,x,y-h);X.bezierCurveTo(x+w*.3,y-h*1.25,x+w*.75,y-h*.8,x+w,y);X.closePath()},'#f8fcff',6);
+ X.save();X.globalAlpha=.25;path(()=>{X.moveTo(x-w*.7,y);X.quadraticCurveTo(x,y-h*.45,x+w*.8,y);X.closePath()},'#8fb2dc',0);X.restore();
+ for(let k=0;k<6;k++){const tw=.5+.5*Math.sin(t*4+k*2.1);circ(x-w*.6+k*w*.24,y-h*(.5+.3*Math.sin(k)),2+tw*3,'#ffffff',0)}}
+// miniSnowman3(x,y,s,{t,look:[x,y],sad,hat:'<col>',wave}) little 2D snowman (y = bottom)
+function miniSnowman3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);gshadow(0,0,90,.25);const bob=Math.sin(t*3)*3;
+ circ(0,-60,62,'#fbfdff',6);circ(0,-160+bob*.5,46,'#fbfdff',6);circ(0,-240+bob,36,'#fbfdff',6);for(const k of[0,1,2])circ(0,-185+k*28+bob*.5,5,'#151515',0);
+ const wv=o.wave?Math.sin(t*8)*.4:0;line([[-40,-170],[-95,-205-wv*60]],6,'#6a4426');line([[40,-170],[95,-200]],6,'#6a4426');
+ const lk=o.look||[0,0];circ(-12+lk[0]*6,-250+bob,5,'#151515',0);circ(12+lk[0]*6,-250+bob,5,'#151515',0);path(()=>{X.moveTo(-4+lk[0]*6,-238+bob);X.lineTo(34+lk[0]*10,-232+bob);X.lineTo(-4+lk[0]*6,-228+bob);X.closePath()},'#ff8a2a',3);
+ X.strokeStyle='#151515';X.lineWidth=4;X.beginPath();if(o.sad)X.arc(lk[0]*6,-212+bob,10,3.6,5.8);else X.arc(lk[0]*6,-226+bob,11,.3,2.8);X.stroke();
+ if(o.hat){path(()=>{X.moveTo(-34,-262+bob);X.quadraticCurveTo(0,-320+bob,34,-262+bob);X.closePath()},o.hat,5);rr(-38,-270+bob,76,16,8,'#ffffff',4);circ(0,-318+bob,10,'#ffffff',4)}
+ X.restore()}
+// snowIn3(t,k,{n}) snowflakes streaming IN through the open window towards the camera (draw last, after the characters, for depth); k = strength 0..1
+function snowIn3(t,k=1,o={}){if(k<=0)return;const {wx:WX,wy:WY,ww:WW,wh:WH}=WR3,n=o.n||90;
+ for(let i=0;i<n;i++){const ph=(t*.32+rnd(i))%1,sx=WX+40+rnd(i+7)*(WW-80),sy=WY+60+rnd(i+13)*(WH-120),ex=sx+(sx-540)*1.4+(rnd(i+5)-.5)*500,ey=1500+rnd(i+3)*500;
+  const xx=lerp(sx,ex,ph)+Math.sin(t*3+i)*18,yy=lerp(sy,ey,ph*ph*.6+ph*.4);X.globalAlpha=k*Math.min(1,ph*5)*(1-ph*.3);circ(xx,yy,3+ph*13,'#ffffff',ph>.6?2:0);}
+ X.globalAlpha=1}
+// breath3(x,y,t,k) frosty breath puffs from a mouth (x,y), drifting left/up
+function breath3(x,y,t,k=1,dir=1){if(k<=0)return;for(let j=0;j<3;j++){const ph=(t*.9+j/3)%1;X.globalAlpha=k*(1-ph)*.7;circ(x+dir*ph*70,y-ph*40,10+ph*26,'#ffffff',0)}X.globalAlpha=1}
