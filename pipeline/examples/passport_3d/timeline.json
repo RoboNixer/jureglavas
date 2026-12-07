@@ -1,0 +1,82 @@
+{
+ "total": 45.02,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 2.447,
+   "text": "Sir... your passport is... valid?!",
+   "tag": "h0",
+   "voice": "fairy"
+  },
+  {
+   "t0": 2.647,
+   "t1": 7.636,
+   "text": "Every year, this man found out at the airport that his passport had expired. This year, it hadn't.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 7.836,
+   "t1": 10.37,
+   "text": "She checked it twice. Then she pressed the red button.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 10.55,
+   "t1": 15.75,
+   "text": "A valid passport? Impossible. It's a fake! Close the airport!",
+   "tag": "s2",
+   "voice": "him"
+  },
+  {
+   "t0": 15.95,
+   "t1": 20.571,
+   "text": "They X-rayed it three times. Still valid. The sniffer dog took one sniff and lay down.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 20.751,
+   "t1": 23.231,
+   "text": "Talk! Who told you to renew it?",
+   "tag": "s4",
+   "voice": "him"
+  },
+  {
+   "t0": 23.431,
+   "t1": 28.995,
+   "text": "He showed his phone. Memopai, a reminder friend in his WhatsApp. Back in March, he sent it one message.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 29.195,
+   "t1": 33.316,
+   "text": "June first, nine o'clock: ping. He renewed it that day, with months to spare.",
+   "tag": "s6",
+   "voice": "her"
+  },
+  {
+   "t0": 33.496,
+   "t1": 36.786,
+   "text": "Chief... yours expired in 2019.",
+   "tag": "s7",
+   "voice": "him"
+  },
+  {
+   "t0": 36.986,
+   "t1": 40.108,
+   "text": "The plane left on time. With everyone except the chief.",
+   "tag": "s8",
+   "voice": "her_w"
+  },
+  {
+   "t0": 40.458,
+   "t1": 43.418,
+   "text": "Passport running out? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
