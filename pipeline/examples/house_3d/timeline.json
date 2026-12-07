@@ -1,0 +1,68 @@
+{
+ "total": 39.63,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 5.004,
+   "text": "In this town, when you forget something, your house follows you. Everywhere. Until you do it.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.304,
+   "t1": 9.943,
+   "text": "Mum! Our house is following Dad to work... he forgot the Christmas tree again!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 10.143,
+   "t1": 15.452,
+   "text": "Mum reminded him every Friday. He still forgot. So every Monday, the house walked him to work.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.652,
+   "t1": 21.129,
+   "text": "So Mum stopped nagging, and texted Memopai, a reminder friend in WhatsApp: remind Dad for me.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.329,
+   "t1": 24.085,
+   "text": "Dad tapped Accept once. Saturday at ten: ping!",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 24.285,
+   "t1": 27.552,
+   "text": "Tree bought. The house walked home, and sat down. Happy.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 27.752,
+   "t1": 30.945,
+   "text": "Now the whole town texts Memopai. Every house is home again.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 31.245,
+   "t1": 34.817,
+   "text": "Well... almost. The dog's kennel just likes walks.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 35.167,
+   "t1": 38.027,
+   "text": "Tired of nagging? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
