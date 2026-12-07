@@ -1,0 +1,7 @@
+{"slides":[
+ {"type":"hero","img":"img/goggles.jpg","pos":"50% 52%","chip":"Memopai = your reminder in WhatsApp","title":"Grandad reads in *ski goggles* 🥽","stickers":[["👓 Ready since Monday",42,35,"y"]]},
+ {"type":"hero","img":"img/form.jpg","pos":"50% 45%","at":"top","title":"His reminder app: *12 boxes* 😵"},
+ {"type":"chatcard","img":"img/memo.jpg","pos":"50% 55%","blur":6,"title":"Or text it *like a friend* 💬","me":"remind me tomorrow at 10 get my glasses pls 👓","reply":"✅ Got it! Tue 8 Dec · 10:00 👓","when":"Tomorrow · 10:00","ping":"👓 Get your glasses"},
+ {"type":"hero","img":"img/sorted.jpg","pos":"50% 52%","at":"top","title":"10:00 ping. *Right way up* ✅","stickers":[["🐱 The cat got the goggles",20,80,"g"]]},
+ {"type":"endv","img":"img/sorted.jpg","pos":"50% 50%","title":"No *special words* needed 🙌","button":"memopai.com"}
+]}
