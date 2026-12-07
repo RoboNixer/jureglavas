@@ -5416,3 +5416,55 @@ function cheque3(x,y,s=1,o={}){const p=o.p==null?1:o.p;if(p<=0)return;X.save();X
 // leetFlip(x,y,size,from,to,p) a row of characters that flip one by one (scaleY) from `from` to `to` (e.g. '600613' -> 'GOOGLE')
 function leetFlip(x,y,size,from,to,p,o={}){const n=from.length,w=size*.78;X.save();for(let i=0;i<n;i++){const q=C(p*(n*.5+1)-i*.5),ph=q<.5?1-q*2:(q-.5)*2,ch=q<.5?from[i]:to[i];const cx=x+(i-(n-1)/2)*w;
  X.save();X.translate(cx,y);X.scale(1,Math.max(.04,ph));rr(-w*.45,-size*.62,w*.9,size*1.24,16,q>=.5?(o.bg2||'#ffd23f'):(o.bg||'#ffffff'),6);txt(ch,0,4,size,'#151515',0,"900 ");X.restore()}X.restore()}
+
+// craft ladder 2026-12-07 19:00 (doughstart_look3): NIGHT BAKING KITCHEN + growing DOUGH + braided LOAF
+// bakeKitchen3(t,{oven:0..1 glow,clock:[h,m],calm}) warm terracotta night kitchen: navy window with moon + blinking town windows, fairy lights, swinging copper pans,
+// spice shelf, wall clock (x 170,y 640), counter top y 1180 (x -300..1400), built-in oven x 640..900 under the counter, checker floor from y 1500.
+function bakeKitchen3(t,o={}){const hz=1500;
+ const g=X.createLinearGradient(0,-300,0,hz);g.addColorStop(0,'#c8674a');g.addColorStop(1,'#e8a173');X.fillStyle=g;X.fillRect(-3000,-3000,8000,6000);
+ X.fillStyle='rgba(255,240,220,.28)';for(let r=0;r<5;r++)for(let c=-6;c<18;c++)X.fillRect(c*80+(r%2)*40,960+r*44,74,38);
+ const wx0=330,wx1=760,wy0=360,wy1=860;X.save();X.beginPath();X.rect(wx0,wy0,wx1-wx0,wy1-wy0);X.clip();
+ const sg=X.createLinearGradient(0,wy0,0,wy1);sg.addColorStop(0,'#16224a');sg.addColorStop(1,'#3b3f78');X.fillStyle=sg;X.fillRect(wx0,wy0,wx1-wx0,wy1-wy0);
+ for(let k=0;k<26;k++){X.globalAlpha=.4+.4*Math.sin(t*2+k);circ(wx0+rnd(k+3)*430,wy0+rnd(k+9)*220,2.5,'#fff',0)}X.globalAlpha=1;
+ circ(660,450,42,'#fff6d6',0);circ(676,440,36,'#26305e',0);
+ X.fillStyle='#232a52';for(let k=0;k<6;k++){const bx=wx0-20+k*80,bh=170+rnd(k+21)*150;X.fillRect(bx,wy1-bh,70,bh);for(let j=0;j<5;j++)for(let i=0;i<2;i++){if(rnd(k*9+j*3+i)>.45){X.fillStyle=Math.sin(t*.7+k+j)>-.6?'#ffd27a':'#3a4170';X.fillRect(bx+12+i*28,wy1-bh+18+j*30,16,16);X.fillStyle='#232a52'}}}
+ X.restore();X.lineWidth=22;X.strokeStyle='#fff3e4';X.strokeRect(wx0,wy0,wx1-wx0,wy1-wy0);X.lineWidth=10;X.beginPath();X.moveTo(545,wy0);X.lineTo(545,wy1);X.stroke();X.lineWidth=6;X.strokeStyle='#151515';X.strokeRect(wx0-11,wy0-11,wx1-wx0+22,wy1-wy0+22);
+ rr(wx0-30,wy1+8,wx1-wx0+60,28,8,'#fff3e4',6);
+ // fairy lights across the window top
+ for(let k=0;k<11;k++){const x=wx0-60+k*55,y=330+Math.sin(k*.9)*18;const on=Math.sin(t*3+k*1.7)>-.3;circ(x,y,9,on?['#ffd23f','#ff6b6b','#7ee0a0','#7ab8ff'][k%4]:'#8a6a5a',3);if(on)glow(x,y,34,'255,220,140',.35)}
+ X.strokeStyle='#2a1a12';X.lineWidth=3;X.beginPath();for(let k=0;k<11;k++){const x=wx0-60+k*55,y=322+Math.sin(k*.9)*18;k?X.lineTo(x,y):X.moveTo(x,y)}X.stroke();
+ // hanging copper pans (swing)
+ X.fillStyle='#3a2a20';X.fillRect(800,300,280,12);for(let k=0;k<3;k++){const px=840+k*80,a=Math.sin(t*1.6+k)*.08;X.save();X.translate(px,312);X.rotate(a);line([[0,0],[0,60]],5,'#3a2a20');circ(0,60+38+k*6,38+k*6,'#d9874a',5);circ(-8,52+38+k*6,14,'rgba(255,230,200,.5)',0);X.restore()}
+ // spice shelf left + clock
+ X.fillStyle='#6a3e24';X.fillRect(-200,500,360,14);for(let k=0;k<4;k++)rr(-170+k*80,430,56,70,10,['#f2c14e','#e86a5a','#9ed0c8','#fff3e4'][k],5);
+ if(o.clock)wclock(170,660,.72,o.clock[0],o.clock[1]);
+ // counter + oven
+ X.fillStyle='#4a2c1a';X.fillRect(-300,1180,1700,26);X.fillStyle='#8a5a36';X.fillRect(-300,1206,1700,300);
+ X.strokeStyle='rgba(0,0,0,.25)';X.lineWidth=4;for(let k=-2;k<9;k++){X.strokeRect(k*170+10,1230,150,250)}
+ rr(640,1230,260,250,14,'#2b2b30',6);const og=C(o.oven||0);rr(665,1290,210,140,10,og?`rgb(${lerp(40,255,og)|0},${lerp(30,150,og)|0},${lerp(30,40,og)|0})`:'#3a3a44',5);if(og)glow(770,1360,200,'255,150,60',.45*og);rr(675,1250,190,20,8,'#9a9aa4',0);
+ const fg=X.createLinearGradient(0,hz,0,2000);fg.addColorStop(0,'#3a2a2a');fg.addColorStop(1,'#1e1616');X.fillStyle=fg;X.fillRect(-300,hz,1700,700);
+ X.fillStyle='rgba(255,240,220,.08)';for(let r=0;r<6;r++)for(let c=-6;c<18;c++)if((r+c)%2)X.fillRect(c*90,hz+r*80,90,80);
+ glow(545,600,520,'255,200,140',.18)}
+// dough3(x,y,s,{t,grow:0..1,flow:0..1 over the counter edge to the floor,face}) cream yeast dough that bulges out of a big bowl; lobes breathe
+function dough3(x,y,s=1,o={}){const t=o.t||0,gr=C(o.grow??1),fl=C(o.flow||0);X.save();X.translate(x,y);X.scale(s,s);
+ const col='#f6e3bf',sh='#dcbf8e';
+ const lob=(lx,ly,r,k)=>{const b=1+Math.sin(t*2.1+k*1.3)*.05;X.fillStyle=sh;X.beginPath();X.ellipse(lx,ly+r*.12,r*b*1.08,r*.86*b,0,0,7);X.fill();X.fillStyle=col;X.beginPath();X.ellipse(lx,ly,r*b,r*.8*b,0,0,7);X.fill();X.fillStyle='rgba(255,255,255,.5)';X.beginPath();X.ellipse(lx-r*.3,ly-r*.35,r*.28,r*.14,-.4,0,7);X.fill()};
+ // spill down the counter front (local y 0 = counter top) to the floor (y 320) and along it
+ if(fl>0){X.fillStyle=col;X.beginPath();X.moveTo(-260,0);X.bezierCurveTo(-300,120*fl,-330,260*fl,-380,320*fl+4);X.lineTo(-380-360*fl,330*fl+10);X.bezierCurveTo(-700*fl,360*fl,-160,380*fl,-60,320*fl);X.bezierCurveTo(-140,200*fl,-120,80,-120,0);X.fill();
+  for(let k=0;k<5;k++)lob(-380-k*80*fl,320*fl+6,lerp(10,60,fl)*(1-k*.12),k+7);}
+ // bowl
+ X.fillStyle='#5a8fd0';X.beginPath();X.moveTo(-170,-110);X.quadraticCurveTo(-160,0,-90,0);X.lineTo(90,0);X.quadraticCurveTo(160,0,170,-110);X.closePath();X.fill();X.strokeStyle='#151515';X.lineWidth=6;X.stroke();X.fillStyle='rgba(255,255,255,.25)';X.fillRect(-120,-80,240,16);
+ // dome + lobes
+ const R=lerp(150,420,gr);const pts=[[0,-110-R*.35,R*.62],[-R*.55,-110-R*.1,R*.5],[R*.55,-110-R*.12,R*.48],[-R*.95,-60,R*.38*gr],[R*.9,-55,R*.36*gr],[-R*.3,-110-R*.75,R*.42],[R*.32,-110-R*.7,R*.4]];
+ pts.forEach((p,k)=>{if(p[2]>8)lob(p[0],p[1],p[2],k)});
+ if(o.face){circ(-R*.18,-110-R*.6,9,'#151515',0);circ(R*.18,-110-R*.6,9,'#151515',0)}
+ X.fillStyle='rgba(255,255,255,.7)';for(let k=0;k<14;k++){circ(-R*.6+rnd(k+70)*R*1.2,-110-R*.2-rnd(k+80)*R*.7,3,'rgba(255,255,255,.75)',0)}
+ X.restore()}
+// loaf3(x,y,s,{t,gold:0..1,steam,tray}) braided Christmas loaf (raw pale -> golden) on a baking tray
+function loaf3(x,y,s=1,o={}){const t=o.t||0,gd=C(o.gold??1);X.save();X.translate(x,y);X.scale(s,s);
+ if(o.tray!==0){rr(-220,-10,440,26,8,'#9aa0aa',5)}
+ const c1=`rgb(${lerp(246,198,gd)|0},${lerp(227,120,gd)|0},${lerp(191,52,gd)|0})`,c2=`rgb(${lerp(228,150,gd)|0},${lerp(205,82,gd)|0},${lerp(160,30,gd)|0})`;
+ for(let k=0;k<6;k++){const bx=-150+k*60;X.fillStyle=c2;X.beginPath();X.ellipse(bx,-52+4,52,46,k%2?.5:-.5,0,7);X.fill();X.fillStyle=c1;X.beginPath();X.ellipse(bx,-56,48,40,k%2?.5:-.5,0,7);X.fill();X.strokeStyle='#151515';X.lineWidth=4;X.stroke()}
+ X.fillStyle=`rgba(255,250,230,${.55*gd})`;for(let k=0;k<10;k++)circ(-160+k*34,-80+Math.sin(k*2)*10,4,X.fillStyle,0);
+ if(o.steam){X.save();X.globalAlpha=.45;for(let k=0;k<4;k++){const u=(t*.6+k/4)%1;circ(-90+k*60+Math.sin(u*6+k)*14,-110-u*200,14+u*26,'#fff',0)}X.restore()}
+ X.restore()}

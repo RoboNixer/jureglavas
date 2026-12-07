@@ -1,0 +1,75 @@
+{
+ "total": 31.67,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.572,
+   "text": "Dad! The dough's eating the kitchen! You said one hour!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 3.822,
+   "t1": 8.557,
+   "text": "Never again? Set up Memopai, a reminder friend in your WhatsApp. Under a minute.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 8.717,
+   "t1": 11.731,
+   "text": "One. Go to memopai.com and tap Start now.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 11.891,
+   "t1": 13.701,
+   "text": "Two. Pick monthly or yearly.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 13.861,
+   "t1": 15.98,
+   "text": "Three. Your WhatsApp number, then pay.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 16.14,
+   "t1": 18.257,
+   "text": "Four. Open WhatsApp and say hi.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 18.457,
+   "t1": 21.257,
+   "text": "Then just type: in one hour, remind me, bread in the oven.",
+   "tag": "s6",
+   "voice": "her"
+  },
+  {
+   "t0": 21.557,
+   "t1": 24.982,
+   "text": "One hour later... ping! And the bread goes in on time.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 25.142,
+   "t1": 27.044,
+   "text": "Dad, it's actually bread this time!",
+   "tag": "p2",
+   "voice": "kid"
+  },
+  {
+   "t0": 27.394,
+   "t1": 30.068,
+   "text": "Your dough is rising. Start at memopai.com.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
