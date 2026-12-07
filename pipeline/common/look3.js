@@ -5321,3 +5321,98 @@ function appForm3(x,y,s=1,o={}){const t=o.t||0,sc=o.scroll||0;X.save();X.transla
 // skiVisor3(x,y,s,rot) loose ski goggles (for a cat/dog/prop): visor + strap loop
 function skiVisor3(x,y,s=1,rot=0){X.save();X.translate(x,y);X.rotate(rot);X.scale(s,s);X.strokeStyle='#151515';X.lineWidth=14;X.beginPath();X.ellipse(0,6,124,40,0,Math.PI*.05,Math.PI*.95,true);X.stroke();X.strokeStyle='#e5397a';X.lineWidth=7;X.stroke();
  const vg=X.createLinearGradient(0,-60,0,50);vg.addColorStop(0,'#ffd23f');vg.addColorStop(.5,'#ff7a3d');vg.addColorStop(1,'#7a3dd6');rr(-108,-60,216,112,48,'#f4f4f4',8);X.fillStyle=vg;X.beginPath();X.roundRect(-96,-49,192,90,40);X.fill();X.fillStyle='rgba(255,255,255,.55)';X.beginPath();X.ellipse(-50,-28,30,9,-.25,0,7);X.fill();X.restore()}
+
+// ===== craft ladder 2026-12-07 18:00 FUN FACT 2 (cabin_desk): snowy Christmas CABIN set + RETRO DESKTOP (2015 laptop/browser) look =====
+// cabin3(t,{inside:fn(t),door:0..1,doorFn:fn(t),lit,dusk,smoke}) log cabin at dusk in the mountains: ground y 1500, cabin x 170..910,
+// big lit WINDOW x 240..560, y 1090..1330 (draw people inside with `inside`: sm feet ~y 1640, s ~.42 shows head + chest), DOOR x 650..820, y 1110..1500
+// (door 0 closed .. 1 swung open onto a warm hall; `doorFn` draws someone standing in the doorway BEFORE the frame), chimney smoke, roof fairy lights,
+// snowy pines, two mountain layers, stars, falling snow (draw psnow yourself on top if you want more).
+const CAB={wx:240,wy:1090,ww:320,wh:240,dx:650,dy:1110,dw:170,dh:390,gy:1500};
+function cabin3(t,o={}){const gy=CAB.gy;
+ psky(o.day?'#7fb3e6':'#1c2552',o.day?'#bcd9f5':'#55498a',o.day?'#fff0d8':'#f39a76',gy-150);
+ if(!o.day)for(let k=0;k<34;k++){X.save();X.globalAlpha=.4+.6*Math.abs(Math.sin(t*1.7+k));circ(-300+rnd(k+3)*1700,-300+rnd(k+11)*900,2+rnd(k)*3,'#fff',0);X.restore()}
+ // far mountains
+ const mt=(y0,amp,col,snow,seed)=>{X.fillStyle=col;X.beginPath();X.moveTo(-800,gy);for(let x=-800;x<=1900;x+=60){X.lineTo(x,y0-amp*Math.abs(Math.sin(x*.004+seed))-amp*.4*Math.abs(Math.sin(x*.011+seed*2)))}X.lineTo(1900,gy);X.fill();
+  if(snow){X.fillStyle=snow;for(let x=-800;x<=1900;x+=60){const yy=y0-amp*Math.abs(Math.sin(x*.004+seed))-amp*.4*Math.abs(Math.sin(x*.011+seed*2));if(yy<y0-amp*.75){X.beginPath();X.arc(x,yy+8,26,0,7);X.fill()}}}};
+ mt(1050,330,o.day?'#9db4d3':'#3b3f78','rgba(255,255,255,.85)',1.3);mt(1250,220,o.day?'#7f98bd':'#2e3264','rgba(240,244,255,.7)',3.1);
+ // pine rows
+ for(let k=-4;k<16;k++){const px=k*95-120+(k%2)*30,ps=.55+rnd(k+40)*.25;X.save();X.globalAlpha=.75;snowPine(px,gy-120+rnd(k)*20,ps);X.restore()}
+ glow(540,gy-200,700,o.day?'255,240,200':'255,170,120',.25);
+ // snow ground
+ X.fillStyle=o.day?'#f4f8ff':'#dfe6f6';X.fillRect(-3000,gy-10,8000,3000);X.fillStyle=o.day?'#dfe8f7':'#c3cde6';
+ for(let k=0;k<9;k++){X.beginPath();X.ellipse(-200+k*190,gy+60+(k%3)*70,180,26,0,0,7);X.fill()}
+ // path to the door
+ X.fillStyle=o.day?'#e3ebf8':'#cfd8ee';X.beginPath();X.moveTo(CAB.dx+20,gy);X.lineTo(CAB.dx+150,gy);X.lineTo(CAB.dx+420,2100);X.lineTo(CAB.dx-250,2100);X.fill();
+ // cabin body (logs)
+ const x0=170,x1=910,top=gy-520;X.save();X.beginPath();X.rect(x0,top,x1-x0,520);X.clip();X.fillStyle='#8a5233';X.fillRect(x0,top,x1-x0,520);
+ for(let y=top;y<gy;y+=44){rr(x0-20,y,x1-x0+40,40,20,'#9c603c',4);X.fillStyle='rgba(0,0,0,.12)';X.fillRect(x0,y+30,x1-x0,8)}X.restore();
+ X.lineWidth=8;X.strokeStyle='#151515';X.strokeRect(x0,top,x1-x0,520);
+ for(let y=top+10;y<gy;y+=44){circ(x0-6,y+20,20,'#b5764c',5);circ(x1+6,y+20,20,'#b5764c',5)}
+ // chimney + smoke
+ rr(720,top-260,90,200,6,'#7a4a3a',6);rr(708,top-280,114,36,8,'#5a3a2e',6);rr(704,top-300,122,26,13,'#fbfbff',4);
+ if(o.smoke!==0)for(let i=0;i<7;i++){const ph=(t*.35+i/7)%1;X.save();X.globalAlpha=.55*(1-ph);circ(765+Math.sin(ph*5+i)*40+ph*60,top-310-ph*420,24+ph*50,'#e8e4f0',0);X.restore()}
+ // roof
+ path(()=>{X.moveTo(x0-80,top+10);X.lineTo(540,top-330);X.lineTo(x1+80,top+10);X.closePath()},'#5a3326',8);
+ path(()=>{X.moveTo(x0-90,top+14);X.quadraticCurveTo(x0-60,top-30,x0-20,top-30);X.lineTo(540,top-350);X.lineTo(x1+20,top-30);X.quadraticCurveTo(x1+60,top-30,x1+90,top+14);X.lineTo(540,top-300);X.closePath()},'#fbfbff',6);
+ for(let k=0;k<9;k++){const ix=x0-60+k*((x1-x0+120)/8);X.fillStyle='#e8f2ff';X.beginPath();X.moveTo(ix-10,top+14);X.lineTo(ix+10,top+14);X.lineTo(ix,top+40+((k*7)%3)*16);X.fill()}
+ fairyLights3(x0-70,top+18,540,top-318,-10,t,8);fairyLights3(540,top-318,x1+70,top+18,-10,t+1,8);
+ // attic round window
+ circ(540,top-150,52,'#ffd98a',6);glow(540,top-150,90,'255,200,110',.4);
+ // big window with inside
+ const {wx,wy,ww,wh}=CAB;rr(wx-18,wy-18,ww+36,wh+36,10,'#5a3326',6);
+ X.save();X.beginPath();X.rect(wx,wy,ww,wh);X.clip();const g=X.createLinearGradient(0,wy,0,wy+wh);g.addColorStop(0,o.dark?'#2c3448':'#ffcf86');g.addColorStop(1,o.dark?'#1e2436':'#f59f5a');X.fillStyle=g;X.fillRect(wx,wy,ww,wh);
+ if(!o.dark){X.save();X.translate(wx+ww-60,wy+wh);path(()=>{X.moveTo(-50,0);X.lineTo(0,-170);X.lineTo(50,0);X.closePath()},'#2f7a3a',4);for(let q=0;q<6;q++)circ(-30+((q*37)%60),-30-q*24,7,['#e2353a','#ffd23f','#5ad1ff'][q%3],0);X.restore()}
+ if(o.inside)o.inside(t);X.restore();
+ X.strokeStyle='#5a3326';X.lineWidth=12;X.beginPath();X.moveTo(wx+ww/2,wy);X.lineTo(wx+ww/2,wy+wh);X.moveTo(wx,wy+wh/2);X.lineTo(wx+ww,wy+wh/2);X.stroke();
+ if(!o.dark)glow(wx+ww/2,wy+wh/2,ww,'255,190,110',.35);
+ rr(wx-34,wy+wh+8,ww+68,30,8,'#fbfbff',5); // snowy sill
+ // door
+ const {dx,dy,dw,dh}=CAB,dp=C(o.door||0);rr(dx-14,dy-14,dw+28,dh+14,8,'#5a3326',6);
+ X.save();X.beginPath();X.rect(dx,dy,dw,dh);X.clip();const g2=X.createLinearGradient(0,dy,0,gy);g2.addColorStop(0,'#ffd99a');g2.addColorStop(1,'#e88a4a');X.fillStyle=g2;X.fillRect(dx,dy,dw,dh);X.restore();
+ if(o.doorFn)o.doorFn(t);
+ if(dp<1){const dw2=dw*(1-dp*.82);rr(dx,dy,dw2,dh,4,'#2e5a4a',6);X.save();X.strokeStyle='rgba(0,0,0,.25)';X.lineWidth=5;for(let i=1;i<4;i++){X.beginPath();X.moveTo(dx+dw2*i/4,dy+20);X.lineTo(dx+dw2*i/4,gy-20);X.stroke()}X.restore();circ(dx+dw2-22,dy+dh*.55,8,'#ffd23f',3);
+  X.save();X.strokeStyle='#2f7a3a';X.lineWidth=16;X.beginPath();X.arc(dx+dw2/2,dy+110,34*(1-dp*.5),0,7);X.stroke();circ(dx+dw2/2,dy+144,10,'#e2353a',0);X.restore()}
+ if(dp>0)glow(dx+dw/2,gy-80,320*dp,'255,190,110',.35);
+ rr(dx-40,gy-12,dw+80,26,8,'#fbfbff',4);
+ // lantern by the door
+ rr(dx+dw+30,dy+70,34,52,8,'#2a2a2a',4);circ(dx+dw+47,dy+96,12,'#ffd27a',0);glow(dx+dw+47,dy+96,90,'255,210,120',.5+.15*Math.sin(t*9));
+ // near pines at the edges
+ snowPine(40,gy+40,1.15);snowPine(1050,gy+60,1.25);
+}
+// browser15(t,{fn,url,title}) RETRO DESKTOP look: dark desk + a 2015 laptop seen straight on; the screen (x 140..940, y 520..1200 world) shows an
+// old-OS browser window; draw the page in fn(t) with origin at the page's top-left (page area 760 x 540 at x 160, y 640). Light glare + scanline flicker.
+const BRW={x:160,y:640,w:760,h:540};
+function browser15(t,o={}){X.fillStyle='#2b1d16';X.fillRect(-1000,-1000,3200,4000);
+ for(let k=0;k<14;k++){X.fillStyle=k%2?'rgba(255,255,255,.025)':'rgba(0,0,0,.05)';X.fillRect(-1000,300+k*120,3200,60)}
+ glow(840,300,700,'255,200,140',.18);
+ // desk props: mug, sticky note, lamp light
+ pmug(910,1560,1.1,'#d94a3a');rr(90,1460,150,140,6,'#ffe066',0);
+ // laptop
+ rr(110,470,860,770,40,'#bfc4cc',8);rr(140,500,800,710,14,'#101418',0);
+ path(()=>{X.moveTo(60,1250);X.lineTo(1020,1250);X.lineTo(1080,1420);X.lineTo(0,1420);X.closePath()},'#aeb3bb',8);
+ for(let r=0;r<4;r++)for(let c=0;c<12;c++){rr(100+c*74+r*6,1272+r*34,62,26,5,'#3a3f47',0)}rr(420,1390,240,22,8,'#9aa0a8',0);
+ X.save();X.beginPath();X.rect(140,500,800,710);X.clip();
+ X.fillStyle='#2a6aa8';X.fillRect(140,500,800,710); // desktop wallpaper
+ rr(150,520,780,670,8,'#e9e9ea',4);X.fillStyle='#d1d3d8';X.fillRect(152,522,776,48);
+ circ(180,546,9,'#ff5f57',0);circ(206,546,9,'#febc2e',0);circ(232,546,9,'#28c840',0);
+ rr(270,532,300,34,8,'#f6f6f7',0);txt(o.title||'New Tab',420,549,20,'#333',0,"700 ");
+ rr(162,580,756,44,22,'#fff',3);txt('🔒 '+(o.url||'domains'),190,602,22,'#3a3a3a',0,"500 ",'left');
+ X.save();X.beginPath();X.rect(BRW.x,BRW.y,BRW.w,BRW.h);X.clip();X.translate(BRW.x,BRW.y);X.fillStyle='#fff';X.fillRect(0,0,BRW.w,BRW.h);if(o.fn)o.fn(t);X.restore();
+ X.restore();
+ // glare + flicker
+ X.save();X.globalAlpha=.07+.02*Math.sin(t*40);X.fillStyle='#fff';X.beginPath();X.moveTo(500,500);X.lineTo(700,500);X.lineTo(420,1210);X.lineTo(220,1210);X.fill();X.restore();
+}
+// cursor3(x,y,click 0..1) classic arrow pointer with a click ripple
+function cursor3(x,y,click=0){X.save();X.translate(x,y);if(click>0&&click<1){X.save();X.globalAlpha=1-click;X.strokeStyle='#ffb000';X.lineWidth=6;X.beginPath();X.arc(0,0,20+60*click,0,7);X.stroke();X.restore()}
+ const s=click>0&&click<.3?.85:1;X.scale(s*1.5,s*1.5);path(()=>{X.moveTo(0,0);X.lineTo(0,34);X.lineTo(9,26);X.lineTo(16,41);X.lineTo(22,38);X.lineTo(15,24);X.lineTo(26,24);X.closePath()},'#fff',3);X.restore()}
+// cheque3(x,y,s,{amt,memo,p,rot}) bank cheque sliding/spinning in (p 0..1)
+function cheque3(x,y,s=1,o={}){const p=o.p==null?1:o.p;if(p<=0)return;X.save();X.translate(x,y);X.rotate((o.rot||-.05)+(1-eo(p))*.8);X.scale(s*lerp(.3,1,eo(p)),s*lerp(.3,1,eo(p)));X.globalAlpha=C(p*3);
+ gshadow(0,190,420,.3);rr(-400,-170,800,340,18,'#eaf6ec',7);X.save();X.globalAlpha=.25;for(let k=0;k<12;k++){X.strokeStyle='#7ab88a';X.lineWidth=2;X.beginPath();X.moveTo(-400,-150+k*28);X.bezierCurveTo(-100,-170+k*28,100,-120+k*28,400,-150+k*28);X.stroke()}X.restore();
+ txt('REWARD',-360,-120,30,'#2f6a3f',0,"900 ",'left');txt(o.date||'2015',360,-120,28,'#2f6a3f',0,"700 ",'right');
+ txt('PAY',-360,-40,26,'#555',0,"700 ",'left');X.strokeStyle='#999';X.lineWidth=3;X.beginPath();X.moveTo(-300,-24);X.lineTo(150,-24);X.stroke();txt(o.payee||'the man who bought google.com',-290,-44,26,'#1b1b1f',0,"600 ",'left');
+ rr(170,-80,200,80,12,'#fff',4);txt(o.amt||'$6,006.13',270,-40,o.amtSize||34,'#1b1b1f',0,"900 ");
+ txt(o.memo||'MEMO: thanks!',-360,90,26,'#555',0,"700 ",'left');X.strokeStyle='#1b1b1f';X.lineWidth=4;X.beginPath();X.moveTo(120,110);X.bezierCurveTo(170,60,210,140,260,90);X.bezierCurveTo(290,70,320,110,350,90);X.stroke();
+ X.restore()}
+// leetFlip(x,y,size,from,to,p) a row of characters that flip one by one (scaleY) from `from` to `to` (e.g. '600613' -> 'GOOGLE')
+function leetFlip(x,y,size,from,to,p,o={}){const n=from.length,w=size*.78;X.save();for(let i=0;i<n;i++){const q=C(p*(n*.5+1)-i*.5),ph=q<.5?1-q*2:(q-.5)*2,ch=q<.5?from[i]:to[i];const cx=x+(i-(n-1)/2)*w;
+ X.save();X.translate(cx,y);X.scale(1,Math.max(.04,ph));rr(-w*.45,-size*.62,w*.9,size*1.24,16,q>=.5?(o.bg2||'#ffd23f'):(o.bg||'#ffffff'),6);txt(ch,0,4,size,'#151515',0,"900 ");X.restore()}X.restore()}
