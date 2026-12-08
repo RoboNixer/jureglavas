@@ -5678,3 +5678,109 @@ function phoneWall3(t,o={}){const n=o.n||10,mode=o.mode||'seen',p=o.p==null?1:o.
   else{txt('✅ On my way',-120,8,23,'#151515',0,'900 ','left');txt(em[i]||'🍗',90,24,46,'#000',0,'400 ')}
   X.restore()}
  X.restore()}
+
+// ---------- craft ladder 2026-12-08 18:00 FUN FACT 2 (car on the lift + Christmas film copyright, pipeline/examples/classic_tv/) ----------
+// bwFilm3(t,w,h,{seed}) generic ORIGINAL black-and-white snowy small-town Christmas film frame (church, row houses, lamp, couple walking, falling snow, grain, flicker, scratches), centred at (0,0)
+function bwFilm3(t,w,h,o={}){X.save();X.beginPath();X.rect(-w/2,-h/2,w,h);X.clip();const fl=.92+Math.sin(t*37)*.04+Math.sin(t*13)*.03;
+ const g=X.createLinearGradient(0,-h/2,0,h/2);g.addColorStop(0,`rgb(${40*fl|0},${40*fl|0},${42*fl|0})`);g.addColorStop(1,`rgb(${120*fl|0},${120*fl|0},${122*fl|0})`);X.fillStyle=g;X.fillRect(-w/2,-h/2,w,h);
+ const u=w/400;X.save();X.scale(u,u);const gy=h/2/u-40;
+ X.fillStyle='#5a5a5c';X.beginPath();X.moveTo(-60,gy-170);X.lineTo(-40,gy-250);X.lineTo(-20,gy-170);X.fill();X.fillRect(-70,gy-170,60,120);// steeple
+ const hs=[[-200,90,'#6e6e70'],[-130,70,'#7d7d80'],[10,80,'#727275'],[100,100,'#68686a'],[190,70,'#7a7a7c']];
+ for(const[x,hh,c]of hs){X.fillStyle=c;X.fillRect(x-40,gy-hh,80,hh);X.beginPath();X.moveTo(x-48,gy-hh);X.lineTo(x,gy-hh-36);X.lineTo(x+48,gy-hh);X.fill();
+  X.fillStyle=`rgba(235,235,225,${.75+Math.sin(t*3+x)*.1})`;X.fillRect(x-24,gy-hh+18,16,18);X.fillRect(x+8,gy-hh+18,16,18)}
+ X.fillStyle='#d8d8d8';X.fillRect(-w,gy,w*2,200);X.fillStyle='#3a3a3c';X.fillRect(150,gy-130,6,130);circ(153,gy-134,9,'#f4f4ec',0);glow(153,gy-134,50,'255,255,255',.35);
+ // couple walking in the snow
+ const wx=-120+((t*14)%260);for(const[dx,hc]of[[0,'#202022'],[22,'#2c2c2e']]){X.fillStyle=hc;X.beginPath();X.ellipse(wx+dx,gy-30,9,24,0,0,7);X.fill();circ(wx+dx,gy-62,8,'#bdbdbd',0);X.fillRect(wx+dx-10,gy-74,20,6)}
+ X.restore();X.fillStyle='rgba(255,255,255,.85)';for(let k=0;k<40;k++){const sx=((k*97+t*(18+k%5*6))%w)-w/2,sy=((k*61+t*(40+k%7*8))%h)-h/2;X.fillRect(sx,sy,2.2*u,2.2*u)}
+ for(let k=0;k<60;k++){X.fillStyle=`rgba(${k%2?255:0},${k%2?255:0},${k%2?255:0},.12)`;X.fillRect(((Math.sin(t*90+k*7.1)+1)/2)*w-w/2,((Math.cos(t*77+k*3.3)+1)/2)*h-h/2,2,2)}
+ if(Math.sin(t*5.3)>.6){X.fillStyle='rgba(255,255,255,.25)';X.fillRect(((Math.sin(t*2.1)+1)/2)*w-w/2,-h/2,1.5,h)}
+ const v=X.createRadialGradient(0,0,h*.2,0,0,w*.75);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.6)');X.fillStyle=v;X.fillRect(-w/2,-h/2,w,h);X.restore()}
+// retroTV3(x,y,s,{t,fn,on:0..1,legs,col}) 1970s wood-veneer TV (body 520x380, screen 360x270 at local (-50,-10)), rabbit-ear antenna, dials; fn(t) draws inside the screen at (0,0); y = floor under the legs (legs:1) or the TV's bottom
+function retroTV3(x,y,s=1,o={}){const t=o.t||0,on=o.on==null?1:o.on;X.save();X.translate(x,y);X.scale(s,s);gshadow(0,0,300,.25);if(o.legs!==0){line([[-200,0],[-180,-90]],12,'#3a2414');line([[200,0],[180,-90]],12,'#3a2414');X.translate(0,-90)}
+ line([[40,-380],[-60,-520]],6,'#888');line([[60,-380],[170,-500]],6,'#888');circ(-60,-520,9,'#bbb',4);circ(170,-500,9,'#bbb',4);ell(50,-385,46,20,'#2b2b2b',5);
+ const wg=X.createLinearGradient(-260,0,260,0);wg.addColorStop(0,o.col||'#8a5a32');wg.addColorStop(.5,'#b07a48');wg.addColorStop(1,o.col||'#7a4c28');rr(-260,-380,520,380,30,wg,7);
+ X.strokeStyle='rgba(60,30,10,.25)';X.lineWidth=3;for(let k=0;k<7;k++){X.beginPath();X.moveTo(-250,-350+k*50);X.bezierCurveTo(-100,-360+k*50,60,-330+k*50,250,-345+k*50);X.stroke()}
+ rr(-245,-360,390,340,26,'#1d1d1f',6);X.save();X.translate(-50,-190);X.beginPath();X.roundRect(-180,-135,360,270,40);X.clip();X.fillStyle='#0d0f10';X.fillRect(-180,-135,360,270);
+ if(on>0){X.save();X.scale(1,Math.max(.01,C(on*1.6)));if(o.fn)o.fn(t);X.restore()}
+ const sg=X.createLinearGradient(-180,-135,180,135);sg.addColorStop(0,'rgba(255,255,255,.18)');sg.addColorStop(.4,'rgba(255,255,255,0)');X.fillStyle=sg;X.fillRect(-180,-135,360,270);X.restore();
+ rr(165,-350,80,320,14,'#d9cdb4',5);for(let k=0;k<2;k++){circ(205,-300+k*80,24,'#3a3a3a',5);line([[205,-300+k*80],[205+Math.cos(t*.3+k*2)*16,-300+k*80+Math.sin(t*.3+k*2)*16]],5,'#ddd')}
+ for(let k=0;k<5;k++)line([[180,-150+k*18],[230,-150+k*18]],4,'#8a7f68');circ(205,-55,10,on>0?'#ff5a4a':'#555',3);X.restore()}
+// garage3(t,{lift:0..1,car:(x,y)=>{},snow,dusk}) car-repair workshop on a snowy evening: roll-up door with snow outside (left), pegboard with tools, tyre stack, oil drum,
+// workbench + radio, swinging hanging lamps, calendar 'DEC', concrete floor with oil stain, a 2-post LIFT (posts x 170/910); car(x,y) draws the car at lift height (y = wheels, 1500 - lift*430)
+const GAR3={hz:1500,ly:1520};
+function garage3(t,o={}){const hz=GAR3.hz;const g=X.createLinearGradient(0,-200,0,hz);g.addColorStop(0,'#45566b');g.addColorStop(1,'#6c7d90');X.fillStyle=g;X.fillRect(-3000,-3000,8000,3000+hz);
+ X.fillStyle='rgba(255,255,255,.04)';for(let k=-20;k<30;k++)X.fillRect(k*90,-3000,4,3000+hz);
+ // roll-up door with snowy dusk outside
+ rr(-260,300,420,900,10,'#2b3440',8);X.save();X.beginPath();X.rect(-250,640,400,550);X.clip();const sk=X.createLinearGradient(0,640,0,1190);sk.addColorStop(0,'#2b2f6a');sk.addColorStop(1,'#a77fae');X.fillStyle=sk;X.fillRect(-250,640,400,550);
+ for(let k=0;k<4;k++){X.fillStyle='#1f2347';X.fillRect(-240+k*110,980-k%2*60,90,220);X.fillStyle='#ffd27a';X.fillRect(-220+k*110,1020-k%2*60,22,22)}X.fillStyle='#e9eef8';X.fillRect(-250,1150,400,50);psnowBox(t,-250,640,400,550);X.restore();
+ for(let k=0;k<6;k++){rr(-250,310+k*55,400,50,4,'#9aa7b6',3)}
+ // pegboard with tools
+ rr(250,330,560,330,12,'#c9a46a',6);X.fillStyle='rgba(80,50,20,.35)';for(let i=0;i<14;i++)for(let j=0;j<8;j++)X.fillRect(270+i*39,350+j*38,5,5);
+ for(let k=0;k<6;k++){const tx=300+k*85,sw=Math.sin(t*1.2+k)*.05;X.save();X.translate(tx,370);X.rotate(sw);line([[0,0],[0,170-k%3*30]],12,['#d23b3b','#3a6ea5','#999','#e0a020','#555','#2a9d8f'][k]);circ(0,0,10,'#444',3);X.restore()}
+ X.save();X.translate(720,480);X.rotate(-.3);rr(-20,-90,40,180,8,'#f2c14e',4);X.restore();
+ // calendar
+ rr(860,360,150,190,8,'#fff',5);rr(860,360,150,50,8,'#c1121f',0);txt('DEC',935,386,30,'#fff',0,'900 ');txt('24',935,470,64,'#151515',0,'900 ');
+ // workbench + radio (right back)
+ rr(820,1240,320,30,6,'#7a5232',6);rr(840,1270,20,230,4,'#5e3e24',4);rr(1100,1270,20,230,4,'#5e3e24',4);rr(880,1150,150,90,14,'#c0392b',5);circ(920,1195,26,'#2b2b2b',4);rr(960,1170,50,12,4,'#ffd166',0);
+ for(let k=0;k<3;k++){const n=(t*1.3+k/3)%1;X.globalAlpha=1-n;txt('♪',990+n*60,1120-n*120,34,'#fff',0,'900 ');X.globalAlpha=1}
+ // tyre stack left front + oil drum
+ for(let k=0;k<4;k++){ell(-40,1460-k*70,120,40,'#1d1d1f',6);ell(-40,1460-k*70,50,16,'#3a3a3c',3)}
+ rr(140,1240,130,260,14,'#2a6f97',6);rr(140,1300,130,16,0,'#1e5070',0);rr(140,1420,130,16,0,'#1e5070',0);
+ // floor
+ const fg=X.createLinearGradient(0,hz,0,2100);fg.addColorStop(0,'#8e959c');fg.addColorStop(1,'#5f666d');X.fillStyle=fg;X.fillRect(-3000,hz,8000,3000);
+ X.fillStyle='rgba(20,20,30,.25)';X.beginPath();X.ellipse(560,1640,260,40,0,0,7);X.fill();line([[-3000,hz],[5000,hz]],6,'#4a525a');
+ X.strokeStyle='#e9c46a';X.lineWidth=10;X.setLineDash([40,30]);X.beginPath();X.moveTo(170,1900);X.lineTo(250,hz+10);X.moveTo(910,1900);X.lineTo(830,hz+10);X.stroke();X.setLineDash([]);
+ // lift posts + car
+ const lift=o.lift||0,cy=GAR3.ly-lift*430;
+ for(const px of[150,930]){rr(px-30,560,60,980,8,'#d64545',6);rr(px-50,1520,100,30,6,'#9b2c2c',5);rr(px-34,cy-150,68,60,8,'#f2c14e',5)}
+ line([[150,cy-120],[350,cy-120]],22,'#444');line([[930,cy-120],[730,cy-120]],22,'#444');
+ if(o.car)o.car(540,cy);
+ // hanging lamps (front, swinging)
+ for(const[lx,ph]of[[300,0],[780,1.7]]){const a=Math.sin(t*1.4+ph)*.08;X.save();X.translate(lx,-200);X.rotate(a);line([[0,0],[0,520]],5,'#222');path(()=>{X.moveTo(-70,600);X.lineTo(-30,520);X.lineTo(30,520);X.lineTo(70,600);X.closePath()},'#2f3e46',6);ell(0,602,50,12,'#fff3c4',0);X.restore();glow(lx+Math.sin(a)*600,420,260,'255,236,170',.35)}
+ if(o.dusk)glow(-50,900,400,'190,150,255',.25)}
+function psnowBox(t,x,y,w,h){X.fillStyle='rgba(255,255,255,.9)';for(let k=0;k<26;k++){const sx=x+((k*83+Math.sin(t+k)*20+t*12)%w+w)%w,sy=y+((k*57+t*(60+k%5*15))%h);circ(sx,sy,3+k%3,'#fff',0)}}
+// loadedCar3(x,y,s,{t,col,tag,wob}) family car side view (pcar) with a roof rack of wrapped presents + a mini Christmas tree that wobble; tag = red paper tag hanging from the mirror
+function loadedCar3(x,y,s=1,o={}){const t=o.t||0,w=(o.wob||0)*Math.sin(t*11);pcar(x,y,s,{t,col:o.col||'#2a9d8f',col2:o.col2||'#1f776d'});X.save();X.translate(x,y-478*s);X.scale(s,s);
+ line([[-230,0],[230,0]],12,'#333');const P=[[-170,-70,120,70,'#e63946','#ffd166'],[-40,-90,130,90,'#457b9d','#f1faee'],[90,-60,110,60,'#f4a261','#2a9d8f'],[-120,-140,100,50,'#8338ec','#ffbe0b']];
+ P.forEach(([px,py,pw,ph,c,r],i)=>{X.save();X.translate(px+pw/2,py+ph);X.rotate(w*.04*(i%2?1:-1)+(i===3?.06:0));rr(-pw/2,-ph,pw,ph,6,c,5);X.fillStyle=r;X.fillRect(-7,-ph,14,ph);X.fillRect(-pw/2,-ph/2-7,pw,14);
+  X.strokeStyle=r;X.lineWidth=6;X.beginPath();X.ellipse(-14,-ph-10,14,9,-.5,0,7);X.ellipse(14,-ph-10,14,9,.5,0,7);X.stroke();X.restore()});
+ X.save();X.translate(170,-12);X.rotate(w*.06);rr(-10,-30,20,30,3,'#6b3e1f',4);for(let k=0;k<3;k++)path(()=>{X.moveTo(-60+k*12,-30-k*45);X.lineTo(0,-110-k*45);X.lineTo(60-k*12,-30-k*45);X.closePath()},'#2d6a4f',5);
+ for(let k=0;k<5;k++)circ(Math.sin(k*2.3)*30,-50-k*22,6,['#ffd166','#e63946','#fff'][k%3],0);path(()=>{for(let k=0;k<10;k++){const a=-Math.PI/2+k*Math.PI/5,r=k%2?8:18;X.lineTo(Math.cos(a)*r,-215+Math.sin(a)*r)}X.closePath()},'#ffd166',3);X.restore();
+ X.restore();if(o.tag){X.save();X.translate(x+180*s,y-300*s);X.rotate(Math.sin(t*2.2)*.15);line([[0,0],[0,60*s]],3,'#333');X.translate(0,60*s);rr(-110*s,0,220*s,90*s,10*s,'#e63946',4);txt(o.tag,0,45*s,30*s,'#fff',0,'900 ');X.restore()}}
+// renewForm3(x,y,s,{stamp:0..1,title,rot}) 1970s official form: 'COPYRIGHT RENEWAL', typed fields, EMPTY signature line, optional 'NOT RENEWED' stamp thump
+function renewForm3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);gshadow(0,250,230,.25);rr(-220,-290,440,580,6,'#f7f1dc',6);
+ txt(o.title||'COPYRIGHT',0,-240,40,'#151515',0,"900 ");txt('RENEWAL · FORM R',0,-195,26,'#444',0,"800 ");line([[-180,-165],[180,-165]],4,'#151515');
+ const F=['Title:  ✓','Year:  1946','Owner:  ✓','Due:  1974'];F.forEach((f,i)=>{txt(f,-170,-120+i*58,26,'#333',0,"700 'Courier New',",'left');line([[-170,-98+i*58],[170,-98+i*58]],2,'rgba(0,0,0,.3)')});
+ txt('Signature:',-170,150,26,'#333',0,"800 ",'left');line([[-170,200],[170,200]],4,'#151515');txt('?',140,170,44,'#e63946',0,'900 ');
+ if(o.stamp>0){const p=C(o.stamp);X.save();X.translate(0,40);X.rotate(-.22);X.scale(lerp(2.2,1,eo(p)),lerp(2.2,1,eo(p)));X.globalAlpha=C(p*2)*.9;X.strokeStyle='#d62828';X.lineWidth=10;X.strokeRect(-190,-50,380,100);txt('NOT RENEWED',0,2,52,'#d62828',0,"900 ");X.restore()}X.restore()}
+// office74(t,{chair}) 1974 office: olive wallpaper, venetian-blind window onto a city, wall clock, '1974' calendar, filing cabinet, desk front (top edge y 1330) with rotary phone that rings (o.ring) and an empty swivel chair that spins
+function office74(t,o={}){proom(t,{hz:1330,wall:'#6f7a4a',wall2:'#59633a',floor:'#7a5a3a',floor2:'#5a4028'});
+ rr(560,330,400,470,10,'#e8e2c8',8);X.save();X.beginPath();X.rect(575,345,370,440);X.clip();const sg=X.createLinearGradient(0,345,0,785);sg.addColorStop(0,'#f2b880');sg.addColorStop(1,'#ffe3b3');X.fillStyle=sg;X.fillRect(575,345,370,440);
+ for(let k=0;k<6;k++){X.fillStyle='#b08a6a';X.fillRect(585+k*62,560-((k*37)%120),50,240+((k*37)%120))}for(let k=0;k<11;k++){X.fillStyle='rgba(240,232,210,.85)';X.fillRect(575,350+k*40,370,18)}X.restore();
+ circ(300,480,90,'#f4efe0',8);for(let k=0;k<12;k++){const a=k*Math.PI/6;line([[300+Math.cos(a)*72,480+Math.sin(a)*72],[300+Math.cos(a)*80,480+Math.sin(a)*80]],4,'#333')}line([[300,480],[300+Math.cos(t*.6-1.6)*55,480+Math.sin(t*.6-1.6)*55]],6,'#151515');line([[300,480],[300+Math.cos(t*6)*70,480+Math.sin(t*6)*70]],3,'#c1121f');
+ rr(120,640,200,240,6,'#fff',5);rr(120,640,200,56,6,'#2a6f97',0);txt('1974',220,668,36,'#fff',0,'900 ');txt('JAN',220,760,52,'#151515',0,'900 ');
+ rr(-60,760,170,570,8,'#8d99ae',7);for(let k=0;k<3;k++){rr(-45,790+k*180,140,150,6,'#a5b0c2',4);rr(0,850+k*180,50,14,6,'#555',0)}
+ const ca=o.chair==null?t*2.2:o.chair;X.save();X.translate(820,1370);line([[0,0],[0,130]],14,'#333');for(let k=0;k<5;k++){const a=k*1.2566+ca*.3;line([[0,130],[Math.cos(a)*90,130+Math.sin(a)*20]],10,'#333')}
+ X.scale(Math.cos(ca)>0?1:-1,1);rr(-110,-60,220,70,26,'#7b2d26',6);rr(-100*Math.abs(Math.cos(ca))-10,-330,200*Math.abs(Math.cos(ca))+20,280,40,'#8b3a30',6);X.restore();
+ // desk (front)
+ rr(-100,1330,1300,90,6,'#6b4423',8);rr(-100,1420,1300,700,0,'#5a381c',0);X.fillStyle='rgba(255,255,255,.06)';X.fillRect(-100,1340,1300,14);
+ const rg=o.ring?Math.sin(t*40)*4:0;X.save();X.translate(230+rg,1300);ell(0,0,110,40,'#2b2b2b',6);rr(-100,-60,200,60,20,'#1f1f1f',5);circ(0,-20,36,'#e0d6c0',4);for(let k=0;k<10;k++){circ(Math.cos(k*.6)*24,-20+Math.sin(k*.6)*24,4,'#333',0)}
+ X.translate(0,-70-(o.ring?Math.abs(Math.sin(t*20))*10:0));rr(-130,-26,260,40,20,'#1f1f1f',6);X.restore();
+ if(o.ring){for(let k=0;k<2;k++){X.globalAlpha=.7;X.strokeStyle='#fff';X.lineWidth=6;X.beginPath();X.arc(230,1210,70+k*30+(t*80)%30,-2.6,-.5);X.stroke();X.globalAlpha=1}}
+ rr(840,1250,120,90,10,'#c8b98f',5);X.fillStyle='rgba(255,255,255,.6)';for(let k=0;k<3;k++){X.beginPath();X.moveTo(870+k*25,1240);X.quadraticCurveTo(860+k*25,1200,875+k*25,1170+Math.sin(t*3+k)*6);X.strokeStyle='rgba(255,255,255,.5)';X.lineWidth=5;X.stroke()}}
+// tvGuide3(x,y,s,{fill:n cells,title,sub,p}) Christmas TV-listings magazine page: masthead, 8 channel rows (number badge + time + show); rows < fill show the SAME film title in bold red with a star
+function tvGuide3(x,y,s=1,o={}){const ti=o.title||'THE FILM ⭐';X.save();X.translate(x,y);X.scale(s,s);gshadow(0,560,420,.3);rr(-380,-560,760,1120,10,'#fbf6e6',7);
+ rr(-380,-560,760,170,10,'#c1121f',0);txt('TV WEEK',0,-505,78,'#fff8e1',0,"900 ");txt(o.sub||'CHRISTMAS EVE · 1980s',0,-430,30,'#ffe9a8',0,"800 ");
+ const shows=['News','Cartoons','Game show','Weather','Carols live','Sports','Cooking','Talk show'];const ch=[2,4,5,7,9,11,13,26];
+ for(let i=0;i<8;i++){const ry=-340+i*108;line([[-350,ry+50],[350,ry+50]],2,'rgba(0,0,0,.18)');circ(-310,ry,34,'#1d3557',0);txt(String(ch[i]),-310,ry+2,34,'#fff',0,"900 ");
+  txt(['6:00','7:30','8:00','8:30','9:00','9:30','10:00','11:00'][i],-230,ry,28,'#555',0,"800 ",'left');
+  const f=C((o.fill||0)-i);if(f>0){X.save();X.translate(110,ry);X.scale(lerp(1.8,1,eo(f)),lerp(1.8,1,eo(f)));X.globalAlpha=C(f*2);rr(-210,-36,420,72,10,'#fff0b3',0);txt(ti,0,2,38,'#c1121f',0,"900 ");X.restore()}
+  else txt(shows[i],-100,ry,32,'#222',0,"700 ",'left')}X.restore()}
+// tvWall3(t,{fn,crowd:fn,p}) electronics shop window at night: brick facade, neon 'TV & RADIO' sign (flicker), big window x 140..940 y 420..1330 with 3x3 retro TVs on shelves all showing fn, glass reflections, snowy pavement (y 1450), snow; crowd(t) draws passers-by in front
+function tvWall3(t,o={}){psky('#141a3a','#2a3168','#4a3f78',1450);X.fillStyle='#5a2e2a';X.fillRect(-3000,200,8000,1250);X.fillStyle='rgba(0,0,0,.14)';for(let j=0;j<40;j++)for(let i=-10;i<40;i++)X.fillRect(i*80+(j%2)*40,200+j*34,76,4);
+ const nf=Math.sin(t*23)>-.85?1:.3;rr(240,230,600,130,30,'#151515',6);txt('TV & RADIO',540,298,78,`rgba(255,${120*nf+80|0},${200*nf|0},${nf})`,0,"900 ");glow(540,295,380,'255,90,180',.35*nf);
+ rr(110,400,860,960,12,'#2b2b2b',10);X.save();X.beginPath();X.rect(130,420,820,920);X.clip();X.fillStyle='#1b1520';X.fillRect(130,420,820,920);
+ for(let r=0;r<3;r++){rr(130,700+r*300,820,24,0,'#6b4423',0);for(let c=0;c<3;c++){const tx=270+c*270,ty=690+r*300;retroTV3(tx,ty,.42,{t:t+c*.3+r,fn:o.fn,legs:0,col:['#8a5a32','#5d4037','#a0522d'][(r+c)%3]});glow(tx-20,ty-80,180,'200,210,255',.18)}}
+ X.globalAlpha=.12;X.fillStyle='#fff';X.beginPath();X.moveTo(200,420);X.lineTo(330,420);X.lineTo(160,1340);X.lineTo(130,1340);X.fill();X.beginPath();X.moveTo(700,420);X.lineTo(760,420);X.lineTo(560,1340);X.lineTo(520,1340);X.fill();X.globalAlpha=1;X.restore();
+ const pg=X.createLinearGradient(0,1360,0,2000);pg.addColorStop(0,'#cfd6e6');pg.addColorStop(1,'#8f98ae');X.fillStyle=pg;X.fillRect(-3000,1360,8000,1000);X.fillStyle='rgba(180,190,255,.25)';X.fillRect(130,1360,820,80);
+ if(o.crowd)o.crowd(t);psnow(t,.6,70)}
