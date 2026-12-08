@@ -2531,7 +2531,7 @@ function matchStrike3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.s
 // kitchenIn3(t,{outside:fn,warm,clock:[h,m]})  INTERIOR kitchen: big window (x 250..830, y 380..980) onto the snowy garden; outside(fn) draws feeder/birds behind the glass; table top at y 1500
 // sm o.hair='pigtails' = two bunches with bobbles (hairc, tiec)
 function robin3(x,y,s,o={}){const t=o.t||0,sp=o.sp||'robin',OUT='#151515';
- const C3={robin:['#8a6648','#e8622a','#6d4f37'],tit:['#8bb04a','#f2d23c','#3f7fd0'],sparrow:['#a07a50','#d9c3a0','#7d6a5a']}[sp];
+ const C3={robin:['#8a6648','#e8622a','#6d4f37'],tit:['#8bb04a','#f2d23c','#3f7fd0'],sparrow:['#a07a50','#d9c3a0','#7d6a5a'],chick:['#9aa0a8','#f3e2c6','#5d636c']}[sp];
  const hop=o.hop!=null?Math.abs(Math.sin(o.hop*7))*38:0,fl=o.flip?-1:1;
  X.save();X.translate(x,y-hop);X.scale(s*fl,s);X.lineJoin='round';X.lineCap='round';
  line([[-14,0],[-10,-34]],6,'#d08a3a');line([[14,0],[10,-34]],6,'#d08a3a');line([[-24,0],[-4,0]],5,'#d08a3a');line([[4,0],[24,0]],5,'#d08a3a');
@@ -2545,7 +2545,8 @@ function robin3(x,y,s,o={}){const t=o.t||0,sp=o.sp||'robin',OUT='#151515';
  // wing
  const fw=o.flap!=null?Math.sin(o.flap*30)*.9:0;X.save();X.translate(-12,-92);X.rotate(-.25-fw);ell(-6,14,40,24,C3[2],6,-.3);X.restore();
  // head
- const hy=-150,hx=o.back?0:14;circ(hx,hy,42,o.back?C3[0]:(sp=='tit'?'#ffffff':C3[0]),7);
+ const hy=-150,hx=o.back?0:14;circ(hx,hy,42,o.back?(sp=='chick'?'#151515':C3[0]):((sp=='tit'||sp=='chick')?'#ffffff':C3[0]),7);
+ if(sp=='chick'&&!o.back){X.save();X.beginPath();X.arc(hx,hy,42,0,7);X.clip();X.fillStyle='#151515';X.fillRect(hx-50,hy-60,100,42);X.beginPath();X.ellipse(hx+24,hy+40,30,22,0,0,7);X.fill();X.restore();X.lineWidth=7;X.strokeStyle=OUT;X.beginPath();X.arc(hx,hy,42,0,7);X.stroke()}
  if(sp=='tit'&&!o.back){X.save();X.beginPath();X.arc(hx,hy,42,0,7);X.clip();X.fillStyle=C3[2];X.fillRect(hx-50,hy-60,100,38);X.fillStyle='#1d2433';X.fillRect(hx-6,hy+8,60,10);X.restore();X.lineWidth=7;X.strokeStyle=OUT;X.beginPath();X.arc(hx,hy,42,0,7);X.stroke()}
  if(sp=='robin'&&!o.back){X.save();X.beginPath();X.arc(hx,hy,42,0,7);X.clip();X.fillStyle=C3[1];X.beginPath();X.ellipse(hx+22,hy+26,34,30,0,0,7);X.fill();X.restore();X.lineWidth=7;X.strokeStyle=OUT;X.beginPath();X.arc(hx,hy,42,0,7);X.stroke()}
  if(o.back){ if(o.peek){X.fillStyle='#fff';X.beginPath();X.arc(hx+30,hy-6,11,0,7);X.fill();X.strokeStyle=OUT;X.lineWidth=4;X.stroke();X.fillStyle=OUT;X.beginPath();X.arc(hx+33,hy-6,5,0,7);X.fill()} }
@@ -2554,7 +2555,7 @@ function robin3(x,y,s,o={}){const t=o.t||0,sp=o.sp||'robin',OUT='#151515';
   path(()=>{X.moveTo(hx+36,hy-2);X.lineTo(hx+66,hy+8);X.lineTo(hx+36,hy+16);X.closePath()},'#f2a33a',5);
   // eyes
   const lk=o.look||[0,0];for(const ex of[hx-6,hx+22]){X.fillStyle='#fff';X.beginPath();X.arc(ex,hy-10,14,0,7);X.fill();X.strokeStyle=OUT;X.lineWidth=4;X.stroke();X.fillStyle=OUT;X.beginPath();X.arc(ex+lk[0]*6,hy-10+lk[1]*6,6.5,0,7);X.fill();
-   const lid=o.lid!=null?o.lid:(o.mood=='sad'?.45:o.mood=='mad'?.35:0);if(lid>0){X.fillStyle=C3[0];if(sp=='tit')X.fillStyle='#ffffff';X.beginPath();X.arc(ex,hy-10,15,Math.PI,0);X.lineTo(ex+15,hy-10-15+lid*30);X.lineTo(ex-15,hy-10-15+lid*30);X.closePath();X.fill();line([[ex-15,hy-25+lid*30],[ex+15,hy-25+lid*30]],4,OUT)}}
+   const lid=o.lid!=null?o.lid:(o.mood=='sad'?.45:o.mood=='mad'?.35:0);if(lid>0){X.fillStyle=C3[0];if(sp=='tit'||sp=='chick')X.fillStyle='#ffffff';X.beginPath();X.arc(ex,hy-10,15,Math.PI,0);X.lineTo(ex+15,hy-10-15+lid*30);X.lineTo(ex-15,hy-10-15+lid*30);X.closePath();X.fill();line([[ex-15,hy-25+lid*30],[ex+15,hy-25+lid*30]],4,OUT)}}
   if(o.mood=='mad'){line([[hx-22,hy-36],[hx+4,hy-26]],7,OUT);line([[hx+10,hy-26],[hx+36,hy-36]],7,OUT)}
   if(o.mood=='sad'){line([[hx-20,hy-26],[hx+2,hy-34]],6,OUT);line([[hx+14,hy-34],[hx+36,hy-26]],6,OUT)}
   if(o.mood=='happy'){X.strokeStyle='rgba(240,90,90,.5)';X.lineWidth=0;X.fillStyle='rgba(255,120,140,.45)';X.beginPath();X.ellipse(hx+30,hy+14,10,6,0,0,7);X.fill()}
@@ -5606,3 +5607,34 @@ function backGarden3(t,o={}){const fr=C(o.frost??1),dk=C(o.dusk||0),hz=1330,gone
  // frost sparkle in the air
  if(fr>.5){X.save();for(let k=0;k<30;k++){const sx=(rnd(k+40)*1100+t*12)%1100,sy=300+rnd(k+41)*1200;X.globalAlpha=.4+.4*Math.sin(t*3+k);circ(sx,sy,2.5,'#ffffff',0)}X.restore()}
 }
+
+// ---- School-trip kit (2026-12-08 10:00 FUN FACT chickadee, pipeline/examples/chickadee_doc/) ----
+// coach3(x,y,s,{t,drive,sign,kids,wave,door,exhaust}) yellow school coach, (x,y) = road point under its middle, faces right; kids = number of waving kids in the windows (0..6);
+// drive = wheel spin speed (0 parked); exhaust 0..1 puffs at the back. sign = destination board text.
+function coach3(x,y,s=1,o={}){const t=o.t||0,op=o.door||0,nk=o.kids??6;X.save();X.translate(x,y);X.scale(s,s);
+ X.fillStyle='rgba(0,0,0,.22)';X.beginPath();X.ellipse(0,10,920,42,0,0,7);X.fill();
+ if(o.exhaust){for(let k=0;k<5;k++){const u=(t*1.4+k/5)%1;X.globalAlpha=(1-u)*.5*o.exhaust;circ(-930-u*220,-110-u*60,24+u*50,'#d7dde6',0);}X.globalAlpha=1;}
+ rr(-900,-760,1800,680,60,'#f6c22c',9);rr(-900,-300,1800,70,0,'#151515',0);rr(-900,-760,1800,70,50,'#ffe07a',0);
+ txt('SCHOOL TRIP',-300,-264,44,'#ffe07a',0,'900 ');
+ for(let k=0;k<6;k++){const wx=-820+k*250;if(k==4)continue;rr(wx,-660,210,250,22,'#cfe9f7',6);
+  const ki=k>4?k-1:k;if(ki<nk){const sk=['#f6dcc4','#8d5a3b','#f2c9a0','#c08457','#ffffff'][ki%5],jc=['#e8483b','#2f7ae0','#2bb673','#9a3ac8','#e8a33a'][ki%5];
+   X.save();X.beginPath();X.roundRect(wx,-660,210,250,22);X.clip();rr(wx+40,-500,130,140,40,jc,5);circ(wx+105,-545+Math.sin(t*6+k)*4,52,sk,6);
+   X.fillStyle='#151515';circ(wx+88,-552,7,'#151515',0);circ(wx+122,-552,7,'#151515',0);X.lineWidth=5;X.strokeStyle='#151515';X.beginPath();X.arc(wx+105,-530,16,.15,Math.PI-.15);X.stroke();
+   if(o.wave!==0){const a=Math.sin(t*9+k*1.3)*.5;X.save();X.translate(wx+170,-520);X.rotate(-.6+a);line([[0,0],[0,-90]],10,'#151515');circ(0,-96,16,'#151515',0);X.restore();}
+   X.restore();}
+  line([[wx+30,-630],[wx+80,-480]],10,'rgba(255,255,255,.6)')}
+ const dx=180,dw=220;rr(dx-8,-668,dw+16,590,14,'#3a3a44',6);for(const sd of[0,1]){const w=dw/2*(1-op*.82),px=sd?dx+dw-w:dx;X.save();X.globalAlpha=.85;rr(px,-660,w,575,8,'#cfe9f7',5);X.restore()}
+ rr(700,-660,170,260,30,'#cfe9f7',6);circ(860,-180,30,'#fff3b0',5);circ(-880,-180,26,'#e8483b',5);
+ rr(-260,-740,640,60,14,'#151515',0);txt(o.sign||'SCIENCE MUSEUM',60,-708,34,'#ffd23f',0,'800 ');
+ const sp=(o.drive||0)*t*6;for(const wx of[-580,560]){circ(wx,-70,98,'#1b1b1f',0);X.save();X.translate(wx,-70);X.rotate(sp);circ(0,0,46,'#9aa0aa',6);line([[-40,0],[40,0]],8,'#5a5f68');X.restore()}
+ X.restore()}
+// tripSlip3(x,y,s,{rot,signed:0..1,crumple,stamp}) school-trip permission slip; (x,y) = centre. signed draws the signature stroke progressively, stamp = big red 'NOT SIGNED'.
+function tripSlip3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);X.globalAlpha=.2;ell(8,200,170,16,'#000',0);X.globalAlpha=1;
+ rr(-160,-210,320,410,8,'#fffdf5',7);rr(-130,-180,260,46,6,'#2f5fb0',0);txt('SCHOOL TRIP',0,-157,28,'#fff',0,'900 ');
+ txt('🦕',0,-90,64,'#111',0,'400 ');txt('MUSEUM',0,-30,36,'#2f5fb0',0,'900 ');txt('MON 9:00',0,10,26,'#151515',0,'800 ');
+ X.fillStyle='rgba(0,0,0,.25)';for(let k=0;k<2;k++)X.fillRect(-120,46+k*16,240-k*60,6);
+ txt('Parent signature:',-40,106,20,'#555',0,'700 ');line([[-130,160],[130,160]],4,'#888');
+ const sg=C(o.signed||0);if(sg>0){X.save();X.beginPath();X.rect(-130,100,260*sg,70);X.clip();X.strokeStyle='#1f3fa0';X.lineWidth=6;X.lineCap='round';X.beginPath();X.moveTo(-110,150);for(let k=0;k<=24;k++){const u=k/24;X.lineTo(-110+u*220,150-Math.sin(u*14)*14-u*10)}X.stroke();X.restore();if(sg>=1){circ(120,-170,30,'#2bb673',4);txt('✓',120,-168,36,'#fff',0,'900 ')}}
+ if(o.crumple){X.save();X.globalAlpha=.25;X.strokeStyle='#8a7a6a';X.lineWidth=3;for(const l of[[[-160,-60],[-20,-110],[160,-40]],[[-160,80],[40,30],[160,110]]]){X.beginPath();l.forEach((p,i)=>i?X.lineTo(...p):X.moveTo(...p));X.stroke()}X.restore()}
+ if(o.stamp>0){const k=sp(C(o.stamp)*1.5,12,.45);X.save();X.rotate(-.22);X.scale(k,k);X.globalAlpha=.9;X.strokeStyle='#d62e2e';X.lineWidth=9;X.strokeRect(-150,90,300,80);txt('NOT SIGNED',0,132,42,'#d62e2e',0,'900 ');X.restore()}
+ X.restore()}
