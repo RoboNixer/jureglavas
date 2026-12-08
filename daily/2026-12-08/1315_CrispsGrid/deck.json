@@ -1,0 +1,8 @@
+{"slides":[
+ {"type":"hero","img":"img/s2000.jpg","pos":"50% 50%","chip":"Memopai = your reminder in WhatsApp","title":"10 relatives. *10 bags of crisps* 🥔","stickers":[["🦃 Turkey: 0",70,90,"y"]]},
+ {"type":"chatcard","img":"img/s2003.jpg","pos":"50% 55%","blur":6,"title":"Text it *once* 💬","me":"Sat 10:00 remind the family: bring your dish for Christmas lunch 🍗","reply":"✅ Got it! I'll remind all 10 · Sat 10:00","when":"Saturday · 10:00","ping":"🍗 Bring your dish"},
+ {"type":"hero","img":"img/s2002.jpg","pos":"50% 20%","at":"top","title":"*10 phones* ping ⏰"},
+ {"type":"hero","img":"img/s2001.jpg","pos":"50% 80%","title":"Turkey on the table ✅"},
+ {"type":"duo","img_a":"img/s2000.jpg","pos_a":"50% 50%","img_b":"img/s2001.jpg","pos_b":"50% 50%","la":"Family chat: 10 × crisps 😩","lb":"Memopai: 10 reminders 😌"},
+ {"type":"endv","img":"img/s2001.jpg","pos":"50% 50%","title":"Remind *up to 10 people* 🎄","button":"memopai.com"}
+]}
