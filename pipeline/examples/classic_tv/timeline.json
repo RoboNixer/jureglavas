@@ -1,0 +1,75 @@
+{
+ "total": 40.36,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.339,
+   "text": "Mum! Our car's stuck up on the lift... with all of Gran's presents!",
+   "tag": "h1",
+   "voice": "kid_s"
+  },
+  {
+   "t0": 4.539,
+   "t1": 7.971,
+   "text": "You forgot the car's yearly check. Now it's off the road till January.",
+   "tag": "f1",
+   "voice": "her"
+  },
+  {
+   "t0": 8.271,
+   "t1": 14.712,
+   "text": "Forgetting isn't always a disaster. In 1974, someone forgot to renew a Christmas film's copyright.",
+   "tag": "b1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.872,
+   "t1": 19.23,
+   "text": "It had lost money in cinemas. Now, any TV channel could show it without paying a cent.",
+   "tag": "b2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.39,
+   "t1": 22.477,
+   "text": "So they did. Every Christmas. Until it was a classic.",
+   "tag": "b3",
+   "voice": "her"
+  },
+  {
+   "t0": 22.777,
+   "t1": 24.566,
+   "text": "Your car? Not a classic.",
+   "tag": "j1",
+   "voice": "her"
+  },
+  {
+   "t0": 24.866,
+   "t1": 28.358,
+   "text": "This year, one text to Memopai, your reminder friend in WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 28.558,
+   "t1": 31.103,
+   "text": "1 November, it pings. You book the check.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 31.453,
+   "t1": 35.29,
+   "text": "Christmas Eve, you're at Gran's... watching that film. Again.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 35.59,
+   "t1": 38.76,
+   "text": "Don't leave Christmas to luck. Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
