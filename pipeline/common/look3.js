@@ -5784,3 +5784,42 @@ function tvWall3(t,o={}){psky('#141a3a','#2a3168','#4a3f78',1450);X.fillStyle='#
  X.globalAlpha=.12;X.fillStyle='#fff';X.beginPath();X.moveTo(200,420);X.lineTo(330,420);X.lineTo(160,1340);X.lineTo(130,1340);X.fill();X.beginPath();X.moveTo(700,420);X.lineTo(760,420);X.lineTo(560,1340);X.lineTo(520,1340);X.fill();X.globalAlpha=1;X.restore();
  const pg=X.createLinearGradient(0,1360,0,2000);pg.addColorStop(0,'#cfd6e6');pg.addColorStop(1,'#8f98ae');X.fillStyle=pg;X.fillRect(-3000,1360,8000,1000);X.fillStyle='rgba(180,190,255,.25)';X.fillRect(130,1360,820,80);
  if(o.crowd)o.crowd(t);psnow(t,.6,70)}
+
+// ---------- craft ladder 2026-12-08 22:00 (locker_kinetic): parcel locker + walking parcel ----------
+// parcelLocker3(x,y,s,{t,open:[col,row],p:0..1 door swing,screen:'text',blink,snow}) teal street parcel locker, feet at (x,y), ~600*s wide, ~900*s tall
+//  3 columns x 5 rows of doors (col 0..2, row 0..4); the middle column rows 1-2 hold the screen + keypad. LOCKER3.door(c,r) gives a door's local rect.
+const LOCKER3={door:(c,r)=>[-262+c*180,-790+r*152,164,140]};
+function parcelLocker3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);
+ X.globalAlpha=.25;ell(0,6,320,26,'#000',0);X.globalAlpha=1;
+ rr(-285,-820,570,826,20,'#1f8a7a',7);X.fillStyle='rgba(255,255,255,.08)';X.fillRect(-270,-805,40,800);
+ rr(-310,-900,620,88,22,'#16695d',7);txt('PARCEL LOCKER 📦',0,-856,40,'#fff',0,'900 ');
+ if(o.snow!==0){rr(-318,-918,636,26,13,'#f4f8ff',0);for(let k=0;k<5;k++){X.fillStyle='#f4f8ff';X.beginPath();X.arc(-260+k*130,-893,16,0,Math.PI);X.fill()}}
+ const op=o.open||[-1,-1],pp=C(o.p||0);
+ for(let c=0;c<3;c++)for(let r=0;r<5;r++){if(c==1&&(r==1||r==2))continue;const[dx,dy,w,h]=LOCKER3.door(c,r);
+  if(op[0]==c&&op[1]==r&&pp>0){rr(dx,dy,w,h,8,'#10161c',5);if(o.inside)o.inside(dx+w/2,dy+h);
+   const dw=w*(1-pp*.82);X.save();X.beginPath();X.moveTo(dx,dy);X.lineTo(dx-dw*.35*pp,dy-10*pp);X.lineTo(dx-dw*.35*pp,dy+h+10*pp);X.lineTo(dx,dy+h);X.closePath();X.fillStyle='#e9eef2';X.fill();X.lineWidth=5;X.strokeStyle='#151515';X.stroke();X.restore();continue}
+  rr(dx,dy,w,h,8,'#e3e9ee',5);rr(dx+w-34,dy+h/2-18,12,36,5,'#9aa6b0',0);txt(String(c*5+r+1),dx+22,dy+22,20,'#7a8790',0,'800 ')}
+ // screen + keypad
+ rr(-82,-640,164,128,12,'#0d1b2a',5);const bl=o.blink?(Math.sin(t*8)>0?1:.35):1;X.save();X.globalAlpha=bl;txt(o.screen||'📦',0,-576,o.screen&&o.screen.length>8?20:30,'#7CFFB2',0,'800 ');X.restore();
+ if(o.blink)glow(0,-576,160,'124,255,178',.35*bl);
+ for(let k=0;k<9;k++)rr(-62+(k%3)*44,-492+Math.floor(k/3)*36,36,28,6,'#c9d2d9',3);
+ X.restore()}
+// walkBox3(x,y,s,{t,walk,hop,tilt,look,tag,eyes,arms,kick,dangle}) a cardboard parcel on little legs, feet at (x,y), ~300*s wide, ~360*s tall.
+//  walk = phase (t*k) or null; hop 0..1 lifts it; look [-1..1,-1..1] pupils; tag = red sticker text ('RETURN ↩'); eyes 0 = no face; dangle = legs hang + kick (carried)
+function walkBox3(x,y,s=1,o={}){const w=o.walk==null?null:o.walk,ph=w==null?0:w*9,hop=-(o.hop||0)*120;
+ const bob=w==null?0:-Math.abs(Math.sin(ph))*14;X.save();X.translate(x,y);X.scale(s,s);
+ if(!o.dangle){X.globalAlpha=.22;ell(0,4,150,18,'#000',0);X.globalAlpha=1}
+ for(const sd of[-1,1]){let fx,fy;const hy=-112+bob+hop;
+  if(o.dangle){const k=Math.sin((o.t||0)*12+(sd>0?Math.PI:0));fx=sd*50+k*28;fy=hy+105}
+  else{const q=ph+(sd>0?Math.PI:0),sw=w==null?0:Math.sin(q),lift=w==null?0:Math.max(0,-Math.cos(q))*26;fx=sd*55+sw*42;fy=-lift+hop}
+  line([[sd*55,hy],[fx,fy-10]],13,'#151515');X.fillStyle='#151515';X.beginPath();X.ellipse(fx+16,fy-10,32,15,0,0,7);X.fill()}
+ X.translate(0,-105+bob+hop);X.rotate(o.tilt||(w==null?0:Math.sin(ph)*.05));
+ // little arms swinging
+ if(o.arms!==0)for(const sd of[-1,1]){const a=w==null?.3:Math.sin(ph+(sd>0?0:Math.PI))*.6;const ax=sd*150,ay=-130,ex=ax+sd*Math.cos(a)*70,ey=ay+60+Math.sin(a)*40;line([[ax,ay],[ex,ey]],11,'#151515');X.fillStyle='#151515';X.beginPath();X.ellipse(ex,ey,17,15,0,0,7);X.fill()}
+ rr(-150,-250,300,250,18,'#d9a066',7);X.fillStyle='rgba(120,70,20,.16)';X.fillRect(-146,-70,292,66);
+ X.fillStyle='#ead39a';X.fillRect(-22,-246,44,242);X.fillStyle='rgba(0,0,0,.08)';X.fillRect(-22,-246,6,242);
+ rr(44,-110,90,62,6,'#fff',4);X.fillStyle='#333';for(let i=0;i<3;i++)X.fillRect(56,-96+i*16,i==2?40:66,6);
+ if(o.eyes!==0){const lk=o.look||[0,0];for(const ex of[-82,-18]){circ(ex,-170,26,'#fff',5);circ(ex+lk[0]*10,-170+lk[1]*10,11,'#151515',0)}
+  if(o.smug){X.fillStyle='#d9a066';X.fillRect(-112,-200,124,22)}line([[-74,-120],[-50,-112],[-26,-120]],5,'#151515')}
+ if(o.tag){X.save();X.translate(-80,-40);X.rotate(-.12);rr(-70,-26,140,52,10,'#e24a4a',4);txt(o.tag,0,0,24,'#fff',0,'900 ');X.restore()}
+ X.restore()}
