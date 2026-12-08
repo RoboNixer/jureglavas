@@ -1,0 +1,75 @@
+{
+ "total": 43.84,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 5.326,
+   "text": "In this town, when you forget something, you turn grey. Like an old photo. Until you do the thing.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.626,
+   "t1": 9.521,
+   "text": "Mum! Luka's gone grey again... he forgot to walk Rex!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 9.721,
+   "t1": 15.539,
+   "text": "Every day, Luka forgets the dog. Every day, Mum nags. And every evening, he's grey. Rex too.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.739,
+   "t1": 21.73,
+   "text": "So Mum texted Memopai, a reminder friend in your WhatsApp. Every day at five, remind Luka: walk Rex.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.93,
+   "t1": 24.109,
+   "text": "Luka tapped Accept, once. That's it.",
+   "tag": "s2b",
+   "voice": "her"
+  },
+  {
+   "t0": 24.309,
+   "t1": 27.549,
+   "text": "Five o'clock: ping! On his own phone. No nagging.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 27.749,
+   "t1": 31.53,
+   "text": "Lead on, out the gate... and the colour comes right back. Rex too.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 31.73,
+   "t1": 34.807,
+   "text": "Now the whole town has Memopai. Everyone's back in colour.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 35.107,
+   "t1": 39.029,
+   "text": "Well... almost. The pigeons? They were always grey.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 39.379,
+   "t1": 42.24,
+   "text": "Tired of nagging? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
