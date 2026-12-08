@@ -587,7 +587,7 @@ function cacheTrunk(x,y,s=1,o={}){const t=o.t||0,seeds=o.seeds||[1,5,6];X.save()
  const g=X.createLinearGradient(-300,0,300,0);g.addColorStop(0,'#cfc9bd');g.addColorStop(.5,'#f4f1ea');g.addColorStop(1,'#bdb6a8');X.fillStyle=g;X.strokeStyle='#151515';X.lineWidth=8;X.beginPath();X.roundRect(-300,-560,600,1120,40);X.fill();X.stroke();
  X.fillStyle='#2a2a2a';for(let k=0;k<14;k++){const yy=-520+rnd(k)*1040,xx=-270+rnd(k+9)*480;X.beginPath();X.ellipse(xx,yy,30+rnd(k+3)*40,5,0,0,7);X.fill()}
  for(let i=0;i<9;i++){const hx=-170+(i%3)*170,hy=-300+Math.floor(i/3)*240;X.fillStyle='#3a2a1e';X.beginPath();X.ellipse(hx,hy,52,40,0,0,7);X.fill();X.strokeStyle='#151515';X.lineWidth=6;X.stroke();
-  const si=seeds.indexOf(i);if(si>=0){const d=C((o.drop||0)*seeds.length-si);if(d>0&&(o.cover||0)<1){docSeed(hx,lerp(hy-260,hy,eo(d)),1.6,.4);}}
+  const si=seeds.indexOf(i);if(si>=0){const d=C((o.drop||0)*seeds.length-si);if(d>0&&(o.cover||0)<1){if(d>=1){X.save();X.globalAlpha=1-C(o.cover||0);X.strokeStyle='#ffd23f';X.lineWidth=12;X.beginPath();X.ellipse(hx,hy,66,54,0,0,7);X.stroke();glow(hx,hy,120,'255,214,90',.55);X.restore()}docSeed(hx,lerp(hy-260,hy,eo(d)),2.0,.4);}}
   const cv=C(o.cover||0);if(cv>0){X.save();X.globalAlpha=cv;X.fillStyle='#ffffff';X.beginPath();X.ellipse(hx,hy-4,50,38,0,0,7);X.fill();X.fillStyle='#dbe6f2';X.beginPath();X.ellipse(hx,hy+10,44,20,0,0,7);X.fill();X.restore()}
   if(o.q&&cv>=1&&!(o.reveal>0)){const k=.5+.5*Math.sin(t*5+i);txt('?',hx,hy+4,lerp(40,52,k),'#2f5fb0',0,'900 ')}
   const rv=C((o.reveal||0)*seeds.length-si);if(si>=0&&rv>0){const k=sp(rv*1.5,12,.45);X.save();X.translate(hx,hy);X.scale(k,k);X.fillStyle='#3a2a1e';X.beginPath();X.ellipse(0,0,50,38,0,0,7);X.fill();docSeed(0,0,1.6,.4);circ(44,-40,26,'#2bb673',4);txt('✓',44,-38,30,'#fff',0,'900 ');X.restore()}
@@ -595,6 +595,6 @@ function cacheTrunk(x,y,s=1,o={}){const t=o.t||0,seeds=o.seeds||[1,5,6];X.save()
  X.restore()}
 // docForest(t,{dawn}) snowy winter forest at dawn for small-bird facts: layered pine ridges, birch trunks, falling snow, low sun.
 function docForest(t,o={}){docBg(o.dawn===0?'#0e1a33':'#22305a','#5d6fa0','#f2c6a2');docSun(780,1040,140,'255,200,150');
- docRidge(1120,'#3d4f7a',{amp:60,seed:2});pblur(2,()=>{for(let k=0;k<9;k++)docPine(60+k*130,1180,260+rnd(k)*90,'#2c3d63',1)});
+ docRidge(1120,'#3d4f7a',{amp:60,seed:2});X.save();X.globalAlpha=.85;for(let k=0;k<9;k++)docPine(60+k*130,1180,260+rnd(k)*90,'#2c3d63',1);X.restore();
  docRidge(1300,'#24345a',{amp:40,seed:5});for(let k=0;k<6;k++)docPine(-40+k*230,1380,380+rnd(k+4)*120,'#1b2a49',1);
  X.fillStyle='#eef3fa';X.fillRect(-2000,1500,5000,1500);X.fillStyle='rgba(180,200,230,.5)';for(let k=0;k<8;k++){X.beginPath();X.ellipse(-200+k*200,1560+rnd(k)*200,90,12,0,0,7);X.fill()}}

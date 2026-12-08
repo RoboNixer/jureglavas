@@ -40,9 +40,9 @@ sh(T('b1')-.08,(t,r)=>{const k=eio(C(r/5.4));cam(lerp(540,560,k),lerp(820,1180,k
 // D: VIEWER TEST: 9 bark holes, 3 seeds drop in, snow covers them all, '?' pulses, countdown, then the reveal
 const TD0=T('b2')-.1;
 sh(TD0,(t,r)=>{NOFX=0;cam(540,lerp(1060,1020,eo(r/6)),lerp(1.06,1.0,eo(r/6)),t,.2);docForest(t,{});
- const drop=C((r-.9)/1.8),cover=C((r-3.0)/.5),reveal=C((r-5.7)/.8);
+ const drop=C((r-.9)/1.8),cover=C((r-3.0)/.5),reveal=C((r-5.2)/.7);
  cacheTrunk(540,1060,.95,{t,seeds:[1,5,6],drop,cover,reveal,q:1});
- robin3(lerp(640,700,eo(C(r/1))),540,.62,{t,sp:'chick',look:[-.6,.6],hop:r>5.7&&r<6.2?r:null,mood:reveal>0?'happy':null});
+ robin3(lerp(640,700,eo(C(r/1))),540,.62,{t,sp:'chick',look:[-.6,.6],hop:r>5.2&&r<5.7?r:null,mood:reveal>0?'happy':null});
  if(r<3.0)docChip('🧠 Watch: 3 seeds go in',C((r-.2)/.3),{y:318});
  else if(reveal<=0){const cd=Math.max(1,3-Math.floor((r-4.3)/.5));docChip('🧠 YOUR TURN: which 3?'+(r>4.3?'  '+cd+'…':''),C((r-3.0)/.3),{y:318,bg:'#ff7a1a'});}
  else docPill('🐦 CHICKADEE: THOUSANDS ✓',540,420,52,reveal*1.5,{bg:'#2bb673',col:'#fff'});
