@@ -1,0 +1,7 @@
+# lunch_3d: LIFE WITH vs WITHOUT (2026-12-08 19:00) 'Mum! The lunch boxes are walking out of the fridge!'
+Same week twice, low-poly 3D HOME set (x=500) + snowy morning TOWN street. Without: Leo leaves his packed lunch in the fridge every school day, Mum: 'he'll take it tomorrow' -> Saturday the mouldy lunch boxes hop out of the fridge. VHS rewind -> Sunday Mum sends Memopai ONE voice note 'Every school day at 7:40, remind Leo: take your lunch from the fridge' -> Mon 7:40 ping in Leo's WhatsApp at the door -> lunch in his bag Mon-Fri -> Saturday: clean fridge, except one October yoghurt that waves.
+Build: build3d.sh concatenates hop_3d's kit files + boxes_3d's petrol3d.js/boxes3d.js + lunch3d.js + scenes3d.js (copy them from hop_3d / boxes_3d; three@0.149.0 via `npm pack`).
+- lunch3d.js (kit v30): LUNCH[0..5] lunch-tub creatures (fuzzy mould cap, googly eyes, feet) `lunchSet(i,{x,y,z,ry,mould,eyes,sq,s})`, `lunchHop(i,{x0,z0,y0,x1,z1,p,t,n,h})` hopping parade with squash; LBOX clean lunch box (pinTo a hand); YOG October yoghurt with a waving arm `yogSet({x,y,z,wave,t,s})`; `addBackpack(c,col)`; cast MUM19 + LEO19.
+- Fridge in the HOME set: interior front at world (505.35, y, -2.72), shelves y .62 / 1.22 / 1.8; `fridge(0..1)` opens the door (police3d).
+- GOTCHA for stills: call `<char>.g.updateMatrixWorld(true)` before `pinTo()` in a single-frame still, or the prop lands where the character was in the previous frame.
+- 32.8 s; 4 chunks rendered in ~6 min (two background processes; don't run stills.js at the same time, a chromium crashed).
