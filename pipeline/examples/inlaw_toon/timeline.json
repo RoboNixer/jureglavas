@@ -1,0 +1,75 @@
+{
+ "total": 39.5,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.357,
+   "text": "He remembered his mother-in-law's birthday. She called the police.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.517,
+   "t1": 7.798,
+   "text": "For fifteen years, he forgot it. Today, he rang her bell at eight. With a cake.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.958,
+   "t1": 10.815,
+   "text": "Nobody remembers the mother-in-law! Step away from the cake!",
+   "tag": "g1",
+   "voice": "gary"
+  },
+  {
+   "t0": 10.975,
+   "t1": 15.012,
+   "text": "Gary checked last year's present. A calendar. From 2019.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.212,
+   "t1": 17.031,
+   "text": "Talk! Who told you it was today?",
+   "tag": "g2",
+   "voice": "gary"
+  },
+  {
+   "t0": 17.191,
+   "t1": 21.631,
+   "text": "His phone did. His wife had texted Memopai, a reminder friend in WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 23.631,
+   "t1": 26.518,
+   "text": "At 7:30, it pinged him. He bought the cake himself.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 26.768,
+   "t1": 30.324,
+   "text": "Case closed. Then his mother-in-law wanted Memopai too.",
+   "tag": "s4",
+   "voice": "her_w"
+  },
+  {
+   "t0": 30.484,
+   "t1": 34.346,
+   "text": "Every Sunday at five: call her. He tapped Accept. Gary approved.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 34.796,
+   "t1": 37.905,
+   "text": "Forgot a birthday again? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
