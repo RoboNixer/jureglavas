@@ -1,0 +1,61 @@
+{
+ "total": 29.08,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.533,
+   "text": "Dad! My robot won't move... the box says batteries not included!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 4.783,
+   "t1": 8.278,
+   "text": "Same dad. Same Christmas. Only one texted Memopai.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 8.478,
+   "t1": 10.813,
+   "text": "Early December, he wrote 'batteries' on his hand.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 11.013,
+   "t1": 12.457,
+   "text": "Left Dad washed the dishes.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 12.657,
+   "t1": 16.08,
+   "text": "Right Dad texted Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 16.28,
+   "t1": 19.989,
+   "text": "December 23rd, ten o'clock, it pings. He buys the batteries.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 20.289,
+   "t1": 24.031,
+   "text": "Christmas morning. Only one dad is robbing the TV remote.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 24.381,
+   "t1": 27.485,
+   "text": "Toys need batteries? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
