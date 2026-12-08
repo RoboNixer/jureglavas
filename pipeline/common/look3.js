@@ -5638,3 +5638,43 @@ function tripSlip3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.
  if(o.crumple){X.save();X.globalAlpha=.25;X.strokeStyle='#8a7a6a';X.lineWidth=3;for(const l of[[[-160,-60],[-20,-110],[160,-40]],[[-160,80],[40,30],[160,110]]]){X.beginPath();l.forEach((p,i)=>i?X.lineTo(...p):X.moveTo(...p));X.stroke()}X.restore()}
  if(o.stamp>0){const k=sp(C(o.stamp)*1.5,12,.45);X.save();X.rotate(-.22);X.scale(k,k);X.globalAlpha=.9;X.strokeStyle='#d62e2e';X.lineWidth=9;X.strokeRect(-150,90,300,80);txt('NOT SIGNED',0,132,42,'#d62e2e',0,'900 ');X.restore()}
  X.restore()}
+
+// ---- craft ladder 2026-12-08 13:00 WHAT IS (crisps Christmas lunch, example pipeline/examples/crisps_whatis/) ----
+// crispBag3(x,y,s,{col,rot,t,puff,open}) family-size crisp bag (x,y = bottom centre), crinkled top/bottom seals, potato-chip badge, 'CRISPS'; puff = breathing wobble; open = torn top with chips peeking
+function crispBag3(x,y,s=1,o={}){const t=o.t||0,col=o.col||'#e8342e',pf=1+(o.puff?Math.sin(t*5+x)*.03:0);X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s*pf,s/pf);
+ X.globalAlpha=.18;ell(0,4,95,14,'#000',0);X.globalAlpha=1;
+ X.fillStyle=col;X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.moveTo(-88,-20);X.quadraticCurveTo(-104,-150,-80,-262);X.lineTo(80,-262);X.quadraticCurveTo(104,-150,88,-20);X.closePath();X.fill();X.stroke();
+ for(const yy of[-262,-20]){X.beginPath();for(let k=0;k<=12;k++)X.lineTo(-86+k*172/12,yy+(k%2?-12:0)*(yy<-100?1:-1));X.stroke()}
+ X.save();X.globalAlpha=.28;ell(-46,-170,18,70,'#fff',0,.05);X.restore();
+ circ(0,-150,46,'#ffd23f',5);ell(0,-150,30,22,'#f2b43a',3,.3);ell(-6,-156,9,6,'rgba(255,255,255,.6)',0);
+ rr(-70,-92,140,40,10,'#fff',4);txt('CRISPS',0,-71,28,'#151515',0,'900 ');
+ if(o.open){for(let k=0;k<5;k++)ell(-50+k*25,-268-(k%2)*16,20,12,'#f2c14e',4,k*.6)}
+ X.restore()}
+// chip3(x,y,s,rot) one loose potato crisp
+function chip3(x,y,s=1,rot=0){X.save();X.translate(x,y);X.rotate(rot);X.scale(s,s);X.fillStyle='#f2c14e';X.strokeStyle='#151515';X.lineWidth=4;X.beginPath();X.moveTo(-22,0);X.quadraticCurveTo(-18,-20,4,-18);X.quadraticCurveTo(26,-14,22,4);X.quadraticCurveTo(10,18,-10,14);X.closePath();X.fill();X.stroke();circ(-4,-4,3,'#d99a2a',0);circ(8,4,2.5,'#d99a2a',0);X.restore()}
+// crispPile3(x,y,s,{t,slide:0..1,n}) a mountain of crisp bags piled on a table top at (x,y); slide = avalanche: the top bags tip and slide off the right edge, loose crisps fly
+function crispPile3(x,y,s=1,o={}){const t=o.t||0,sl=C(o.slide||0),n=o.n||10,cols=['#e8342e','#2f6fd6','#2fa65a','#8a3fd1','#f08a24','#e8342e','#1f9fb0','#d6b02a','#2f6fd6','#c23a7a'];
+ X.save();X.translate(x,y);X.scale(s,s);
+ const pos=[[-300,0,-.08],[-120,0,.05],[60,0,-.04],[240,0,.07],[-210,-170,.12],[-30,-175,-.1],[150,-170,.08],[-120,-340,-.06],[60,-345,.1],[-30,-505,.04]];
+ for(let i=0;i<Math.min(n,10);i++){const [px,py,pr]=pos[i];const top=i>=7;const k=top?eo(C((sl-(i-7)*.12)/.6)):0;
+  const ax=px+k*(420+i*30),ay=py+k*k*520,ar=pr+k*(1.6+(i%2)*.8);crispBag3(ax,ay,.95,{col:cols[i],rot:ar,t,puff:1,open:i===9})}
+ if(sl>0)for(let k=0;k<24;k++){const ph=C(sl*1.3-k*.02);if(ph<=0)continue;chip3(200+rnd(k)*300+ph*rnd(k+9)*260,-420+ph*(300+rnd(k+3)*500)+Math.sin(t*3+k)*8,.9+rnd(k+1)*.5,t*4+k)}
+ X.restore()}
+// phoneWall3(t,{n:10,names:[],mode:'seen'|'accept'|'ping'|'done',p,emoji:[],msg,y0}) screen-space wall of n phones (2 columns x 5 rows), one per relative:
+//  'seen'  = grey screen, old message 'Bring the turkey 🦃' + 'Seen ✓✓ Nov 14'; 'accept' = invite card, Accept buttons get tapped one by one with p (0..1) -> '✓ Accepted';
+//  'ping'  = green glow, they buzz in a ripple with p, Memopai notif + msg; 'done' = ✅ + dish emoji. Text inside x 160..920. 
+function phoneWall3(t,o={}){const n=o.n||10,mode=o.mode||'seen',p=o.p==null?1:o.p,names=o.names||[],em=o.emoji||[],y0=o.y0||560,sc=o.sc||1;
+ X.save();X.setTransform(sc,0,0,sc,540*(1-sc),0);
+ for(let i=0;i<n;i++){const col=i%2,row=Math.floor(i/2),cx=col?700:380,cy=y0+row*196;const ki=C(p*n-i);
+  const bz=(mode==='ping'&&ki>0&&ki<1)?Math.sin(t*60)*6*(1-ki):0;X.save();X.translate(cx+bz,cy);X.rotate((col?1:-1)*.02);
+  if(mode==='ping'&&ki>0){X.save();X.shadowColor='rgba(60,230,140,.9)';X.shadowBlur=40*ki;rr(-150,-84,300,168,26,'#151515',0);X.restore()}
+  rr(-150,-84,300,168,26,'#151515',0);const scr=mode==='seen'?'#d9d9de':(mode==='ping'&&ki>0)||mode==='done'?'#e6fbe9':'#f4f1ea';rr(-138,-72,276,144,16,scr,0);
+  circ(-104,-38,24,['#ff9a7a','#9ad0ff','#ffd58a','#b9f0a0','#e0b0ff','#ffc0d8','#a0e8e0','#f5d08a','#c8c8ff','#ffb08a'][i%10],3);txt((names[i]||'?')[0],-104,-36,24,'#151515',0,'900 ');
+  txt(names[i]||'',-70,-38,26,'#151515',0,'900 ','left');
+  if(mode==='seen'){txt('Bring the turkey 🦃',-120,8,22,'#555',0,'700 ','left');txt('Seen ✓✓ · 14 Nov',-120,46,20,'#4a90d9',0,'800 ','left')}
+  else if(mode==='accept'){txt('Memopai invite 💬',-120,4,21,'#333',0,'800 ','left');const a=ki>=1;rr(-120,24,240,40,20,a?'#25d366':'#ffffff',4);txt(a?'✓ Accepted':'Accept',0,45,22,a?'#fff':'#128c7e',0,'900 ');
+   if(ki>0&&ki<1){X.globalAlpha=1-ki;circ(40,44,20+ki*40,'rgba(37,211,102,.35)',0);X.globalAlpha=1}}
+  else if(mode==='ping'){if(ki>0){txt('⏰ Memopai · Sat 10:00',-120,4,21,'#128c7e',0,'900 ','left');txt(o.msg||'Bring your dish 🍗',-120,42,22,'#151515',0,'800 ','left')}else txt('…',-120,20,26,'#999',0,'900 ','left')}
+  else{txt('✅ On my way',-120,8,23,'#151515',0,'900 ','left');txt(em[i]||'🍗',90,24,46,'#000',0,'400 ')}
+  X.restore()}
+ X.restore()}
