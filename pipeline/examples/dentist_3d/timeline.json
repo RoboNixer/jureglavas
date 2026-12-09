@@ -1,0 +1,75 @@
+{
+ "total": 42.01,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.553,
+   "text": "He showed up to the dentist on time. So the dentist called the police.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.753,
+   "t1": 6.695,
+   "text": "Six years, six missed check-ups. Today, he was early.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 6.875,
+   "t1": 12.389,
+   "text": "Nobody comes to the dentist on time. It's an impostor! Seal the clinic!",
+   "tag": "s2",
+   "voice": "him"
+  },
+  {
+   "t0": 12.589,
+   "t1": 15.574,
+   "text": "They X-rayed his teeth. Twice. Still his teeth.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 15.754,
+   "t1": 17.86,
+   "text": "Talk! Who told you to come?",
+   "tag": "s4",
+   "voice": "him"
+  },
+  {
+   "t0": 18.06,
+   "t1": 23.539,
+   "text": "He showed his phone. Memopai, a reminder friend in his WhatsApp. Last week, he sent it one message.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 23.739,
+   "t1": 28.712,
+   "text": "Today at eight: ping. He typed snooze. Ten minutes later, ping again. So he went.",
+   "tag": "s6",
+   "voice": "her"
+  },
+  {
+   "t0": 28.892,
+   "t1": 33.324,
+   "text": "Chief... the dentist says you missed yours. In 2017.",
+   "tag": "s7",
+   "voice": "him"
+  },
+  {
+   "t0": 33.524,
+   "t1": 36.844,
+   "text": "So the dentist gave the chief the next appointment. Right now.",
+   "tag": "s8",
+   "voice": "her_w"
+  },
+  {
+   "t0": 37.194,
+   "t1": 40.41,
+   "text": "Still skipping the dentist? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
