@@ -1,0 +1,75 @@
+{
+ "total": 42.87,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 5.404,
+   "text": "In this town, when you forget something, a spotlight follows you. Everywhere. Until you do it.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.704,
+   "t1": 10.093,
+   "text": "Mum! Dad's got a spotlight on him again... he forgot to move the car!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 10.293,
+   "t1": 15.66,
+   "text": "Thursday morning, the street sweeper comes. Every Wednesday night, Dad forgets... and the light finds him.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.86,
+   "t1": 21.939,
+   "text": "So I texted Memopai, a reminder friend in your WhatsApp. Every Wednesday at eight, remind Dad: move the car.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.139,
+   "t1": 24.626,
+   "text": "Dad tapped Accept. Once. That's it.",
+   "tag": "s2b",
+   "voice": "her"
+  },
+  {
+   "t0": 24.826,
+   "t1": 28.301,
+   "text": "Wednesday, eight o'clock: ping! Keys, coat... car moved.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 28.501,
+   "t1": 30.098,
+   "text": "And the spotlight? Off.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 30.298,
+   "t1": 34.025,
+   "text": "Now the whole street has Memopai. The town's dark again. Peaceful.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 34.325,
+   "t1": 37.957,
+   "text": "Well... except Mr Horvat. He likes the spotlight.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 38.307,
+   "t1": 41.27,
+   "text": "Car to move tonight? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
