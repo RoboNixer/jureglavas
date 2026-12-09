@@ -6112,3 +6112,46 @@ function track72(t,o={}){const hz=1000;
  // empty starting blocks / a lane rake
  const ck=o.clock;if(ck!=null){X.save();X.translate(880,820);rr(-110,-60,220,120,14,'#1b1b1b',6);txt(ck,0,4,58,'#ff5a4e',0,'900 ');X.restore()}
 }
+
+// craft ladder 2026-12-09 22:00 (concert-ticket queue, pipeline/examples/tickets_kinetic/):
+// miniPerson3(x,feetY,s,i,t) tiny crowd person (body colour/skin/hair from index i, bob, some hold glowing phones)
+// queueCrowd3(t,{rows:[[x0,x1,feetY,s,n],...],skip:[[x,y,r]]}) a snaking real-life queue, far rows first (online queue drawn as a real queue)
+// arenaFront3(x,baseY,s,{t,sold:0..1,open:0..1,name}) concert hall facade: glowing glass, marquee with chasing bulbs, SOLD OUT banner drops in, lit doors
+// ticketPair3(x,y,s,{rot,t}) two fanned concert tickets (perforated stub, ADMIT ONE)
+// ticketLaptop3(x,y,s,{state:'wait'|'in'|'got'|'sold',clock,t}) laptop showing the ticket sale page
+function miniPerson3(x,y,s,i,t){const cols=['#e2453a','#3d7be0','#ffd23f','#2fa36b','#9a3ac8','#ff8a3d','#1f2f4f','#ff5a9a','#7a5432','#e8e8ef'],sk=['#f2c9a0','#8d5a3b','#ffffff','#c08457','#f6d7bd','#5c3a24'],hc=['#151515','#2a1a14','#d8662a','#e2b04a','#6b3d2a','#9aa0aa'];
+ const b=Math.abs(Math.sin(t*2.6+i*1.7))*6*s,c=cols[i%cols.length],k=sk[(i*7)%sk.length];X.save();X.translate(x,y-b);X.scale(s,s);
+ X.globalAlpha=.22;ell(0,b/s+4,40,10,'#000',0);X.globalAlpha=1;
+ line([[-12,-60],[-14,0]],9,'#151515');line([[12,-60],[14,0]],9,'#151515');
+ rr(-30,-150,60,100,26,c,5);circ(0,-182,32,k,5);
+ const h=i%4;if(h==0)path(()=>{X.arc(0,-190,33,Math.PI*1.05,Math.PI*1.95)},hc[i%6],5);else if(h==1){rr(-30,-222,60,22,10,cols[(i+3)%10],4)}else if(h==2){circ(0,-222,12,cols[(i+5)%10],4)}
+ circ(-10,-186,4,'#151515',0);circ(10,-186,4,'#151515',0);
+ if(i%3==0){rr(16,-130,20,32,5,'#151515',0);X.save();X.globalAlpha=.55+.3*Math.sin(t*5+i);rr(19,-127,14,24,3,'#9fe7ff',0);X.restore()}
+ X.restore()}
+function queueCrowd3(t,o={}){const rows=o.rows||[[880,300,1470,.32,16],[300,860,1530,.38,14],[860,300,1600,.45,12],[300,840,1690,.55,9]];let i=0;
+ for(const [x0,x1,y,s,n] of rows){for(let k=0;k<n;k++){const u=n>1?k/(n-1):0,x=lerp(x0,x1,u)+Math.sin(k*2.1+y)*8;let skip=0;for(const q of (o.skip||[]))if(Math.hypot(x-q[0],y-q[1])<q[2])skip=1;if(!skip)miniPerson3(x,y+rnd(i)*10,s,i+(o.seed||0),t);i++}
+  // rope barrier posts between rows
+  X.save();X.globalAlpha=.9;line([[Math.min(x0,x1)-30,y+18],[Math.max(x0,x1)+30,y+18]],4,'#c8323c');for(const px of [Math.min(x0,x1)-30,Math.max(x0,x1)+30]){rr(px-5,y-70*s*2,10,70*s*2+20,4,'#c9b25a',2);circ(px,y-70*s*2,8*s*2,'#e8cf6a',2)}X.restore()}}
+function arenaFront3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);
+ // body
+ path(()=>{X.moveTo(-330,0);X.lineTo(-330,-520);X.quadraticCurveTo(0,-640,330,-520);X.lineTo(330,0);X.closePath()},'#2c2f5a',7);
+ for(let r=0;r<3;r++)for(let c=0;c<6;c++){const wx=-280+c*95,wy=-480+r*95;X.save();X.globalAlpha=.65+.3*Math.sin(t*2+r+c*1.3);rr(wx,wy,70,62,8,['#ffcf6a','#ff9ad0','#9fe7ff'][(r+c)%3],3);X.restore()}
+ glow(0,-330,380,'255,140,220',.25);
+ // marquee
+ rr(-250,-210,500,120,18,'#151a3a',7);txt(o.name||'CITY ARENA',0,-176,46,'#ffe14d',0,'900 ');txt('TONIGHT · 20:00',0,-124,30,'#ffffff',0,'800 ');
+ for(let k=0;k<22;k++){const bx=-240+k*480/21;const on=((k+Math.floor(t*8))%3)==0;circ(bx,-216,7,on?'#fff6b0':'#a08a3a',0);circ(bx,-84,7,on?'#fff6b0':'#a08a3a',0)}
+ // doors
+ const op=o.open||0;rr(-120,-80,240,80,6,'#ffe7a8',6);glow(0,-40,200,'255,220,140',.4+.2*op);rr(-120,-80,120*(1-op*.7),80,4,'#3a3f70',5);rr(120-120*(1-op*.7),-80,120*(1-op*.7),80,4,'#3a3f70',5);
+ // SOLD OUT banner
+ const so=o.sold||0;if(so>0){X.save();X.translate(0,-176);X.rotate(-.12);X.scale(lerp(2.2,1,eo(C(so))),lerp(2.2,1,eo(C(so))));X.globalAlpha=C(so*3);rr(-200,-46,400,92,14,'#e53935',7);txt('SOLD OUT',0,0,62,'#fff',0,'900 ');X.restore()}
+ X.restore()}
+function ticketPair3(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ for(const [dx,r,c] of [[-26,-.22,'#ffd23f'],[26,.16,'#ff5a9a']]){X.save();X.translate(dx,0);X.rotate(r);rr(-60,-110,120,220,14,c,6);X.setLineDash([8,8]);line([[-54,40],[54,40]],4,'#151515');X.setLineDash([]);txt('🎟️',0,-50,52,'#fff',0,'800 ');txt('ADMIT',0,4,22,'#151515',0,'900 ');txt('ONE',0,26,22,'#151515',0,'900 ');txt('#'+(c=='#ffd23f'?'A12':'A13'),0,74,22,'#151515',0,'800 ');X.restore()}
+ X.restore()}
+function ticketLaptop3(x,y,s=1,o={}){const st=o.state||'wait',t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);gshadow(0,24,300,.3);
+ path(()=>{X.moveTo(-300,0);X.lineTo(300,0);X.lineTo(340,30);X.lineTo(-340,30);X.closePath()},'#aab3bd',7);rr(-280,-380,560,372,22,'#2e3440',8);rr(-256,-356,512,324,10,'#fbfbfd',0);rr(-256,-356,512,48,10,'#1f2f6f',0);txt('🎟️ TICKETS · ON SALE 10:00',0,-332,24,'#fff',0,'800 ');
+ if(st=='wait'){txt(o.clock||'09:55',0,-230,84,'#1f2f6f',0,'900 ');txt('Waiting room · opens at 10:00',0,-160,24,'#555',0,'700 ');const k=(t*.6)%1;rr(-180,-110,360,22,11,'#dfe3ee',0);rr(-180,-110,360*k,22,11,'#7b2ff7',0)}
+ else if(st=='in'){circ(-150,-200,40,'#25d366',0);txt('✓',-150,-198,50,'#fff',0,'900 ');txt('IN THE QUEUE',40,-200,44,'#1a8a4a',0,'900 ');rr(-150,-120,300,62,31,'#7b2ff7',0);txt('10:00:00',0,-89,30,'#fff',0,'900 ')}
+ else if(st=='got'){txt('2 TICKETS ✓',0,-220,62,'#1a8a4a',0,'900 ');txt('See you there 🎉',0,-140,32,'#333',0,'800 ')}
+ else {txt('SOLD OUT',0,-200,76,'#e53935',0,'900 ');txt('You are #48,312',0,-125,30,'#555',0,'800 ')}
+ X.restore()}
