@@ -12,6 +12,10 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-09 07:10 (08:00 REMINDER OF THE DAY run)
+Buffer, 100 sent/error posts since Dec 6 00:00 UTC. ONE ERROR: yesterday's 19:00 LIFE IG reel (lunch boxes, 6b183afafee24bcc84dfe32d) 'stuck processing' -> re-posted by this run (FB copy was fine). IG at ~24 h: frozen washing 08 1,107 / 8.6 s (moving object confirmed: the snow bedroom was 159), hopping TOWN 12 1,105 / 13.9 s, mother-in-law birthday POLICE 3D 594 / 14.7 s (best 3D POLICE yet: family stake), grey TOWN 20 278, robot HALF 264 / 11.7 s, crisps WHAT IS 147, trip slip FF 116, parcel REMINDER 22 121, car-lift FF2 41 (lag). TikTok Dec 8: 0-1 views on ALL six posts (throttle continues since Dec 7). Series vs series (3 days IG): TOWN 12 (1,105-1,294) > REMINDER 08 (washing 1,107) > TOWN 20 (giant cookie 1,252; beard 272, grey 278) > POLICEMAN (1,236 toon / 594 / 234) >> HALF / FF / FF2 / WHAT IS / LIFE / REMINDER 22 (116-272).
+Lesson: the two 08:00 reels over 1,000 both opened on a kid's line about a shared family object that visibly CHANGES/MOVES in frame 1 (bald tree drops needles, frozen shirt stands up). Keep that, and test length: every 08:00 reel so far ran 28-31 s with 8-13 s watch (~30 %).
+
 ### Update 2026-12-08 21:15 (22:00 REMINDER FOR TOMORROW run)
 Buffer, 100 sent posts since Dec 5 20:00 UTC, 0 errors. No movement since the 20:00 read: Dec 8 IG reels after 08:00 still null (lag), frozen shirt 08:00 holds at 824 / 9.0 s. 22:00 slot settled: show-and-tell potato 161 / 9.3 s, slow cooker (adult flatmate line) 129 / 7.8 s, frying pan ~148, tutu ~983 earlier. Series vs series (3 days IG): TOWN 12 (1,241-1,293) > TOWN 20 (1,252) > POLICEMAN toon (1,234) > REMINDER 08 (824-1,357) >> REMINDER 22 / FF / FF2 / WHAT IS / HALF / LIFE (121-242). The 22:00 reel has now missed 3 nights running with a 'normal room/hall + small object' frame 1.
 
