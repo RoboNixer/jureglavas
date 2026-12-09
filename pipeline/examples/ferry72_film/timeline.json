@@ -1,0 +1,68 @@
+{
+ "total": 33.89,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 2.491,
+   "text": "Dad! The ferry's leaving without us!",
+   "tag": "h1",
+   "voice": "kid_s"
+  },
+  {
+   "t0": 2.691,
+   "t1": 6.749,
+   "text": "You booked it in October. Since then, 8:00 quietly became 9:00.",
+   "tag": "f1",
+   "voice": "her"
+  },
+  {
+   "t0": 7.049,
+   "t1": 12.136,
+   "text": "In 1972, two of the fastest men alive sat watching the Olympics on TV.",
+   "tag": "b1",
+   "voice": "her"
+  },
+  {
+   "t0": 12.296,
+   "t1": 15.318,
+   "text": "It wasn't a replay. It was their own race. Live.",
+   "tag": "b2",
+   "voice": "her"
+  },
+  {
+   "t0": 15.518,
+   "t1": 19.475,
+   "text": "Their coach had an old timetable. The fastest legs on Earth... too late.",
+   "tag": "j1",
+   "voice": "her"
+  },
+  {
+   "t0": 19.775,
+   "t1": 23.936,
+   "text": "Next time you book, text the time to Memopai, a reminder friend in WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 24.136,
+   "t1": 26.641,
+   "text": "7:00, it pings... and you're out the door.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 26.991,
+   "t1": 29.045,
+   "text": "This time, the seagull waves you off.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 29.345,
+   "t1": 32.29,
+   "text": "Got a boat to catch? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+2026-12-09 18:00 FUN FACT 2 "Dad! The ferry's leaving without us!" — look3 HARBOUR + NEW 1970s FADED COLOUR-FILM sports look. 33.9 s (SHORT-cut experiment).
+Fact: Munich 1972, men's 100 m quarter-finals: two US sprinters (one had just equalled the 9.9 world record) watched what they thought were replays at a TV centre; it was their quarter-final, live. Their coach had an outdated schedule; both missed their heats (a third made it). Sources: Wikipedia (1972 men's 100 m; Eddie Hart; Rey Robinson), History.com 'Team USA failed expectations', SI Vault 1972. No names or likenesses used.
+Kit added to look3.js (end of file):
+- harbour3(t,{clock,ferry:fn,ferryX,fs,lights,gull:fn}) winter-morning island harbour: sky + sun glow, blurred island with white houses + bell tower, sea band hz 1160..1480 with shimmer, stone quay y>=1480 (blocks, tyre fenders), bollards BOLL3=[[250,1530],[820,1530]], TICKETS kiosk with clock (left), lamp post + wreath (x 1010), string lights, flying gulls.
+- ferry3(x,y,s,{t,pax:fn,name,smoke}) car ferry (moves LEFT: wake trails right, stern deck on the right); pax(t) draws in local coords (deck rail y -262, hull top -150: stand YOU + kid at x 300/380, sm .42/.3).
+- gull3(x,y,s,{t,laugh,wave,flap,pie,look,flip}) seagull on its feet at y (stand on a bollard at BOLL3 y-60).
+- ferryTicket3(x,y,s,{rot,hl,date,dep}) ferry ticket, hl 0..1 draws a red marker circle round the DEP time.
+- film72(t,p) 1970s faded colour film (half-desaturated warm multiply, lifted blacks, 18 fps grain/flicker, dust, rounded Super-8 gate): call LAST in a shot, draw stamps after it.
+- tvRoom72(t,{fn,tvX,tvY,tvS}) orange circle wallpaper, wood panelling, curtains, lamp, plaid sofa, rug, retroTV3; race72(t,w,h,{run,live}) a sprint on a 1970s TV with a blinking LIVE bug (pass as retroTV3 fn).
+- track72(t,{done,clock,cheer}) stadium: stands full of bobbing crowd dots + flags, scoreboard '100 m · QUARTER-FINAL / HEAT 1 / FINISHED', perspective track with lane numbers.
+Tips: A frame = cam(540,1120,1.0) with ferry3 at y 1290 s .6 (visible water gap = 'leaving'); characters small (s .74/.54, feet 1830+) on the left so the ferry reads. TV room close-up = cam(270,1290,2.4) pulling out to (540,1130,1.0).
