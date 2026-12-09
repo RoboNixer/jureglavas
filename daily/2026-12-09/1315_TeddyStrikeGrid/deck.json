@@ -1,0 +1,8 @@
+{"slides":[
+ {"type":"hero","img":"img/s2000.jpg","pos":"50% 55%","chip":"Memopai = your reminder in WhatsApp","title":"No pocket money? *Teddies strike* ✊","stickers":[["💶 Due: the 1st",58,83,"y"]]},
+ {"type":"duo","img_a":"img/s2000.jpg","pos_a":"50% 55%","img_b":"img/s2001.jpg","pos_b":"50% 55%","la":"Your memory: the 9th 😩","lb":"Memopai: the 1st 😌"},
+ {"type":"chatcard","img":"img/s2003.jpg","pos":"50% 55%","blur":6,"title":"Text it *once* 💬","me":"Every 1st of the month at 8:00: Mia's pocket money 💶","reply":"✅ Got it! Every month · the 1st · 08:00","when":"Every 1st · 08:00","ping":"💶 Mia's pocket money"},
+ {"type":"hero","img":"img/s2002.jpg","pos":"50% 60%","at":"top","title":"It pings *every month* ⏰"},
+ {"type":"hero","img":"img/s2001.jpg","pos":"50% 55%","title":"Paid on the 1st. *Strike over* ✅","stickers":[["🧸 Next: a raise",58,83,"g"]]},
+ {"type":"endv","img":"img/s2001.jpg","pos":"50% 55%","title":"Every month, *on the 1st* 💶","button":"memopai.com"}
+]}

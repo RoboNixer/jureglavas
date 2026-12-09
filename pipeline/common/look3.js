@@ -5930,3 +5930,45 @@ function townSquare3(t,o={}){const mn=o.morn?1:0;
  const g=X.createLinearGradient(0,1330,0,1920);g.addColorStop(0,'#cbbfae');g.addColorStop(1,'#a99c88');X.fillStyle=g;X.fillRect(-3000,1330,8000,700);
  X.strokeStyle='rgba(60,40,20,.16)';X.lineWidth=3;for(let r=0;r<10;r++){const y=1350+r*r*7+r*20;X.beginPath();X.moveTo(-200,y);X.lineTo(1300,y);X.stroke();for(let c=0;c<16;c++){const x=-200+c*100+(r%2)*50;X.beginPath();X.moveTo(x,y);X.lineTo(x+(x-540)*.1,y+20+r*6);X.stroke()}}
  for(const lx of[60,1020]){rr(lx-8,800,16,540,6,'#2a2a2a',4);circ(lx,790,26,mn?'#fff3c2':'#fffbe0',5);glow(lx,790,90,'255,230,150',.4)}}
+
+// ---- Toy-strike + month-calendar kit (2026-12-09 13:00 WHAT IS 'Every month?', pipeline/examples/strike_whatis/) ----
+// teddy3(x,feetY,s,{t,col,walk,phase,sign:'TEXT',signCol,mood:'mad'|'happy',look}) marching teddy bear; sign = a picket sign held up on a stick (board centre ~ y-330*s).
+// picket3(x,y,s,{text,rot,col,ink}) picket sign alone, (x,y) = the bottom of the stick; board ~ 250x130 at y-300..y-170 (local).
+// monthCal3(x,y,s,{month,next,flip:0..1,ring:0..1,ping:0..1,coin,today:9}) (today = red ring on that day) wall calendar on a nail, (x,y) = nail; month = 'JANUARY'; the 1st is circled (ring) with a 💶 coin; flip turns the page over the top to `next`.
+function picket3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);X.rotate(o.rot||0);
+ rr(-9,-190,18,190,6,'#b98a52',5);rr(-130,-320,260,140,14,o.col||'#fff6e0',7);
+ X.save();X.beginPath();X.rect(-122,-312,244,124);X.clip();const lines=String(o.text||'').split('\n');const fs=lines.length>1?46:56;
+ lines.forEach((l,i)=>txt(l,0,-250+(i-(lines.length-1)/2)*fs*1.05,fs,o.ink||'#c8323a',0,'900 ',"center"));X.restore();X.restore()}
+function teddy3(x,y,s=1,o={}){const t=o.t||0,c=o.col||'#b9814a',c2=o.col2||'#e6c39a',ph=o.phase||0,w=o.walk?t*7+ph:0,b=o.walk?Math.abs(Math.sin(w))*14:0,sw=o.walk?Math.sin(w):0,mad=o.mood!=='happy';
+ X.save();X.translate(x,y-b*s);X.scale(s,s);gshadow(0,b+4,90,.25);
+ // legs
+ ell(-38+sw*10,-22,30,34,c,6);ell(38-sw*10,-22,30,34,c,6);ell(-38+sw*10,-14,18,16,c2,0);ell(38-sw*10,-14,18,16,c2,0);
+ // body
+ ell(0,-110,78,92,c,7);ell(0,-100,46,56,c2,0);
+ // sign arm (right) up, other arm swings
+ if(o.sign){const sx=60,sy=-150;picket3(sx+12,sy+20,.82,{text:o.sign,rot:.06+Math.sin(t*3+ph)*.06,col:o.signCol,ink:o.ink});ell(52,-150,24,40,c,6,-.5)}
+ else ell(66,-120+sw*8,24,42,c,6,.5);
+ ell(-66,-120-sw*8,24,42,c,6,-.5);
+ // head
+ X.translate(0,-230);const tl=Math.sin(t*3+ph)*.06;X.rotate(tl);
+ circ(-58,-58,26,c,6);circ(58,-58,26,c,6);circ(-58,-58,13,c2,0);circ(58,-58,13,c2,0);
+ circ(0,0,76,c,7);ell(0,26,36,28,c2,4);ell(0,12,13,9,'#2a1a12',0);
+ const lk=o.look||[0,0];circ(-28+lk[0]*4,-14+lk[1]*4,9,'#151515',0);circ(28+lk[0]*4,-14+lk[1]*4,9,'#151515',0);circ(-25+lk[0]*4,-17,3,'#fff',0);circ(31+lk[0]*4,-17,3,'#fff',0);
+ if(mad){line([[-44,-36],[-14,-26]],7,'#151515');line([[44,-36],[14,-26]],7,'#151515');line([[-12,44],[12,44]],5,'#2a1a12')}
+ else{X.lineWidth=5;X.strokeStyle='#2a1a12';X.beginPath();X.arc(0,34,14,.2,Math.PI-.2);X.stroke();circ(-46,18,9,'rgba(255,120,140,.5)',0);circ(46,18,9,'rgba(255,120,140,.5)',0)}
+ X.restore()}
+function monthCal3(x,y,s=1,o={}){const f=C(o.flip||0);X.save();X.translate(x,y);X.scale(s,s);
+ const page=(m,ring,coin,shade)=>{rr(-170,30,340,380,14,'#ffffff',7);rr(-170,30,340,92,14,'#d63a3a',0);X.fillStyle='#d63a3a';X.fillRect(-170,90,340,32);
+  txt(m,0,78,44,'#ffffff',0);const D=['M','T','W','T','F','S','S'];for(let i=0;i<7;i++)txt(D[i],-138+i*46,146,22,'#9a9a9a',0);
+  for(let d=1;d<=30;d++){const k=d-1+0,cx=-138+(k%7)*46,cy=190+Math.floor(k/7)*44;txt(String(d),cx,cy,d===1?30:24,d===1?'#151515':'#555',0)}
+  if(ring>0){X.save();X.strokeStyle='#25a35a';X.lineWidth=7;X.lineCap='round';X.beginPath();X.arc(-138,190,30,-Math.PI/2,-Math.PI/2+Math.PI*2*C(ring));X.stroke();X.restore()}
+  if(o.today&&m===o.month){const k=o.today-1,cx=-138+(k%7)*46,cy=190+Math.floor(k/7)*44;X.save();X.strokeStyle='#c8323a';X.lineWidth=6;X.beginPath();X.arc(cx,cy,24,0,7);X.stroke();X.restore()}
+  if(coin){circ(-104,160,20,'#ffd23f',4);txt('€',-104,161,24,'#8a5a00',0)}
+  if(shade){X.fillStyle=`rgba(0,0,0,${shade})`;X.fillRect(-170,30,340,380)}};
+ line([[0,0],[-80,32]],4,'#555');line([[0,0],[80,32]],4,'#555');circ(0,0,8,'#888',3);
+ page(o.next||o.month,f>0?(o.ring??1):0,f>.5&&o.coin,0);
+ // current page flipping up over the top
+ if(f<1){X.save();X.translate(0,30);X.scale(1,Math.cos(f*Math.PI));X.translate(0,-30);if(Math.cos(f*Math.PI)>0)page(o.month,o.ring??1,o.coin,f*.4);else{rr(-170,30,340,380,14,'#eee',7)}X.restore()}
+ for(let i=0;i<6;i++)circ(-125+i*50,30,7,'#333',0);
+ if(o.ping>0){const p=C(o.ping);X.save();X.translate(150,-10);X.scale(.6+.4*eo(p),.6+.4*eo(p));X.globalAlpha=C(p*3);circ(0,0,46,'#25d366',6);txt('🔔',0,2,44,'#fff',0);X.restore();glow(150,-10,140,'90,230,150',.35*p)}
+ X.restore()}
