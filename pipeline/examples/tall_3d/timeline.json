@@ -1,0 +1,75 @@
+{
+ "total": 42.14,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 4.643,
+   "text": "In this town, when you forget something, you grow. Huge. Until you do the thing.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.943,
+   "t1": 9.209,
+   "text": "Mum! Grandpa's bigger than the library again... he forgot his books!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 9.409,
+   "t1": 13.139,
+   "text": "Every month, the books are due. Grandpa forgets... and up he goes.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.339,
+   "t1": 19.307,
+   "text": "So he texted Memopai, a reminder friend in your WhatsApp. The first of every month, at ten: library books.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.507,
+   "t1": 22.925,
+   "text": "The first, ten o'clock: ping! Grandpa replied: snooze.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 23.125,
+   "t1": 26.332,
+   "text": "Ten minutes later, ping again. Fine... he's going.",
+   "tag": "s3b",
+   "voice": "her"
+  },
+  {
+   "t0": 26.532,
+   "t1": 29.04,
+   "text": "Books in the box... and he hasn't grown since.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 29.24,
+   "t1": 32.677,
+   "text": "Now the whole town has Memopai. Everyone's back to normal size.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 32.977,
+   "t1": 37.187,
+   "text": "Well... almost. Nora forgets her homework. On purpose.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 37.537,
+   "t1": 40.535,
+   "text": "Snooze it, then do it. Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
