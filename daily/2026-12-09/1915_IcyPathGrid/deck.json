@@ -1,0 +1,7 @@
+{"slides":[
+ {"type":"hero","img":"img/s2000.jpg","pos":"50% 40%","chip":"Memopai = your reminder in WhatsApp","title":"Grandma's *skating* down our path","stickers":[["🎂 Cake: still in the air",45,83,"y"]]},
+ {"type":"chatcard","img":"img/s2002.jpg","pos":"50% 45%","blur":6,"title":"One *voice note* 🎙️","me":"Tonight at 9, remind me to salt the front path","reply":"✅ Got it! Tonight · 21:00","when":"Tonight · 21:00","ping":"⏰ Salt the front path"},
+ {"type":"duo","img_a":"img/s2000.jpg","pos_a":"50% 45%","img_b":"img/s2003.jpg","pos_b":"50% 45%","la":"No salt: Grandma skates 😱","lb":"Salted at 9 PM: she walks 😌"},
+ {"type":"hero","img":"img/s2003.jpg","pos":"50% 40%","at":"top","title":"Next morning: *she walked* ✅","stickers":[["🐶 The dog: disappointed",22,83,"g"]]},
+ {"type":"endv","img":"img/s2002.jpg","pos":"50% 50%","title":"Start in *under a minute*","button":"memopai.com"}
+]}
