@@ -5892,3 +5892,41 @@ function cornerShop3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.sc
  // A-board
  X.save();X.translate(-150,0);path(()=>{X.moveTo(-50,0);X.lineTo(-30,-140);X.lineTo(30,-140);X.lineTo(50,0)},'#2b2b2b',6);txt('OPEN',0,-100,22,'#fff',0,'900 ');txt('til 8',0,-66,18,'#ffd23f',0,'700 ');X.restore();
  X.restore()}
+
+// ===== craft ladder 2026-12-09 10:00 FUN FACT (pigeon_doc): town square kit
+// pigeonFly3(x,y,s,{t,flip,land:0..1}) flying pigeon, wings flap (land 1 = wings up, legs down, about to perch)
+function pigeonFly3(x,y,s=1,o={}){const t=o.t||0,f=Math.sin(t*22+(o.ph||0)),ld=o.land||0;X.save();X.translate(x,y);X.scale(s*(o.flip?-1:1),s);X.rotate(-.12+ld*.2);
+ const wing=(sg)=>{X.save();X.scale(1,sg);X.rotate(lerp(f*.9,-.9,ld));X.fillStyle='#6a6f86';X.strokeStyle='#151515';X.lineWidth=5;X.beginPath();X.moveTo(-10,-60);X.quadraticCurveTo(-40,-170,-120,-150);X.quadraticCurveTo(-70,-110,-30,-50);X.closePath();X.fill();X.stroke();
+  line([[-50,-120],[-90,-140]],3,'#4a4f66');X.restore()};
+ X.save();X.translate(0,-60);wing(-1);X.restore();
+ if(ld>.3){line([[-8,-30],[-10,-4]],5,'#e2766a');line([[10,-30],[12,-4]],5,'#e2766a')}
+ X.fillStyle='#8a8fa4';X.strokeStyle='#151515';X.lineWidth=5;X.beginPath();X.ellipse(0,-60,62,34,-.1,0,7);X.fill();X.stroke();
+ X.fillStyle='#6a6f86';X.beginPath();X.moveTo(-50,-66);X.lineTo(-104,-50+f*6);X.lineTo(-50,-46);X.fill();X.stroke();
+ X.save();X.globalAlpha=.8;X.fillStyle='#5fbf9a';X.beginPath();X.ellipse(36,-78,18,12,.3,0,7);X.fill();X.restore();
+ circ(50,-96,22,'#8a8fa4',5);circ(56,-100,6,'#ff8a3a',0);circ(57,-100,3,'#151515',0);X.fillStyle='#e6b04a';X.beginPath();X.moveTo(68,-96);X.lineTo(88,-90);X.lineTo(68,-86);X.fill();
+ X.save();X.translate(0,-60);wing(1);X.restore();X.restore()}
+// streetClock3(x,baseY,s,{h,m,t,sec}) green cast-iron town-square clock on a pole (face centre ~ baseY-760*s, r 120*s), hands from h:m (fractional ok)
+function streetClock3(x,y,s=1,o={}){const h=o.h||0,m=o.m||0;X.save();X.translate(x,y);X.scale(s,s);
+ X.save();X.globalAlpha=.22;X.fillStyle='#000';X.beginPath();X.ellipse(0,6,90,14,0,0,7);X.fill();X.restore();
+ rr(-50,-60,100,60,10,'#2f5a46',6);rr(-22,-640,44,590,10,'#3a6b54',6);rr(-34,-660,68,30,8,'#2f5a46',5);
+ for(let k=0;k<4;k++)rr(-30,-560+k*110,60,10,4,'#2f5a46',0);
+ X.translate(0,-780);circ(0,0,140,'#2f5a46',7);circ(0,0,120,'#fffaf0',6);
+ for(let k=0;k<12;k++){const a=k/12*Math.PI*2;line([[Math.sin(a)*98,-Math.cos(a)*98],[Math.sin(a)*(k%3?108:88),-Math.cos(a)*(k%3?108:88)]],k%3?4:9,'#2a2a2a')}
+ const ah=((h%12)+m/60)/12*Math.PI*2,am=(m/60)*Math.PI*2;line([[0,0],[Math.sin(ah)*58,-Math.cos(ah)*58]],12,'#151515');line([[0,0],[Math.sin(am)*90,-Math.cos(am)*90]],7,'#151515');
+ if(o.sec!=null){const as=o.sec*Math.PI*2;line([[0,0],[Math.sin(as)*96,-Math.cos(as)*96]],3,'#d23a2e')}
+ circ(0,0,10,'#d23a2e',0);X.save();X.globalAlpha=.35;X.fillStyle='#fff';X.beginPath();X.ellipse(-46,-56,50,24,-.5,0,7);X.fill();X.restore();
+ X.fillStyle='#c9a24a';X.beginPath();X.moveTo(-30,-140);X.lineTo(0,-190);X.lineTo(30,-140);X.fill();X.restore()}
+// townSquare3(t,{morn}) cobbled town square: painted sky, gabled old-town facades with flower boxes + shop awnings, Christmas garland + lights, café tables, lamp posts; floor from y 1330
+function townSquare3(t,o={}){const mn=o.morn?1:0;
+ psky(mn?'#ffd7a8':'#9fd3ff',mn?'#ffeccc':'#d7efff','#fff6e4',1000);psun(mn?220:860,mn?520:280,90,t);
+ const _pb=pblur;pblur=(px,fn)=>fn();pclouds(t,280,'#fbfbff','#d9e2f0');pblur=_pb;
+ const cols=['#e7a36b','#d96b5a','#f2d27a','#8fb7a6','#c98fb0','#e7a36b','#9bb4d6'];
+ for(let k=0;k<7;k++){const x=-160+k*200,h=560+rnd(k+11)*200,top=1330-h;X.fillStyle=cols[k];X.fillRect(x,top,200,h);
+  X.fillStyle=hexmix(cols[k],'#000000',.25);X.beginPath();X.moveTo(x-6,top);X.lineTo(x+100,top-110-rnd(k)*40);X.lineTo(x+206,top);X.fill();
+  for(let r=0;r<3;r++)for(let c=0;c<2;c++){const wx=x+34+c*82,wy=top+60+r*130;rr(wx,wy,50,78,8,mn?'#ffe2a6':'#bfe1f2',4);X.fillStyle='#e2533d';X.fillRect(wx-6,wy+80,62,10);circ(wx+10,wy+80,7,'#5fbf6a',0);circ(wx+38,wy+80,7,'#ff7aa8',0)}
+  const sx=x+20;for(let q=0;q<6;q++){X.fillStyle=q%2?'#fff':(k%2?'#2f8f83':'#c0392b');X.fillRect(sx+q*27,1150,27,46)}rr(sx,1196,162,134,6,'rgba(40,30,30,.55)',0)}
+ X.strokeStyle='#2f6b3a';X.lineWidth=8;X.beginPath();for(let x=-100;x<=1180;x+=20)X.lineTo(x,960+Math.sin(x/200)*40+Math.cos(x/90)*6);X.stroke();
+ for(let k=0;k<14;k++){const x=-60+k*90,y=968+Math.sin(x/200)*40;circ(x,y,9,['#ffd23f','#ff6a5a','#7cc8ff','#8fe39a'][k%4],0);glow(x,y,30,'255,220,140',.5+.4*Math.sin(t*4+k))}
+ const g=X.createLinearGradient(0,1330,0,1920);g.addColorStop(0,'#cbbfae');g.addColorStop(1,'#a99c88');X.fillStyle=g;X.fillRect(-3000,1330,8000,700);
+ X.strokeStyle='rgba(60,40,20,.16)';X.lineWidth=3;for(let r=0;r<10;r++){const y=1350+r*r*7+r*20;X.beginPath();X.moveTo(-200,y);X.lineTo(1300,y);X.stroke();for(let c=0;c<16;c++){const x=-200+c*100+(r%2)*50;X.beginPath();X.moveTo(x,y);X.lineTo(x+(x-540)*.1,y+20+r*6);X.stroke()}}
+ for(const lx of[60,1020]){rr(lx-8,800,16,540,6,'#2a2a2a',4);circ(lx,790,26,mn?'#fff3c2':'#fffbe0',5);glow(lx,790,90,'255,230,150',.4)}}
