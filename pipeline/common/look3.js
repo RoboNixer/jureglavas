@@ -5823,3 +5823,72 @@ function walkBox3(x,y,s=1,o={}){const w=o.walk==null?null:o.walk,ph=w==null?0:w*
   if(o.smug){X.fillStyle='#d9a066';X.fillRect(-112,-200,124,22)}line([[-74,-120],[-50,-112],[-26,-120]],5,'#151515')}
  if(o.tag){X.save();X.translate(-80,-40);X.rotate(-.12);rr(-70,-26,140,52,10,'#e24a4a',4);txt(o.tag,0,0,24,'#fff',0,'900 ');X.restore()}
  X.restore()}
+
+// ===== Gingerbread kit (2026-12-09 08:00 REMINDER OF THE DAY, example pipeline/examples/ginger_kinetic/) =====
+// gingerHouse3(x,baseY,s,{t,fall:0..1,iced:0..1,lit}) gingerbread house on a board; fall = walls slide apart + roof slips (no icing = no glue);
+// iced = white icing piping, snowy roof, gumdrops; lit = warm glow in the window. Footprint ~ x±190*s, height ~360*s above baseY.
+function gingerHouse3(x,y,s=1,o={}){const t=o.t||0,f=C(o.fall||0),ic=C(o.iced||0);const G='#b8692e',GD='#8a4a1e',IC='#ffffff';
+ X.save();X.translate(x,y);X.scale(s,s);
+ X.globalAlpha=.25;ell(0,8,250,26,'#000',0);X.globalAlpha=1;rr(-240,-6,480,22,10,'#e9e2d6',5);
+ const crumbs=f>.2;if(crumbs){for(let k=0;k<9;k++){const cx=-200+rnd(k+40)*400,cy=-2+rnd(k+3)*8;circ(cx,cy,4+rnd(k)*5,GD,0)}}
+ const wob=Math.sin(t*14)*.02*f*(1-f);
+ // side wall (right), leans out
+ X.save();X.translate(150,0);X.rotate(f*.55+wob);path(()=>{X.moveTo(0,0);X.lineTo(70,-40);X.lineTo(70,-240);X.lineTo(0,-200);X.closePath()},GD,6);
+ for(let k=0;k<3;k++)circ(35,-60-k*50,9,['#e2453a','#2fa36b','#ffd23f'][k],3);X.restore();
+ // front wall, tips forward-left
+ X.save();X.translate(-150,0);X.rotate(-f*.42-wob);X.translate(150,0);
+ path(()=>{X.moveTo(-150,0);X.lineTo(150,0);X.lineTo(150,-200);X.lineTo(0,-300);X.lineTo(-150,-200);X.closePath()},G,7);
+ X.globalAlpha=.18;path(()=>{X.moveTo(-150,0);X.lineTo(-150,-200);X.lineTo(0,-300);X.lineTo(-20,-290);X.lineTo(-130,-195);X.lineTo(-130,0);X.closePath()},'#fff',0);X.globalAlpha=1;
+ // door + window
+ rr(-40,-120,80,120,40,GD,6);circ(22,-58,6,'#ffd23f',0);
+ const wl=o.lit?'#ffd37a':'#5a2e16';rr(60,-160,64,64,8,wl,6);if(o.lit){X.save();X.globalAlpha=.35+.1*Math.sin(t*5);circ(92,-128,70,'#ffd37a',0);X.restore()}
+ line([[92,-160],[92,-96]],5,'#6b3a18');line([[60,-128],[124,-128]],5,'#6b3a18');
+ rr(-124,-160,64,64,8,wl,6);line([[-92,-160],[-92,-96]],5,'#6b3a18');line([[-124,-128],[-60,-128]],5,'#6b3a18');
+ // candy buttons stay (stuck on with a lick)
+ for(let k=0;k<4;k++)circ(-110+k*73,-24,10,['#e2453a','#2fa36b','#ffd23f','#3d7be0'][k],3);
+ // icing piping
+ if(ic>0){X.save();X.globalAlpha=ic;X.lineWidth=9;X.strokeStyle=IC;X.lineCap='round';X.beginPath();for(let k=0;k<=12;k++){const px=-150+k*25;X.moveTo(px,-200+(k>6?0:0));}X.stroke();
+  // scallops along the gables
+  for(let k=0;k<7;k++){const a=k/7,b=(k+1)/7;X.beginPath();X.moveTo(-150+a*150,-200-a*100);X.quadraticCurveTo(-150+(a+b)/2*150,-200-(a+b)/2*100+18,-150+b*150,-200-b*100);X.stroke();
+   X.beginPath();X.moveTo(a*150,-300+a*100);X.quadraticCurveTo((a+b)/2*150,-300+(a+b)/2*100+18,b*150,-300+b*100);X.stroke()}
+  X.strokeRect(-128,-162,68,68);X.strokeRect(56,-162,72,68);X.beginPath();X.arc(0,-80,44,Math.PI,0);X.stroke();
+  for(let k=0;k<4;k++){X.beginPath();X.arc(-110+k*73,-24,15,0,7);X.stroke()}X.restore()}
+ X.restore();
+ // roof: two panels; slips down-right and tilts when falling
+ X.save();X.translate(f*120,f*150);X.rotate(f*.35+wob*2);
+ path(()=>{X.moveTo(-200,-190);X.lineTo(0,-330);X.lineTo(30,-290);X.lineTo(-170,-150);X.closePath()},'#9c5524',6);
+ path(()=>{X.moveTo(0,-330);X.lineTo(210,-190);X.lineTo(180,-150);X.lineTo(-20,-290);X.closePath()},'#a85d28',6);
+ // roof tiles (chocolate buttons)
+ for(let k=0;k<5;k++){circ(-170+k*36,-200-k*24,9,'#5a2e16',0);circ(30+k*36,-306+k*24,9,'#5a2e16',0)}
+ if(ic>0){X.save();X.globalAlpha=ic;path(()=>{X.moveTo(-205,-192);X.lineTo(0,-338);X.lineTo(215,-192);X.quadraticCurveTo(190,-176,170,-196);X.quadraticCurveTo(150,-170,128,-206);X.quadraticCurveTo(105,-180,84,-222);X.lineTo(0,-280);X.lineTo(-84,-222);X.quadraticCurveTo(-105,-180,-128,-206);X.quadraticCurveTo(-150,-170,-170,-196);X.quadraticCurveTo(-190,-176,-205,-192);X.closePath()},IC,5);
+  for(let k=0;k<5;k++)ell(-120+k*60,-250-Math.abs(k-2)*-14-(2-Math.abs(k-2))*40,12,10,['#e2453a','#2fa36b','#ffd23f','#e2453a','#2fa36b'][k],3);X.restore()}
+ // chimney
+ rr(90,-300,40,60,6,GD,5);if(ic>0){X.save();X.globalAlpha=ic;rr(84,-312,52,18,9,IC,4);X.restore()}
+ X.restore();
+ X.restore()}
+// gingerMan3(x,feetY,s,{t,hold:0..1 arms up, wave, run, happy, look, sweat}) little gingerbread man with icing squiggles (~150*s tall)
+function gingerMan3(x,y,s=1,o={}){const t=o.t||0,h=C(o.hold||0),run=o.run!=null;const B='#c07436';X.save();X.translate(x,y);X.scale(s,s);
+ const bob=run?Math.abs(Math.sin(o.run*10))*10:0;X.translate(0,-bob);X.globalAlpha=.2;ell(0,4+bob,46,8,'#000',0);X.globalAlpha=1;
+ const lg=run?Math.sin(o.run*10)*.5:0;
+ X.save();X.translate(-16,-50);X.rotate(lg);rr(-14,0,28,52,13,B,5);X.restore();X.save();X.translate(16,-50);X.rotate(-lg);rr(-14,0,28,52,13,B,5);X.restore();
+ const aL=lerp(-.5,-2.6,h)+(o.wave?Math.sin(t*10)*.4:0),aR=lerp(.5,2.6,h)+(run?Math.sin(o.run*10)*.6:0);
+ rr(-34,-112,68,72,24,B,6);circ(0,-150,36,B,6);
+ const AL=lerp(56,84,h);for(const [sx,a] of [[-30,aL],[30,aR]]){X.save();X.translate(sx,-100);X.rotate(a);rr(-12,-4,24,AL,12,B,5);X.strokeStyle='#fff';X.lineWidth=4;X.beginPath();for(let k=0;k<4;k++){X.lineTo(k%2?-7:7,10+k*(AL-20)/4)}X.stroke();X.restore()}
+ circ(0,-92,6,'#e2453a',0);circ(0,-70,6,'#2fa36b',0);
+ const lk=o.look||[0,0];circ(-12+lk[0]*4,-156+lk[1]*3,5,'#2a1406',0);circ(12+lk[0]*4,-156+lk[1]*3,5,'#2a1406',0);
+ X.strokeStyle='#fff';X.lineWidth=4;X.lineCap='round';X.beginPath();if(o.happy)X.arc(0,-146,12,.2,Math.PI-.2);else{X.moveTo(-9,-136);X.quadraticCurveTo(0,-144,9,-136)}X.stroke();
+ if(o.sweat){X.save();X.globalAlpha=.85;path(()=>{X.moveTo(34,-176);X.quadraticCurveTo(44,-160,34,-156);X.quadraticCurveTo(24,-160,34,-176)},'#8fd3ff',0);X.restore()}
+ X.restore()}
+// cornerShop3(x,baseY,s,{t,lit,sign}) little corner-shop front (striped awning, glowing window with jars + icing-sugar box, open door, chalk A-board)
+function cornerShop3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);
+ rr(-230,-520,460,520,0,'#3f6f6a',6);rr(-230,-560,460,60,10,'#2a4d49',6);txt(o.sign||'CORNER SHOP',0,-530,40,'#ffe9b0',0,'900 ');
+ for(let k=0;k<8;k++){path(()=>{X.moveTo(-240+k*60,-500);X.lineTo(-180+k*60,-500);X.lineTo(-180+k*60,-420);X.quadraticCurveTo(-210+k*60,-400,-240+k*60,-420);X.closePath()},k%2?'#f4efe6':'#e2453a',4)}
+ const g=o.lit===0?'#5f6b78':'#ffd98a';rr(-200,-380,250,240,10,g,6);if(o.lit!==0){X.save();X.globalAlpha=.25+.08*Math.sin(t*3);circ(-75,-260,190,'#ffd98a',0);X.restore()}
+ for(let k=0;k<3;k++){line([[-190,-300+k*70],[40,-300+k*70]],6,'#7a5432')}
+ for(let k=0;k<5;k++){rr(-180+k*44,-360,30,50,8,['#e2453a','#2fa36b','#3d7be0','#ffd23f','#e2508a'][k],3)}
+ rr(-170,-290,90,60,6,'#ffffff',4);txt('ICING',-125,-268,18,'#e2453a',0,'900 ');txt('SUGAR',-125,-246,16,'#3d7be0',0,'900 ');
+ for(let k=0;k<4;k++)circ(-50+k*26,-224,11,['#c07436','#e2453a','#c07436','#2fa36b'][k],3);
+ rr(80,-380,120,380,8,'#2a4d49',6);rr(96,-360,88,200,6,o.lit===0?'#5f6b78':'#ffe7a8',4);circ(170,-180,6,'#ffd23f',0);
+ // A-board
+ X.save();X.translate(-150,0);path(()=>{X.moveTo(-50,0);X.lineTo(-30,-140);X.lineTo(30,-140);X.lineTo(50,0)},'#2b2b2b',6);txt('OPEN',0,-100,22,'#fff',0,'900 ');txt('til 8',0,-66,18,'#ffd23f',0,'700 ');X.restore();
+ X.restore()}
