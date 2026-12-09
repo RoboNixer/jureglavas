@@ -1,0 +1,54 @@
+{
+ "total": 28.69,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.198,
+   "text": "Mum! The car's an ice cube... and school starts in ten minutes!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 4.448,
+   "t1": 9.426,
+   "text": "Same frosty morning. Only one mum texted Memopai, a reminder friend in WhatsApp.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 9.626,
+   "t1": 13.178,
+   "text": "Last night the forecast said minus five. It didn't say: cover the car.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.378,
+   "t1": 16.842,
+   "text": "So she texted: 'Tonight at nine, remind me: cover on the car.'",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.042,
+   "t1": 20.396,
+   "text": "Nine o'clock, ping. Cover on, in her slippers. Two minutes.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 20.696,
+   "t1": 23.937,
+   "text": "Same frost. Only one mum's scraping with a spatula.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 24.287,
+   "t1": 27.095,
+   "text": "Frost tonight? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
