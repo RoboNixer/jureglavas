@@ -1,0 +1,68 @@
+{
+ "total": 35.98,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.354,
+   "text": "Dad! Everyone's dressed as Santa... and you're running in your dressing gown?!",
+   "tag": "h0",
+   "voice": "kid_s"
+  },
+  {
+   "t0": 4.554,
+   "t1": 9.167,
+   "text": "That was last year's Santa run. The suit comes in your race pack, and Dad forgot to pick it up.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 9.367,
+   "t1": 12.965,
+   "text": "This year, the run is Saturday. The packs? Tomorrow, Friday.",
+   "tag": "h1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.165,
+   "t1": 19.905,
+   "text": "So tonight, you text Memopai, a reminder friend in your WhatsApp. Tomorrow at 5, remind Dad: pick up the Santa suits.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.105,
+   "t1": 21.402,
+   "text": "Dad taps Accept once.",
+   "tag": "s2b",
+   "voice": "her"
+  },
+  {
+   "t0": 21.602,
+   "t1": 23.704,
+   "text": "Friday, 5 o'clock... ping!",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 23.904,
+   "t1": 27.351,
+   "text": "Saturday, hundreds of Santas. And this time, Dad's one of them.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 27.651,
+   "t1": 30.83,
+   "text": "The only one in a dressing gown now... is the dog.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 31.18,
+   "t1": 34.384,
+   "text": "Big day tomorrow? Text Memopai tonight, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
