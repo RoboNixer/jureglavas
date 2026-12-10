@@ -6155,3 +6155,40 @@ function ticketLaptop3(x,y,s=1,o={}){const st=o.state||'wait',t=o.t||0;X.save();
  else if(st=='got'){txt('2 TICKETS ✓',0,-220,62,'#1a8a4a',0,'900 ');txt('See you there 🎉',0,-140,32,'#333',0,'800 ')}
  else {txt('SOLD OUT',0,-200,76,'#e53935',0,'900 ');txt('You are #48,312',0,-125,30,'#555',0,'800 ')}
  X.restore()}
+
+// ---- craft ladder 2026-12-10 08:00 REMINDER OF THE DAY (pipeline/examples/trampoline_kinetic/): trampoline + wind kit ----
+// trampoline3(x,y,s,{t,roll,net,tied:0..1,dip,col,pegs}) round garden trampoline with a safety net, (x,y) = ground point under its middle.
+//  roll = rotation in radians around its centre (tumbling in the wind: no shadow, use with a hop), tied 0..1 = orange anchor straps grow from the frame to ground pegs,
+//  dip 0..1 = the mat sags (someone landing), col = pad colour, net 0 = no enclosure. Frame ellipse is ~600 x 140 at scale 1, frame top ~170 above the ground, net ~330 higher.
+function trampoline3(x,y,s=1,o={}){const t=o.t||0,H=170,R=300,RY=70,PH=330,col=o.col||'#2f7ae0',net=o.net??1,dip=o.dip||0,tied=C(o.tied||0);X.save();X.translate(x,y);X.scale(s,s);
+ if(o.roll==null){X.save();X.globalAlpha=.22;ell(0,6,R+40,34,'#000',0);X.restore()}
+ X.translate(0,-H);X.rotate(o.roll||0);X.lineCap='round';X.lineJoin='round';
+ const leg=(lx,w,back)=>{X.save();X.strokeStyle=back?'#6a7480':'#9aa4b0';X.lineWidth=back?11:14;X.beginPath();X.moveTo(lx,back?-RY*.55:RY*.55);X.lineTo(lx,H);X.lineTo(lx+w,H);X.lineTo(lx+w,back?-RY*.55:RY*.55);X.stroke();X.strokeStyle='#151515';X.lineWidth=3;X.stroke();X.restore()};
+ leg(-210,90,1);leg(120,90,1);
+ const poles=[-1,-.62,-.2,.2,.62,1];const px=a=>a*R*.98,py=a=>Math.sqrt(Math.max(0,1-a*a))*RY;
+ if(net){// back net half
+  X.save();X.globalAlpha=.85;poles.forEach(a=>{line([[px(a),-py(a)],[px(a),-py(a)-PH]],8,'#3a3f4a')});X.restore();
+  X.save();X.globalAlpha=.28;X.strokeStyle='#151515';X.lineWidth=2;for(let k=1;k<8;k++){X.beginPath();X.ellipse(0,-PH*k/8,R*.98,RY,0,Math.PI,2*Math.PI);X.stroke()}for(let k=0;k<=24;k++){const a=-1+k/12;X.beginPath();X.moveTo(px(a),-py(a));X.lineTo(px(a),-py(a)-PH);X.stroke()}X.restore();
+  X.save();X.strokeStyle='#3a3f4a';X.lineWidth=7;X.beginPath();X.ellipse(0,-PH,R*.98,RY,0,Math.PI,2*Math.PI);X.stroke();X.restore()}
+ // pad ring + springs + mat
+ X.save();X.fillStyle=col;X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.ellipse(0,0,R,RY,0,0,7);X.fill();X.stroke();
+ X.fillStyle='#c7ccd4';X.beginPath();X.ellipse(0,dip*14,R-34,RY-12,0,0,7);X.fill();
+ X.fillStyle='#1d1f26';X.beginPath();X.ellipse(0,dip*22,R-52,RY-20+dip*8,0,0,7);X.fill();
+ X.strokeStyle='#8a929e';X.lineWidth=3;for(let k=0;k<36;k++){const a=k/36*Math.PI*2;X.beginPath();X.moveTo(Math.cos(a)*(R-34),Math.sin(a)*(RY-12)+dip*10);X.lineTo(Math.cos(a)*(R-52),Math.sin(a)*(RY-20)+dip*20);X.stroke()}
+ X.globalAlpha=.25;X.fillStyle='#fff';X.beginPath();X.ellipse(-60,-RY*.55,R*.55,10,0,0,7);X.fill();X.restore();
+ leg(-250,100,0);leg(150,100,0);
+ if(net){// front net half (see-through) + front poles + padded tops
+  X.save();X.globalAlpha=.22;X.strokeStyle='#151515';X.lineWidth=2;for(let k=1;k<8;k++){X.beginPath();X.ellipse(0,-PH*k/8,R*.98,RY,0,0,Math.PI);X.stroke()}for(let k=0;k<=24;k++){const a=-1+k/12;X.beginPath();X.moveTo(px(a),py(a));X.lineTo(px(a),py(a)-PH);X.stroke()}X.restore();
+  [-.85,-.3,.3,.85].forEach(a=>{line([[px(a),py(a)],[px(a),py(a)-PH]],11,'#3a3f4a');rr(px(a)-10,py(a)-PH-10,20,60,8,col,3)});
+  X.save();X.strokeStyle='#3a3f4a';X.lineWidth=8;X.beginPath();X.ellipse(0,-PH,R*.98,RY,0,0,Math.PI);X.stroke();X.restore()}
+ // anchor straps to ground pegs
+ if(tied>0&&o.roll==null){[[-250,RY*.55,-340],[250,RY*.55,340],[-170,-RY*.6,-250],[170,-RY*.6,250]].forEach(([sx,sy,gx],i)=>{const gy=H+(i<2?30:-6),u=C(tied*1.25-i*.08);if(u<=0)return;const ex=lerp(sx,gx,u),ey=lerp(sy,gy,u);line([[sx,sy],[ex,ey]],9,'#ff8a1f');line([[sx,sy],[ex,ey]],2,'#151515');if(u>=1){rr(gx-14,gy-8,28,16,5,'#9aa0aa',3);circ(gx,gy-10,6,'#151515',0)}})}
+ X.restore()}
+// windFX3(t,k,{dir,leaves,y0,y1}) screen-space wind: fast white streaks + spinning autumn leaves blowing across the frame. k 0..1 = strength. Draw last (after characters).
+function windFX3(t,k=1,o={}){if(k<=0)return;const dir=o.dir||1,y0=o.y0??280,y1=o.y1??1700;X.save();X.setTransform(1,0,0,1,0,0);X.lineCap='round';
+ for(let i=0;i<22;i++){const sp=700+rnd(i+3)*700,L=120+rnd(i+5)*220,xx=((rnd(i)*1600+t*sp)%1900)-400,yy=y0+rnd(i+1)*(y1-y0)+Math.sin(t*3+i)*20;const x0=dir>0?xx:1080-xx;
+  X.globalAlpha=(.18+.22*rnd(i+7))*k;X.strokeStyle='#ffffff';X.lineWidth=3+rnd(i+2)*4;X.beginPath();X.moveTo(x0,yy);X.quadraticCurveTo(x0+dir*L*.5,yy-14,x0+dir*L,yy+4);X.stroke()}
+ const nl=o.leaves??16;for(let i=0;i<nl;i++){const sp=420+rnd(i+11)*520,xx=((rnd(i+20)*1600+t*sp)%1800)-300,yy=y0+rnd(i+21)*(y1-y0)+Math.sin(t*4+i*2)*60;const x0=dir>0?xx:1080-xx;
+  X.save();X.globalAlpha=.95*k;X.translate(x0,yy);X.rotate(t*(5+rnd(i)*6)*dir+i);X.scale(1,.55+.45*Math.sin(t*7+i));X.fillStyle=['#e8873a','#c9542e','#e6b23a','#9a5a2e'][i%4];X.strokeStyle='#151515';X.lineWidth=2;
+  X.beginPath();X.moveTo(-18,0);X.quadraticCurveTo(0,-14,18,0);X.quadraticCurveTo(0,14,-18,0);X.fill();X.stroke();X.beginPath();X.moveTo(-18,0);X.lineTo(18,0);X.stroke();X.restore()}
+ X.restore()}
