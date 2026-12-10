@@ -1,0 +1,89 @@
+{
+ "total": 41.81,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 4.358,
+   "text": "His smoke alarm chirped for three years. The day it stopped, the police showed up.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.518,
+   "t1": 7.422,
+   "text": "Every night, it chirped. Every night, he said: tomorrow.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.582,
+   "t1": 10.406,
+   "text": "The street got used to it. Even the birds learned the chirp.",
+   "tag": "b1",
+   "voice": "her"
+  },
+  {
+   "t0": 10.566,
+   "t1": 13.791,
+   "text": "This morning, it went quiet. Number fourteen called the police.",
+   "tag": "s0",
+   "voice": "her"
+  },
+  {
+   "t0": 13.951,
+   "t1": 16.622,
+   "text": "Nobody changes the battery! Step away from the ceiling!",
+   "tag": "g1",
+   "voice": "gary"
+  },
+  {
+   "t0": 16.782,
+   "t1": 19.327,
+   "text": "Gary checked the old battery. It came with the house.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 19.527,
+   "t1": 21.278,
+   "text": "Talk! Who reminded you?",
+   "tag": "g2",
+   "voice": "gary"
+  },
+  {
+   "t0": 21.438,
+   "t1": 26.061,
+   "text": "His phone did. Last night, he'd texted Memopai, a reminder friend in WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 28.061,
+   "t1": 31.388,
+   "text": "At nine, it pinged him. He bought a battery and changed it himself.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 31.638,
+   "t1": 34.163,
+   "text": "Case closed. Then something chirped again.",
+   "tag": "s4",
+   "voice": "her_w"
+  },
+  {
+   "t0": 34.323,
+   "t1": 36.592,
+   "text": "It was the bird. Gary's still questioning it.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 37.042,
+   "t1": 40.209,
+   "text": "Smoke alarm chirping? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

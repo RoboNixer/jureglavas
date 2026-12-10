@@ -728,3 +728,53 @@ function inviteCard(x,y,s,o={}){X.save();X.translate(x,y);X.scale(s,s);const p=C
  if(tp<1){rr(-150,116,140,54,27,'#25d366',0);txt('Accept',-80,143,26,'#fff',0,'800 ');rr(10,116,140,54,27,'#ddd',0);txt('Decline',80,143,24,'#666',0,'700 ')}
  else{rr(-150,116,300,54,27,'#25d366',0);txt('✓ Accepted',0,143,28,'#fff',0,'800 ')}
  if(tp>0&&tp<1){X.globalAlpha=.6*(1-tp);circ(-80,143,20+tp*60,null,6,'#0a7a4a')}X.restore()}
+// ===== CHIRP KIT (2026-12-10 16:00 POLICEMAN 'smoke alarm') =====
+// smokeAlarm(x,y,s,{t,chirp:0..1,ok,led}) ceiling smoke alarm seen from below (y = ceiling line); chirp = red LED flash + rings; ok = green LED
+function smokeAlarm(x,y,s,o={}){const t=o.t||0,ch=C(o.chirp||0);X.save();X.translate(x,y);X.scale(s,s);
+ rr(-16,-6,32,14,4,'#d8d4cc',4);ell(0,26,96,34,'#f4f1ea',7);ell(0,18,96,30,'#fbf9f4',0);for(let k=-3;k<=3;k++)line([[k*20,14],[k*20,34]],4,'rgba(0,0,0,.18)');
+ ell(0,34,60,14,'#e6e1d8',4);const ledc=o.ok?'#3ddc6a':(ch>0?'#ff2a2a':'#7a1d1d');circ(54,22,9,ledc,3);if(o.ok)glow(54,22,50,'60,220,110',.6);
+ if(ch>0){glow(54,22,120*ch+40,'255,40,40',.7*ch);X.globalAlpha=ch;for(let r=0;r<3;r++){X.beginPath();X.arc(0,40,110+r*45+(1-ch)*60,.25*Math.PI,.75*Math.PI);X.strokeStyle='#ff4d4d';X.lineWidth=9-r*2;X.stroke()}X.globalAlpha=1}
+ X.restore()}
+// chirpFX(x,y,p,{txt,col,rot}) 'CHIRP!' comic word pop with rings (screen or world space)
+function chirpFX(x,y,p,o={}){if(p<=0||p>=1)return;const k=eo(C(p/.25))*(1-C((p-.7)/.3)*.3),a=1-C((p-.75)/.25);X.save();X.globalAlpha=a;X.translate(x,y);X.rotate(o.rot==null?-.12:o.rot);X.scale(k,k);
+ for(let r=0;r<2;r++){X.beginPath();X.arc(0,0,90+r*40+p*50,0,7);X.strokeStyle=o.col||'#ff4d4d';X.lineWidth=6;X.stroke()}
+ txt(o.txt||'CHIRP!',0,18,62,'#fff',16);X.restore()}
+// chirpBird(x,y,s,{t,chirp:0..1,look,flip,sweat,scared}) round little songbird (perches at y = feet)
+function chirpBird(x,y,s,o={}){const t=o.t||0,ch=C(o.chirp||0);X.save();X.translate(x,y);X.scale(s*(o.flip?-1:1),s);const bob=Math.sin(t*6)*3-ch*8;
+ line([[-10,0],[-14,-26]],5,'#c7782f');line([[10,0],[14,-26]],5,'#c7782f');X.translate(0,bob);
+ ell(0,-70,58,50,'#7a5a3e',7);ell(10,-58,40,34,'#ff7a3d',0);path(()=>{X.moveTo(-50,-80);X.lineTo(-100,-100+Math.sin(t*5)*6);X.lineTo(-92,-64);X.closePath()},'#5e4430',6);
+ ell(-14,-66,26,20,'#5e4430',5,.3);const ex=22+(o.look||0)*4;circ(ex,-92,12,'#fff',4);circ(ex+3,-92,6,'#111',0);if(o.scared){circ(ex,-92,15,null,4)}
+ const op=ch*18;path(()=>{X.moveTo(48,-86);X.lineTo(76,-82-op*.3);X.lineTo(48,-76)},'#f2b632',4);if(op>2)path(()=>{X.moveTo(48,-74);X.lineTo(72,-66+op*.4);X.lineTo(48,-70)},'#f2b632',4);
+ if(o.sweat)ell(-30,-118,7,11,'#7ad0ff',3);X.restore()}
+// bat9v(x,y,s,rot,{old}) 9-volt battery (old = dusty, rusty, cobweb)
+function bat9v(x,y,s,rot=0,o={}){X.save();X.translate(x,y);X.rotate(rot);X.scale(s,s);rr(-34,-50,68,100,8,o.old?'#6e6a5e':'#2b2b2b',6);rr(-34,-50,68,40,8,o.old?'#8a7a4a':'#f2c94c',6);txt('9V',0,30,30,o.old?'#cfc6a6':'#fff',0);
+ rr(-22,-66,16,16,3,'#bbb',4);path(()=>{X.moveTo(8,-52);X.lineTo(14,-66);X.lineTo(26,-66);X.lineTo(26,-52)},'#bbb',4);
+ if(o.old){for(let k=0;k<5;k++)circ(-20+k*10,10+((k*7)%20),5,'#a0522d',0);X.globalAlpha=.5;line([[-34,-50],[0,-20],[34,-50]],2,'#fff');line([[-34,-20],[34,-20]],2,'#fff');X.globalAlpha=1}X.restore()}
+// landing(t,{night,chirp,ok,lamp,tape}) upstairs landing: perspective ceiling (alarm at SA=[560,870]), teal wallpaper, bedroom door left (open 0..1), banister + stairwell right, framed photos, radiator, laundry basket, window with street
+const SA=[560,870];
+function landing(t,o={}){const N=o.night;
+ X.fillStyle=N?'#1f3a4a':'#3f8f8a';X.fillRect(-2000,-2000,5000,3600);for(let i=-20;i<30;i++)for(let j=0;j<14;j++){X.globalAlpha=.16;circ(i*110+(j%2)*55,880+j*110,10,N?'#9fd0e0':'#e8fff6',0)}X.globalAlpha=1;
+ // ceiling in perspective
+ X.fillStyle=N?'#2b2f3e':'#f2ece2';path(()=>{X.moveTo(-1500,-600);X.lineTo(2600,-600);X.lineTo(1400,860);X.lineTo(-300,860);X.closePath()},X.fillStyle,0);line([[-300,860],[1400,860]],14,N?'#3a3f52':'#dcd3c4');
+ // pendant lamp
+ line([[880,600],[880,930]],5,'#333');path(()=>{X.moveTo(830,930);X.lineTo(930,930);X.lineTo(905,890);X.lineTo(855,890);X.closePath()},'#e2a33d',5);glow(880,960,N?(o.lamp?320:60):200,'255,210,120',N?(o.lamp?.55:.15):.3);
+ // window (back wall, right) with street outside
+ rr(640,980,250,300,8,'#f4ede2',8);X.save();X.beginPath();X.rect(652,992,226,276);X.clip();const g=X.createLinearGradient(0,990,0,1270);if(N){g.addColorStop(0,'#0b1233');g.addColorStop(1,'#2d3a74')}else{g.addColorStop(0,'#ffcf9a');g.addColorStop(1,'#bfe0f2')}X.fillStyle=g;X.fillRect(650,990,230,280);
+  for(let k=0;k<3;k++){rr(640+k*90,1130-k*20,86,160,0,N?'#232c5c':'#c9775a',0);rr(660+k*90,1160-k*20,30,30,2,N?'#ffd27a':'#bfe0f2',0)}if(N)circ(840,1040,22,'#fff4d6',0);X.restore();line([[765,992],[765,1268]],6,'#f4ede2');line([[652,1130],[878,1130]],6,'#f4ede2');rr(626,1280,278,18,4,'#e8dccb',5);
+ // bedroom door (left)
+ rr(110,920,250,580,6,'#7a4f35',8);const op=C(o.open||0);X.fillStyle=N?'#0f1420':'#5a4030';X.fillRect(124,934,222,566);if(op>0&&N){glow(235,1200,160*op,'255,200,120',.4)}
+ X.save();X.translate(124,934);X.scale(1-op*.75,1);rr(0,0,222,566,4,'#f0e6d6',6);rr(24,30,174,200,6,null,4);rr(24,280,174,240,6,null,4);circ(196,300,10,'#d4a017',3);X.restore();
+ // framed photos + radiator + basket
+ rr(420,960,150,110,6,'#fff',6);rr(432,972,126,86,3,N?'#4a5a8a':'#9fd6f2',0);circ(470,1010,14,'#f2c49c',3);circ(515,1012,14,'#c98a5e',3);
+ rr(410,1110,180,140,6,'#fff',6);rr(422,1122,156,116,3,N?'#3a5a4a':'#a8e0a0',0);path(()=>{X.moveTo(422,1238);X.lineTo(480,1170);X.lineTo(520,1210);X.lineTo(578,1150);X.lineTo(578,1238);X.closePath()},N?'#2a4a3a':'#6abf69',0);
+ rr(400,1330,240,120,10,'#f4f4f4',6);for(let k=0;k<6;k++)line([[420+k*38,1342],[420+k*38,1438]],6,'#ddd');
+ // floor + runner rug
+ X.fillStyle=N?'#4a3a30':'#a8794e';X.fillRect(-2000,1500,5000,800);for(let k=-10;k<20;k++)line([[k*140,1500],[k*180-500,2200]],3,'rgba(0,0,0,.12)');
+ path(()=>{X.moveTo(280,1520);X.lineTo(760,1520);X.lineTo(900,2000);X.lineTo(160,2000);X.closePath()},N?'#6a2f3a':'#c0563f',0);for(let k=0;k<6;k++)line([[300+k*10,1530+k*80],[740-k*10+k*25,1530+k*80]],4,'rgba(255,230,180,.3)');
+ rr(60,1430,150,110,14,'#d9b27a',6);for(let k=0;k<4;k++)line([[70+k*38,1440],[70+k*38,1530]],3,'#b58a50');circ(110,1424,26,'#e94b3c',0);circ(150,1420,24,'#4aa3e0',0);
+ // banister + stairwell (right, foreground)
+ X.fillStyle=N?'#141821':'#5a4a40';X.fillRect(920,1380,800,700);line([[900,1180],[1500,1180]],22,'#5a3a26');for(let k=0;k<8;k++)line([[920+k*60,1190],[920+k*60,1500]],10,'#f4ede2');rr(890,1150,40,360,6,'#5a3a26',6);circ(910,1140,24,'#7a4f35',5);
+ if(o.tape){policeTape(120,1330,1000,1290,t);}
+ smokeAlarm(SA[0],SA[1],.9,{t,chirp:o.chirp||0,ok:o.ok});
+ // dust motes in the lamp light
+ for(let k=0;k<14;k++){const q=(t*.08+k*.07)%1;X.globalAlpha=.35*(1-q);circ(780+rnd(k)*220,940+q*500,3,N?'#ffe7b0':'#fff',0)}X.globalAlpha=1}
