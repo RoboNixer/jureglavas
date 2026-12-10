@@ -598,3 +598,44 @@ function docForest(t,o={}){docBg(o.dawn===0?'#0e1a33':'#22305a','#5d6fa0','#f2c6
  docRidge(1120,'#3d4f7a',{amp:60,seed:2});X.save();X.globalAlpha=.85;for(let k=0;k<9;k++)docPine(60+k*130,1180,260+rnd(k)*90,'#2c3d63',1);X.restore();
  docRidge(1300,'#24345a',{amp:40,seed:5});for(let k=0;k<6;k++)docPine(-40+k*230,1380,380+rnd(k+4)*120,'#1b2a49',1);
  X.fillStyle='#eef3fa';X.fillRect(-2000,1500,5000,1500);X.fillStyle='rgba(180,200,230,.5)';for(let k=0;k<8;k++){X.beginPath();X.ellipse(-200+k*200,1560+rnd(k)*200,90,12,0,0,7);X.fill()}}
+
+// ---------- look4doc v14 (2026-12-10 10:00 salmon reel, pipeline/examples/salmon_doc/) ----------
+// docRiver(t,{trail:0..1,fall:x,dusk}) side-view mountain RIVER at golden hour: gradient sky + sun, 2 ridge layers, pine forest
+// silhouettes (swaying), a rock step with a WATERFALL at x=fall (lip y 1080, pool y 1290), river band below with moving ripples,
+// foam, rocks; trail = a glowing 'smell trail' ribbon that draws from bottom-left up the falls (the salmon's way home).
+// salmon(x,y,s,{t,flip,tilt,leap,happy,col}) flat-vector spawning salmon (red body, green head, hooked jaw), faces right; swims with a tail beat.
+function docPine(x,y,h,col){X.fillStyle=col;X.beginPath();X.moveTo(x,y-h);X.lineTo(x-h*.28,y);X.lineTo(x+h*.28,y);X.closePath();X.fill();X.fillRect(x-6,y-4,12,22)}
+function docRiver(t,o={}){X.save();const fx=o.fall||620;
+ const g=X.createLinearGradient(0,-600,0,1300);g.addColorStop(0,o.dusk?'#3b3a78':'#4f8fd0');g.addColorStop(.6,o.dusk?'#e98a5c':'#f6c58a');g.addColorStop(1,'#ffe3b0');X.fillStyle=g;X.fillRect(-1600,-700,4300,2100);
+ glow(250,620,520,'255,230,160',.55);circ(250,620,70,'#fff4cf',0);
+ docRidge(980,'#6c7aa8',{amp:160,seed:4,step:200});docRidge(1090,'#3f5a7a',{amp:110,seed:9,step:150});
+ for(let i=0;i<22;i++){const px=-400+i*95+(i%3)*20,h=180+(i*37)%120,sw=Math.sin(t*.9+i)*3;X.save();X.translate(sw,0);docPine(px,1150+(i%2)*20,h,i%2?'#1f3b34':'#25473c');X.restore()}
+ // rock step + waterfall
+ X.fillStyle='#4a4038';X.beginPath();X.moveTo(-1600,1120);X.lineTo(fx-30,1090);X.lineTo(fx+10,1110);X.lineTo(fx+40,1300);X.lineTo(-1600,1300);X.fill();
+ X.fillStyle='#5e5248';X.beginPath();X.moveTo(fx-30,1090);X.lineTo(fx+10,1110);X.lineTo(fx+40,1300);X.lineTo(fx-10,1300);X.fill();
+ // upper river (left, above the step)
+ const ug=X.createLinearGradient(0,1060,0,1110);ug.addColorStop(0,'#7fc6e0');ug.addColorStop(1,'#3a86a8');X.fillStyle=ug;X.beginPath();X.moveTo(-1600,1070);X.lineTo(fx-10,1060);X.lineTo(fx+5,1095);X.lineTo(-1600,1100);X.fill();
+ // falling water sheet with moving streaks
+ const wg=X.createLinearGradient(fx,1060,fx+90,1300);wg.addColorStop(0,'rgba(200,240,255,.95)');wg.addColorStop(1,'rgba(150,215,240,.85)');X.fillStyle=wg;X.beginPath();X.moveTo(fx-8,1060);X.quadraticCurveTo(fx+60,1080,fx+70,1300);X.lineTo(fx+150,1300);X.quadraticCurveTo(fx+110,1090,fx+10,1058);X.fill();
+ X.strokeStyle='rgba(255,255,255,.8)';X.lineWidth=4;for(let k=0;k<10;k++){const u=((t*1.4+k/10)%1),xx=fx+20+k*11;X.beginPath();X.moveTo(xx+u*30,1070+u*200);X.lineTo(xx+u*36,1100+u*200);X.stroke()}
+ // river band
+ const rg=X.createLinearGradient(0,1290,0,1950);rg.addColorStop(0,'#5fb4d4');rg.addColorStop(1,'#1d5a7a');X.fillStyle=rg;X.fillRect(-1600,1290,4300,700);
+ X.strokeStyle='rgba(255,255,255,.35)';X.lineWidth=4;for(let k=0;k<9;k++){const yy=1330+k*60;X.beginPath();for(let x=-600;x<1800;x+=30){const y=yy+Math.sin(x*.02-t*3+k)*6;x==-600?X.moveTo(x,y):X.lineTo(x,y)}X.stroke()}
+ for(let k=0;k<14;k++){const a=k/14*6.28+t;X.globalAlpha=.7;circ(fx+110+Math.cos(a)*90,1300+Math.abs(Math.sin(a))*25,14+(k%3)*6,'#f4fbff',0)}X.globalAlpha=1;
+ for(const [x,y,r] of [[60,1400,60],[960,1460,75],[300,1720,55],[820,1800,70]]){ell(x,y,r,r*.5,'#3d4a52',5);X.fillStyle='rgba(255,255,255,.25)';X.beginPath();X.ellipse(x-r*.3,y-r*.2,r*.4,r*.12,0,0,7);X.fill()}
+ if(o.trail>0){const n=40,k=C(o.trail);X.save();X.globalCompositeOperation='lighter';X.lineCap='round';
+  for(let pass=0;pass<2;pass++){X.strokeStyle=pass?'rgba(255,255,210,.95)':'rgba(255,215,90,.35)';X.lineWidth=pass?7:26;X.setLineDash(pass?[2,22]:[]);X.beginPath();
+   for(let i=0;i<=n*k;i++){const u=i/n,x=lerp(980,fx-140,u)+Math.sin(u*9+t*2)*40,y=lerp(1820,1040,u*u*(3-2*u));i==0?X.moveTo(x,y):X.lineTo(x,y)}X.stroke()}
+  X.setLineDash([]);X.restore()}
+ X.restore()}
+function salmon(x,y,s=1,o={}){const t=o.t||0,fl=o.flip?-1:1,tb=Math.sin(t*(o.leap?14:9))*(o.leap?.5:.3);X.save();X.translate(x,y);X.rotate(o.tilt||0);X.scale(s*fl,s);X.lineJoin='round';X.lineCap='round';
+ X.save();X.translate(-200,0);X.rotate(tb);path(()=>{X.moveTo(0,0);X.lineTo(-90,-70);X.quadraticCurveTo(-60,0,-90,70);X.closePath()},'#b8323a',7);X.restore();
+ const g=X.createLinearGradient(0,-90,0,80);g.addColorStop(0,'#7a1e2a');g.addColorStop(.5,o.col||'#d8403f');g.addColorStop(.85,'#f08a6a');g.addColorStop(1,'#f6d7c4');
+ path(()=>{X.moveTo(-205,tb*12);X.bezierCurveTo(-120,-80,40,-105,150,-70);X.bezierCurveTo(210,-50,250,-20,262,4);X.bezierCurveTo(250,40,200,62,150,62);X.bezierCurveTo(40,80,-120,60,-205,tb*12);X.closePath()},g,7);
+ path(()=>{X.moveTo(120,-74);X.bezierCurveTo(190,-56,250,-22,262,4);X.bezierCurveTo(250,40,200,62,140,60);X.quadraticCurveTo(105,0,120,-74)},'#3f7a52',0);
+ path(()=>{X.moveTo(-30,-90);X.quadraticCurveTo(0,-150,60,-98)},'#8a2a30',6);path(()=>{X.moveTo(-150,-48);X.quadraticCurveTo(-150,-80,-120,-62)},'#8a2a30',5);
+ X.save();X.translate(40,40);X.rotate(.5+Math.sin(t*5)*.2);path(()=>{X.moveTo(0,0);X.quadraticCurveTo(-30,40,-70,50);X.quadraticCurveTo(-20,10,20,4)},'#b8323a',5);X.restore();
+ X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.moveTo(262,4);X.quadraticCurveTo(235,26,205,24);X.stroke();X.beginPath();X.moveTo(262,4);X.quadraticCurveTo(272,-14,256,-20);X.stroke();
+ X.fillStyle='rgba(30,10,10,.45)';for(let k=0;k<8;k++){X.beginPath();X.arc(-120+k*30,-40+Math.sin(k*1.7)*14,5,0,7);X.fill()}
+ if(o.happy){X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.arc(195,-22,12,Math.PI*1.1,Math.PI*1.9);X.stroke()}else{circ(195,-22,13,'#ffe9a8',5);circ(198,-22,7,'#151515',0)}
+ X.restore()}

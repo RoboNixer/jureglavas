@@ -6192,3 +6192,19 @@ function windFX3(t,k=1,o={}){if(k<=0)return;const dir=o.dir||1,y0=o.y0??280,y1=o
   X.save();X.globalAlpha=.95*k;X.translate(x0,yy);X.rotate(t*(5+rnd(i)*6)*dir+i);X.scale(1,.55+.45*Math.sin(t*7+i));X.fillStyle=['#e8873a','#c9542e','#e6b23a','#9a5a2e'][i%4];X.strokeStyle='#151515';X.lineWidth=2;
   X.beginPath();X.moveTo(-18,0);X.quadraticCurveTo(0,-14,18,0);X.quadraticCurveTo(0,14,-18,0);X.fill();X.stroke();X.beginPath();X.moveTo(-18,0);X.lineTo(18,0);X.stroke();X.restore()}
  X.restore()}
+
+// ---------- craft ladder 2026-12-10 10:00 (salmon_doc): car-boot fish kit ----------
+// stink3(x,y,s,t,k) 3 wavy green smell lines rising from a point (k 0..1 strength, drawn in world space); fishWrap3(x,y,s,{rot,t,open})
+// market fish wrapped in white paper (tail + head poking out, blue twine), use in holdR/holdL; shopBag3(x,y,s,{col,leek}) paper shopping bag with a leek + baguette.
+function stink3(x,y,s=1,t=0,k=1){if(k<=0)return;X.save();X.translate(x,y);X.scale(s,s);X.lineCap='round';
+ for(let i=0;i<3;i++){const ph=((t*.7+i/3)%1);X.globalAlpha=k*(1-ph)*.95;X.strokeStyle=i%2?'#7fd04a':'#a8e05a';X.lineWidth=14;X.beginPath();
+  for(let j=0;j<=12;j++){const u=j/12,xx=(i-1)*70+Math.sin(u*9+t*4+i)*26,yy=-u*260-ph*160;j==0?X.moveTo(xx,yy):X.lineTo(xx,yy)}X.stroke()}
+ X.globalAlpha=k*.35;circ(0,-120,90,'#b8e86a',0);X.restore()}
+function fishWrap3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ path(()=>{X.moveTo(-150,0);X.lineTo(-200,-40);X.lineTo(-195,40);X.closePath()},'#9fb2bf',6);
+ path(()=>{X.moveTo(130,-30);X.quadraticCurveTo(195,-20,200,0);X.quadraticCurveTo(195,20,130,30);X.closePath()},'#aebfcb',6);circ(165,-6,6,'#151515',0);
+ rr(-160,-48,300,96,30,'#fbf7ee',7);X.strokeStyle='rgba(0,0,0,.12)';X.lineWidth=3;for(let k=0;k<4;k++){X.beginPath();X.moveTo(-130+k*70,-44);X.lineTo(-110+k*70,44);X.stroke()}
+ X.strokeStyle='#3a6ac8';X.lineWidth=6;for(const bx of[-70,50]){X.beginPath();X.moveTo(bx,-48);X.lineTo(bx+6,48);X.stroke()}X.restore()}
+function shopBag3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);
+ if(o.leek!==0){X.save();X.rotate(-.2);rr(-40,-260,34,190,14,'#e9f2d8',5);path(()=>{X.moveTo(-40,-250);X.quadraticCurveTo(-70,-330,-30,-360);X.quadraticCurveTo(-20,-300,-6,-250);X.closePath()},'#4f9a3a',5);X.restore();rr(20,-230,40,170,18,'#d79a52',5)}
+ path(()=>{X.moveTo(-90,-110);X.lineTo(90,-110);X.lineTo(100,0);X.lineTo(-100,0);X.closePath()},o.col||'#c9a06a',7);X.strokeStyle='#151515';X.lineWidth=5;X.beginPath();X.arc(0,-110,40,Math.PI,0);X.stroke();X.restore()}
