@@ -1,0 +1,61 @@
+{
+ "total": 28.65,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.123,
+   "text": "Mum! Dad forgot the neighbours' fish again... it's begging at the glass!",
+   "tag": "h1",
+   "voice": "kid_s"
+  },
+  {
+   "t0": 4.373,
+   "t1": 8.589,
+   "text": "They're away all week. So he told Memopai, a reminder friend in your WhatsApp:",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 8.749,
+   "t1": 11.694,
+   "text": "Every day at six, remind me to feed their fish.",
+   "tag": "s2",
+   "voice": "him"
+  },
+  {
+   "t0": 11.894,
+   "t1": 15.104,
+   "text": "Every evening: ping. He fed it. Not one day missed.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 15.404,
+   "t1": 17.738,
+   "text": "Sunday, they're back. So how do you stop it?",
+   "tag": "q1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 17.938,
+   "t1": 20.534,
+   "text": "Just tell it: stop the fish reminder. Done.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 20.834,
+   "t1": 23.459,
+   "text": "The fish is happy. Dad's back on the sofa.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.809,
+   "t1": 27.046,
+   "text": "Start it, stop it, with one text. Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
