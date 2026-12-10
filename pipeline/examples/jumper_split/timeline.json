@@ -1,0 +1,61 @@
+{
+ "total": 30.28,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.143,
+   "text": "Mum! It's Christmas jumper day... and mine's under all the coats!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 4.393,
+   "t1": 7.659,
+   "text": "Same mum. Same morning. Only one texted Memopai.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 7.859,
+   "t1": 11.259,
+   "text": "Last night, both mums left the jumper by the door, so they'd see it.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 11.459,
+   "t1": 15.146,
+   "text": "Left Mum? By morning, coats, bags and shoes landed on top.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 15.346,
+   "t1": 18.74,
+   "text": "Right Mum texted Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 18.94,
+   "t1": 22.173,
+   "text": "Seven thirty, it pings. Jumper on, before the coats win.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 22.473,
+   "t1": 25.388,
+   "text": "Half past eight. Only one mum is still digging.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 25.738,
+   "t1": 28.681,
+   "text": "Left it by the door? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
