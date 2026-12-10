@@ -1,0 +1,75 @@
+{
+ "total": 36.76,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.992,
+   "text": "Dad! We've dug up the whole garden... where did you hide the spare key?",
+   "tag": "h1",
+   "voice": "kid_s"
+  },
+  {
+   "t0": 4.152,
+   "t1": 5.941,
+   "text": "Er... somewhere safe?",
+   "tag": "h2",
+   "voice": "him"
+  },
+  {
+   "t0": 6.191,
+   "t1": 10.004,
+   "text": "Hiding things is easy. Remembering where? Even a whole town couldn't.",
+   "tag": "f1",
+   "voice": "her"
+  },
+  {
+   "t0": 10.164,
+   "t1": 15.463,
+   "text": "One town in California lost track of seventeen time capsules. They dug. They found none.",
+   "tag": "f2",
+   "voice": "her"
+  },
+  {
+   "t0": 15.713,
+   "t1": 20.64,
+   "text": "Next time, Dad hides it and texts Memopai right away, a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 20.8,
+   "t1": 24.212,
+   "text": "Tomorrow at 3:20, remind Ella: the key's under the frog.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 24.372,
+   "t1": 25.703,
+   "text": "Ella taps Accept once.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 25.903,
+   "t1": 28.859,
+   "text": "3:20: ping. Under the frog. She's in.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 29.159,
+   "t1": 32.032,
+   "text": "The town dug seventeen holes. Ella digs none.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 32.382,
+   "t1": 35.159,
+   "text": "Hid a spare key? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
