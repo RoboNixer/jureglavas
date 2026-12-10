@@ -12,6 +12,11 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-10 18:05 (19:00 LIFE run)
+Buffer, 100 sent/error posts since Dec 7 17:00 UTC: no new errors (only the known Dec 8 19:00 LIFE IG reel, re-posted Dec 9: 218 / 8.9 s). LIFE settled at lunch boxes 218 / 8.9 s (LIFE 0-for-9 on IG, 102-218); HOW TO salt 102 / 4.8 s. Settled Dec 9 IG: dentist POLICE 1,156 / 18.4 s, giant TOWN 763, ice-cube HALF 523, spotlight TOWN 20 206, ferry FF2 173, teddies WHAT IS 164, gingerbread 08 115, tickets 22 126; Dec 10 trampoline 08 131 / 6.7 s at 11 h; today's 09:00+ IG metrics null (lag); TikTok spotlight 658, ice cube 629, giant 642, salmon 197, rest 0-4.
+Series vs series unchanged: TOWN 12 > POLICE 16 > REMINDER 08 > HALF 14 > TOWN 20 > FF / FF2 / WHAT IS / LIFE / HOW TO / REMINDER 22.
+What it says for LIFE: all 9 LIFE reels opened on a kid's shouted line ('Mum!/Dad! ...'); the two series that win on IG (TOWN 12, POLICE 16) open on the NARRATOR's deadpan claim ('In this town...', 'He did X. So the police Y.'). Test now: first LIFE with a narrator 'X. So Y.' claim hook and no kid line ('Your dog waited for his walk all week. So now he walks himself.') over a moving outdoor frame 1 (the dog trotting down a dusk street, lead in his mouth, neighbours staring) + first SNOOZE in LIFE.
+
 ### Update 2026-12-10 17:10 (18:00 FUN FACT 2 run)
 Buffer, 100 sent/error posts since Dec 7 16:00 UTC: no new errors (only the known Dec 8 19:00 LIFE IG reel, re-posted Dec 9: 218 / 8.9 s). FF2 settled: ferry (short, 1970s film) IG 173 / 12.8 s, TikTok 4; car-on-lift IG 112, TikTok 205. FF2 is 0-for-12 on IG since the Wi-Fi hit, every one of them 2D (paper, chalk, data, map, quiz, silent, newspaper, VHS, desktop, TV listings, film). 3D TikToks keep getting 600+ (spotlight 658, ice cube 629, giant 642) while 2D TikToks get 0-4; IG 3D POLICE dentist 1,156 / 18.4 s. Today's 11:00-15:00 IG metrics still null (lag).
 Series vs series unchanged: TOWN 12 > POLICE 16 > REMINDER 08 > HALF 14 > TOWN 20 > FF / FF2 / WHAT IS / LIFE / HOW TO / REMINDER 22.
