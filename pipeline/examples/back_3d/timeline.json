@@ -1,0 +1,75 @@
+{
+ "total": 38.81,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 4.99,
+   "text": "In this town, when you forget something, you walk backwards. Beeping. Until you do it.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.19,
+   "t1": 10.236,
+   "text": "Mum! Dad's reversing past the post box again... he forgot the Christmas cards!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 10.436,
+   "t1": 13.614,
+   "text": "40 cards, still in his coat. And Gran forgot hers too.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.814,
+   "t1": 19.383,
+   "text": "So I texted Memopai, a reminder friend in your WhatsApp. Tomorrow at 8, remind Dad and Gran.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.583,
+   "t1": 20.937,
+   "text": "They each tapped Accept once.",
+   "tag": "s2b",
+   "voice": "her"
+  },
+  {
+   "t0": 21.137,
+   "t1": 22.835,
+   "text": "8:00: ping! Ping!",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 23.035,
+   "t1": 25.905,
+   "text": "Cards in the post box... and they walk forwards again.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 26.105,
+   "t1": 29.172,
+   "text": "Now the whole town has Memopai. Nobody beeps anymore.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 29.472,
+   "t1": 33.811,
+   "text": "Well... the dance school's furious. Nobody needs moonwalk lessons now.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 34.161,
+   "t1": 37.211,
+   "text": "Remind the whole family. Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
