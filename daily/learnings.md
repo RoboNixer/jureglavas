@@ -12,6 +12,11 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-10 17:10 (18:00 FUN FACT 2 run)
+Buffer, 100 sent/error posts since Dec 7 16:00 UTC: no new errors (only the known Dec 8 19:00 LIFE IG reel, re-posted Dec 9: 218 / 8.9 s). FF2 settled: ferry (short, 1970s film) IG 173 / 12.8 s, TikTok 4; car-on-lift IG 112, TikTok 205. FF2 is 0-for-12 on IG since the Wi-Fi hit, every one of them 2D (paper, chalk, data, map, quiz, silent, newspaper, VHS, desktop, TV listings, film). 3D TikToks keep getting 600+ (spotlight 658, ice cube 629, giant 642) while 2D TikToks get 0-4; IG 3D POLICE dentist 1,156 / 18.4 s. Today's 11:00-15:00 IG metrics still null (lag).
+Series vs series unchanged: TOWN 12 > POLICE 16 > REMINDER 08 > HALF 14 > TOWN 20 > FF / FF2 / WHAT IS / LIFE / HOW TO / REMINDER 22.
+What it says for FF2: the look family (2D retro) is the last constant never changed. Test now: FIRST LOW-POLY 3D FUN FACT 2 + a CROWD frame 1 (kids digging up a whole snowy garden for the spare key) + the fact told as a picture in the same garden (17 holes pop in = the California town that lost 17 time capsules).
+
 ### Update 2026-12-10 15:05 (16:00 POLICEMAN run)
 Buffer, 100 sent/error posts since Dec 7 14:00 UTC: no new errors (only the known Dec 8 19:00 LIFE IG reel, already re-posted: 218 / 8.9 s). POLICEMAN settled on IG: dentist 3D (Dec 9) 1,156 / 18.4 s, in-law toon (Dec 8) climbed to 870 / 14.3 s (was 701), presents toon (Dec 6) 1,237 / 16.6 s, airport 3D (Dec 7) 235. So BOTH looks reach 870-1,237 on IG when line 1 is 'good deed -> police'; the look is not the IG lever, the hook is. TikTok: every POLICEMAN toon/3D got 3 views except airport 3D (233); the 3D TOWN/HALF reels get 200-660 on TikTok, toon/look3 get 1-4. Today so far: salmon FF TikTok 197 (IG 0 at 6 h, lag), walk-backwards TOWN, fish WHAT IS, jumper HALF: no metrics yet.
 Series vs series unchanged: TOWN 12 > POLICE 16 > REMINDER 08 > HALF 14 > TOWN 20 > FF / FF2 / WHAT IS / LIFE / HOW TO / REMINDER 22.
