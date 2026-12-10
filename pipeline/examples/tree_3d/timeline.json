@@ -1,0 +1,75 @@
+{
+ "total": 39.78,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 5.939,
+   "text": "In this town, when you forget something, you turn into a Christmas tree. Lights and all. Until you do it.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 6.139,
+   "t1": 10.442,
+   "text": "Mum! Dad's turned into a Christmas tree... he forgot to buy ours!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 10.642,
+   "t1": 14.106,
+   "text": "Two weeks, no tree in our living room. Just Dad. Blinking.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.306,
+   "t1": 19.974,
+   "text": "So I sent Memopai, a reminder friend in your WhatsApp, a voice note. Saturday at 10, remind Dad.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.174,
+   "t1": 21.425,
+   "text": "Dad tapped Accept once.",
+   "tag": "s2b",
+   "voice": "her"
+  },
+  {
+   "t0": 21.625,
+   "t1": 23.885,
+   "text": "Saturday, 10:00: his phone pings!",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 24.085,
+   "t1": 26.364,
+   "text": "One real tree later... he's Dad again.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 26.564,
+   "t1": 29.597,
+   "text": "Now the whole town has Memopai. No more walking trees.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 29.897,
+   "t1": 34.945,
+   "text": "Well... the tree seller's furious. Last year, half his trees walked off without paying.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 35.295,
+   "t1": 38.177,
+   "text": "Remind your family. Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
