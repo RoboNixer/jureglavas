@@ -6208,3 +6208,21 @@ function fishWrap3(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.rota
 function shopBag3(x,y,s=1,o={}){X.save();X.translate(x,y);X.scale(s,s);
  if(o.leek!==0){X.save();X.rotate(-.2);rr(-40,-260,34,190,14,'#e9f2d8',5);path(()=>{X.moveTo(-40,-250);X.quadraticCurveTo(-70,-330,-30,-360);X.quadraticCurveTo(-20,-300,-6,-250);X.closePath()},'#4f9a3a',5);X.restore();rr(20,-230,40,170,18,'#d79a52',5)}
  path(()=>{X.moveTo(-90,-110);X.lineTo(90,-110);X.lineTo(100,0);X.lineTo(-100,0);X.closePath()},o.col||'#c9a06a',7);X.strokeStyle='#151515';X.lineWidth=5;X.beginPath();X.arc(0,-110,40,Math.PI,0);X.stroke();X.restore()}
+// doughBlob3(x,y,s,{t,grow:0..1,eat:0..1,face,ooze}) rising pizza dough that overflows its bowl: (x,y) = bowl base on the counter. grow 0 = neat ball in the bowl,
+//   1 = a huge wobbling blob spilling over the counter edge with drips + bubbles popping; face = two dark air-bubble 'eyes' (no mouth); draw props it 'eats' BEFORE it (it covers them)
+function doughBlob3(x,y,s=1,o={}){const t=o.t||0,g=C(o.grow==null?1:o.grow);X.save();X.translate(x,y);X.scale(s,s);
+ const W=lerp(120,430,g),H=lerp(90,420,g),wob=Math.sin(t*2.2)*10*g,wob2=Math.cos(t*1.7)*8*g;
+ X.globalAlpha=.22;ell(0,8,W*1.05,24,'#000',0);X.globalAlpha=1;
+ // drips over the counter front
+ if(g>.45){for(let k=0;k<4;k++){const dx=-W*.7+k*W*.45,dl=(40+k*30+Math.sin(t*1.3+k)*14)*C((g-.45)/.5);path(()=>{X.moveTo(dx-26,0);X.quadraticCurveTo(dx-24,dl,dx,dl+18);X.quadraticCurveTo(dx+24,dl,dx+26,0);X.closePath()},'#f3dfb8',5)}}
+ // the blob
+ const gr=X.createRadialGradient(-W*.25,-H*.7,10,0,-H*.4,W*1.1);gr.addColorStop(0,'#fff6e2');gr.addColorStop(.6,'#f3dfb8');gr.addColorStop(1,'#d9b98a');
+ X.fillStyle=gr;X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.moveTo(-W,0);
+ X.bezierCurveTo(-W-20+wob,-H*.45,-W*.7+wob2,-H*1.02,-W*.1,-H-wob*.6);X.bezierCurveTo(W*.35,-H*1.08+wob2,W+18-wob,-H*.6,W,0);X.closePath();X.fill();X.stroke();
+ // bowl rim peeking out at the bottom
+ rr(-150,-46,300,52,24,'#5aa0d8',6);X.save();X.globalAlpha=.35;rr(-130,-40,120,12,6,'#fff',0);X.restore();
+ // flour dust + bubbles popping
+ for(let k=0;k<7;k++){const ph=(t*.7+k*.37)%1,bx=-W*.6+rnd(k+3)*W*1.2,by=-H*(.25+rnd(k+9)*.6);X.save();X.globalAlpha=(1-ph)*.8;circ(bx,by,6+ph*16*g,'rgba(0,0,0,0)',3);X.strokeStyle='#c9a774';X.lineWidth=3;X.beginPath();X.arc(bx,by,5+ph*14*g,0,7);X.stroke();X.restore()}
+ X.save();X.globalAlpha=.5;for(let k=0;k<12;k++)circ(-W*.5+rnd(k+21)*W,-H*(.55+rnd(k+5)*.35),3,'#ffffff',0);X.restore();
+ if(o.face){const ey=-H*.62,bl=Math.sin(t*1.1)>.96?.15:1;ell(-W*.22,ey,24,26*bl,'#7a5a32',0);ell(W*.18,ey-8,20,22*bl,'#7a5a32',0);if(bl>.5){circ(-W*.22+6,ey-6,7,'#fff',0);circ(W*.18+6,ey-14,6,'#fff',0)}}
+ X.restore()}

@@ -639,3 +639,27 @@ function salmon(x,y,s=1,o={}){const t=o.t||0,fl=o.flip?-1:1,tb=Math.sin(t*(o.lea
  X.fillStyle='rgba(30,10,10,.45)';for(let k=0;k<8;k++){X.beginPath();X.arc(-120+k*30,-40+Math.sin(k*1.7)*14,5,0,7);X.fill()}
  if(o.happy){X.strokeStyle='#151515';X.lineWidth=6;X.beginPath();X.arc(195,-22,12,Math.PI*1.1,Math.PI*1.9);X.stroke()}else{circ(195,-22,13,'#ffe9a8',5);circ(198,-22,7,'#151515',0)}
  X.restore()}
+// cuttlefish(x,y,s,{t,flip,look,pulse,happy,strike,col}) flat-vector cuttlefish swimming to the RIGHT (flip = left): oval mantle with a rippling fin skirt,
+//   W-shaped pupil, 8 short arms (strike 0..1 shoots out the two feeding tentacles), 'pulse' = travelling colour bands (its famous skin show)
+function cuttlefish(x,y,s=1,o={}){const t=o.t||0,col=o.col||'#c9875a',pu=o.pulse==null?1:o.pulse,st=C(o.strike||0);X.save();X.translate(x,y+Math.sin(t*1.8)*8);X.scale(o.flip?-s:s,s);X.lineJoin='round';X.lineCap='round';
+ // fin skirt (rippling)
+ X.fillStyle='rgba(240,220,190,.75)';X.strokeStyle='#151515';X.lineWidth=5;X.beginPath();for(let i=0;i<=40;i++){const u=i/40,a=Math.PI+u*Math.PI*2,rx=230+Math.sin(u*28-t*9)*10,ry=92+Math.sin(u*28-t*9)*10;const px=-30+Math.cos(a)*rx,py=Math.sin(a)*ry;i?X.lineTo(px,py):X.moveTo(px,py)}X.closePath();X.fill();X.stroke();
+ // arms (behind the head, to the right)
+ for(let k=0;k<8;k++){const ay=-34+k*10,w=Math.sin(t*4+k)*10;X.strokeStyle='#151515';X.lineWidth=20;X.beginPath();X.moveTo(160,ay*.6);X.quadraticCurveTo(220,ay+w,262+ (k%3)*8,ay*1.4+w);X.stroke();X.strokeStyle=k%2?'#d99a6a':col;X.lineWidth=12;X.stroke()}
+ if(st>0){X.strokeStyle='#151515';X.lineWidth=12;for(const d of[-6,6]){X.beginPath();X.moveTo(180,d);X.lineTo(260+st*210,d*2);X.stroke()}X.strokeStyle='#f0c09a';X.lineWidth=6;for(const d of[-6,6]){X.beginPath();X.moveTo(180,d);X.lineTo(260+st*210,d*2);X.stroke()}circ(262+st*210,0,16,'#f0c09a',5)}
+ // mantle
+ const g=X.createLinearGradient(0,-90,0,90);g.addColorStop(0,col);g.addColorStop(1,'#f3d9bd');X.fillStyle=g;X.beginPath();X.ellipse(-20,0,215,80,0,0,7);X.fill();X.lineWidth=6;X.strokeStyle='#151515';X.stroke();
+ // travelling colour bands (zebra pulse)
+ X.save();X.beginPath();X.ellipse(-20,0,212,77,0,0,7);X.clip();X.globalAlpha=.45*pu;X.fillStyle='#6a3a24';for(let k=-6;k<8;k++){const bx=k*60+((t*120)%60);X.beginPath();X.moveTo(bx,-90);X.quadraticCurveTo(bx+24,0,bx,90);X.lineTo(bx+22,90);X.quadraticCurveTo(bx+46,0,bx+22,-90);X.closePath();X.fill()}
+ X.globalAlpha=.25;X.fillStyle='#fff';X.beginPath();X.ellipse(-60,-36,130,18,-.05,0,7);X.fill();X.restore();
+ // head + eye with W pupil
+ ell(150,0,52,56,'#e8b48a',5);const lk=o.look||[1,0];circ(150,-14,30,'#fff3c8',5);X.save();X.translate(150+lk[0]*6,-14+lk[1]*6);X.strokeStyle='#151515';X.lineWidth=7;X.beginPath();X.moveTo(-16,-6);X.lineTo(-8,8);X.lineTo(0,-2);X.lineTo(8,8);X.lineTo(16,-6);X.stroke();X.restore();
+ if(o.happy){X.strokeStyle='#151515';X.lineWidth=5;X.beginPath();X.arc(150,-14,34,-2.6,-.5);X.stroke()}
+ X.restore()}
+// docShrimp(x,y,s,{t,flip,glow}) little flat-vector shrimp (curled, pink-orange, antennae swaying), glow = gold ring 'it's back'
+function docShrimp(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y+Math.sin(t*3)*6);X.scale(o.flip?-s:s,s);X.lineCap='round';
+ if(o.glow){X.save();X.globalAlpha=.35*C(o.glow);circ(0,0,90+Math.sin(t*5)*6,'#ffd23f',0);X.restore()}
+ X.strokeStyle='#151515';X.lineWidth=34;X.beginPath();X.arc(0,0,42,-2.6,1.4);X.stroke();X.strokeStyle='#ff8a66';X.lineWidth=24;X.stroke();
+ X.strokeStyle='#e0603f';X.lineWidth=4;for(let k=0;k<5;k++){const a=-2.4+k*.75;X.beginPath();X.moveTo(Math.cos(a)*30,Math.sin(a)*30);X.lineTo(Math.cos(a)*54,Math.sin(a)*54);X.stroke()}
+ X.strokeStyle='#151515';X.lineWidth=3;for(const d of[0,8]){X.beginPath();X.moveTo(-34,-30);X.quadraticCurveTo(-80,-80+Math.sin(t*4+d)*10,-120-d,-60+Math.sin(t*3+d)*14);X.stroke()}
+ circ(-30,-34,6,'#151515',0);X.fillStyle='#ff8a66';X.strokeStyle='#151515';X.lineWidth=4;X.beginPath();X.moveTo(8,44);X.lineTo(34,64);X.lineTo(0,62);X.closePath();X.fill();X.stroke();X.restore()}
