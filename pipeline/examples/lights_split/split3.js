@@ -1,0 +1,6 @@
+function split3UDd(t,topFn,botFn,o={}){const dy=o.dy==null?960:o.dy;for(const sd of[-1,1]){const y0=sd<0?0:dy,h=sd<0?dy:1920-dy;if(h<2)continue;X.save();X.setTransform(1,0,0,1,0,0);X.beginPath();X.rect(0,y0,1080,h);X.clip();
+  CAM.setViewOffset(1080,1920,0,960-(y0+h/2),1080,1920);try{(sd<0?topFn:botFn)(t)}finally{CAM.clearViewOffset()}
+  if(sd<0&&o.grey!==0){X.setTransform(1,0,0,1,0,0);X.globalCompositeOperation='saturation';X.fillStyle='rgba(128,128,128,.7)';X.fillRect(0,0,1080,dy);X.globalCompositeOperation='multiply';X.fillStyle='rgba(175,188,215,.5)';X.fillRect(0,0,1080,dy);X.globalCompositeOperation='source-over'}X.restore()}
+ X.save();X.setTransform(1,0,0,1,0,0);if(dy>6){X.fillStyle='#fff';X.fillRect(0,dy-6,1080,12);X.fillStyle='rgba(0,0,0,.25)';X.fillRect(0,dy+6,1080,6)}
+ const pill=(text,cy,bg,a)=>{if(a<=0)return;X.font="900 40px 'Inter Display',Inter,'Noto Color Emoji'";let w=X.measureText(text).width+56;const k=Math.min(1,600/w);X.save();X.globalAlpha=a;X.translate(540,cy);X.scale(k,k);X.shadowColor='rgba(0,0,0,.3)';X.shadowBlur=14;rr(-w/2,-36,w,72,36,bg,0);X.shadowColor='transparent';txt(text,0,2,40,'#fff',0,'900 ');X.restore()};
+ const la=C(dy/960);if(o.lt)pill(o.lt,330,'#5b6472',la);if(o.lb)pill(o.lb,lerp(o.lbY||1560,1560,1-la),'#1faa59',1);X.restore()}

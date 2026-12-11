@@ -1,0 +1,61 @@
+{
+ "total": 31.3,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 3.927,
+   "text": "Dad! The rooster thinks it's morning... our lights are still on!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 4.177,
+   "t1": 9.287,
+   "text": "Same house, same lights. Only one dad texted Memopai, a reminder friend in WhatsApp.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 9.487,
+   "t1": 12.417,
+   "text": "At ten, both dads said: 'I'll switch them off before bed.'",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 12.617,
+   "t1": 15.482,
+   "text": "Top Dad fell asleep on the sofa. The lights didn't.",
+   "tag": "s1b",
+   "voice": "her"
+  },
+  {
+   "t0": 15.682,
+   "t1": 19.42,
+   "text": "Bottom Dad texted: 'Every night at eleven, remind me: lights off.'",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.62,
+   "t1": 22.837,
+   "text": "Eleven o'clock, ping. Plug out. Every single night.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 23.137,
+   "t1": 26.518,
+   "text": "Three AM. Only one house is keeping the street awake.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.868,
+   "t1": 29.704,
+   "text": "Lights still on? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
