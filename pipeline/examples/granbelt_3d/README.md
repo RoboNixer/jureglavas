@@ -1,0 +1,7 @@
+# granbelt_3d: WHAT IS MEMOPAI #15 (2026-12-11 13:00): 'Mum! Gran's riding the suitcase belt... Dad forgot to pick her up!' (Does Dad need Memopai too? No: it lands in his WhatsApp, he taps Accept once.)
+Kit v40. Build like passport_3d: copy lib3d stage3d home3d police3d callback3d library3d jungle3d airport3d from `pipeline/examples/passport_3d/` + this arrivals3d.js + scenes3d.js + build3d.sh (adds arrivals3d.js to the cat list), three.min.js from `npm pack three@0.149.0`.
+- NEW `arrivals3d.js`: BAGGAGE-CLAIM hall `begin3d('arr',{bg:0xbfdcf2})` at x=1400: stadium carousel (`beltPos(s)` -> [x,z,outward ry], `BELTL`, `belt(t,speed,skipBag)` moving slats + 9 bags), flap tunnel, 'BAGGAGE 3 · FLIGHT 12' monitor, dusk apron windows (plane tail, tower, blinking tug), ARRIVALS sign + sliding exit doors (`arrMood(t,{door:0..1,extras})`), arrivals board, 3 waiting extras.
+- `granRide(c,s,t,{p})` = a character sitting on suitcase GSUIT riding the belt; GSTAND = upright suitcase; `SIGN3` 'GRAN 💛' board + `signAt(c)` (held in front of the chest).
+- Cast GRAN40 (lilac coat, grey bun, glasses, red scarf), IVAN (blue, stubble), MUM40 (mustard, long dark hair, brown skin).
+- scenes3d.js: `inviteCard3(a,tap,{who,when,what})` = the Accept card in the OTHER person's WhatsApp; chatCard3 bubbles take `a` = ALPHA (use 1, not .6: .6 made the message grey).
+- Framing: belt shots need the camera 5.5-7.5 units away (the first try at 3.6 cut Gran's face under the pill); the cover needs its own higher look-at so the cover title clears her head.

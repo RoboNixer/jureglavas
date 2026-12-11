@@ -1,0 +1,61 @@
+{
+ "total": 28.42,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.271,
+   "text": "Mum! Gran's riding the suitcase belt... Dad forgot to pick her up!",
+   "tag": "h1",
+   "voice": "kid_s"
+  },
+  {
+   "t0": 4.571,
+   "t1": 9.133,
+   "text": "She's on lap forty. Next time, text Memopai, a reminder friend in your WhatsApp:",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 9.293,
+   "t1": 12.073,
+   "text": "Remind Ivan Friday at 3 to pick up my mum.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 12.373,
+   "t1": 14.031,
+   "text": "But does Dad need Memopai too?",
+   "tag": "q1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 14.231,
+   "t1": 17.489,
+   "text": "Nope. It lands in his WhatsApp. He taps Accept, once.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 17.739,
+   "t1": 20.867,
+   "text": "Friday, 3:00: ping. He's there before she lands.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 21.167,
+   "t1": 23.793,
+   "text": "Gran's off the belt. And you didn't nag once.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 24.143,
+   "t1": 26.821,
+   "text": "Stop nagging. Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
