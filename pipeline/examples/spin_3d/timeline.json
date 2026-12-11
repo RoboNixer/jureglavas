@@ -1,0 +1,68 @@
+{
+ "total": 38.96,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 4.401,
+   "text": "In this town, when you forget something, you spin like a top. Until you do it.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.601,
+   "t1": 8.497,
+   "text": "Dad! You're spinning again... you forgot to pick me up from skating!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 8.697,
+   "t1": 13.268,
+   "text": "Skating ends at seven, every Thursday. And every Thursday, he spun all the way there.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.468,
+   "t1": 21.296,
+   "text": "So I showed my husband Memopai, a reminder friend in your WhatsApp. He typed: every Thursday at 6:45, remind me to pick up Mia.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.496,
+   "t1": 23.437,
+   "text": "Thursday, 6:45: ping!",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 23.637,
+   "t1": 26.951,
+   "text": "He's at the gate before she's got her skates off. Not even a wobble.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 27.151,
+   "t1": 30.055,
+   "text": "Now the whole town uses Memopai. The spinning stopped.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 30.355,
+   "t1": 34.035,
+   "text": "Well... except on the ice. The skaters spin on purpose.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 34.385,
+   "t1": 37.359,
+   "text": "Thursdays, sorted. Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
