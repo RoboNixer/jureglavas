@@ -1,0 +1,54 @@
+{
+ "total": 27.51,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.298,
+   "text": "Dad! The whole street's watching the shooting stars... and you're asleep!",
+   "tag": "h0",
+   "voice": "kid_s"
+  },
+  {
+   "t0": 4.548,
+   "t1": 9.219,
+   "text": "That was last year. This Sunday night, they're back: up to 120 an hour at the peak.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 9.419,
+   "t1": 15.57,
+   "text": "So today, text Memopai, your reminder friend in WhatsApp. Sunday at 10 PM, remind me: shooting stars.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 15.77,
+   "t1": 17.809,
+   "text": "Sunday, ten o'clock... ping!",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 18.009,
+   "t1": 19.796,
+   "text": "This year, you're first on the blanket.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 20.046,
+   "t1": 22.168,
+   "text": "The kid? Asleep after one.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 22.518,
+   "t1": 25.909,
+   "text": "Big night this weekend? Text Memopai today, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
