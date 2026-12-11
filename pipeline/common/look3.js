@@ -6226,3 +6226,43 @@ function doughBlob3(x,y,s=1,o={}){const t=o.t||0,g=C(o.grow==null?1:o.grow);X.sa
  X.save();X.globalAlpha=.5;for(let k=0;k<12;k++)circ(-W*.5+rnd(k+21)*W,-H*(.55+rnd(k+5)*.35),3,'#ffffff',0);X.restore();
  if(o.face){const ey=-H*.62,bl=Math.sin(t*1.1)>.96?.15:1;ell(-W*.22,ey,24,26*bl,'#7a5a32',0);ell(W*.18,ey-8,20,22*bl,'#7a5a32',0);if(bl>.5){circ(-W*.22+6,ey-6,7,'#fff',0);circ(W*.18+6,ey-14,6,'#fff',0)}}
  X.restore()}
+// ---- time-lapse car-park kit (2026-12-11 18:00 FUN FACT 2, example pipeline/examples/parked20_look3/) ----
+// oldCar3(x,groundY,s,{t,col,dust:0..1,web:0..1,tree:0..1,flat:0..1,leaves:0..1,flip}) boxy 1990s hatchback that ages: dust film + finger-drawn
+//   'WASH ME', cobwebs in the corners, flat tyres, a weed tree sprouting from the roof, dead leaves on the bonnet. Body x -420..420, y -390..0 (local).
+function oldCar3(x,gy,s=1,o={}){const t=o.t||0,d=C(o.dust||0),col=hexmix(o.col||'#2f6fd6','#8a8378',d*.75),fl=C(o.flat||0);
+ X.save();X.translate(x,gy);X.scale(s*(o.flip?-1:1),s);
+ X.save();X.globalAlpha=.25;ell(0,6,460,26,'#000',0);X.restore();
+ // wheels (flat = squashed)
+ for(const wx of[-260,260]){ell(wx,-58+fl*16,74,74-fl*22,'#1b1b1f',7);ell(wx,-58+fl*16,34,34-fl*10,hexmix('#c9ced6','#7a7468',d),5)}
+ // body: boxy hatch
+ path(()=>{X.moveTo(-420,-80);X.lineTo(-420,-200);X.lineTo(-330,-220);X.lineTo(-250,-370);X.lineTo(200,-385);X.lineTo(330,-220);X.lineTo(420,-205);X.lineTo(420,-80);X.closePath()},col,8);
+ rr(-430,-110,860,40,12,hexmix('#3a3a3a','#6a655c',d),0);
+ path(()=>{X.moveTo(-300,-225);X.lineTo(-235,-345);X.lineTo(-30,-352);X.lineTo(-30,-225);X.closePath()},hexmix('#bfe1f2','#9a958a',d),6);
+ path(()=>{X.moveTo(0,-225);X.lineTo(0,-353);X.lineTo(185,-360);X.lineTo(295,-225);X.closePath()},hexmix('#bfe1f2','#9a958a',d),6);
+ rr(395,-190,30,40,8,'#ffd23f',4);rr(-428,-190,24,40,8,'#e2533d',4);
+ // number plate
+ rr(-90,-170,180,46,6,'#f4f4f4',4);txt(o.plate||'F-97 1',0,-147,26,'#151515',0,'800 ');
+ // dust film + writing
+ if(d>0){X.save();X.globalAlpha=d*.55;for(let k=0;k<90;k++){circ(-400+rnd(k)*800,-360+rnd(k+3)*280,6+rnd(k+1)*16,'#b9b2a4',0)}X.restore();
+  if(d>.55){X.save();X.globalAlpha=C((d-.55)/.2)*.9;txt('WASH ME',-140,-285,34,'#e8e2d4',0,"400 ",'center');X.restore()}}
+ // leaves on the bonnet
+ const lv=C(o.leaves||0);for(let k=0;k<Math.floor(lv*14);k++){X.save();X.translate(240+rnd(k)*160,-215-rnd(k+9)*20);X.rotate(rnd(k+4)*6);ell(0,0,16,8,k%2?'#c8742a':'#9a5a22',3);X.restore()}
+ // weed tree from the roof
+ const tr=C(o.tree||0);if(tr>0){const h=220*tr,sw=Math.sin(t*1.6)*6*tr;line([[-20,-380],[-20+sw,-380-h]],10*tr+3,'#6a4a2a');
+  for(let k=0;k<6;k++){const q=C(tr*1.4-k*.12);if(q<=0)continue;const a=k%2?1:-1;X.save();X.translate(-20+sw*(.4+k*.1),-400-h*(.25+k*.13));X.rotate(a*(.6+Math.sin(t*2+k)*.08));ell(a*34*q,0,40*q,18*q,k%3?'#5fb04a':'#3f8a3a',4);X.restore()}
+  circ(-20+sw,-380-h,26*tr,'#4c9a3e',4)}
+ X.restore();
+ // cobwebs (world space, corners of the car)
+ const w=C(o.web||0);if(w>0){X.save();X.globalAlpha=.75*w;X.strokeStyle='#f2f2f2';X.lineWidth=2;
+  for(const [cx,cy,a0] of[[x-420*s,gy-200*s,-1.57],[x+420*s,gy-205*s,-1.57]]){for(let k=0;k<6;k++){const a=a0+(k-2.5)*.28;X.beginPath();X.moveTo(cx,cy);X.lineTo(cx+Math.cos(a)*130*s*w,cy+Math.sin(a)*130*s*w);X.stroke()}
+   for(let r=1;r<=3;r++){X.beginPath();X.arc(cx,cy,r*38*s*w,a0-.75,a0+.75);X.stroke()}}X.restore()}}
+// yearFlip3(year,x,y,s,{flip:0..1,col,sub}) split-flap year counter in SCREEN space; flip = progress of the current flip (top flap falling)
+function yearFlip3(year,x,y,s=1,o={}){const str=String(year);X.save();X.setTransform(1,0,0,1,0,0);X.translate(x,y);X.scale(s,s);
+ const n=str.length,W=118,G=14,tot=n*W+(n-1)*G;rr(-tot/2-26,-96,tot+52,192,30,'rgba(16,18,24,.9)',6);
+ for(let i=0;i<n;i++){const cx=-tot/2+i*(W+G)+W/2;rr(cx-W/2,-78,W,156,14,'#23262e',4);txt(str[i],cx,4,128,o.col||'#ffd23f',0,'900 ');
+  line([[cx-W/2,0],[cx+W/2,0]],4,'#0c0d10');
+  if(o.flip>0&&o.flip<1&&i==n-1){X.save();const k=Math.cos(o.flip*Math.PI);X.translate(cx,0);X.scale(1,k);rr(-W/2,-78,W,78,14,'#2c3039',3);X.restore()}}
+ if(o.sub)txt(o.sub,0,140,40,'#fff',10,'900 ');X.restore()}
+// wreckBall3(px,py,len,ang,s) crane chain from a pivot + demolition ball (world space)
+function wreckBall3(px,py,len,ang,s=1){const bx=px+Math.sin(ang)*len,by=py+Math.cos(ang)*len;
+ for(let k=0;k<14;k++){const q=k/14;ell(lerp(px,bx,q),lerp(py,by,q),7*s,11*s,'#3a3d44',3,ang*-1)}circ(bx,by,62*s,'#2a2c31',6);circ(bx-18*s,by-20*s,14*s,'rgba(255,255,255,.18)',0)}
