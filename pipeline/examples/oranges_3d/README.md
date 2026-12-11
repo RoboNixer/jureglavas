@@ -1,0 +1,11 @@
+# oranges_3d: kit v44 (2026-12-11 22:00 REMINDER FOR TOMORROW / Forgot it Friday: 'Mum! It's our turn for the team snacks... and you brought ONE orange?!')
+Build: copy every *.js from `pipeline/examples/hop_3d/` + `grey_3d/grey3d.js` + `tall_3d/tall3d.js` + `back_3d/back3d.js` + `tree_3d/tree3d.js` + `santarun_3d/santarun3d.js` + `pitch3d.js` + `scenes3d.js` + build3d.sh here, plus three.min.js (`npm pack three@0.149.0`) and `pipeline/assets/*.png`. NOTE: `bash build3d.sh $P` with no times exits 1 (its last `[ $# -gt 0 ]` test), so never chain `&& node render.js` after it. Render `node render.js a b` + `node render.js c d` in parallel (nohup), ~7 min for 32 s.
+
+`pitch3d.js` (new):
+- PITCH: kids' football pitch inside the TOWN behind the east row of houses (world centre PX=822, PZ=-6, long axis along z): striped turf with lines, 2 goals with see-through nets (z=PZ±11.1), waving corner flags (userData.flag), green railing + red/white pennants (west), FC SNOWBALLS dugout (east) + clubhouse beyond the north goal, snack table on the west touchline (PITCH_TABLE), pines with snow caps + snowy hills (east). The town houses show behind the west touchline = detailed backdrop.
+- TEAM44 10 kids in red kits (goalkeeper green) + `teamAt(t,{cx,cz,r,a0,a1,n,hold,hop,reach,walk,cheer,face:i=>'..',hide:i=>bool,ry})` poses them on an arc round a point facing it (hold = each holds an orange `ORS[i]`, reach = arms reaching in).
+- Oranges: `mkOrange(par,s)`, `ORANGE1` + `orange1At(c,on)` (one sad orange held up), `BAGO` + `bagAt(c,on)` string bag of 26 oranges, `SLICES` + `slices(on)` two plates of slices on the snack table.
+- Cast: MUM44 (plum puffer, blonde pony, mustard scarf), KID44 (No. 7, captain band, brown skin; s .7), COACH44 (navy tracksuit, red cap, whistle, belly).
+- scenes3d.js: `voiceBubble(edge,y,p,t,sec)` WhatsApp voice-note bubble (play button, live waveform filling green, avatar, duration).
+Framing: crowd round Mum at MX=PX-7.4 facing +x; camera 7-9 units out on +x at y 3-3.6, fov 46, so faces clear the kids' heads; cover = cam [MX+6.6,2.5,MZ+2] looking at y 2.15 so Mum + orange sit under the cover title.
+Sound: own-synth referee `whistle()` at 0.08 s and at half-time, `cheer()` noise crowd (keep g ≤ .22 under speech), `plop()`.
