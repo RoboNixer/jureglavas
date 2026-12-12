@@ -1,0 +1,68 @@
+{
+ "total": 31.61,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 4.241,
+   "text": "Last Christmas, Gran's wheat was knee-high. And yours was a bowl of mud.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.401,
+   "t1": 6.511,
+   "text": "Mum... is ours dead?",
+   "tag": "k1",
+   "voice": "kid"
+  },
+  {
+   "t0": 6.811,
+   "t1": 11.586,
+   "text": "Christmas wheat goes in on St Lucy's Day, twelve days before Christmas. That's tomorrow.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 11.786,
+   "t1": 15.128,
+   "text": "So tonight, text Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 15.288,
+   "t1": 18.038,
+   "text": "Tomorrow at ten, remind me: plant the Christmas wheat.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 18.238,
+   "t1": 20.999,
+   "text": "Sunday, ten o'clock. Ping! You plant it.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 21.199,
+   "t1": 22.259,
+   "text": "Twelve days later...",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 23.159,
+   "t1": 26.353,
+   "text": "Gran checked it twice. Then she asked who reminded you.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.703,
+   "t1": 30.014,
+   "text": "Wheat goes in tomorrow. Text Memopai tonight, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
