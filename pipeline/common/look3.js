@@ -6313,3 +6313,98 @@ function snowPark3(t,o={}){psky('#7fb3e6','#c9e2f6','#fff1df',1150);psun(820,420
  if(o.crowd)o.crowd(t);
  if(o.bank!==0){path(()=>{X.moveTo(-300,1980);X.quadraticCurveTo(200,1840,540,1900);X.quadraticCurveTo(900,1950,1400,1840);X.lineTo(1400,2100);X.lineTo(-300,2100);X.closePath()},'#f8fbff',0)}
  psnow(t,.55,60)}
+
+// ===== craft ladder 2026-12-12 10:00 FUN FACT (goats): goat3() character, goatBox3() two-step puzzle box, farmYard3() farmhouse gate set, padlock3() =====
+// goat3(x,feetY,s,{t,flip,walk,chew,look:[x,y],eyes:'open'|'wide'|'happy'|'closed',col,spot,horns,beard,kid,rear,tilt,eat:fn(mx,my),blink,hop,mouth:'o'|'smile'|'bleat'})
+// side view facing right (flip = left). feet at y. kid = baby goat (big head, no horns). rear = up on hind legs (front hooves on a ledge). eat callback gets the WORLD mouth point.
+function goat3(x,y,s=1,o={}){const t=o.t||0,OUT='#151515',B=o.col||'#f4efe6',SP=o.spot||null,fl=o.flip?-1:1,kid=o.kid?1:0;
+ const ph=(o.walk!=null&&o.walk!==false)?o.walk*7:0,wk=(o.walk!=null&&o.walk!==false)?1:0,hop=o.hop?Math.sin(C(o.hop)*Math.PI)*90:0,bob=wk?Math.abs(Math.sin(ph))*-10:0;
+ X.save();X.translate(x,y);X.scale(s*fl,s);X.lineCap='round';X.lineJoin='round';
+ X.save();X.globalAlpha=.22;X.fillStyle='#10101a';X.beginPath();X.ellipse(0,6,150,18,0,0,7);X.fill();X.restore();
+ X.translate(0,bob-hop);const rear=C(o.rear||0);X.rotate(-rear*.55);
+ const by=kid?-120:-160,bx=kid?90:120,ll=kid?95:118;
+ const leg=(x0,a,col,front)=>{const y0=by+30;let ang=a;if(front&&rear>0)ang=lerp(a,-1.1,rear);const ex=x0+Math.sin(ang)*ll,ey=y0+Math.cos(ang)*ll;X.strokeStyle=OUT;X.lineWidth=kid?22:26;X.beginPath();X.moveTo(x0,y0);X.lineTo(ex,ey);X.stroke();X.strokeStyle=col;X.lineWidth=kid?12:15;X.stroke();rr(ex-12,ey-6,24,16,5,'#3a2f28',4)};
+ const s1=Math.sin(ph)*.5*wk;
+ leg(-bx*.7,-s1,hexmix(B,'#888888',.35),0);leg(bx*.62,s1,hexmix(B,'#888888',.35),1);
+ // tail
+ X.save();X.translate(-bx-4,by-30);X.rotate(-.9+Math.sin(t*9)*.35);ell(0,-16,10,22,B,6);X.restore();
+ ell(0,by,bx+4,kid?50:62,B,8);
+ if(SP){X.save();X.beginPath();X.ellipse(0,by,bx,kid?46:58,0,0,7);X.clip();ell(-40,by-20,50,36,SP,0);ell(60,by+24,34,26,SP,0);X.restore()}
+ leg(-bx*.55,s1,B,0);leg(bx*.78,-s1,B,1);
+ // neck + head
+ const tilt=(o.tilt||0)*Math.PI/180+(o.chew?Math.sin(t*6)*.04:0),hx=bx+(kid?26:40),hy=by-(kid?66:90);
+ path(()=>{X.moveTo(bx-46,by-30);X.quadraticCurveTo(bx-10,by-80,hx-10,hy+10);X.lineTo(hx+26,hy+40);X.quadraticCurveTo(bx+20,by+10,bx-20,by+30);X.closePath()},B,8);
+ X.save();X.translate(hx,hy);X.rotate(tilt);const hs=kid?1.12:1;X.scale(hs,hs);
+ // horns
+ if(o.horns!==0&&!kid){for(const d of[-1,1]){X.save();X.translate(-6+d*10,-46);path(()=>{X.moveTo(-8,0);X.quadraticCurveTo(-30,-60,-62,-64);X.quadraticCurveTo(-36,-44,8,0);X.closePath()},'#c9b28a',6);X.restore()}}
+ // ears (sideways, flop)
+ for(const d of[-1,1]){X.save();X.translate(-20,-24+d*6);X.rotate(d<0?-.5+Math.sin(t*2.3)*.12:.5+Math.sin(t*2.1+1)*.12);ell(-38,0,36,13,d<0?hexmix(B,'#888888',.25):B,6);ell(-38,0,24,6,'#e9a3a3',0);X.restore()}
+ // head (long muzzle)
+ path(()=>{X.moveTo(-34,-40);X.quadraticCurveTo(10,-60,34,-30);X.quadraticCurveTo(72,0,74,30);X.quadraticCurveTo(70,58,40,56);X.quadraticCurveTo(0,54,-20,30);X.quadraticCurveTo(-48,0,-34,-40)},B,8);
+ if(SP)ell(-4,-30,22,16,SP,0);
+ // nostril + mouth
+ ell(62,22,5,7,'#4a3a34',0);
+ const mo=o.mouth||(o.chew?'chew':'smile');
+ if(mo==='bleat'||mo==='o'){ell(48,46,mo==='bleat'?16:10,mo==='bleat'?14:8,'#5a2a2a',5)}
+ else if(mo==='chew'){const k=Math.sin(t*12);path(()=>{X.moveTo(30,44);X.quadraticCurveTo(48,48+k*4,64,42)},null,5)}
+ else path(()=>{X.moveTo(30,42);X.quadraticCurveTo(48,52,64,40)},null,5);
+ // beard
+ if(o.beard!==0&&!kid){path(()=>{X.moveTo(22,52);X.quadraticCurveTo(24,96+Math.sin(t*4)*4,34,104);X.quadraticCurveTo(40,80,44,54)},hexmix(B,'#cfc7b8',.5),5)}
+ // eye with the goat's sideways bar pupil
+ const ey=o.eyes||'open',blink=o.blink!==0&&((t*.7+(o.seed||0))%3.1)<.12;const lk=o.look||[0,0];
+ if(ey==='closed'||blink)path(()=>{X.moveTo(-6,-14);X.quadraticCurveTo(6,-6,18,-14)},null,5);
+ else if(ey==='happy')path(()=>{X.moveTo(-6,-10);X.quadraticCurveTo(6,-24,18,-10)},null,6);
+ else{const er=ey==='wide'?22:17;ell(6,-14,er,er*.9,'#fff6cf',5);rr(6+lk[0]*6-11,-14+lk[1]*5-4,22,8,4,'#151515',0);if(o.lid){X.save();X.beginPath();X.ellipse(6,-14,er,er*.9,0,0,7);X.clip();rr(-20,-14-er,52,er*o.lid*1.6,0,B,0);X.restore();path(()=>{X.moveTo(6-er,-14-er+er*o.lid*1.6);X.lineTo(6+er,-14-er+er*o.lid*1.6)},null,5)}}
+ X.restore();
+ // world mouth point for props (eat callback)
+ let mw=null;{const c=Math.cos(tilt),sn=Math.sin(tilt),lx=48*hs,ly=46*hs;const px=hx+c*lx-sn*ly,py=hy+sn*lx+c*ly;const m=X.getTransform();mw={x:m.a*px+m.c*py+m.e,y:m.b*px+m.d*py+m.f}}
+ X.restore();
+ if(o.eat&&mw){const inv=X.getTransform().inverse();o.eat(inv.a*mw.x+inv.c*mw.y+inv.e,inv.b*mw.x+inv.d*mw.y+inv.f)}}
+// goatBox3(x,baseY,s,{rope:0..1 pulled, lever:0..1 lifted, food:0..1 dropped, label}) two-step puzzle feeder (pull the rope, then lift the lever)
+function goatBox3(x,y,s=1,o={}){const rp=C(o.rope||0),lv=C(o.lever||0),fd=C(o.food||0);X.save();X.translate(x,y);X.scale(s,s);gshadow(0,0,210,.3);
+ rr(-170,-330,340,330,16,'#b9824a',8);for(let k=0;k<4;k++)line([[-170,-330+k*82+40],[170,-330+k*82+40]],4,'rgba(80,40,10,.35)');
+ rr(-120,-120,240,90,12,'#5a3a22',6);// food tray window
+ if(fd>0){for(let k=0;k<7;k++){const kx=-90+k*30,ky=lerp(-260,-70,eo(C(fd*1.4-k*.06)));ell(kx,ky,13,9,'#e8b84a',3)}}
+ // lever on the right side, pivots up
+ X.save();X.translate(120,-230);X.rotate(lerp(.25,-1.05,eo(lv)));rr(-8,-8,150,22,10,'#e2353a',6);circ(140,3,16,'#fff',5);X.restore();circ(120,-230,14,'#333',5);
+ // rope on the left, pulled = stretched down/out
+ const ry=lerp(0,70,eo(rp));line([[-140,-300],[-170-ry*.6,-170+ry]],8,'#d8c08a');circ(-170-ry*.6,-160+ry,16,'#d8c08a',5);
+ if(o.label)txt(o.label,0,-360,30,'#fff',8);
+ X.restore()}
+// padlock3(x,y,s,{shut:0..1}) chunky gold padlock
+function padlock3(x,y,s=1,o={}){const k=C(o.shut==null?1:o.shut);X.save();X.translate(x,y);X.scale(s,s);
+ X.lineCap='round';X.strokeStyle='#151515';X.lineWidth=26;X.beginPath();X.arc(0,-40+lerp(-26,0,eo(k)),34,Math.PI,0);X.stroke();X.strokeStyle='#b8bcc6';X.lineWidth=14;X.stroke();
+ rr(-50,-44,100,84,16,'#f2c14e',8);circ(0,-8,10,'#151515',0);rr(-4,-4,8,22,3,'#151515',0);X.restore()}
+// farmYard3(t,{dusk:0..1,gate:0..1 open,lock:0..1,lights,snow}) farmhouse at the end of a stone-walled yard; wooden 5-bar gate centred at x 540, gate post hinge x 360, latch x 720, feet line y ≈ 1640
+function farmYard3(t,o={}){const d=C(o.dusk==null?1:o.dusk);
+ psky(hexmix('#7fb6e6','#2a2f5e',d),hexmix('#cfe6f5','#8a5f8f',d),hexmix('#fff1d8','#f0a070',d),1200);
+ if(d>.3){X.fillStyle=`rgba(255,255,255,${(d-.3)*1.2})`;for(let k=0;k<40;k++){const sx=(k*197)%1300-100,sy=(k*113)%700-200;X.beginPath();X.arc(sx,sy,1.5+k%3,0,7);X.fill()}}
+ X.save();X.globalAlpha=1;circ(860,260,46,'#fff4d6',0);glow(860,260,180,'255,240,200',.35*d);X.restore();
+ pblur(3,()=>{docRidge(1050,hexmix('#9cc7a6','#4a4f7a',d),{amp:170,seed:3,step:220})});
+ docRidge(1130,hexmix('#79ad74','#3c4a5c',d),{amp:90,seed:9,step:160,pines:1,ph:90,pc:hexmix('#4f8a52','#2a3a42',d)});
+ // farmhouse (right of centre, behind the wall)
+ X.save();X.translate(700,1240);rr(-230,-330,460,330,6,hexmix('#efe3cc','#9a8a9a',d),8);for(let r=0;r<6;r++)for(let c=0;c<8;c++){if((r+c)%3==0)rr(-220+c*56+(r%2)*20,-320+r*54,40,22,6,'rgba(120,90,60,.18)',0)}
+ path(()=>{X.moveTo(-260,-320);X.lineTo(0,-500);X.lineTo(260,-320);X.closePath()},hexmix('#b5533c','#6a3040',d),8);
+ rr(130,-520,56,120,4,'#8a5a44',6);for(let k=0;k<4;k++){const q=(t*.25+k/4)%1;X.save();X.globalAlpha=(1-q)*.55;circ(158+Math.sin(t+k)*10+q*60,-540-q*220,20+q*40,'#dfe3ea',0);X.restore()}
+ const lit=d>.4;for(const wx of[-150,100]){rr(wx-45,-260,90,100,6,lit?'#ffd27a':'#9cc6e8',6);line([[wx,-260],[wx,-160]],5);line([[wx-45,-210],[wx+45,-210]],5);if(lit)glow(wx,-210,140,'255,200,110',.45)}
+ rr(-50,-140,100,140,8,'#3f6a4a',6);circ(30,-70,7,'#f2c14e',3);if(lit)glow(0,-160,90,'255,210,130',.5);
+ // wreath on the door
+ X.save();X.translate(0,-100);X.strokeStyle='#2f6b3a';X.lineWidth=16;X.beginPath();X.arc(0,0,24,0,7);X.stroke();for(let k=0;k<6;k++){circ(Math.cos(k)*24,Math.sin(k)*24,5,'#d43a3a',0)}X.restore();X.restore();
+ // bare tree left
+ X.save();X.translate(180,1240);line([[0,0],[0,-260]],22,'#3a2c26');line([[0,-150],[-80,-260]],12,'#3a2c26');line([[0,-200],[70,-320]],12,'#3a2c26');line([[-40,-210],[-60,-300]],7,'#3a2c26');X.restore();
+ // yard ground
+ const g=X.createLinearGradient(0,1230,0,1920);g.addColorStop(0,hexmix('#8fb86a','#4a5a5a',d));g.addColorStop(1,hexmix('#6a9a4a','#2f3a3e',d));X.fillStyle=g;X.fillRect(-2000,1230,5000,1200);
+ if(o.snow){X.fillStyle='rgba(240,246,255,.8)';X.beginPath();X.ellipse(540,1600,900,120,0,0,7);X.fill()}
+ // muddy path to the gate
+ path(()=>{X.moveTo(460,1240);X.lineTo(620,1240);X.lineTo(820,1920);X.lineTo(260,1920);X.closePath()},hexmix('#a98a62','#5a4a48',d),0);
+ // stone walls
+ for(const side of[-1,1]){const x0=side<0?-400:740,x1=side<0?340:1500;rr(x0,1420,x1-x0,170,14,hexmix('#a8a094','#5c5866',d),6);for(let k=0;k<26;k++){const sx=x0+20+(k*53)%(x1-x0-40),sy=1440+(k%3)*48;ell(sx,sy,24,16,hexmix('#bdb5a8','#6c6876',d),3)}}
+ // gate posts
+ rr(330,1360,40,280,6,'#6a4a32',7);rr(710,1360,40,280,6,'#6a4a32',7);
+ // 5-bar gate (swings open towards the camera around the left post)
+ const go=C(o.gate||0),sc=Math.cos(go*1.25);X.save();X.translate(350,1400);X.scale(Math.max(.12,sc),1);
+ for(let k=0;k<5;k++)rr(0,k*46,370,16,5,'#c9a06a',5);rr(0,-10,22,220,5,'#b88a56',5);rr(350,-10,22,220,5,'#b88a56',5);line([[10,206],[360,0]],12,'#b88a56');X.restore();
+ // latch / padlock on the right post
+ if(go<.05){rr(690,1470,60,22,6,'#888',5);if(o.lock!=null)padlock3(730,1540,.55,{shut:o.lock})}
+ if(o.lights){for(let k=0;k<9;k++){const lx=-200+k*55,ly=-300+Math.abs(k-4)*0;}}
+}
