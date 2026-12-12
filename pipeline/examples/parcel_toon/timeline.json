@@ -1,0 +1,89 @@
+{
+ "total": 47.36,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 3.691,
+   "text": "He picked up his parcel on day one. The post office called the police.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.851,
+   "t1": 8.164,
+   "text": "For years, every parcel got the little card. And every time, he said: tomorrow.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.324,
+   "t1": 11.042,
+   "text": "After two weeks, they go back. Six of his went back.",
+   "tag": "b1",
+   "voice": "her"
+  },
+  {
+   "t0": 11.202,
+   "t1": 15.706,
+   "text": "This morning, he walked in at ten past nine, card in hand. The clerk pressed the alarm.",
+   "tag": "s0",
+   "voice": "her"
+  },
+  {
+   "t0": 15.866,
+   "t1": 18.589,
+   "text": "Nobody collects on day one! Step away from the parcel!",
+   "tag": "g1",
+   "voice": "gary"
+  },
+  {
+   "t0": 18.749,
+   "t1": 22.852,
+   "text": "Gary checked the card. Not crumpled. Not lost. Not even washed.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 23.052,
+   "t1": 24.803,
+   "text": "Talk! Who reminded you?",
+   "tag": "g2",
+   "voice": "gary"
+  },
+  {
+   "t0": 24.963,
+   "t1": 28.986,
+   "text": "Last night, he sent a voice note to Memopai, a reminder friend in WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 31.186,
+   "t1": 34.937,
+   "text": "At nine, it pinged him. Without it, parcel number seven was going back too.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 35.187,
+   "t1": 38.102,
+   "text": "Case closed. Then the machine called the next number.",
+   "tag": "s4",
+   "voice": "her_w"
+  },
+  {
+   "t0": 38.262,
+   "t1": 42.133,
+   "text": "Number forty-eight: Officer Gary. His parcel's been here fourteen days.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 42.583,
+   "t1": 45.761,
+   "text": "Parcel card on the mat? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

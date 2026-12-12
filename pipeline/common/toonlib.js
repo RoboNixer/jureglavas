@@ -778,3 +778,67 @@ function landing(t,o={}){const N=o.night;
  smokeAlarm(SA[0],SA[1],.9,{t,chirp:o.chirp||0,ok:o.ok});
  // dust motes in the lamp light
  for(let k=0;k<14;k++){const q=(t*.08+k*.07)%1;X.globalAlpha=.35*(1-q);circ(780+rnd(k)*220,940+q*500,3,N?'#ffe7b0':'#fff',0)}X.globalAlpha=1}
+
+// ===== POST OFFICE kit (2026-12-12 16:00 POLICEMAN 'parcel on day one') =====
+// pickupCard(x,y,s,{rot,crumple}) yellow 'Sorry we missed you' card; parcelBox(x,y,s,{label,dusty,ret,rot,w,h,col}) (x,y = bottom centre);
+// queueBoard(x,y,s,{num,ding}) red LED 'NOW SERVING' display; postOffice(t,o) red/cream post office interior:
+//  o={num,ding,alarm,ret:0..6,tape,clerk:fn,door:0..1,night} back-room parcel shelves x 150..520 (PO.shelf), counter top y 1300 x 230..1010,
+//  clerk window x 700 (clerk feet ~1520 behind the counter), queue board at (330,760), wall clock at (860,700) shows 9:10, entrance door left x<140.
+const PO={shelf:[150,520],counterY:1300,clerkX:700,board:[330,760],clock:[860,700]};
+function pickupCard(x,y,s,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);const cr=o.crumple||0;
+ if(cr>0){path(()=>{X.moveTo(-90,-60);X.lineTo(-20,-70+cr*20);X.lineTo(95,-55);X.lineTo(85,10);X.lineTo(92,60);X.lineTo(0,52-cr*15);X.lineTo(-95,62);X.lineTo(-80,0);X.closePath()},'#ffd23f',5)}
+ else rr(-95,-62,190,124,10,'#ffd23f',5);
+ rr(-95,-62,190,30,[10,10,0,0],'#e2412f',0);txt('SORRY!',0,-46,20,'#fff',0,'900 ');
+ txt('WE MISSED YOU',0,-6,19,'#3a2a10',0,'900 ');txt('📦',-52,32,30,'#000',0,'400 ');for(let k=0;k<3;k++)line([[-20,22+k*12],[70,22+k*12]],3,'rgba(60,40,10,.45)');X.restore()}
+function parcelBox(x,y,s,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);const w=o.w||180,h=o.h||130;
+ X.globalAlpha=.25;ell(0,4,w*.55,12,'#000',0);X.globalAlpha=1;
+ rr(-w/2,-h,w,h,8,o.col||'#c98d52',6);path(()=>{X.moveTo(-w/2,-h);X.lineTo(-w/2+18,-h-18);X.lineTo(w/2+18,-h-18);X.lineTo(w/2,-h);X.closePath()},'#dba56a',5);
+ path(()=>{X.moveTo(w/2,-h);X.lineTo(w/2+18,-h-18);X.lineTo(w/2+18,-16);X.lineTo(w/2,0);X.closePath()},'#a9733f',5);
+ rr(-14,-h,28,h,0,'#e8c995',0);line([[-14,-h],[-14,0]],2,'rgba(0,0,0,.2)');line([[14,-h],[14,0]],2,'rgba(0,0,0,.2)');
+ if(o.label){rr(-w/2+16,-h*.62,w*.62,h*.4,4,'#fff',4);txt(o.label,-w/2+16+w*.31,-h*.42,Math.min(26,w*.11),'#222',0,'900 ')}
+ if(o.dusty){X.globalAlpha=.55*o.dusty;rr(-w/2,-h-18,w+18,40,6,'#cfcfcf',0);for(let k=0;k<12;k++)circ(-w/2+rnd(k+3)*w,-h*rnd(k+8),3,'#bbb',0);X.globalAlpha=1;
+  line([[w/2-10,-h],[w/2+16,-h-30],[w/2+40,-h-10]],2,'rgba(255,255,255,.8)');line([[w/2+16,-h-30],[w/2+10,-h+10]],2,'rgba(255,255,255,.8)')}
+ if(o.ret){X.save();X.rotate(-.22);X.globalAlpha=Math.min(1,o.ret);rr(-w*.46,-h*.7,w*.92,h*.34,6,null,0);X.strokeStyle='#e2412f';X.lineWidth=6;X.strokeRect(-w*.46,-h*.7,w*.92,h*.34);txt('RETURN',0,-h*.53,w*.15,'#e2412f',0,'900 ');X.restore()}
+ X.restore()}
+function queueBoard(x,y,s,o={}){X.save();X.translate(x,y);X.scale(s,s);const d=C(o.ding||0);
+ line([[-60,-110],[-60,-160]],5,'#333');line([[60,-110],[60,-160]],5,'#333');rr(-150,-110,300,170,16,'#1a1a1f',7);
+ txt('NOW SERVING',0,-78,24,'#ffb0a0',0,'800 ');glow(0,0,170,'255,60,40',.25+.35*d);
+ txt(String(o.num||47),0,12,96,d>0?'#ffe14d':'#ff3b2f',0,'900 ');X.restore()}
+function postOffice(t,o={}){const N=o.night;
+ // back wall: cream with red dado band + stamp wallpaper
+ X.fillStyle='#f3e6cf';X.fillRect(-2000,-2000,5200,3600);for(let i=-12;i<26;i++)for(let j=0;j<12;j++){X.globalAlpha=.12;rr(i*120+(j%2)*60,320+j*110,44,54,3,'#c0563f',0)}X.globalAlpha=1;
+ rr(-2000,1080,5200,60,0,'#c0392b',0);rr(-2000,1140,5200,20,0,'#8e2a20',0);
+ // sign
+ rr(330,300,500,110,18,'#c0392b',8);txt('POST OFFICE',580,358,58,'#ffe9c4',0,'900 ');circ(380,355,26,'#ffd23f',5);txt('✉',380,358,30,'#c0392b',0,'900 ');
+ // garland with blinking bulbs
+ for(let k=0;k<14;k++){const gx=-100+k*100,gy=440+Math.sin(k*.9)*26;circ(gx,gy,20,'#2f7d4f',0);const on=Math.sin(t*4+k*1.7)>0;circ(gx+8,gy+18,8,['#ff5a5a','#ffd23f','#5ad0ff'][k%3],0);if(on)glow(gx+8,gy+18,40,'255,220,140',.5)}
+ // back room opening with parcel shelves (left)
+ rr(130,540,410,560,10,'#5a3a26',10);X.fillStyle='#3a2a1e';X.fillRect(142,552,386,536);glow(335,600,260,'255,210,140',.25);
+ for(let r=0;r<4;r++){line([[142,680+r*130],[528,680+r*130]],10,'#8a5a36')}
+ const cols=['#c98d52','#b97a45','#d9a66a','#c4874a'];for(let r=0;r<4;r++)for(let c=0;c<4;c++){const k=r*4+c;const bx=180+c*92+(k%3)*4,by=680+r*130;const big=(k*7)%3;parcelBox(bx,by-4,.38+big*.06,{w:180,h:150,col:cols[k%4],ret:(k<(o.ret||0))?1:0})}
+ // wall clock 9:10 + poster + window
+ const [cx,cy]=PO.clock;circ(cx,cy,64,'#fff',8);for(let k=0;k<12;k++){const a=k*Math.PI/6;line([[cx+Math.cos(a)*50,cy+Math.sin(a)*50],[cx+Math.cos(a)*58,cy+Math.sin(a)*58]],4,'#333')}
+ line([[cx,cy],[cx+Math.cos(-Math.PI/2+ (9+10/60)/12*2*Math.PI)*32,cy+Math.sin(-Math.PI/2+(9+10/60)/12*2*Math.PI)*32]],8,'#222');line([[cx,cy],[cx+Math.cos(-Math.PI/2+2*Math.PI*10/60)*48,cy+Math.sin(-Math.PI/2+2*Math.PI*10/60)*48]],5,'#222');
+ const sw=t*1.2;line([[cx,cy+64],[cx+Math.sin(sw)*14,cy+150]],4,'#b88a3a');circ(cx+Math.sin(sw)*14,cy+150,12,'#d4a017',3);
+ rr(640,560,170,230,8,'#fff8ea',6);rr(652,572,146,120,4,'#6ab0de',0);path(()=>{X.moveTo(652,692);X.lineTo(700,620);X.lineTo(740,660);X.lineTo(798,600);X.lineTo(798,692);X.closePath()},'#2f7d4f',0);txt('SEND',725,730,30,'#c0392b',0,'900 ');txt('LOVE ♥',725,768,26,'#c0392b',0,'900 ');
+ rr(880,820,260,300,10,'#fff8ea',8);X.save();X.beginPath();X.rect(892,832,236,276);X.clip();const g=X.createLinearGradient(0,830,0,1110);g.addColorStop(0,N?'#0b1233':'#9fd0ff');g.addColorStop(1,N?'#2d3a74':'#e8f4ff');X.fillStyle=g;X.fillRect(890,830,240,280);
+ for(let k=0;k<3;k++){rr(892+k*90,980-k*25,84,140,0,'#b9a6c9',0);rr(906+k*90,1010-k*25,24,24,2,'#ffe7a0',0)}for(let k=0;k<16;k++){const q=(t*.12+k*.0625)%1;circ(892+rnd(k)*236+Math.sin(t+k)*8,832+q*276,4,'#fff',0)}X.restore();line([[1010,832],[1010,1108]],6,'#fff8ea');
+ queueBoard(PO.board[0],PO.board[1],1,{num:o.num,ding:o.ding});
+ // floor tiles
+ X.fillStyle='#e9dcc4';X.fillRect(-2000,1500,5200,900);for(let i=-20;i<30;i++)for(let j=0;j<8;j++){if((i+j)%2)rr(i*120+j*0,1500+j*90,120,90,0,'#c9b89a',0)}
+ // clerk behind the counter
+ if(o.clerk)o.clerk();
+ // counter with glass screens and windows
+ rr(230,PO.counterY,820,220,6,'#c0392b',8);rr(230,PO.counterY-22,820,30,6,'#8e5a36',6);for(let k=0;k<3;k++){rr(260+k*265,PO.counterY+40,230,150,8,'#a83226',0)}
+ X.globalAlpha=.22;rr(560,960,280,320,6,'#cfefff',0);X.globalAlpha=1;rr(560,960,280,320,6,null,5);txt('WINDOW 2',700,990,24,'#8e2a20',0,'900 ');line([[600,1040],[630,1010]],4,'rgba(255,255,255,.8)');
+ // alarm beacon on the counter
+ const al=o.alarm||0;rr(990,1240,50,44,8,'#444',4);circ(1015,1230,24,al>0&&Math.sin(t*20)>0?'#ff2a2a':'#8a1a1a',4);if(al>0){glow(1015,1230,300,'255,40,40',.55*al*(.6+.4*Math.sin(t*20)));X.save();X.globalCompositeOperation='screen';X.globalAlpha=.16*al*(.5+.5*Math.sin(t*20));X.fillStyle='#ff2020';X.fillRect(-2000,-2000,5200,4400);X.restore()}
+ // queue barrier posts
+ for(const qx of [40,1120]){rr(qx-10,1400,20,180,6,'#c9a227',4);ell(qx,1585,40,12,'#c9a227',4)}line([[40,1420],[300,1460]],8,'#c0392b');
+ // entrance door (left foreground edge)
+ const dp=C(o.door||0);X.save();X.translate(-60,0);X.scale(1-.7*dp,1);rr(0,860,170,660,6,'#2f7d4f',8);rr(26,900,118,260,6,'#bfe6ff',4);X.restore();
+ if(o.tape)policeTape(200,1330,1060,1290,t);
+ // ticket machine (stand, left)
+ rr(130,1240,90,150,12,'#c0392b',6);rr(150,1262,50,40,6,'#ffe9c4',0);txt('TAKE A',175,1330,15,'#fff',0,'800 ');txt('NUMBER',175,1350,15,'#fff',0,'800 ');rr(168,1390,14,120,4,'#888',4);
+ // dust motes in window light
+ for(let k=0;k<12;k++){const q=(t*.07+k*.083)%1;X.globalAlpha=.35*(1-q);circ(700+rnd(k)*360,700+q*600,3,'#fff',0)}X.globalAlpha=1}
