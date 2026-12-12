@@ -1,0 +1,9 @@
+{"slides":[
+ {"type":"hero","img":"img/g2000.jpg","pos":"50% 30%","chip":"Memopai = your reminder in WhatsApp","title":"Gran baked a cake *for her phone* 🎂","stickers":[["🔑 Every night: 21:00",5,42,"y"]]},
+ {"type":"comic3","title":"A real person? *No.* 🤖","sub":"An AI reminder friend in your WhatsApp","panels":[
+  {"me":"Remind Mum every night at 9 to lock the front door 🔑","mascot":true,"cap":"You text it 💬"},
+  {"img":"img/g2003.jpg","pos":"55% 35%","cap":"21:00: ping! ⏰"},
+  {"img":"img/g2001.jpg","pos":"62% 40%","cap":"Door locked ✅"}]},
+ {"type":"hero","img":"img/g2002.jpg","pos":"50% 30%","title":"No man in the phone. *Just you.*","stickers":[["🎂 So the cake's yours",30,36,"g"]]},
+ {"type":"endv","img":"img/g2002.jpg","pos":"50% 40%","title":"Remind *your mum* too","button":"memopai.com"}
+]}
