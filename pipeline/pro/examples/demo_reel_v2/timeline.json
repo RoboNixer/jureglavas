@@ -1,0 +1,47 @@
+{
+ "total": 17.34,
+ "lines": [
+  {
+   "t0": 0.35,
+   "t1": 2.897,
+   "text": "Be honest. You think you'll remember it tomorrow.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.097,
+   "t1": 4.316,
+   "text": "Then Monday happens.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 4.666,
+   "t1": 7.875,
+   "text": "That's why there's Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 8.075,
+   "t1": 9.79,
+   "text": "You text it, or send a voice note.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.99,
+   "t1": 12.637,
+   "text": "It reminds you, right on time. You just do it.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 13.037,
+   "t1": 15.741,
+   "text": "Memopai. Three ninety-nine a month, no app.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
