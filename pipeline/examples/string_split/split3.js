@@ -1,0 +1,6 @@
+function split3LRd(t,leftFn,rightFn,o={}){const dx=o.dx==null?540:o.dx;for(const sd of[-1,1]){const x0=sd<0?0:dx,w=sd<0?dx:1080-dx;if(w<2)continue;X.save();X.setTransform(1,0,0,1,0,0);X.beginPath();X.rect(x0,0,w,1920);X.clip();
+  CAM.setViewOffset(1080,1920,540-(x0+w/2),0,1080,1920);try{(sd<0?leftFn:rightFn)(t)}finally{CAM.clearViewOffset()}
+  if(sd<0&&o.grey!==0){X.setTransform(1,0,0,1,0,0);X.globalCompositeOperation='saturation';X.fillStyle='rgba(128,128,128,.7)';X.fillRect(0,0,dx,1920);X.globalCompositeOperation='multiply';X.fillStyle='rgba(175,188,215,.5)';X.fillRect(0,0,dx,1920);X.globalCompositeOperation='source-over'}X.restore()}
+ X.save();X.setTransform(1,0,0,1,0,0);if(dx>6){X.fillStyle='#fff';X.fillRect(dx-6,0,12,1920);X.fillStyle='rgba(0,0,0,.25)';X.fillRect(dx+6,0,6,1920)}
+ const pill=(text,cx,bg,a)=>{if(a<=0)return;X.font="900 40px 'Inter Display',Inter,'Noto Color Emoji'";let w=X.measureText(text).width+56;const k=Math.min(1,340/w);X.save();X.globalAlpha=a;X.translate(cx,330);X.scale(k,k);X.shadowColor='rgba(0,0,0,.3)';X.shadowBlur=14;rr(-w/2,-36,w,72,36,bg,0);X.shadowColor='transparent';txt(text,0,2,40,'#fff',0,'900 ');X.restore()};
+ const la=C(dx/540);if(o.ll)pill(o.ll,lerp(340,dx/2+70,1-la),'#5b6472',la);if(o.lr)pill(o.lr,lerp(725,540,1-la),'#1faa59',1);X.restore()}

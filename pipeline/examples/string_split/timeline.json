@@ -1,0 +1,61 @@
+{
+ "total": 30.36,
+ "lines": [
+  {
+   "t0": 0.05,
+   "t1": 4.054,
+   "text": "Dad! Our Christmas tree is a coat stand... the market's shut!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 4.304,
+   "t1": 7.911,
+   "text": "Same dad. Same Saturday. The tree market closes at six.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 8.111,
+   "t1": 10.99,
+   "text": "Left Dad ties a string round his finger, so he won't forget.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 11.19,
+   "t1": 14.488,
+   "text": "Right Dad texts Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 14.688,
+   "t1": 17.251,
+   "text": "Four o'clock: ping. He grabs the car keys.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 17.451,
+   "t1": 21.595,
+   "text": "Left Dad? Six o'clock. More string. Still no idea what for.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 21.895,
+   "t1": 25.654,
+   "text": "A string says you forgot something. Memopai tells you what, and when.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.004,
+   "t1": 28.759,
+   "text": "Got a deadline? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
