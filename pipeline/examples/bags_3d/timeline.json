@@ -1,0 +1,68 @@
+{
+ "total": 34.26,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 3.546,
+   "text": "Every week, you forget your shopping bags. So you buy new ones.",
+   "tag": "h0",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.706,
+   "t1": 6.199,
+   "text": "Dad! The bag cupboard exploded again!",
+   "tag": "h1",
+   "voice": "kid"
+  },
+  {
+   "t0": 6.449,
+   "t1": 13.068,
+   "text": "Monday, a new bag. Wednesday, another one. Saturday? Two more. And every time you say: next week, I'll remember.",
+   "tag": "w1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.268,
+   "t1": 14.874,
+   "text": "Same week. Take two.",
+   "tag": "r1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.074,
+   "t1": 18.441,
+   "text": "Sunday, you text Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.641,
+   "t1": 21.559,
+   "text": "Saturday, 9:50, your phone pings before you leave.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.759,
+   "t1": 25.123,
+   "text": "You grab two bags. Every Saturday. The same two bags.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 25.423,
+   "t1": 29.095,
+   "text": "And the other 97? Enough until 2031.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 29.445,
+   "t1": 32.665,
+   "text": "Never forget the bags again. Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
