@@ -56,7 +56,7 @@ sh(T('p2')-.1,(t,r)=>{const k=eio(C(r/3));cam(lerp(620,560,k),lerp(1240,1180,k),
 // F: end card + CTA
 sh(T('cta')-.12,(t,r)=>endcard(t,r));
 // COVER (t=1000): clean park wide with Mia showing the sock hands
-sh(1000,(t,r)=>{cam(580,1190,1.1,1.3,0);parkScene(1.3,2);MUM(260,1760,.78,1.3,{armR:60,bendR:-70,holdR:(hx,hy)=>mug3(hx,hy-10,.7,{t:1.3}),mouth:'o',brow:'up',eyes:'wide',look:[.7,-.1]});MIA(640,1780,.9,1.3,{armR:95,bendR:-20,armL:122,bendL:-12,mouth:'open',brow:'worried',eyes:'wide',look:[-.7,-.1]});});
+sh(1000,(t,r)=>{cam(560,975,.95,1.3,0);parkScene(1.3,2);MUM(260,1760,.78,1.3,{armR:60,bendR:-70,holdR:(hx,hy)=>mug3(hx,hy-10,.7,{t:1.3}),mouth:'o',brow:'up',eyes:'wide',look:[.7,-.1]});MIA(640,1780,.9,1.3,{armR:95,bendR:-20,armL:122,bendL:-12,mouth:'open',brow:'worried',eyes:'wide',look:[-.7,-.1]});});
 // STILLS (t>=2000), label-free
 sh(2000,(t,r)=>{cam(600,1230,1.25,1.3,0);parkScene(1.3,2);MUM(260,1760,.78,1.3,{armR:60,bendR:-70,holdR:(hx,hy)=>mug3(hx,hy-10,.7,{t:1.3}),mouth:'o',brow:'up',eyes:'wide',look:[.7,-.1]});MIA(640,1780,.9,1.3,{armR:95,bendR:-20,armL:122,bendL:-12,mouth:'open',brow:'worried',eyes:'wide',look:[-.7,-.1]});});
 sh(2001,(t,r)=>{cam(560,1180,1.02,2,0);parkScene(2,2);MUM(250,1760,.78,2,{armR:60,bendR:-70,holdR:(hx,hy)=>mug3(hx,hy-10,.7,{t:2}),mouth:'grin',eyes:'happy',look:[.7,-.1]});DAD(400,1770,.7,2,{armR:150,bendR:-30,armL:30,mouth:'grin',eyes:'happy',look:[.6,-.2]});MIA(700,1780,.9,2,{sockHands:0,gloves:'#d23c3c',armR:120,bendR:-40,armL:100,bendL:-20,holdR:(hx,hy)=>snowball3(hx,hy-40,.6),mouth:'grin',eyes:'happy',brow:'up',blush:1,look:[.5,-.3]});});
