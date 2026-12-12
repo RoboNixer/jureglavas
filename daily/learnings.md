@@ -12,6 +12,11 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-12 15:10 (16:00 POLICEMAN run)
+Buffer, 100 sent/error posts since Dec 9 14:00 UTC (python): no errors. IG top: smoke-alarm POLICE toon 1,182 / 19.6 s, Christmas-tree TOWN 20 1,124, walk-backwards TOWN 12 1,093, soap-bubble TOWN 12 573, fish WHAT IS 520, Santa 22 504. Yesterday's supermarket POLICE 3D (crowded public set) settled low on IG at ~23 h: 183 / 16.0 s (watch still strong) + TikTok 310 / 11.6 s; the smoke-alarm toon had IG 1,182 + TikTok 508. FF2 'he forgot where he parked. police found the car 20 years later' TikTok 534 = police-in-line-1 works on TikTok too.
+Series vs series: POLICE 16 toon (1,182) ≈ TOWN 12/20 (1,093-1,124) > HALF / WHAT IS / REMINDER 22 (504-581) > POLICE 3D supermarket / 08 / FF / LIFE (144-195).
+What it says for 16:00: the two biggest POLICE reels were HOME-SIZED, one-person errands everyone has dodged (presents, smoke-alarm battery) + a sound gag; the crowded supermarket diluted it. Test now: an errand almost everyone has dodged (the 'we missed you' parcel card -> parcel sent back) + a NEW running sound gag = the post-office queue machine DING + 'NUMBER 47', which returns as the payoff ('Number 48: Officer Gary' = his own parcel is on day 14). First VOICE NOTE in POLICEMAN.
+
 ### Update 2026-12-12 13:05 (14:00 HALF-HALF run)
 Buffer, 100 sent/error posts since Dec 9 12:00 UTC (python): no errors. IG unchanged at the top (smoke-alarm POLICE 1,182 / 19.6 s, dentist POLICE 1,158, tree TOWN 20 1,124, backwards TOWN 12 1,093). HALF 14:00 last 3: ice-cube U/D (Dec 9) 581 / 11.1 s + TikTok 634; jumper L/R (Dec 10) 158 / 9.8 s + TikTok 346; Christmas-lights U/D at night (Dec 11) settled at 117 / 9.4 s + TikTok 0 = the worst HALF in a week. Socks 08 176 / 9.2 s; goats FF + penguin TOWN still 0/null (lag).
 Series vs series: POLICE 16 ≈ TOWN 12/20 (1,093-1,182) > HALF ice / 3D WHAT IS fish / TOWN 12 soap / REMINDER 22 Santa (504-581) > HALF L/R + U/D lights (117-158) ≈ 08 / FF / FF2 / LIFE / HOW TO (102-199).
