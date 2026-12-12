@@ -6408,3 +6408,21 @@ function farmYard3(t,o={}){const d=C(o.dusk==null?1:o.dusk);
  if(go<.05){rr(690,1470,60,22,6,'#888',5);if(o.lock!=null)padlock3(730,1540,.55,{shut:o.lock})}
  if(o.lights){for(let k=0;k<9;k++){const lx=-200+k*55,ly=-300+Math.abs(k-4)*0;}}
 }
+// doorShut3(p,o): (2026-12-12 13:00 WHAT IS, 'Gran's cake' kit) closes the always-open front door of frontDoor3():
+// p 0..1 = the red door leaf swings from open (right) into the doorway; o.lock 0..1 = the brass deadbolt slides + green click glow;
+// o.t for the wreath bob; o.night 0..1 dims the hallway a touch (21:00). Call right after frontDoor3(t,...) in the same cam().
+function doorShut3(p,o={}){const DX=560,DW=340,DT=560,hz=1300,k=eio(C(p)),t=o.t||0;
+ if(o.night){X.save();X.globalAlpha=.22*C(o.night);X.fillStyle='#1a1440';X.fillRect(-400,-400,2000,2400);X.restore()}
+ if(k<=0)return;X.save();
+ // leaf: hinge on the left jamb, width shrinks from the open side view to full width as it swings in
+ const w=lerp(150,DW,k),x0=DX+DW-w*(1-k)-(k>0?0:0);const lx=lerp(DX+DW+20,DX,k);
+ X.fillStyle='#d9485a';X.strokeStyle='#151515';X.lineWidth=8;X.beginPath();X.moveTo(lx,DT);X.lineTo(lx+w,DT-lerp(50,0,k));X.lineTo(lx+w,hz+lerp(60,0,k));X.lineTo(lx,hz);X.closePath();X.fill();X.stroke();
+ X.globalAlpha=k;X.strokeStyle='rgba(0,0,0,.22)';X.lineWidth=6;X.strokeRect(lx+w*.16,DT+70,w*.68,280);X.strokeRect(lx+w*.16,DT+400,w*.68,260);X.globalAlpha=1;
+ // wreath + letterbox
+ X.save();X.strokeStyle='#2f7a45';X.lineWidth=22*k+6;X.beginPath();X.arc(lx+w*.5,DT+160+Math.sin(t*3)*3,46*k+8,0,7);X.stroke();for(let i=0;i<8;i++)circ(lx+w*.5+Math.cos(i*.8)*(46*k+8),DT+160+Math.sin(i*.8)*(46*k+8),6*k+1,'#e2353a',0);X.restore();
+ rr(lx+w*.3,DT+370,w*.4,22,5,'#c9a24a',4);
+ // handle + deadbolt
+ const hx=lx+w-46;circ(hx,DT+440,12,'#ffd23f',4);
+ const L=C(o.lock||0);rr(hx-14,DT+360,28,46,6,'#c9a24a',4);rr(lerp(hx-4,hx+26,L),DT+376,lerp(14,40,L),14,4,'#8a6a2a',3);
+ if(L>0){glow(hx+16,DT+383,lerp(30,110,L),'90,230,150',.6*(1-C((L-.6)/.4))+.15);}
+ X.restore()}
