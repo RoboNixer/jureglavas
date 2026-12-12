@@ -1,0 +1,6 @@
+beat(0,DUR,turn=T('s1'),seed=2026,key=55)
+add(sfx,whoosh(.4),T('h2')-.15,.3)
+for i in range(3): buzz(T('h2')+.25+i*.38,.18)
+add(sfx,whoosh(.5),T('s1')-.2,.3)
+buzz(T('s3')+.45,.4);chime(T('s3')+.5)
+chime(T('cta'))

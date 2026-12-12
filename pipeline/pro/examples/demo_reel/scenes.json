@@ -1,0 +1,13 @@
+{"cover":{"k":"SUNDAY · 23:47","h":"You’ll remember it <em>tomorrow.</em><br>Sure.","size":120},
+ "caps":{"h1":"Be honest. You think you’ll remember it *tomorrow.*","h2":"Then *Monday* happens."},
+ "scenes":[
+ {"at":"h1","dt":-0.35,"kind":"stamp","atm":"night","obj":"bedside","k":"SUNDAY · NIGHT","time":"23:47","capY":1190},
+ {"at":"h2","dt":-0.1,"kind":"lock","date":"Monday, 14 December","time":"08:52","gap":0.38,"capY":330,
+  "items":[["📞","#22c55e","Mum (3)","Missed calls","now"],["⚡","#f59e0b","Electricity","Payment overdue · €48","now"],["🦷","#38bdf8","Dental clinic","You missed your 08:30 appointment","now"]]},
+ {"at":"s1","dt":-0.15,"kind":"chat","cap":0,"leak":1,"ang":[-26,12,-15,9],"head":{"k":"THAT’S WHY THERE’S","h":"Memopai","iri":1,"s":"a reminder friend in your WhatsApp","at":0.2},"msgs":[]},
+ {"at":"s2","dt":-0.1,"kind":"chat","cap":0,"cut":0,"ang":[-15,9,-8,6],"head":{"h":"You text.","s":"a message or a voice note","at":0.05},
+  "msgs":[{"me":1,"text":"Remind me Thursday at 9: dentist 🦷","at":0.15},{"me":0,"text":"Got it! ✅ Thursday at 9:00","at":0.95},{"me":1,"vn":1,"at":1.35}]},
+ {"at":"s3","dt":-0.1,"kind":"chat","cap":0,"cut":0,"ang":[-8,6,-3,3],"head":{"h":"It reminds you.","s":"right on time","at":0.05},"notifAt":0.55,"notif":["09:00","🦷 Dentist at 9:00. Go!"],
+  "msgs":[{"me":1,"text":"Remind me Thursday at 9: dentist 🦷","at":-1},{"me":0,"text":"Got it! ✅ Thursday at 9:00","at":-1},{"me":1,"vn":1,"at":-1}]},
+ {"at":"cta","dt":-0.3,"kind":"end","leak":1}
+]}
