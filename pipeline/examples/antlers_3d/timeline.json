@@ -1,0 +1,68 @@
+{
+ "total": 37.62,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 4.763,
+   "text": "In this town, when you forget something, you grow reindeer antlers. Until you do it.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.963,
+   "t1": 9.549,
+   "text": "Mum! Luka's got antlers again... he forgot to feed Mrs Novak's cat!",
+   "tag": "h0",
+   "voice": "kid"
+  },
+  {
+   "t0": 9.749,
+   "t1": 13.682,
+   "text": "She's away all week. And every evening he forgot, his antlers got bigger.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.882,
+   "t1": 19.499,
+   "text": "So he texted Memopai, a reminder friend in your WhatsApp. Every day at 6, remind me: feed the cat.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.699,
+   "t1": 22.454,
+   "text": "No new app. Now every evening at six: ping!",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 22.654,
+   "t1": 25.678,
+   "text": "Full bowl, happy cat. And the antlers? Gone.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 25.878,
+   "t1": 28.818,
+   "text": "Now the whole town uses Memopai. No more antlers.",
+   "tag": "s5",
+   "voice": "her"
+  },
+  {
+   "t0": 29.118,
+   "t1": 32.73,
+   "text": "The cat? At our door at 5:59. Every day.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 33.08,
+   "t1": 36.017,
+   "text": "Cat-sitting, sorted. Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
