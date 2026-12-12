@@ -5,6 +5,8 @@ Every run READS this first, then UPDATES it (sections 2–4) after checking the 
 ## 0. OWNER DIRECTION 2026-12-12 23:40 (read first)
 PRO style only (RUNBOOK top update + pipeline/pro/README.md): English, premium motion-design reels (no cartoons, no AI footage), concept-led PRO posts/Stories. The old scoreboard below measured cartoon looks; from 2026-12-13 compare PRO reels against each other and against the old averages (TOWN 12/20 ~1,100, 22:00 ~140-500, 08:00 ~110-180).
 
+HIGGSFIELD BUDGET: not set yet (owner asked 2026-12-13 00:45; 68.5 credits left). Until this line states a budget, spend 0 credits.
+
 ## 1. Category rotation (fixed)
 **SUPERSEDED 2026-11-26 21:30 (owner): each of the 10 daily slots now has its own SERIES (RUNBOOK 0h): 08 REMINDER OF THE DAY, 10 FUN FACT, 12 STORY, 13 WHAT IS MEMOPAI, 14 HALF-HALF, 16 POLICEMAN, 18 FUN FACT 2, 19 LIFE WITH vs WITHOUT, 20 STORY 2, 22 REMINDER FOR TOMORROW. Log the series as the category. The rotation below is history.**
 Rotate strictly, based on the last entry in `topics_log.md`: **STORY → FUN FACT → PRODUCTIVITY → STORY → …**
