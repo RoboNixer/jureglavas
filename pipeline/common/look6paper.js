@@ -141,3 +141,44 @@ function hallP(t,o={}){const d=o.dusk,op=C(o.open||0);paperBg(d?'#e9b98c':'#f3dc
  cutout(()=>{X.fillStyle='#e9eef2';X.beginPath();X.roundRect(120,1150,260,200,14);X.fill();X.fillStyle='#cfd8de';for(let k=0;k<6;k++)X.fillRect(145+k*40,1170,14,160)},{d:6});
  cutout(()=>{X.fillStyle='#b88a5c';X.beginPath();X.ellipse(760,1560,230,46,0,0,7);X.fill();X.fillStyle='#a67a4e';X.beginPath();X.ellipse(760,1560,180,32,0,0,7);X.fill()},{d:3});
  if(d)glow(760,650,260,'255,210,150',.25)}
+// ---- kit v2026-12-12 (18:00 FF2 '335-year war', pipeline/examples/scilly_paper/): paper SEA set + island, sailing ship, cannon with a bird's nest, scroll, gull
+// seaP(t,{dusk,hz}) layered paper sky + sun/moon + 4 bobbing wave strips (horizon y≈hz). Draw islands/ships BETWEEN layers with o.mid(t) (after the far strip).
+function seaP(t,o={}){const d=o.dusk,hz=o.hz||980;paperBg(d?'#f2a76b':'#9fd3e6',d?'#f6d29a':'#dff0ec');
+ cutout(()=>{X.fillStyle=d?'#ffe3a1':'#fff3c4';X.beginPath();X.arc(820,hz-260,86,0,7);X.fill()},{d:5});
+ paperCloud(260+Math.sin(t*.2)*30,hz-520,.9);paperCloud(760+Math.sin(t*.17+2)*40,hz-640,.7);
+ const lay=[[hz,'#3f8fb0',18,.6],[hz+120,'#327fa1',26,.9],[hz+300,'#28708f',34,1.2],[hz+520,'#1f5f7c',42,1.6]];
+ lay.forEach((l,i)=>{if(i==1&&o.mid)o.mid(t);if(i==2&&o.mid2)o.mid2(t);paperStrip(l[0]+Math.sin(t*1.2+i)*8,l[1],{amp:l[2],seed:i*3+Math.floor(t*6)%2*.4,d:6+i*2})});
+ if(o.front)o.front(t)}
+// islandP(x,y,s,{t,light,lx}) lx = lighthouse x offset (default 120) a tiny rocky island with grass, a lighthouse (blinking lamp) and a palm-free scrubby tree; y = waterline
+function islandP(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);const LX=o.lx==null?0:o.lx-120;
+ cutout(()=>{paperBlob(0,10,260,'#8c7a63',7,18);paperBlob(-30,-40,210,'#5fa35a',3,16);X.fillStyle='#8c7a63';X.fillRect(-300,10,600,200)},{d:8});
+ cutout(()=>{X.save();X.translate(LX,0);X.fillStyle='#fff6e2';X.beginPath();X.moveTo(90,-120);X.lineTo(150,-120);X.lineTo(140,-340);X.lineTo(100,-340);X.closePath();X.fill();
+  X.fillStyle='#d9473a';X.fillRect(94,-200,52,30);X.fillRect(98,-280,44,26);X.fillStyle='#3a3a3a';X.fillRect(92,-370,56,34);X.fillStyle='#d9473a';X.beginPath();X.moveTo(86,-370);X.lineTo(120,-405);X.lineTo(154,-370);X.fill();X.restore()},{d:6});
+ if(o.light!==0){const b=.5+.5*Math.sin(t*4);X.save();X.globalAlpha=.25+.5*b;glow(120+LX,-352,90,'255,240,170',.8);X.restore()}
+ cutout(()=>{X.fillStyle='#6b4a30';X.fillRect(-150,-150,14,70);paperBlob(-143,-170,48,'#3f8a4a',2,12)},{d:5});X.restore()}
+// shipP(x,y,s,{t,flag,flip,sail}) cut-out sailing ship bobbing on the waterline y; flag = 'nl' (red-white-blue) or '#col'
+function shipP(x,y,s=1,o={}){const t=o.t||0,b=Math.sin(t*1.6)*6;X.save();X.translate(x,y+b);X.rotate(Math.sin(t*1.3)*.04);X.scale((o.flip?-1:1)*s,s);
+ cutout(()=>{X.fillStyle='#7a4b2a';X.beginPath();X.moveTo(-200,-40);X.lineTo(200,-40);X.lineTo(150,40);X.lineTo(-160,40);X.closePath();X.fill();X.fillStyle='#5e381e';X.fillRect(-190,-40,380,14);
+  for(let i=0;i<5;i++){X.fillStyle='#2a1a10';X.beginPath();X.arc(-120+i*60,0,9,0,7);X.fill()}},{d:7});
+ cutout(()=>{X.fillStyle='#4a2e1a';X.fillRect(-8,-360,14,330);X.fillStyle='#fff6e2';const w=o.sail==null?1:o.sail,sw=Math.sin(t*2)*10;
+  X.beginPath();X.moveTo(-120,-330);X.quadraticCurveTo(-30+sw,-260,-120,-90);X.lineTo(110,-90);X.quadraticCurveTo(190+sw,-220,110,-330);X.closePath();X.fill()},{d:6});
+ const fl=o.flag||'nl';X.save();X.translate(6,-360);const wv=Math.sin(t*6)*6;const cols=fl=='nl'?['#ae1c28','#fff','#21468b']:[fl,fl,fl];
+ cols.forEach((c,i)=>{X.fillStyle=c;X.beginPath();X.moveTo(0,i*16);X.lineTo(80,i*16+wv);X.lineTo(80,i*16+16+wv);X.lineTo(0,i*16+16);X.fill()});X.restore();X.restore()}
+// cannonP(x,y,s,{nest,t,flowers}) old cut-out cannon on wheels; nest = a bird's nest in the barrel with a bobbing chick (= 'no shot fired')
+function cannonP(x,y,s=1,o={}){const t=o.t||0;X.save();X.translate(x,y);X.scale(s,s);
+ cutout(()=>{X.save();X.rotate(-.22);X.fillStyle='#3d4148';X.beginPath();X.roundRect(-150,-50,270,90,40);X.fill();X.fillStyle='#2a2d33';X.beginPath();X.ellipse(120,-5,22,48,0,0,7);X.fill();X.restore();
+  X.fillStyle='#7a4b2a';X.beginPath();X.arc(-50,40,58,0,7);X.fill();X.fillStyle='#5e381e';X.beginPath();X.arc(-50,40,16,0,7);X.fill()},{d:8});
+ if(o.nest){X.save();X.rotate(-.22);X.translate(126,-6);cutout(()=>{X.fillStyle='#a87a45';X.beginPath();X.ellipse(10,-26,52,24,0,0,7);X.fill();X.strokeStyle='#7a5530';X.lineWidth=4;for(let i=0;i<6;i++){X.beginPath();X.arc(10,-26,30+i*4,3.3+i*.2,5.9-i*.1);X.stroke()}},{d:4});
+  const hp=Math.abs(Math.sin(t*3))*10;X.fillStyle='#f5d56b';X.beginPath();X.arc(10,-58-hp,20,0,7);X.fill();X.fillStyle='#f08a24';X.beginPath();X.moveTo(26,-60-hp);X.lineTo(44,-55-hp);X.lineTo(26,-50-hp);X.fill();X.fillStyle='#151515';X.beginPath();X.arc(16,-64-hp,4,0,7);X.fill();X.restore()}
+ X.restore()}
+// scrollP(x,y,s,{text,signed:0..1,dust,rot}) parchment treaty; signed draws a signature line in ink
+function scrollP(x,y,s=1,o={}){X.save();X.translate(x,y);X.rotate(o.rot||0);X.scale(s,s);
+ cutout(()=>{X.fillStyle='#f3e2b3';X.fillRect(-150,-190,300,380);X.fillStyle='#d9c08a';X.beginPath();X.roundRect(-170,-210,340,34,16);X.fill();X.beginPath();X.roundRect(-170,176,340,34,16);X.fill()},{d:7});
+ txt(o.text||'PEACE',0,-110,46,'#5a3a1a',0,'900 ');X.strokeStyle='rgba(90,58,26,.35)';X.lineWidth=5;for(let i=0;i<5;i++){X.beginPath();X.moveTo(-110,-50+i*36);X.lineTo(110-(i%2)*40,-50+i*36);X.stroke()}
+ const sg=C(o.signed||0);if(sg>0){X.strokeStyle='#1d2a6b';X.lineWidth=6;X.lineCap='round';X.beginPath();for(let i=0;i<=40*sg;i++){const u=i/40;X.lineTo(-100+u*200,140+Math.sin(u*18)*14*(1-u*.4))}X.stroke()}
+ if(o.dust){X.globalAlpha=o.dust*.8;X.strokeStyle='#fff';X.lineWidth=2;for(let i=0;i<6;i++){X.beginPath();X.moveTo(150,-190);X.lineTo(150-i*26,-190+i*30);X.stroke()}X.globalAlpha=1}
+ X.restore()}
+// gullP(x,y,s,t) a flapping paper seagull
+function gullP(x,y,s=1,t=0){const f=Math.sin(t*8)*.6;X.save();X.translate(x,y);X.scale(s,s);cutout(()=>{X.fillStyle='#fff';X.beginPath();X.ellipse(0,0,26,12,0,0,7);X.fill();
+ X.save();X.rotate(-f);X.beginPath();X.moveTo(-4,-4);X.quadraticCurveTo(-30,-40,-62,-20);X.lineTo(-6,4);X.fill();X.restore();X.save();X.rotate(f);X.beginPath();X.moveTo(4,-4);X.quadraticCurveTo(30,-40,62,-20);X.lineTo(6,4);X.fill();X.restore();
+ X.fillStyle='#f0a020';X.beginPath();X.moveTo(24,-2);X.lineTo(38,2);X.lineTo(24,5);X.fill()},{d:4});X.restore()}

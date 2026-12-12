@@ -1,0 +1,61 @@
+{
+ "total": 40.26,
+ "lines": [
+  {
+   "t0": 0.3,
+   "t1": 5.937,
+   "text": "For 335 years, two places were technically at war... because everyone forgot to make peace.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 6.187,
+   "t1": 13.456,
+   "text": "The story goes: in 1651, the Dutch declared war on the tiny Isles of Scilly. Not one shot was fired.",
+   "tag": "f1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.656,
+   "t1": 18.955,
+   "text": "In 1986, someone finally asked. So the Dutch ambassador came over and signed peace.",
+   "tag": "f2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.305,
+   "t1": 22.763,
+   "text": "And you? You left your best friend on 'seen'. 3 weeks ago.",
+   "tag": "y1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 23.063,
+   "t1": 27.961,
+   "text": "So you text Memopai, a reminder friend in your WhatsApp: Saturday at 10, call Mia back.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 28.161,
+   "t1": 30.682,
+   "text": "Saturday, 10:00, it pings. You call her.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 31.032,
+   "t1": 34.982,
+   "text": "They waited 335 years. Mia waited till Saturday.",
+   "tag": "p1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 35.282,
+   "t1": 38.655,
+   "text": "Someone you keep meaning to call? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
