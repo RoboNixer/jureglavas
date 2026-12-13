@@ -1,0 +1,228 @@
+{
+ "cover": {
+  "k": "2026 · YOUR FLATMATE",
+  "h": "Same €15. She asked <em>12 times.</em>",
+  "size": 92,
+  "y": 300,
+  "t": 4.6
+ },
+ "caps": {},
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.2,
+   "kind": "year",
+   "cut": 0,
+   "cap": 0,
+   "year": 2026,
+   "ysub": "Flat 3B · internet €30 ÷ 2",
+   "k": "YOUR FLATMATE ASKED YOU",
+   "count": [
+    0,
+    12,
+    "×"
+   ],
+   "quotes": [
+    "Ana: internet €15? 😊",
+    "Ana: €15 for the wifi pls 🙏",
+    "Ana: internet money? 🙂",
+    "Ana: friendly reminder: €15 😅",
+    "Ana: €15?? 🙃",
+    "Ana: hello?? 🙃",
+    "Ana: wifi. money. 😐",
+    "Ana: I'm on holiday. Still €15 🏖️",
+    "Ana: 🙃🙃🙃",
+    "Ana: I put a note on the fridge 📝",
+    "Ana: €15. FIFTEEN. 😤",
+    "Ana: I'm changing the wifi password 🔒"
+   ],
+   "marks": [
+    "€15? 😊",
+    "€15 pls 🙏",
+    "€15? 🙂",
+    "€15 😅",
+    "€15?? 🙃",
+    "hello?? 🙃",
+    "€15. 😐",
+    "€15 🏖️",
+    "🙃🙃🙃",
+    "fridge 📝",
+    "FIFTEEN 😤",
+    "wifi 🔒"
+   ],
+   "markAt": 0.5,
+   "gap": 0.33,
+   "tag": "12 TIMES",
+   "tagAt": 5.0,
+   "ang": [
+    -22,
+    18,
+    -8,
+    10
+   ],
+   "roll": [
+    -4,
+    -1
+   ]
+  },
+  {
+   "at": "s1",
+   "dt": -0.15,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "21:40",
+   "ang": [
+    -26,
+    12,
+    -15,
+    9
+   ],
+   "head": {
+    "k": "EVERY MONTH?",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "yes · a reminder friend in your WhatsApp",
+    "at": 0.15
+   },
+   "msgs": []
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "21:40",
+   "ang": [
+    -15,
+    9,
+    -8,
+    6
+   ],
+   "head": {
+    "h": "Text it once.",
+    "s": "every month · on the 1st 🔁",
+    "at": 0.05
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every month on the 1st at 9, remind me: send Ana €15 for the internet 💸",
+     "tm": "21:40",
+     "at": 0.4
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Every month · 1st · 09:00 🔁",
+     "tm": "21:40",
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "09:00",
+   "ang": [
+    -12,
+    8,
+    -6,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "h": "It reminds you.",
+    "s": "Friday 1 January · 09:00",
+    "at": 0.05
+   },
+   "notifAt": 0.55,
+   "notifY": 560,
+   "notif": [
+    "09:00",
+    "💸 Send Ana €15 for the internet"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every month on the 1st at 9, remind me: send Ana €15 for the internet 💸",
+     "tm": "21:40",
+     "at": -1
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Every month · 1st · 09:00 🔁",
+     "tm": "21:40",
+     "at": -1
+    }
+   ]
+  },
+  {
+   "at": "s4",
+   "dt": -0.15,
+   "kind": "year",
+   "cap": 0,
+   "leak": 1,
+   "year": 2027,
+   "green": 1,
+   "col": "#16a34a",
+   "bg": "#0b2a4a",
+   "glow": "rgba(80,200,255,.22)",
+   "ysub": "Internet · €15 on the 1st",
+   "k": "ONE MESSAGE · ALL YEAR",
+   "count": [
+    0,
+    12,
+    " pings"
+   ],
+   "marks": [
+    "Sent ✓ 09:01",
+    "Sent ✓ 09:01",
+    "Sent ✓ 09:01",
+    "Sent ✓ 09:01",
+    "Sent ✓ 09:01",
+    "Sent ✓ 09:01",
+    "Sent ✓ 09:01",
+    "Sent ✓ 09:01",
+    "Sent ✓ 09:01",
+    "Sent ✓ 09:01",
+    "Sent ✓ 09:01",
+    "Sent ✓ 09:01"
+   ],
+   "markAt": 0.3,
+   "gap": 0.22,
+   "tag": "ANA ASKED: 0",
+   "tagCol": "#16a34a",
+   "tagAt": 2.85,
+   "ang": [
+    18,
+    14,
+    6,
+    8
+   ],
+   "roll": [
+    3,
+    0
+   ]
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}

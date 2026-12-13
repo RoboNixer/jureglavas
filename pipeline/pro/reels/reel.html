@@ -270,7 +270,7 @@ const U={
   s._yp.style.transform=`translate(${s.dx||0}px,${s.dy||0}px) translateZ(${(s.z||-220)+k*170}px) rotateZ(${lerp((s.roll||[-3,0])[0],(s.roll||[-3,0])[1],k)}deg) rotateY(${lerp(a[0],a[2],k)}deg) rotateX(${lerp(a[1],a[3],k)}deg) scale(${s.sc||.86})`;
   s._lk.style.transform=`translate(${Math.sin(t*.5)*70}px,${Math.cos(t*.4)*50}px)`;dustUp(s._d,t);
   const m0=s.markAt||.5,gp=s.gap||.3;let shown=0;s._mk.forEach(([c,ch],i)=>{const q=C((r-m0-i*gp)/.22);if(q>0)shown=i+1;c.style.opacity=q;c.style.transform=`scale(${1.8-.8*back(q)}) rotate(${(1-q)*-40}deg)`;ch.style.opacity=C((r-m0-i*gp-.08)/.2);ch.style.transform=`translateY(${(1-eo(C((r-m0-i*gp-.08)/.2)))*14}px)`});
-  const cn=s.count||[0,12,''];const n=s.down?Math.max(cn[1],cn[0]-shown):Math.min(cn[1],cn[0]+shown);s._hd.children[1].textContent=n+(cn[2]||'');s._hd.style.opacity=C(r/.3);
+  const cn=s.count||[0,12,''];const n=s.down?Math.max(cn[1],cn[0]-shown):Math.min(cn[1],cn[0]+shown);let sf=cn[2]||'';if(n==1&&/s$/.test(sf))sf=sf.slice(0,-1);s._hd.children[1].textContent=n+sf;s._hd.style.opacity=C(r/.3);
   s._hd.children[1].style.transform=`scale(${r>m0&&((r-m0)%gp)<.1&&shown<12?1.08:1})`;
   if(s.quotes){const qi=Math.max(0,shown-1);s._hd.children[2].innerHTML=s.quotes[Math.min(qi,s.quotes.length-1)]}
   if(s._tag){const q=C((r-(s.tagAt||4.5))/.25);s._tag.style.opacity=q;s._tag.style.transform=`rotate(-6deg) scale(${1.7-.7*back(q)})`}},
