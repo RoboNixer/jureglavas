@@ -1,0 +1,47 @@
+{
+ "total": 27.61,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.259,
+   "text": "Sunday, ten PM. You just remembered Gran's card... and four more tabs open in your head.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.509,
+   "t1": 9.662,
+   "text": "Ana's twenty-five euros, the school show, the turkey. And you're trying to sleep.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.962,
+   "t1": 14.316,
+   "text": "So text Memopai, a reminder friend in your WhatsApp. One message per tab.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.516,
+   "t1": 19.712,
+   "text": "Five texts, five tabs closed. Memopai holds them. Your head gets the night off.",
+   "tag": "s2",
+   "voice": "her_w"
+  },
+  {
+   "t0": 19.912,
+   "t1": 22.438,
+   "text": "Monday at eight, it pings. You post the card.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 22.788,
+   "t1": 26.01,
+   "text": "New week tomorrow? Text Memopai tonight, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
