@@ -1,0 +1,54 @@
+{
+ "total": 30.67,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.524,
+   "text": "Monday, 7 AM. Every bin on your street is empty. Except yours.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.724,
+   "t1": 9.263,
+   "text": "Why? Scientists estimate you have about 6,200 thoughts a day.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.463,
+   "t1": 12.195,
+   "text": "Last night, bins out was one of them. It got buried.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.495,
+   "t1": 18.722,
+   "text": "So hand that one to Memopai, your reminder friend in WhatsApp. Every Sunday at 9 PM, remind me: bins.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.922,
+   "t1": 22.183,
+   "text": "Sunday, 9 PM. It pings. You take them out.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.383,
+   "t1": 27.006,
+   "text": "Memopai remembers the bins. You keep the other 6,199.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.356,
+   "t1": 29.069,
+   "text": "Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
