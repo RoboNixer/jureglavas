@@ -1,0 +1,219 @@
+{
+ "cover": {
+  "k": "TUESDAY · 07:42",
+  "h": "“I’ll move it in the morning.” <em>€60.</em>",
+  "size": 100,
+  "y": 330
+ },
+ "caps": {
+  "h1": "“I’ll move it in the morning.” Now: a *€60 ticket.*",
+  "h2": "The sign said it: *every Tuesday,* 7–10.",
+  "s4": "Every Tuesday after that: *just frost.* ❄️"
+ },
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.2,
+   "kind": "windscreen",
+   "cut": 0,
+   "mode": "day",
+   "k": "TUESDAY",
+   "time": "07:42",
+   "capY": 480,
+   "sweep": 1,
+   "swAt": 0.6,
+   "swDur": 4.6,
+   "ticket": {
+    "amt": "€60",
+    "what": "Street cleaning",
+    "when": "TUE 15 DEC · 07:31"
+   },
+   "sign": {
+    "l1": "NO PARKING",
+    "big": "TUE 7–10",
+    "l2": "EVERY WEEK<br>STREET CLEANING"
+   },
+   "tag": "€60 FINE",
+   "tagAt": 1.4,
+   "ang": [
+    -10,
+    8,
+    -3,
+    3
+   ]
+  },
+  {
+   "at": "h2",
+   "dt": -0.15,
+   "kind": "windscreen",
+   "mode": "night",
+   "k": "MONDAY · NIGHT",
+   "time": "22:50",
+   "capY": 480,
+   "tkAt": 99,
+   "sign": {
+    "l1": "NO PARKING",
+    "big": "TUE 7–10",
+    "l2": "EVERY WEEK<br>STREET CLEANING"
+   },
+   "ang": [
+    9,
+    6,
+    3,
+    3
+   ],
+   "roll": [
+    1.5,
+    0
+   ],
+   "z": -120,
+   "push": 220
+  },
+  {
+   "at": "s1",
+   "dt": -0.15,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "22:51",
+   "ang": [
+    -26,
+    12,
+    -15,
+    9
+   ],
+   "head": {
+    "k": "SO TEXT",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "a reminder friend in your WhatsApp",
+    "at": 0.15
+   },
+   "msgs": []
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "22:51",
+   "ang": [
+    -15,
+    9,
+    -8,
+    6
+   ],
+   "head": {
+    "h": "Once.",
+    "s": "it repeats every week 🔁",
+    "at": 0.05
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every Monday at 9 PM, remind me: move the car 🚗",
+     "at": 0.3,
+     "tm": "22:51"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Every Monday · 21:00 🔁<br>🚗 Move the car",
+     "at": 2.1,
+     "tm": "22:51"
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "21:00",
+   "ang": [
+    -12,
+    8,
+    -6,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "h": "It reminds you.",
+    "s": "Monday · 21:00",
+    "at": 0.05
+   },
+   "notifAt": 0.45,
+   "notifY": 390,
+   "notif": [
+    "21:00",
+    "🚗 Move the car (street cleaning tomorrow)"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every Monday at 9 PM, remind me: move the car 🚗",
+     "at": -1,
+     "tm": "22:51"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Every Monday · 21:00 🔁<br>🚗 Move the car",
+     "at": -1,
+     "tm": "22:51"
+    }
+   ]
+  },
+  {
+   "at": "s4",
+   "dt": -0.1,
+   "kind": "windscreen",
+   "mode": "day",
+   "k": "EVERY TUESDAY",
+   "time": "07:42",
+   "capY": 480,
+   "sweep": 1,
+   "swAt": 0.2,
+   "swDur": 4.2,
+   "col": "#7f1d2d",
+   "sign": {
+    "l1": "NO PARKING",
+    "big": "TUE 7–10",
+    "l2": "EVERY WEEK<br>STREET CLEANING"
+   },
+   "signX": 250,
+   "signY": 700,
+   "signS": 0.62,
+   "tag": "NO TICKET ✓",
+   "tagCol": "#16a34a",
+   "tagAt": 1.2,
+   "ang": [
+    10,
+    8,
+    3,
+    3
+   ],
+   "roll": [
+    1.5,
+    0
+   ],
+   "leak": 1
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}
