@@ -1,6 +1,6 @@
 {
  "cover": {
-  "k": "CHRISTMAS DAY · FAMILY CHAT",
+  "k": "LAST CHRISTMAS · FAMILY CHAT",
   "h": "You promised <em>homemade.</em>",
   "size": 68,
   "y": 290,
@@ -14,7 +14,7 @@
    "kind": "thread",
    "cap": 0,
    "cut": 0,
-   "k": "CHRISTMAS DAY · 13:52",
+   "k": "LAST CHRISTMAS · 13:52",
    "time": "You promised <em>homemade.</em>",
    "ang": [
     -8,
@@ -24,7 +24,7 @@
    ],
    "msgs": [
     {
-     "date": "Friday 25 December",
+     "date": "Thursday 25 December 2025",
      "at": -1
     },
     {
@@ -68,8 +68,8 @@
    "kind": "thread",
    "cap": 0,
    "atm": "violet",
-   "k": "⏪ REWIND",
-   "time": "Tuesday 1 December",
+   "k": "⏪ LAST YEAR",
+   "time": "1 December",
    "ang": [
     7,
     6,
@@ -86,7 +86,7 @@
    "tagX": 150,
    "msgs": [
     {
-     "date": "Tuesday 1 December",
+     "date": "Monday 1 December 2025",
      "at": -1
     },
     {
@@ -138,7 +138,7 @@
    "dt": -0.2,
    "kind": "thread",
    "cap": 0,
-   "k": "CHRISTMAS DAY · 13:55",
+   "k": "LAST CHRISTMAS · 13:55",
    "time": "Then Dad. 👀",
    "ang": [
     -5,
@@ -150,7 +150,7 @@
    "zoomK": 0.035,
    "msgs": [
     {
-     "date": "Friday 25 December",
+     "date": "Thursday 25 December 2025",
      "at": -1
     },
     {
@@ -221,7 +221,7 @@
     8
    ],
    "head": {
-    "k": "TUESDAY 1 DECEMBER · THIS YEAR",
+    "k": "THIS YEAR · TODAY",
     "h": "Memopai",
     "iri": 1,
     "s": "your reminder friend in WhatsApp",
@@ -299,7 +299,7 @@
    "kind": "thread",
    "cap": 0,
    "atm": "dawn",
-   "k": "CHRISTMAS DAY · 13:52",
+   "k": "THIS CHRISTMAS · 13:52",
    "time": "Same chat. 🎄",
    "ang": [
     6,
