@@ -74,6 +74,17 @@ th{font:800 34px 'Inter Display';letter-spacing:.01em;padding:26px 0}
 .rcpt .rw{display:flex;justify-content:space-between;gap:20px}.rcpt hr{border:0;border-top:3px dashed #b9b3a6;margin:22px 0}
 .rcpt .tt{font:800 44px 'JetBrains Mono';letter-spacing:.02em}
 .rstamp{position:absolute;right:-30px;top:30px;border:7px solid #16a34a;color:#16a34a;font:800 54px 'Inter Display';padding:8px 22px;border-radius:14px;transform:rotate(-12deg);letter-spacing:.04em;background:rgba(251,250,246,.6)}
+/* year (2026-12-13 13:00): 12-month wall planner, day 1 of each month marked (red marker circles = the problem / green ticks = the fix) */
+.t-year{background:radial-gradient(1000px 900px at 50% 30%,var(--yb1,#7a3a16),var(--yb2,#1a0c05) 78%);color:#fff}
+.yp{width:880px;border-radius:30px;background:#fbf7ee;color:#13222b;padding:84px 26px 24px;position:relative;box-shadow:0 50px 110px rgba(0,0,0,.55);transform:rotate(-1.2deg)}
+.yp .rg{position:absolute;left:44px;right:44px;top:-22px;display:flex;justify-content:space-between}.yp .rg i{width:16px;height:52px;border-radius:8px;background:linear-gradient(90deg,#2a2a30,#8c8c96,#2a2a30)}
+.yp .yr{position:absolute;left:34px;top:20px;font:900 52px/1 'Inter Display';letter-spacing:-.04em}.yp .ys{position:absolute;right:34px;top:32px;font:600 26px Inter;color:#7a7f86}
+.yg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ym{position:relative;border-radius:18px;background:#fff;box-shadow:0 0 0 1px #ece6d8;padding:12px 12px 10px}
+.ym .mn{font:800 24px 'Inter Display';letter-spacing:.06em}
+.ym .dg{display:grid;grid-template-columns:repeat(7,1fr);margin-top:8px;font:600 15px/23px Inter;color:#9aa0a6;text-align:center}
+.ym .c1{position:absolute;width:54px;height:54px;border-radius:50%}
+.ym .ch{margin-top:8px;border-radius:12px;padding:6px 8px;font:700 18px/1.15 Inter,var(--emoji);text-align:center;white-space:nowrap;overflow:hidden}
 </style></head><body><div class="stage" id="S"></div>
 <script>
 const D=Object.assign({type:'brand',size:'tall'},window.DATA||{});if(D.size=='feed')document.body.classList.add('feed');
@@ -139,10 +150,20 @@ receipt:d=>`<div class="top" style="text-align:center;color:#fff;margin-top:${H>
  <div style="font:600 26px 'JetBrains Mono';color:#6b6457;margin-bottom:12px">${d.fixk||'FIX · 1 WhatsApp message:'}</div><div style="background:#d9fdd3;border-radius:18px;padding:16px 20px;font:500 30px/1.3 Inter,var(--emoji)">${d.m1||'Remind me at 12: order Gran’s present 🎁'}</div><div style="background:#fff;border:2px solid #ece7dc;border-radius:18px;padding:14px 20px;font:500 28px Inter,var(--emoji);margin-top:12px;width:max-content">${d.m2||'Got it! ✅ Today at 12:00'}</div><hr>
  <div class="rw tt"><span>${d.tk||'TOTAL'}</span><span>${d.tv||'ORDERED 12:01'}</span></div><div class="rstamp">${d.stamp||'DONE ✓'}</div></div>
  <div class="mascot" style="position:absolute;right:60px;top:${H>1400?1330:1010}px;width:210px;height:195px;transform:rotate(10deg)"></div>${CTA({cls:'wa',urlc:'#c9c0ff'})}`,
+year:d=>{const Y=d.year||2026,MN=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'],ok=d.green,col=d.col||(ok?'#16a34a':'#e11d48');const big=H>1400;
+ const tiles=MN.map((m,i)=>{const off=(new Date(Y,i,1).getDay()+6)%7,nd=new Date(Y,i+1,0).getDate();let g='';for(let k=0;k<off;k++)g+='<span></span>';for(let k=1;k<=nd;k++)g+='<span'+(k==1?' style="color:#13222b;font-weight:800"':'')+'>'+k+'</span>';
+  const mk=(d.marks||[])[i];const c=mk==null?'':`<div class="c1" style="left:${off*22.6+10}px;top:39px;${ok?'background:'+col+';display:grid;place-items:center;color:#fff;font:900 28px Inter':'border:5px solid '+col+';border-radius:48% 52% 46% 54%'}">${ok?'✓':''}</div><div class="ch" style="background:${ok?'#dcfce7':'#ffe4e6'};color:${ok?'#166534':'#9f1239'}">${mk}</div>`;
+  return `<div class="ym"><div class="mn">${m}</div><div class="dg">${g}</div>${c}</div>`}).join('');
+ return `<div class="top" style="text-align:center;margin-top:${big?220:60}px"><div class="kicker" style="color:${ok?'#86efac':'#ffd43b'}">${d.k||'2026 · YOUR FLATMATE ASKED'}</div><div class="disp" style="font-size:${big?112:84}px;margin-top:14px">${d.h1||'Same €15.<br><em>12 times.</em>'}</div></div>
+ <div class="yp" style="margin-top:${big?70:34}px;${big?'':'transform:rotate(-1.2deg) scale(.86);transform-origin:top;margin-bottom:-150px'}"><div class="rg">${'<i></i>'.repeat(12)}</div><div class="yr">${Y}</div><div class="ys">${d.ys||''}</div><div class="yg">${tiles}</div></div>
+ ${d.sub?`<div style="margin-top:${big?60:24}px;font:700 36px 'Inter Display',var(--emoji);background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);border-radius:40px;padding:14px 30px">${d.sub}</div>`:''}
+ ${d.stamp?`<div style="position:absolute;right:${big?120:110}px;top:${big?1420:1110}px;background:${col};color:#fff;font:800 56px 'Inter Display';padding:10px 24px;border-radius:14px;transform:rotate(-7deg);box-shadow:0 14px 34px ${col}88">${d.stamp}</div>`:''}
+ ${d.nocta?'':CTA({cls:'wa',urlc:'#e9e1d4'})}`},
 lock:d=>`<div class="top" style="text-align:center;margin-top:${H>1400?230:80}px"><div style="font:600 40px Inter;opacity:.85">${d.day||'Sunday, 13 December'}</div><div class="disp" style="font-size:250px;font-weight:700;letter-spacing:-.04em;margin-top:6px">${d.time||'23:47'}</div></div>
  <div style="margin-top:${H>1400?70:30}px">${(d.items||[['📞','#22c55e','Mum (3)','Missed calls','2h ago'],['⚡','#f59e0b','Electricity','Payment overdue · €48','5h ago'],['🦷','#38bdf8','Dental clinic','You missed your 09:00 appointment','14h ago']]).slice(0,H>1400?3:2).map(n=>`<div class="ln"><i style="background:${n[1]}">${n[0]}</i><div><div class="t1">${n[2]}</div><div class="t2">${n[3]}</div></div><div class="tm">${n[4]}</div></div>`).join('')}</div>
  <div class="disp" style="font-size:76px;text-align:center;margin-top:${H>1400?70:30}px;letter-spacing:-.04em">${d.h1||'Your lock screen<br><span style="color:#ffd43b">doesn’t have to look like this.</span>'}</div>${CTA({cls:'wa',urlc:'#d9d2ff'})}`
 };
+if(D.type=='year'&&D.green){document.documentElement.style.setProperty('--yb1','#0f4a6b');document.documentElement.style.setProperty('--yb2','#04101c')}
 S.className='stage t-'+(D.type=='warn'?'warn':D.type=='review'?'review':D.type=='day'?'day':D.type=='cmp'?'cmp':D.type)+(D.type=='review'||D.type=='day'?' grain':'');S.innerHTML=T[D.type](D);
 document.fonts.ready.then(()=>{window.READY=1});
 </script></body></html>
