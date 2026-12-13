@@ -1,0 +1,47 @@
+{
+ "total": 32.36,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 5.291,
+   "text": "Two of you, same flight home. One of you just paid two hundred and twenty euros... to check in.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.491,
+   "t1": 10.182,
+   "text": "Online check-in closed. The desk charges fifty-five euros each. And you're four.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.482,
+   "t1": 18.325,
+   "text": "The other you texted Memopai on WhatsApp, in plain words: the day before, remind me to check in. Just a message, no alarm to set.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.525,
+   "t1": 23.329,
+   "text": "Thursday, six ten. Ping. You check in. Four boarding passes in two minutes.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 23.529,
+   "t1": 27.638,
+   "text": "Same flight. Only one of you still has the two hundred and twenty euros.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.988,
+   "t1": 30.758,
+   "text": "Flying home? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

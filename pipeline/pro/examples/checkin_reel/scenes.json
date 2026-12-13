@@ -1,0 +1,321 @@
+{
+ "cover": {
+  "k": "",
+  "h": "Same flight. One of you pays <em>€220</em> to check in.",
+  "size": 80,
+  "y": 850,
+  "t": 4.2
+ },
+ "caps": {
+  "h1": "Two of you. Same flight. One pays *€220* to check in.",
+  "h2": "Check-in closed. Desk: *€55 each.* You’re four.",
+  "s3": "Only one of you still has *the €220.*"
+ },
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.25,
+   "kind": "split",
+   "capY": 900,
+   "cut": 0,
+   "top": {
+    "time": "05:40",
+    "items": [
+     [
+      "💬",
+      "#22c55e",
+      "Ana",
+      "Did you check us in?? 🙃",
+      "now",
+      3.2
+     ],
+     [
+      "💳",
+      "#e11d48",
+      "Check-in desk",
+      "Fee: €55 × 4 = €220",
+      "05:41",
+      1.5
+     ],
+     [
+      "✈️",
+      "#2563eb",
+      "SkyLow Air",
+      "Online check-in closed ❌",
+      "05:40",
+      0.35
+     ]
+    ],
+    "labY": 272
+   },
+   "bot": {
+    "time": "05:40",
+    "items": [
+     [
+      "✈️",
+      "#2563eb",
+      "SkyLow Air · you checked in",
+      "4 boarding passes ✅",
+      "Thu",
+      0.8
+     ],
+     [
+      "⏰",
+      "#16a34a",
+      "Memopai",
+      "✈️ Check in for tomorrow",
+      "Thu",
+      0.5
+     ]
+    ],
+    "labY": 360,
+    "py": 140
+   }
+  },
+  {
+   "at": "h2",
+   "dt": -0.15,
+   "kind": "split",
+   "capY": 1150,
+   "div0": 960,
+   "div1": 1260,
+   "divAt": 0.1,
+   "top": {
+    "time": "05:41",
+    "ang": [
+     -8,
+     6,
+     4,
+     2
+    ],
+    "push": 200,
+    "py": 330,
+    "tag": "€220",
+    "tagAt": 3.6,
+    "tagY": 560,
+    "tagX": 170,
+    "items": [
+     [
+      "🧍",
+      "#f59e0b",
+      "Desk queue",
+      "You’re number 37 in line",
+      "now",
+      0.6
+     ],
+     [
+      "💳",
+      "#e11d48",
+      "Check-in desk",
+      "Fee: €55 × 4 = €220",
+      "05:41",
+      -1
+     ],
+     [
+      "✈️",
+      "#2563eb",
+      "SkyLow Air",
+      "Online check-in closed ❌",
+      "05:40",
+      -1
+     ]
+    ],
+    "labY": 272
+   },
+   "bot": {
+    "time": "05:41",
+    "grey": 0,
+    "items": [
+     [
+      "✈️",
+      "#2563eb",
+      "SkyLow Air · you checked in",
+      "4 boarding passes ✅",
+      "Thu",
+      -1
+     ],
+     [
+      "⏰",
+      "#16a34a",
+      "Memopai",
+      "✈️ Check in for tomorrow",
+      "Thu",
+      -1
+     ]
+    ],
+    "py": 180,
+    "labY": 360,
+    "labAt": 99
+   }
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "21:14",
+   "ang": [
+    -26,
+    12,
+    -12,
+    8
+   ],
+   "head": {
+    "k": "THE OTHER YOU · MONDAY",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Thursday at 6:10, remind me: check in for Friday’s flight ✈️",
+     "at": 1.8,
+     "tm": "21:14"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Thu 17 Dec · 06:10 ✈️",
+     "at": 3.4,
+     "tm": "21:14"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "06:10",
+   "ang": [
+    -12,
+    8,
+    -6,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "THURSDAY",
+    "h": "06:10. Ping.",
+    "s": "you check in: 4 boarding passes",
+    "at": 0.05
+   },
+   "notifAt": 0.75,
+   "notifY": 545,
+   "notif": [
+    "06:10",
+    "✈️ Check in for tomorrow’s flight"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Thursday at 6:10, remind me: check in for Friday’s flight ✈️",
+     "at": -1,
+     "tm": "21:14"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Thu 17 Dec · 06:10 ✈️",
+     "at": -1,
+     "tm": "21:14"
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.15,
+   "kind": "split",
+   "capY": 1370,
+   "greyAt": 0.1,
+   "div0": 960,
+   "div1": 0,
+   "divAt": 0.9,
+   "divDur": 0.9,
+   "top": {
+    "time": "05:44",
+    "items": [
+     [
+      "💬",
+      "#22c55e",
+      "Ana",
+      "Did you check us in?? 🙃",
+      "now",
+      -1
+     ],
+     [
+      "💳",
+      "#e11d48",
+      "Check-in desk",
+      "Fee: €55 × 4 = €220",
+      "05:41",
+      -1
+     ],
+     [
+      "✈️",
+      "#2563eb",
+      "SkyLow Air",
+      "Online check-in closed ❌",
+      "05:40",
+      -1
+     ]
+    ],
+    "labY": 272
+   },
+   "bot": {
+    "time": "05:44",
+    "tag": "€0 FEES ✅",
+    "tagCol": "#16a34a",
+    "tagAt": 2.2,
+    "tagY": 420,
+    "tagX": 160,
+    "items": [
+     [
+      "💬",
+      "#22c55e",
+      "Ana",
+      "Gate 12. Coffee’s on me ☕",
+      "now",
+      0.4
+     ],
+     [
+      "✈️",
+      "#2563eb",
+      "SkyLow Air · you checked in",
+      "4 boarding passes ✅",
+      "Thu",
+      -1
+     ],
+     [
+      "⏰",
+      "#16a34a",
+      "Memopai",
+      "✈️ Check in for tomorrow",
+      "Thu",
+      -1
+     ]
+    ],
+    "labY": 360,
+    "py": 140
+   }
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}

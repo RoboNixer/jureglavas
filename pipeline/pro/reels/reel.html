@@ -110,6 +110,21 @@ body{background:#000}
 .yhd .k{font:700 30px 'JetBrains Mono';letter-spacing:.2em;opacity:.85}
 .yhd .n{font:400 210px/1 Anton;margin-top:6px;text-shadow:0 0 60px rgba(0,0,0,.45)}
 .yhd .q{display:inline-block;margin-top:10px;font:600 34px/1.2 Inter,var(--emoji);background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:22px;padding:12px 24px;max-width:860px;white-space:nowrap}
+/* split (2026-12-13 14:00 HALF-HALF): two 3D lock screens stacked, top WITHOUT / bottom WITH, animated divider */
+.half{position:absolute;left:0;right:0;overflow:hidden}
+.half .hin{position:absolute;left:0;right:0;height:960px}
+.half .ph{left:190px;top:0;width:700px;height:1440px}
+.slk{position:absolute;inset:0}
+.slk .dt{position:absolute;left:0;right:0;top:92px;text-align:center;color:#fff;font:600 30px Inter;opacity:.85}
+.slk .tm2{position:absolute;left:0;right:0;top:128px;text-align:center;color:#fff;font:700 124px/1 'Inter Display';letter-spacing:-.04em}
+.slk .stk{position:absolute;left:0;right:0;top:282px}
+.slk .ln{margin:0 24px 14px;padding:20px 24px;gap:20px}.slk .ln i{width:74px;height:74px;font-size:42px}
+.slk .ln .t1{font:700 32px 'Inter Display'}.slk .ln .t2{font:600 34px/1.2 Inter,var(--emoji);opacity:.97;white-space:nowrap}
+.hlab{position:absolute;left:50%;padding:12px 26px;border-radius:999px;font:800 40px 'Inter Display',var(--emoji);letter-spacing:-.01em;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.45);white-space:nowrap}
+.hlab.bad{background:#2b2f38;border:2px solid rgba(255,255,255,.25)}.hlab.good{background:#0f7a4a;border:2px solid #34d399}
+.hlab em{font-style:normal;color:#ffd43b}
+.sdiv{position:absolute;left:0;right:0;height:8px;margin-top:-4px;background:linear-gradient(90deg,transparent,#fff 15%,#fff 85%,transparent);box-shadow:0 0 30px rgba(255,255,255,.7),0 0 80px rgba(160,140,255,.6)}
+.capband{position:absolute;left:0;right:0;height:260px;background:linear-gradient(180deg,transparent,rgba(5,6,12,.78) 30%,rgba(5,6,12,.78) 70%,transparent);pointer-events:none}
 /* light leak + flash */
 .leak{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen}
 .tch{position:absolute;left:540px;top:960px;white-space:nowrap;padding:18px 32px;border-radius:999px;background:rgba(210,250,255,.10);border:2px solid rgba(190,245,255,.22);color:#e6fbff;font:600 42px Inter;box-shadow:0 10px 40px rgba(0,0,0,.35)}
@@ -221,6 +236,14 @@ const B={
   const hd=h('div','yhd','<div class="k">'+(s.k||'')+'</div><div class="n"></div>'+(s.quotes?'<div class="q"></div>':''));e.append(hd);s._hd=hd;
   if(s.tag){s._tag=h('div','tag',s.tag);s._tag.style.top=(s.tagY||1400)+'px';s._tag.style.right='190px';s._tag.style.fontSize='64px';if(s.tagCol){s._tag.style.background=s.tagCol;s._tag.style.boxShadow='0 10px 30px '+s.tagCol+'88'}e.append(s._tag)}
   e.append(h('div','vig','', 'background:radial-gradient(120% 80% at 50% 45%,transparent 50%,rgba(0,0,0,.6))'))},
+ split(s,e){// 2026-12-13 14:00 HALF-HALF: two halves, each a 3D lock screen in its own atmosphere; top = WITHOUT (cold, grey, failure notifications), bottom = WITH (warm, one Memopai ping). Items [emoji,col,title,text,time,at]; divider div0->div1 from divAt.
+  s._H=[];['top','bot'].forEach((w,hi)=>{const d=s[w]||{};const hf=h('div','half');const a=h('div','atm','', 'background:radial-gradient(900px 900px at 50% 40%,'+(d.bg||(hi?'#5a3a12':'#1b2333'))+',#05060a 75%)');hf.append(a);const lk=h('div','L','', 'left:200px;top:100px;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,'+(d.glow||(hi?'rgba(255,190,90,.3)':'rgba(120,150,220,.18)'))+',transparent 65%)');hf.append(lk);const du=dust(hf,16,hi?'rgba(255,220,160,.6)':'rgba(190,210,255,.5)');
+   const hin=h('div','hin');const p=h('div','persp');const ph=h('div','ph');ph.append(h('div','edge'));const sc=h('div','scr');const lw=h('div','slk','', 'background:'+(d.wall||(hi?'linear-gradient(170deg,#3b2a12,#8a5a1c 55%,#e0a040)':'linear-gradient(170deg,#141a26,#2a3346 60%,#3b4256)')));sc.append(lw);sc.append(h('div','isl'));
+   lw.append(h('div','dt',d.date||'Friday 18 December'));lw.append(h('div','tm2',d.time||'05:40'));const st=h('div','stk');(d.items||[]).forEach(n=>{st.append(h('div','ln','<i style="background:'+n[1]+'">'+n[0]+'</i><div style="flex:1;min-width:0"><div class="t1">'+n[2]+'</div><div class="t2">'+n[3]+'</div></div><div class="tm">'+(n[4]||'now')+'</div>'))});lw.append(st);
+   sc.append(h('div','glare'));ph.append(sc);p.append(ph);hin.append(p);hf.append(hin);hf.append(h('div','vig'));
+   const lb=h('div','hlab '+(hi?'good':'bad'),d.lab||(hi?'WITH Memopai 😌':'WITHOUT Memopai 😩'));hf.append(lb);let tg=null;if(d.tag){tg=h('div','tag',d.tag);tg.style.fontSize='60px';if(d.tagCol){tg.style.background=d.tagCol;tg.style.boxShadow='0 10px 30px '+d.tagCol+'88'}hf.append(tg)}
+   if(d.grey)hf.style.filter='grayscale(.55) brightness(.9)';e.append(hf);s._H.push({d,hf,a,lk,du,hin,ph,st,lb,tg,hi})});
+  const dv=h('div','sdiv');e.append(dv);s._dv=dv;if(s.cap!==0){const cb=h('div','capband');e.append(cb);s._cb=cb}},
  end(s,e){e.append(h('div','endbg'));const st=h('div','stars');for(let i=0;i<40;i++){const p=h('i');p.style.left=rnd(i)*1080+'px';p.style.top=rnd(i+40)*1920+'px';st.append(p)}e.append(st);s._st=st;e.append(h('div','halo'));
   const m=h('div','mascot L','', 'left:330px;top:470px;width:420px;height:390px');e.append(m);s._m=m;
   const w=h('div','L','<div class="disp" style="font-size:170px;color:#fff;letter-spacing:-.055em">Memopai</div><div style="font:600 42px Inter Display;color:#d8ceff;margin-top:20px">'+(s.sub||'AI reminders in your WhatsApp')+'</div><div style="display:inline-block;margin-top:44px;background:#fff;color:#2a1a8a;font:800 46px Inter Display;padding:22px 52px;border-radius:60px">memopai.com</div><div style="font:500 30px Inter;color:#cfc6ff;margin-top:28px">'+(s.price||'€3.99 a month · no app to download')+'</div>','left:0;right:0;top:900px;text-align:center');e.append(w);s._w=w}};
@@ -274,6 +297,17 @@ const U={
   s._hd.children[1].style.transform=`scale(${r>m0&&((r-m0)%gp)<.1&&shown<12?1.08:1})`;
   if(s.quotes){const qi=Math.max(0,shown-1);s._hd.children[2].innerHTML=s.quotes[Math.min(qi,s.quotes.length-1)]}
   if(s._tag){const q=C((r-(s.tagAt||4.5))/.25);s._tag.style.opacity=q;s._tag.style.transform=`rotate(-6deg) scale(${1.7-.7*back(q)})`}},
+ split(s,r,t){const D=s.t1-s.t0;const dp=eio(C((r-(s.divAt||0))/(s.divDur||.8)));const dv=lerp(s.div0||960,s.div1!=null?s.div1:(s.div0||960),dp);s._dv.style.top=dv+'px';s._dv.style.opacity=dv>6&&dv<1914?1:0;
+  if(s._cb){s._cb.style.top=((s.capY||870)-60)+'px'}
+  s._H.forEach((q,i)=>{const top=i?dv:0,hh=i?1920-dv:dv;q.hf.style.top=top+'px';q.hf.style.height=Math.max(0,hh)+'px';const d=q.d;
+   q.hin.style.top=((hh-960)/2+(d.oy||0))+'px';const k=eio(r/Math.max(D,2.5));const a=d.ang||(i?[14,10,4,6]:[-14,10,-4,6]);
+   q.ph.style.transform=`translate(${d.dx||0}px,${d.py!=null?d.py:(i?70:330)}px) translateZ(${(d.z||-260)+k*(d.push||140)}px) rotateZ(${lerp((d.roll||[i?2:-2,0])[0],(d.roll||[i?2:-2,0])[1],k)}deg) rotateY(${lerp(a[0],a[2],k)}deg) rotateX(${lerp(a[1],a[3],k)}deg) scale(${d.sc||.82})`;
+   q.ph.style.transformOrigin='50% 0%';q.lk.style.transform=`translate(${Math.sin(t*.5+i)*60}px,${Math.cos(t*.4+i)*40}px)`;dustUp(q.du,t);q.a.style.transform=`scale(${1.05+k*.06})`;
+   let last=-9;[...q.st.children].forEach((n,j)=>{const at=(d.items[j][5]!=null?d.items[j][5]:.3+j*.6);const p=C((r-at)/.35);if(p>0)last=Math.max(last,at);n.style.opacity=p;n.style.transform=`translateY(${(1-back(p))*-60}px) scale(${.9+.1*back(p)})`});
+   q.ph.style.marginLeft=(r-last>=0&&r-last<.14?Math.sin(t*90)*7:0)+'px';
+   q.lb.style.top=(i?hh-(d.labY!=null?d.labY:150):(d.labY!=null?d.labY:262))+'px';q.lb.style.transform='translateX(-50%)';q.lb.style.opacity=C((r-(d.labAt||0))/.25)*(hh>200?1:0);
+   if(q.tg){q.tg.style.top=(d.tagY||400)+'px';q.tg.style.right=(d.tagX||150)+'px';const p=C((r-(d.tagAt||1.2))/.25);q.tg.style.opacity=p;q.tg.style.transform=`rotate(-5deg) scale(${1.6-.6*back(p)})`}
+   q.hf.style.filter=(d.grey||(i==0&&s.greyAt!=null&&r>s.greyAt))?`grayscale(${d.grey?.55:.55*C((r-s.greyAt)/.5)}) brightness(${d.grey?.9:1-.25*C((r-s.greyAt)/.5)})`:'none'})},
  end(s,r,t){s._m.style.transform=`translateY(${Math.sin(t*2)*14-(1-back(C(r/.6)))*200}px) rotate(${Math.sin(t*1.3)*3}deg) scale(${.6+.4*back(C(r/.6))})`;s._m.style.opacity=C(r/.3);
   [...s._w.children].forEach((c,i)=>{const p=C((r-.35-i*.18)/.35);c.style.opacity=p;c.style.transform=`translateY(${(1-eo(p))*40}px)`});[...s._st.children].forEach((p,i)=>p.style.opacity=.2+.6*Math.abs(Math.sin(t*1.5+i)))}};
 RE.scenes.forEach(s=>{const e=h('div','sc');R.append(e);s._e=e;B[s.kind](s,e)});
