@@ -1,0 +1,252 @@
+{
+ "cover": {
+  "k": "THURSDAY · 4 PM · DOCTOR",
+  "h": "Your appointment card? <em>Under a pizza menu.</em>",
+  "size": 96,
+  "y": 1170,
+  "t": 0.15
+ },
+ "caps": {
+  "h1": "Your doctor’s appointment, Thursday at 4. *Already under a pizza menu.*",
+  "h2": "In England, a GP appointment is missed *about every 2 seconds.*",
+  "s2": "Thursday, 3 PM. It pings. *You go.*",
+  "s3": "The counter keeps running. *One less on it.*"
+ },
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.2,
+   "kind": "appt",
+   "cut": 0,
+   "capY": 1330,
+   "sc": 1.0,
+   "z": -200,
+   "push": 180,
+   "ang": [
+    -16,
+    9,
+    -8,
+    5
+   ],
+   "roll": [
+    -3,
+    -1
+   ],
+   "dx": -70,
+   "dy": -60,
+   "card": {
+    "clinic": "🩺 Green Lane Surgery",
+    "col": "#0e7490",
+    "nl": "With",
+    "name": "GP · Room 3",
+    "day": "Thursday 17 Dec",
+    "time": "4:00 PM"
+   },
+   "bury": [
+    [
+     "pizza",
+     0.3
+    ]
+   ],
+   "pizzaDy": 190
+  },
+  {
+   "at": "h2",
+   "dt": -0.15,
+   "kind": "appt",
+   "capY": 1330,
+   "sc": 0.84,
+   "z": -120,
+   "push": 120,
+   "ang": [
+    8,
+    5,
+    3,
+    3
+   ],
+   "roll": [
+    2,
+    0
+   ],
+   "dx": 20,
+   "dy": 60,
+   "card": {
+    "clinic": "🩺 Green Lane Surgery",
+    "col": "#0e7490",
+    "nl": "With",
+    "name": "GP · Room 3",
+    "day": "Thursday 17 Dec",
+    "time": "4:00 PM"
+   },
+   "bury": [
+    [
+     "pizza",
+     -1
+    ],
+    [
+     "flyer",
+     2.6
+    ]
+   ],
+   "live": {
+    "t0": 0,
+    "from": 0,
+    "every": 2,
+    "k": "MISSED IN ENGLAND SINCE YOU HIT PLAY",
+    "sub": "about 1 every 2 s, on average · NHS England data, 2025"
+   },
+   "pizzaDy": 190
+  },
+  {
+   "at": "h3",
+   "dt": -0.15,
+   "kind": "stat",
+   "atm": "dark",
+   "cap": 0,
+   "k": "NHS ENGLAND · 2025",
+   "big": "16,000,000",
+   "bigSize": 170,
+   "count": [
+    0,
+    16000000,
+    1.6,
+    0.15
+   ],
+   "sub": "GP appointments missed in one year 🩺",
+   "src": "NHS England · 2026 release",
+   "srcAt": 0.9,
+   "y": 560
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "17:42",
+   "ang": [
+    -24,
+    12,
+    -12,
+    8
+   ],
+   "head": {
+    "k": "HAND IT TO",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "at": 4.3,
+     "tm": "17:42"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Thu 15:00 · 🩺 Doctor’s at 4 PM",
+     "at": 6.1,
+     "tm": "17:42"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "15:00",
+   "ang": [
+    -12,
+    8,
+    -6,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "h": "Thursday 15:00. Ping.",
+    "s": "you go to the doctor",
+    "at": 0.05
+   },
+   "notifAt": 0.45,
+   "notifY": 545,
+   "notif": [
+    "15:00",
+    "🩺 Doctor’s at 4 PM!"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "at": -1,
+     "tm": "17:42"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Thu 15:00 · 🩺 Doctor’s at 4 PM",
+     "at": -1,
+     "tm": "17:42"
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.15,
+   "kind": "appt",
+   "capY": 1330,
+   "sc": 0.95,
+   "z": -220,
+   "push": 160,
+   "ang": [
+    10,
+    8,
+    2,
+    4
+   ],
+   "roll": [
+    1,
+    0
+   ],
+   "dx": -60,
+   "dy": -40,
+   "bg": "#a8dcc8",
+   "card": {
+    "clinic": "🩺 Green Lane Surgery",
+    "col": "#0e7490",
+    "nl": "With",
+    "name": "GP · Room 3",
+    "day": "Thursday 17 Dec",
+    "time": "4:00 PM"
+   },
+   "stamp": "ATTENDED ✓",
+   "stampCol": "#16a34a",
+   "stampAt": 0.5,
+   "live": {
+    "t0": 0,
+    "from": 0,
+    "every": 2,
+    "k": "MISSED IN ENGLAND SINCE YOU HIT PLAY",
+    "sub": "…just not yours ✅"
+   }
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}

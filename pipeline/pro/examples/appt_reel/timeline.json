@@ -1,0 +1,54 @@
+{
+ "total": 29.55,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.968,
+   "text": "Your doctor's appointment, Thursday at 4. Already under a pizza menu.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.168,
+   "t1": 9.569,
+   "text": "You're not alone. In England, a GP appointment is missed about every two seconds, on average.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.769,
+   "t1": 12.274,
+   "text": "Sixteen million last year, says the NHS.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.574,
+   "t1": 19.797,
+   "text": "So hand it to Memopai, your reminder friend in WhatsApp. No new app. Just say it: remind me Thursday at 3, doctor's at 4.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 19.997,
+   "t1": 22.946,
+   "text": "Thursday, 3 PM. It pings. You go.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 23.146,
+   "t1": 25.887,
+   "text": "The counter keeps running. Just one less on it.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.237,
+   "t1": 27.95,
+   "text": "Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

@@ -159,6 +159,27 @@ body{background:#000}
 .thstamp em{font-style:normal;color:#ffd43b}
 .thstamp .k{font:700 26px 'JetBrains Mono';letter-spacing:.18em;opacity:.85}
 .thstamp .tm{font:800 76px/1 'Inter Display',var(--emoji);letter-spacing:-.03em;margin-top:8px}
+/* appt: fridge door + paper appointment card + live counter (2026-12-13 18:00 FUN FACT 2) */
+.fdoor{position:absolute;left:-310px;top:-520px;width:1700px;height:3000px;border-radius:40px;transform-style:preserve-3d;transform-origin:50% 42%;overflow:hidden}
+.fdoor .sheen{position:absolute;inset:0;background:linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.22) 18%,rgba(255,255,255,0) 30%,rgba(255,255,255,0) 62%,rgba(255,255,255,.12) 74%,rgba(255,255,255,0) 86%)}
+.fdoor .hdl{position:absolute;left:300px;top:720px;width:44px;height:1500px;border-radius:22px;background:linear-gradient(90deg,#c9ccd1,#ffffff 35%,#8e939b 70%,#d7dade);box-shadow:14px 20px 30px rgba(0,0,0,.25)}
+.fdoor .seam{position:absolute;left:0;right:0;top:2330px;height:10px;background:rgba(0,0,0,.18)}
+.fmag{position:absolute;border-radius:50%;box-shadow:0 8px 14px rgba(0,0,0,.35),inset -6px -8px 10px rgba(0,0,0,.25),inset 6px 6px 10px rgba(255,255,255,.45);z-index:3}
+.fpap{position:absolute;box-shadow:0 18px 30px rgba(0,0,0,.28);transform-origin:50% 0}
+.acard{position:absolute;left:620px;top:1120px;width:640px;height:400px;border-radius:14px;background:#fffdf7;box-shadow:0 26px 50px rgba(0,0,0,.35);color:#13222b;overflow:hidden;transform-origin:50% 0;z-index:2}
+.acard .bd{height:92px;display:flex;align-items:center;gap:18px;padding:0 30px;color:#fff;font:800 38px 'Inter Display',var(--emoji);letter-spacing:-.02em}
+.acard .bd small{font:600 22px Inter;opacity:.85;letter-spacing:.06em;margin-left:auto}
+.acard .lb{font:700 21px 'JetBrains Mono';letter-spacing:.14em;color:#7a7f86;margin:22px 30px 0}
+.acard .rw{display:flex;align-items:baseline;gap:16px;margin:6px 30px 0;border-bottom:2px dashed #d9d3c4;padding-bottom:4px}
+.acard .rw span{font:600 24px Inter;color:#7a7f86;width:86px;flex:none}
+.acard .rw b{font:700 54px/1.05 Caveat;color:#1d3fae}
+.acard .ft{position:absolute;left:30px;bottom:16px;font:500 19px Inter;color:#9aa0a6}
+.astamp{position:absolute;left:50%;top:50%;border:9px solid #e11d48;color:#e11d48;font:900 92px/1 'Inter Display';letter-spacing:.06em;padding:10px 26px 6px;border-radius:16px;opacity:.9;mix-blend-mode:multiply;white-space:nowrap;z-index:4}
+.livec{position:absolute;left:150px;right:150px;top:284px;background:rgba(8,12,18,.74);border-radius:40px;padding:22px 10px 24px;box-shadow:0 20px 60px rgba(0,0,0,.45);text-align:center;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.livec .k{font:700 24px 'JetBrains Mono';letter-spacing:.12em;display:inline-flex;align-items:center;gap:12px}
+.livec .k i{width:18px;height:18px;border-radius:50%;background:#ff3b5c;box-shadow:0 0 16px #ff3b5c}
+.livec .n{font:900 170px/1.05 Anton,'Inter Display';letter-spacing:-.01em;margin-top:6px;display:inline-block}
+.livec .sb{font:600 24px Inter;opacity:.85;margin-top:10px}
 </style></head><body><div id="R"></div>
 <script>
 const R=document.getElementById('R');const RE=window.REEL||{scenes:[],lines:[],dur:10};
@@ -256,6 +277,33 @@ const B={
   e.append(h('div','L','', 'left:0;right:0;top:'+((s.capY||1190)-120)+'px;height:420px;background:radial-gradient(70% 50% at 50% 50%,rgba(2,12,16,.82),transparent 75%)'));const ct=h('div','tcount','<div class="k">'+(s.k||'THOUGHTS TODAY')+'</div><div class="n"></div>');e.append(ct);s._ct=ct;
   if(s.tag){s._tag=h('div','tag',s.tag);s._tag.style.top=(s.tagY||1020)+'px';s._tag.style.right='200px';e.append(s._tag)}
   e.append(h('div','vig','', 'background:radial-gradient(120% 80% at 50% 45%,transparent 45%,rgba(0,0,0,.7))'))},
+ appt(s,e){// 2026-12-13 18:00: a fridge door full of family clutter with a paper appointment card under a magnet; MISSED / ATTENDED stamp, clutter that buries the card, live counter tied to reel time
+  const bg=s.bg||'#9fd9c8';const p=h('div','persp');const d=h('div','fdoor');d.style.background=`radial-gradient(900px 900px at 78% 18%,rgba(255,236,200,.55),transparent 60%),linear-gradient(180deg,${bg},${s.bg2||'#6fb9a6'})`;
+  d.append(h('div','sheen'));d.append(h('div','hdl'));d.append(h('div','seam'));
+  const P=(st,html)=>{const x=h('div','fpap',html||'',st);d.append(x);return x};
+  // kid's crayon drawing
+  P('left:260px;top:300px;width:420px;height:470px;background:#fff;transform:rotate(-5deg)','<div style="position:absolute;left:250px;top:40px;width:110px;height:110px;border-radius:50%;background:#ffd43b;box-shadow:0 0 0 14px rgba(255,212,59,.35)"></div><div style="position:absolute;left:70px;top:230px;width:0;height:0;border-left:120px solid transparent;border-right:120px solid transparent;border-bottom:110px solid #e63946"></div><div style="position:absolute;left:90px;top:340px;width:200px;height:110px;background:#4361ee"></div><div style="position:absolute;left:160px;top:380px;width:50px;height:70px;background:#ffd43b"></div><div style="position:absolute;left:0;right:0;bottom:0;height:22px;background:#2a9d8f"></div><div style="position:absolute;left:300px;top:330px;font:700 46px Caveat;color:#e63946">MIA</div>');
+  // shopping list
+  P('left:880px;top:330px;width:300px;height:420px;background:#fff8b5;transform:rotate(4deg);padding:30px 28px;box-sizing:border-box;font:700 46px/1.25 Caveat;color:#333','milk<br>eggs<br><s>bread</s><br>batteries<br>candles 🕯️');
+  // photo
+  P('left:1000px;top:1300px;width:300px;height:340px;background:#fff;padding:18px 18px 70px;box-sizing:border-box;transform:rotate(6deg)','<div style="height:100%;background:linear-gradient(180deg,#7fc8f8 0 55%,#f9d38a 55% 75%,#2b9eb3 75%)"></div>');
+  // school letter
+  P('left:240px;top:1330px;width:470px;height:560px;background:#fbfbf8;transform:rotate(-3deg);padding:36px;box-sizing:border-box;color:#555','<div style="font:800 30px Inter Display;color:#13222b">School Winter Show</div><div style="font:500 22px/1.6 Inter;margin-top:14px">Dear parents, the show is on Friday at 5 PM in the hall. Please send a costume and…</div><div style="margin-top:24px;height:14px;background:#e5e5e0;border-radius:7px"></div><div style="margin-top:14px;height:14px;width:70%;background:#e5e5e0;border-radius:7px"></div>');
+  // letter magnets
+  ['A','B','C'].forEach((c,i)=>d.append(h('div','L',c,`left:${780+i*80}px;top:${1700+(i%2)*26}px;font:900 92px Anton;color:${['#e63946','#ffd43b','#4361ee'][i]};text-shadow:0 8px 12px rgba(0,0,0,.3);transform:rotate(${(i-1)*12}deg)`)));
+  [[330,310,'#e63946'],[1010,340,'#4361ee'],[1130,1310,'#ffd43b'],[460,1350,'#2a9d8f']].forEach(([x,y,c])=>d.append(h('div','fmag','',`left:${x}px;top:${y}px;width:58px;height:58px;background:${c}`)));
+  // the appointment card
+  const c=s.card||{};const ac=h('div','acard','<div class="bd" style="background:'+(c.col||'#0e7490')+'">'+(c.clinic||'🦷 Riverside Dental')+'<small>'+(c.tagl||'APPOINTMENT')+'</small></div><div class="lb">'+(c.lb||'YOUR NEXT APPOINTMENT')+'</div><div class="rw"><span>'+(c.nl||'Name')+'</span><b>'+(c.name||'You')+'</b></div><div class="rw"><span>Day</span><b>'+(c.day||'Thursday 17 Dec')+'</b></div><div class="rw"><span>Time</span><b>'+(c.time||'4:00 PM')+'</b></div><div class="ft">'+(c.ft||'Can’t make it? Please call 24 hours before.')+'</div>');
+  d.append(ac);s._ac=ac;const mg=h('div','fmag','','left:760px;top:798px;width:70px;height:70px;background:'+(c.mag||'#e63946'));d.append(mg);
+  if(s.stamp){const st=h('div','astamp',s.stamp);if(s.stampCol){st.style.borderColor=s.stampCol;st.style.color=s.stampCol}ac.append(st);s._st=st}
+  // clutter that slides over the card later: [[kind,at]]
+  s._bu=[];const BU={pizza:'left:430px;top:760px;width:560px;height:520px;background:#fff;transform-origin:50% 0;z-index:5;overflow:hidden;box-shadow:0 30px 50px rgba(0,0,0,.4)" data-x="1',flyer:'',note:''};
+  (s.bury||[]).forEach(([k,at],i)=>{let x;if(k=='pizza'){x=h('div','fpap','<div style="background:#d62828;color:#fff;font:900 64px/1 Anton;padding:26px 30px;letter-spacing:.02em">LUIGI’S PIZZA 🍕</div><div style="font:800 34px Inter Display;padding:22px 30px 6px;color:#13222b">2 large for €19.90</div><div style="font:600 26px/1.6 Inter;padding:0 30px;color:#555">Margherita · Diavola · Funghi<br>Open late · Free delivery</div><div style="position:absolute;right:26px;bottom:24px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,#f4a261 0 30%,#e76f51 31% 55%,#f6d6a8 56% 70%,#c98a4b 71%)"></div>','left:450px;top:'+(760+(s.pizzaDy||0))+'px;width:600px;height:540px;background:#fff;z-index:5;overflow:hidden;box-shadow:0 30px 50px rgba(0,0,0,.4)')}
+   else x=h('div','fpap','<div style="font:800 40px Inter Display;color:#13222b">🎄 Christmas Fair</div><div style="font:600 26px/1.5 Inter;color:#555;margin-top:10px">Saturday · Town square<br>Mulled wine · Choir · Santa</div>','left:'+(560+i*30)+'px;top:'+(900+i*40)+'px;width:520px;height:360px;background:#e9f5ff;padding:34px;box-sizing:border-box;z-index:6');
+   x._at=at;x._k=k;d.append(x);s._bu.push(x)});
+  [...d.children].forEach(x=>{if(x.classList.contains('sheen')||x.classList.contains('hdl')||x.classList.contains('seam')||x.classList.contains('acard'))return;x.style.left=(parseFloat(x.style.left||0)+150)+'px';x.style.top=(parseFloat(x.style.top||0)+300)+'px'});
+  p.append(d);e.append(h('div','atm','','background:linear-gradient(180deg,#3b2a20,#1a120d)'));e.append(p);s._d0=d;e.append(h('div','L','','left:0;right:0;top:'+((s.capY||1330)-110)+'px;height:440px;background:radial-gradient(75% 50% at 50% 50%,rgba(6,14,12,.78),transparent 78%)'));e.append(h('div','vig','','background:radial-gradient(120% 80% at 50% 45%,transparent 50%,rgba(0,0,0,.55))'));
+  if(s.live){const L=s.live;const lc=h('div','livec','<div class="k"><i></i>'+(L.k||'MISSED SINCE YOU HIT PLAY')+'</div><br><div class="n">0</div><div class="sb">'+(L.sub||'')+'</div>');e.append(lc);s._lc=lc}},
  year(s,e){// 2026-12-13 13:00: 12-month wall planner on a tilted 3D board; day 1 of each month gets a mark one by one (red marker circle + chip, or green tick + chip), live counter headline + quote line that changes with each mark
   e.append(h('div','atm','', 'background:radial-gradient(900px 1100px at 50% 45%,'+(s.bg||'#5a2a12')+',#080403 74%)'));const lk=h('div','L','', 'left:-150px;top:900px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,'+(s.glow||'rgba(255,150,80,.22)')+',transparent 65%)');e.append(lk);s._lk=lk;s._d=dust(e,22,'rgba(255,230,200,.5)');
   const p=h('div','persp');const yp=h('div','yp');yp.append(h('div','rings','<i></i>'.repeat(12)));yp.append(h('div','yr',String(s.year||2026)));yp.append(h('div','ys',s.ysub||''));
@@ -332,6 +380,12 @@ const U={
    s._hc.style.transform=`translate(-50%,-50%) translate3d(${x}px,${y}px,${z}px) rotate(${(1-pin)*-8+ps*-10}deg) scale(${1+.04*Math.sin(t*3)*(1-ps)})`;s._hc.style.opacity=r<ha?0:1-ps*.7;s._hc.style.filter=ps>0?`blur(${(ps*7).toFixed(1)}px) saturate(${1-ps*.7})`:'none'}
   if(s.count){const c=s.count;s._ct.children[1].textContent=Math.round(lerp(c[0],c[1],k)).toLocaleString('en-US')}
   s._ct.style.opacity=C(r/.3);if(s._tag){const q=C((r-(s.tagAt||2.6))/.25);s._tag.style.opacity=q;s._tag.style.transform=`rotate(-4deg) scale(${1.6-.6*back(q)})`}},
+ appt(s,r,t){const D=s.t1-s.t0,k=eio(r/Math.max(D,2.5));const a=s.ang||[-14,8,-4,4];const f=s.focus!=null?eio(C((r-(s.focusAt||0))/1.2))*s.focus:0;
+  s._d0.style.transform=`translate(${(s.dx||0)-f*260}px,${(s.dy||0)-f*160}px) translateZ(${(s.z||-260)+k*(s.push||200)}px) rotateZ(${lerp((s.roll||[-2,0])[0],(s.roll||[-2,0])[1],k)}deg) rotateY(${lerp(a[0],a[2],k)}deg) rotateX(${lerp(a[1],a[3],k)}deg) scale(${(s.sc||.8)*(1+f)})`;
+  s._ac.style.transform=`rotate(${-2+Math.sin(t*1.7)*.6}deg)`;
+  if(s._st){const q=C((r-(s.stampAt||.4))/.18);s._st.style.opacity=q*.9;s._st.style.transform=`translate(-50%,-50%) rotate(-12deg) scale(${2.2-1.2*back(q)})`;if(q>0&&q<1)s._ac.style.marginTop=(Math.sin(r*80)*6)+'px';else s._ac.style.marginTop='0'}
+  s._bu.forEach((x,i)=>{const q=eo(C((r-x._at)/.45));x.style.opacity=q>0?1:0;x.style.transform=`translate(${(1-q)*(i%2?-900:900)}px,${(1-q)*-120}px) rotate(${lerp(i%2?-25:25,i%2?-7:5,q)}deg)`});
+  if(s._lc){const L=s.live;const tt=Math.max(0,t-(L.t0||0));const n=(L.from||0)+Math.floor(tt/(L.every||2));const fr=(tt%(L.every||2));s._lc.children[2].textContent=n.toLocaleString('en-US');s._lc.children[2].style.transform=`scale(${fr<.18&&tt>.2?1.12-fr*.6:1})`;s._lc.children[2].style.color=L.col||(fr<.25&&tt>.2?'#ff5c7a':'#fff');s._lc.style.opacity=C(r/.25);s._lc.children[0].children[0].style.opacity=.4+.6*Math.abs(Math.sin(t*3))}},
  year(s,r,t){const D=s.t1-s.t0,k=eio(r/Math.max(D,2.5));const a=s.ang||[-20,16,-6,8];
   s._yp.style.transform=`translate(${s.dx||0}px,${s.dy||0}px) translateZ(${(s.z||-220)+k*170}px) rotateZ(${lerp((s.roll||[-3,0])[0],(s.roll||[-3,0])[1],k)}deg) rotateY(${lerp(a[0],a[2],k)}deg) rotateX(${lerp(a[1],a[3],k)}deg) scale(${s.sc||.86})`;
   s._lk.style.transform=`translate(${Math.sin(t*.5)*70}px,${Math.cos(t*.4)*50}px)`;dustUp(s._d,t);
@@ -380,6 +434,6 @@ window.render=async function(t){let cur=null;PEND.length=0;RE.scenes.forEach(s=>
  if(PEND.length)await Promise.all(PEND)};
 // cover (= frame 1 / thumbnail): the hook as a claim over the first scene
 const cov=h('div','L','', 'inset:0;display:none;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.05) 40%,rgba(0,0,0,.55))');if(RE.cover){cov.innerHTML='<div style="position:absolute;left:130px;right:130px;top:'+(RE.cover.y||560)+'px;text-align:center;color:#fff"><div style="font:700 30px JetBrains Mono;letter-spacing:.2em;opacity:.85">'+(RE.cover.k||'')+'</div><div class="disp" style="font-size:'+(RE.cover.size||118)+'px;margin-top:22px;text-shadow:0 10px 50px rgba(0,0,0,.6)">'+hl(RE.cover.h||'')+'</div></div>';cov.querySelectorAll('em').forEach(e=>{e.style.fontStyle='normal';e.style.color='#ffd43b'})}R.append(cov);
-window.showCover=function(on){cov.style.display=on?'block':'none';document.querySelectorAll('.stamp,.yhd,.thstamp').forEach(e=>e.style.visibility=on?'hidden':'visible');capE.style.visibility=on?'hidden':'visible'};
+window.showCover=function(on){cov.style.display=on?'block':'none';document.querySelectorAll('.stamp,.yhd,.thstamp,.livec,.astamp').forEach(e=>e.style.visibility=on?'hidden':'visible');capE.style.visibility=on?'hidden':'visible'};
 document.fonts.ready.then(()=>{window.READY=1});
 </script></body></html>

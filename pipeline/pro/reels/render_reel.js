@@ -4,7 +4,7 @@
 // <projdir> holds timeline.json (vo_core.py), scenes.json ({scenes:[...], cover:{k,h,size}, caps:{tag:'text with *highlight*'}}) and mix.wav.
 const {chromium}=require('playwright');const fs=require('fs'),path=require('path'),{spawn,execSync}=require('child_process');
 const P=path.resolve(process.argv[2]),mode=process.argv[3];const TL=JSON.parse(fs.readFileSync(P+'/timeline.json'));const SC=JSON.parse(fs.readFileSync(P+'/scenes.json'));
-SC.scenes.forEach(s=>{if(s.src)s.src='file://'+path.resolve(P,s.src);if(s.frames)s.frames.dir='file://'+path.resolve(P,s.frames.dir)});
+SC.scenes.forEach(s=>{if(s.src&&s.kind=='film')s.src='file://'+path.resolve(P,s.src);if(s.frames)s.frames.dir='file://'+path.resolve(P,s.frames.dir)});
 const lines=TL.lines.map(l=>Object.assign({},l,{cap:(SC.caps||{})[l.tag]}));const REEL={dur:SC.dur||TL.total,lines,scenes:SC.scenes,cover:SC.cover};
 (async()=>{const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1080,height:1920}});
  await pg.addInitScript('window.REEL='+JSON.stringify(REEL));await pg.goto('file://'+path.join(__dirname,'reel.html'));await pg.waitForFunction('window.READY===1');await pg.waitForTimeout(300);
