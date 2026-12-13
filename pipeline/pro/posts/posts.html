@@ -75,6 +75,17 @@ th{font:800 34px 'Inter Display';letter-spacing:.01em;padding:26px 0}
 .rcpt .tt{font:800 44px 'JetBrains Mono';letter-spacing:.02em}
 .rstamp{position:absolute;right:-30px;top:30px;border:7px solid #16a34a;color:#16a34a;font:800 54px 'Inter Display';padding:8px 22px;border-radius:14px;transform:rotate(-12deg);letter-spacing:.04em;background:rgba(251,250,246,.6)}
 /* year (2026-12-13 13:00): 12-month wall planner, day 1 of each month marked (red marker circles = the problem / green ticks = the fix) */
+.t-week{background:radial-gradient(1000px 900px at 50% 30%,var(--wb1,#4a1830),var(--wb2,#12040c) 78%);color:#fff}
+.wkp{width:880px;border-radius:28px;background:#fffdf6;color:#13222b;padding:88px 30px 18px 40px;box-sizing:border-box;position:relative;box-shadow:0 50px 110px rgba(0,0,0,.55);background-image:repeating-linear-gradient(180deg,transparent 0 58px,rgba(90,120,200,.08) 58px 60px)}
+.wkp .wh{position:absolute;left:40px;top:24px;font:900 48px/1 'Inter Display';letter-spacing:-.04em}.wkp .ws{position:absolute;right:32px;top:36px;font:600 25px Inter;color:#7a7f86}
+.wkp .rgg{position:absolute;left:0;top:88px;bottom:18px;width:14px;background:repeating-linear-gradient(180deg,#c9c2b3 0 10px,transparent 10px 30px)}
+.wkr{position:relative;height:var(--rh,112px);border-top:2px solid #ece6d8}
+.wkr .d{position:absolute;left:0;top:12px;font:800 20px 'Inter Display';letter-spacing:.1em;color:#9aa0a6}.wkr .d b{display:block;font:900 44px/1 'Inter Display';color:#13222b;margin-top:2px}
+.wkr.td .d b{color:#fff;background:#e11d48;border-radius:12px;display:inline-block;padding:2px 8px}
+.wkr .it{position:absolute;right:10px;top:22px;font:700 40px/1 Caveat;color:#7b8794;white-space:nowrap}
+.wkr .sc2{position:absolute;left:120px;top:18px;font:700 46px/1 Caveat;color:#e11d48;white-space:nowrap}.wkr .sc2 s{text-decoration-thickness:5px}.wkr .sc2 small{font:700 32px Caveat;color:#b4485e;margin-left:10px}
+.wkn{position:absolute;left:112px;bottom:6px;width:330px;height:var(--nh,96px);background:linear-gradient(160deg,#fff47e,#ffd43b);box-shadow:0 14px 24px rgba(0,0,0,.28);transform:rotate(-2deg);font:700 var(--nf,48px)/var(--nh,96px) Caveat;padding-left:22px;box-sizing:border-box;white-space:nowrap;color:#272320}
+.wkok{position:absolute;left:456px;bottom:10px;display:flex;align-items:center;gap:12px;font:800 30px Inter,var(--emoji);color:#166534}.wkok i{width:62px;height:62px;border-radius:50%;background:#16a34a;color:#fff;display:grid;place-items:center;font:900 38px Inter;font-style:normal}.wkok span{white-space:nowrap;background:#dcfce7;padding:10px 18px;border-radius:18px}
 .t-year{background:radial-gradient(1000px 900px at 50% 30%,var(--yb1,#7a3a16),var(--yb2,#1a0c05) 78%);color:#fff}
 .yp{width:880px;border-radius:30px;background:#fbf7ee;color:#13222b;padding:84px 26px 24px;position:relative;box-shadow:0 50px 110px rgba(0,0,0,.55);transform:rotate(-1.2deg)}
 .yp .rg{position:absolute;left:44px;right:44px;top:-22px;display:flex;justify-content:space-between}.yp .rg i{width:16px;height:52px;border-radius:8px;background:linear-gradient(90deg,#2a2a30,#8c8c96,#2a2a30)}
@@ -159,10 +170,17 @@ year:d=>{const Y=d.year||2026,MN=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG
  ${d.sub?`<div style="margin-top:${big?60:24}px;font:700 36px 'Inter Display',var(--emoji);background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);border-radius:40px;padding:14px 30px">${d.sub}</div>`:''}
  ${d.stamp?`<div style="position:absolute;right:${big?120:110}px;top:${big?1420:1110}px;background:${col};color:#fff;font:800 56px 'Inter Display';padding:10px 24px;border-radius:14px;transform:rotate(-7deg);box-shadow:0 14px 34px ${col}88">${d.stamp}</div>`:''}
  ${d.nocta?'':CTA({cls:'wa',urlc:'#e9e1d4'})}`},
+week:d=>{const big=H>1400,ok=d.green;const days=d.days||[['MON',7,'gym 🏋️'],['TUE',8,''],['WED',9,'dentist 3pm'],['THU',10,'Ana’s b-day 🎂'],['FRI',11,'drinks 🍻'],['SAT',12,'IKEA 😩'],['SUN',13,'']];const ex=d.excuses||[];const st=d.stay!=null?d.stay:6;
+ const rows=days.map((x,i)=>`<div class="wkr${i==(d.today!=null?d.today:6)?' td':''}"><div class="d">${x[0]}<b>${x[1]}</b></div>${x[2]?`<div class="it">${x[2]}</div>`:''}${!ok&&i<st?`<div class="sc2"><s>${d.scrib||'call Gran'}</s> → <small>${ex[i]||''}</small></div>`:''}${i==st?`<div class="wkn">${d.note||'📞 Call Gran'}</div>${ok?`<div class="wkok"><i>✓</i><span>${d.okc||'Called ❤️'}</span></div>`:''}`:''}</div>`).join('');
+ return `<div class="top" style="text-align:center;margin-top:${big?200:56}px"><div class="kicker" style="color:${ok?'#86efac':'#ffd43b'}">${d.k||'THIS WEEK · MON → SUN'}</div><div class="disp" style="font-size:${big?112:80}px;margin-top:12px">${d.h1||'‘Call Gran.’<br><em>Moved 6 times.</em>'}</div></div>
+ <div class="wkp" style="--rh:${big?112:84}px;--nh:${big?96:72}px;--nf:${big?48:42}px;margin-top:${big?60:26}px;transform:rotate(${ok?1:-1.2}deg)${big?'':' scale(.92)'};transform-origin:top"><div class="rgg"></div><div class="wh">${d.title||'This week'}</div><div class="ws">${d.ws||'7 – 13 December'}</div>${rows}</div>
+ ${d.stamp?`<div style="position:absolute;right:${big?110:90}px;top:${big?1380:1040}px;background:${ok?'#16a34a':'#e11d48'};color:#fff;font:800 ${big?56:46}px 'Inter Display';padding:10px 24px;border-radius:14px;transform:rotate(-7deg);box-shadow:0 14px 34px rgba(0,0,0,.4)">${d.stamp}</div>`:''}
+ ${d.nocta?'':CTA({cls:'wa',urlc:'#e9e1d4'})}`},
 lock:d=>`<div class="top" style="text-align:center;margin-top:${H>1400?230:80}px"><div style="font:600 40px Inter;opacity:.85">${d.day||'Sunday, 13 December'}</div><div class="disp" style="font-size:250px;font-weight:700;letter-spacing:-.04em;margin-top:6px">${d.time||'23:47'}</div></div>
  <div style="margin-top:${H>1400?70:30}px">${(d.items||[['📞','#22c55e','Mum (3)','Missed calls','2h ago'],['⚡','#f59e0b','Electricity','Payment overdue · €48','5h ago'],['🦷','#38bdf8','Dental clinic','You missed your 09:00 appointment','14h ago']]).slice(0,H>1400?3:2).map(n=>`<div class="ln"><i style="background:${n[1]}">${n[0]}</i><div><div class="t1">${n[2]}</div><div class="t2">${n[3]}</div></div><div class="tm">${n[4]}</div></div>`).join('')}</div>
  <div class="disp" style="font-size:76px;text-align:center;margin-top:${H>1400?70:30}px;letter-spacing:-.04em">${d.h1||'Your lock screen<br><span style="color:#ffd43b">doesn’t have to look like this.</span>'}</div>${CTA({cls:'wa',urlc:'#d9d2ff'})}`
 };
+if(D.type=='week'&&D.green){document.documentElement.style.setProperty('--wb1','#0f4a34');document.documentElement.style.setProperty('--wb2','#03130c')}
 if(D.type=='year'&&D.green){document.documentElement.style.setProperty('--yb1','#0f4a6b');document.documentElement.style.setProperty('--yb2','#04101c')}
 S.className='stage t-'+(D.type=='warn'?'warn':D.type=='review'?'review':D.type=='day'?'day':D.type=='cmp'?'cmp':D.type)+(D.type=='review'||D.type=='day'?' grain':'');S.innerHTML=T[D.type](D);
 document.fonts.ready.then(()=>{window.READY=1});

@@ -1,0 +1,47 @@
+{
+ "total": 27.47,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.366,
+   "text": "You've meant to call your gran all week. You moved it six times.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.616,
+   "t1": 6.515,
+   "text": "Sunday night, Gran texts first: busy week, love?",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 6.815,
+   "t1": 13.454,
+   "text": "So you text Memopai, a reminder friend in your WhatsApp: every Sunday at ten in the morning, remind me to call Gran.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.654,
+   "t1": 19.281,
+   "text": "Next Sunday at ten, it pings. Still in bed? Snooze it. At eleven it pings again, and you call.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.481,
+   "t1": 23.047,
+   "text": "Next week, the note never moves. Gran talks for forty minutes.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.397,
+   "t1": 25.873,
+   "text": "Miss someone? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

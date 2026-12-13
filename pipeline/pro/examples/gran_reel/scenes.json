@@ -1,0 +1,270 @@
+{
+ "cover": {
+  "k": "MON → SUN · THIS WEEK",
+  "h": "‘Call Gran.’<br>Moved <em>6 times.</em>",
+  "size": 104,
+  "y": 250,
+  "t": 3.3
+ },
+ "caps": {
+  "h2": "Sunday night. *Gran* texts first.",
+  "s2": "Next Sunday, 10:00: ping. *Snooze.* 11:00: you call."
+ },
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.2,
+   "kind": "week",
+   "cut": 0,
+   "cap": 0,
+   "title": "This week",
+   "wsub": "7 – 13 December",
+   "days": [
+    [
+     "MON",
+     7,
+     "gym 🏋️"
+    ],
+    [
+     "TUE",
+     8,
+     ""
+    ],
+    [
+     "WED",
+     9,
+     "dentist 3pm"
+    ],
+    [
+     "THU",
+     10,
+     "Ana's b-day 🎂"
+    ],
+    [
+     "FRI",
+     11,
+     "drinks 🍻"
+    ],
+    [
+     "SAT",
+     12,
+     "IKEA 😩"
+    ],
+    [
+     "SUN",
+     13,
+     ""
+    ]
+   ],
+   "today": 6,
+   "excuses": [
+    "work ran late",
+    "too tired",
+    "long day",
+    "tomorrow!",
+    "drinks",
+    "IKEA"
+   ],
+   "qpre": "Excuse: ",
+   "k": "YOU MOVED IT",
+   "count": [
+    0,
+    6,
+    "×"
+   ],
+   "hopAt": 0.45,
+   "gap": 0.45,
+   "tag": "STILL NOT CALLED",
+   "tagAt": 2.95,
+   "tagY": 1480,
+   "tagX": 150,
+   "ang": [
+    -20,
+    18,
+    -8,
+    9
+   ],
+   "roll": [
+    -4,
+    -1
+   ],
+   "bg": "#3a1626",
+   "glow": "rgba(255,110,140,.25)"
+  },
+  {
+   "at": "h2",
+   "dt": -0.15,
+   "kind": "lock",
+   "date": "Sunday, 13 December",
+   "time": "21:40",
+   "capY": 1430,
+   "items": [
+    [
+     "💬",
+     "#22c55e",
+     "Gran ❤️",
+     "Busy week, love? 🙂",
+     "now"
+    ],
+    [
+     "🍻",
+     "#f59e0b",
+     "Ana",
+     "Drinks were fun! Again Fri?",
+     "Fri"
+    ]
+   ]
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "21:42",
+   "ang": [
+    -26,
+    12,
+    -12,
+    8
+   ],
+   "head": {
+    "k": "SUNDAY · 21:42",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every Sunday at 10, remind me to call Gran ❤️",
+     "tm": "21:42",
+     "at": 2.6
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Every Sunday · 10:00 · 📞 Call Gran",
+     "tm": "21:42",
+     "at": 4.6
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "clock": "10:00",
+   "ang": [
+    -20,
+    10,
+    -8,
+    6
+   ],
+   "head": {
+    "k": "NEXT SUNDAY",
+    "h": "10:00. Ping.",
+    "s": "snooze → 11:00 → you call",
+    "at": 0.05
+   },
+   "notifAt": 0.4,
+   "notif": [
+    "10:00",
+    "📞 Call Gran"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Snooze 1 hour 😴",
+     "at": 2.2,
+     "tm": "10:01"
+    },
+    {
+     "me": 0,
+     "text": "Okay ⏰ I'll remind you at 11:00",
+     "at": 3.3,
+     "tm": "10:01"
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.15,
+   "kind": "week",
+   "cap": 0,
+   "title": "Next week",
+   "wsub": "14 – 20 December",
+   "days": [
+    [
+     "MON",
+     14,
+     "gym 🏋️"
+    ],
+    [
+     "TUE",
+     15,
+     ""
+    ],
+    [
+     "WED",
+     16,
+     "haircut 2pm"
+    ],
+    [
+     "THU",
+     17,
+     "work party 🎄"
+    ],
+    [
+     "FRI",
+     18,
+     "drinks 🍻"
+    ],
+    [
+     "SAT",
+     19,
+     "presents 🎁"
+    ],
+    [
+     "SUN",
+     20,
+     ""
+    ]
+   ],
+   "today": 6,
+   "stay": 6,
+   "note": "📞 Call Gran",
+   "ok": "Your tick: called ❤️",
+   "doneAt": 1.0,
+   "noteAt": 0.15,
+   "k": "YOU MOVED IT",
+   "count": [
+    0,
+    0,
+    "×"
+   ],
+   "q": "🔁 Every Sunday · 10:00",
+   "qAt": 0.5,
+   "ang": [
+    16,
+    16,
+    4,
+    8
+   ],
+   "roll": [
+    3,
+    0
+   ],
+   "dy": 60,
+   "bg": "#0f3326",
+   "glow": "rgba(120,255,180,.2)"
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}

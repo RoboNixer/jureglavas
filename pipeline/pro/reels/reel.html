@@ -96,6 +96,21 @@ body{background:#000}
 .mcard .st{font:600 40px Inter;margin-top:14px}
 .mcard .bt{display:flex;gap:14px;margin-top:26px}.mcard .bt span{padding:16px 26px;border-radius:40px;border:2px solid #dadce0;font:700 27px Inter;color:#1a73e8;white-space:nowrap}.mcard .bt span:first-child{background:#1a73e8;color:#fff;border-color:#1a73e8}
 .mcard .ph3{display:flex;gap:14px;margin-top:28px}.mcard .ph3 i{flex:1;height:200px;border-radius:24px;display:grid;place-items:center;font-size:96px;font-style:normal}
+/* week planner (7-day sticky-note hop, 2026-12-13 19:00 LIFE) */
+.wk{position:absolute;left:100px;top:640px;width:880px;border-radius:26px;background:#fffdf6;box-shadow:0 70px 140px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.06);transform-style:preserve-3d;transform-origin:50% 30%;color:#13222b;padding:96px 30px 22px;box-sizing:border-box;background-image:repeating-linear-gradient(180deg,transparent 0 58px,rgba(90,120,200,.08) 58px 60px)}
+.wk .wh{position:absolute;left:32px;top:26px;font:900 50px/1 'Inter Display';letter-spacing:-.04em}.wk .ws{position:absolute;right:32px;top:38px;font:600 25px Inter;color:#7a7f86}
+.wk .rg{position:absolute;left:0;top:96px;bottom:20px;width:14px;background:repeating-linear-gradient(180deg,#c9c2b3 0 10px,transparent 10px 30px);border-radius:0 6px 6px 0}
+.wr{position:relative;height:120px;border-top:2px solid #ece6d8}
+.wr .d{position:absolute;left:10px;top:18px;width:130px;font:800 22px 'Inter Display';letter-spacing:.1em;color:#9aa0a6}.wr .d b{display:block;font:900 50px/1 'Inter Display';color:#13222b;letter-spacing:-.03em;margin-top:4px}
+.wr.td .d b{color:#fff;background:#e11d48;border-radius:14px;display:inline-block;padding:2px 10px}
+.wr .it{position:absolute;right:16px;top:30px;font:700 44px/1 Caveat;color:#7b8794;white-space:nowrap}
+.wr .wsc{position:absolute;left:160px;top:22px;font:700 50px/1 Caveat;color:#e11d48;white-space:nowrap}.wr .wsc s{text-decoration:none;position:relative}.wr .wsc s i{position:absolute;left:-6px;top:52%;height:5px;background:#e11d48;border-radius:3px;width:0}
+.wr .wsc small{font:700 34px Caveat;color:#b4485e;margin-left:12px}
+.wnote{position:absolute;left:150px;width:345px;height:104px;background:linear-gradient(160deg,#fff47e,#ffd43b);box-shadow:0 16px 26px rgba(0,0,0,.28);border-radius:3px;font:700 52px/104px Caveat;padding-left:24px;box-sizing:border-box;color:#272320;white-space:nowrap;z-index:3}
+.wnote:before{content:'';position:absolute;left:130px;top:-16px;width:110px;height:30px;background:rgba(255,255,255,.55);transform:rotate(-3deg)}
+.wnote .tm{position:absolute;right:16px;top:8px;font:700 30px/1 'JetBrains Mono';color:#7a5a00}
+.wok{position:absolute;left:566px;padding:12px 20px;border-radius:20px;background:#dcfce7;color:#166534;font:800 31px/1.2 Inter,var(--emoji);box-shadow:0 8px 20px rgba(22,101,52,.25);z-index:4;white-space:nowrap}
+.wtk{position:absolute;left:462px;width:86px;height:86px;border-radius:50%;background:#16a34a;color:#fff;display:grid;place-items:center;font:900 52px Inter;box-shadow:0 8px 24px rgba(22,163,74,.55);z-index:5}
 /* year planner (12-month wall planner, 2026-12-13 13:00) */
 .yp{position:absolute;left:120px;top:690px;width:840px;height:960px;border-radius:28px;background:#fbf7ee;box-shadow:0 70px 140px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.06);transform-style:preserve-3d;transform-origin:50% 40%;color:#13222b;padding:96px 26px 26px}
 .yp .rings{position:absolute;left:40px;right:40px;top:-22px;height:56px;display:flex;justify-content:space-between}.yp .rings i{width:16px;height:56px;border-radius:8px;background:linear-gradient(90deg,#2a2a30,#8c8c96,#2a2a30)}
@@ -304,6 +319,18 @@ const B={
   [...d.children].forEach(x=>{if(x.classList.contains('sheen')||x.classList.contains('hdl')||x.classList.contains('seam')||x.classList.contains('acard'))return;x.style.left=(parseFloat(x.style.left||0)+150)+'px';x.style.top=(parseFloat(x.style.top||0)+300)+'px'});
   p.append(d);e.append(h('div','atm','','background:linear-gradient(180deg,#3b2a20,#1a120d)'));e.append(p);s._d0=d;e.append(h('div','L','','left:0;right:0;top:'+((s.capY||1330)-110)+'px;height:440px;background:radial-gradient(75% 50% at 50% 50%,rgba(6,14,12,.78),transparent 78%)'));e.append(h('div','vig','','background:radial-gradient(120% 80% at 50% 45%,transparent 50%,rgba(0,0,0,.55))'));
   if(s.live){const L=s.live;const lc=h('div','livec','<div class="k"><i></i>'+(L.k||'MISSED SINCE YOU HIT PLAY')+'</div><br><div class="n">0</div><div class="sb">'+(L.sub||'')+'</div>');e.append(lc);s._lc=lc}},
+ week(s,e){// 2026-12-13 19:00 LIFE: 7-day planner on a tilted 3D board; a sticky note hops day to day (red scribbles 'call Gran -> tomorrow' left behind) or stays on its day with a green tick (stay). days [[name,num,item]], note, excuses [6], stay (row idx), doneAt, ok (chip), today (row idx red)
+  e.append(h('div','atm','', 'background:radial-gradient(900px 1100px at 50% 45%,'+(s.bg||'#2a1a3a')+',#06040a 74%)'));const lk=h('div','L','', 'left:-150px;top:900px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,'+(s.glow||'rgba(255,120,160,.22)')+',transparent 65%)');e.append(lk);s._lk=lk;s._d=dust(e,22,'rgba(255,230,220,.5)');
+  const p=h('div','persp');const w=h('div','wk');w.append(h('div','rg'));w.append(h('div','wh',s.title||'This week'));w.append(h('div','ws',s.wsub||'7 – 13 December'));
+  const D=s.days||[['MON',7],['TUE',8],['WED',9],['THU',10],['FRI',11],['SAT',12],['SUN',13]];s._sc=[];
+  D.forEach((d,i)=>{const r=h('div','wr'+(i==s.today?' td':''));r.append(h('div','d',d[0]+'<b>'+d[1]+'</b>'));if(d[2])r.append(h('div','it',d[2]));
+   if(!s.stay&&s.stay!==0&&i<D.length-1){const ex=(s.excuses||[])[i]||'';const sc=h('div','wsc','<s>'+(s.scrib||'call Gran')+'<i></i></s> → '+(ex?'<small>'+ex+'</small>':''));sc.style.opacity=0;r.append(sc);s._sc.push(sc)}w.append(r)});
+  const n=h('div','wnote',(s.note||'📞 Call Gran')+(s.ntime?'<span class="tm">'+s.ntime+'</span>':''));w.append(n);s._n=n;
+  if(s.stay!=null){const y=96+s.stay*120;s._tk=h('div','wtk','✓');s._tk.style.top=(y-4)+'px';w.append(s._tk);s._ok=h('div','wok',s.ok||'Called ❤️');s._ok.style.top=(y+24)+'px';w.append(s._ok)}
+  p.append(w);e.append(p);s._w=w;
+  const hd=h('div','yhd','<div class="k">'+(s.k||'')+'</div><div class="n"></div><div class="q" style="opacity:0"></div>');e.append(hd);s._hd=hd;
+  if(s.tag){s._tag=h('div','tag',s.tag);s._tag.style.top=(s.tagY||1450)+'px';s._tag.style.right=(s.tagX||170)+'px';s._tag.style.fontSize='60px';if(s.tagCol){s._tag.style.background=s.tagCol;s._tag.style.boxShadow='0 10px 30px '+s.tagCol+'88'}e.append(s._tag)}
+  e.append(h('div','vig','', 'background:radial-gradient(120% 80% at 50% 45%,transparent 50%,rgba(0,0,0,.6))'))},
  year(s,e){// 2026-12-13 13:00: 12-month wall planner on a tilted 3D board; day 1 of each month gets a mark one by one (red marker circle + chip, or green tick + chip), live counter headline + quote line that changes with each mark
   e.append(h('div','atm','', 'background:radial-gradient(900px 1100px at 50% 45%,'+(s.bg||'#5a2a12')+',#080403 74%)'));const lk=h('div','L','', 'left:-150px;top:900px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,'+(s.glow||'rgba(255,150,80,.22)')+',transparent 65%)');e.append(lk);s._lk=lk;s._d=dust(e,22,'rgba(255,230,200,.5)');
   const p=h('div','persp');const yp=h('div','yp');yp.append(h('div','rings','<i></i>'.repeat(12)));yp.append(h('div','yr',String(s.year||2026)));yp.append(h('div','ys',s.ysub||''));
@@ -386,6 +413,19 @@ const U={
   if(s._st){const q=C((r-(s.stampAt||.4))/.18);s._st.style.opacity=q*.9;s._st.style.transform=`translate(-50%,-50%) rotate(-12deg) scale(${2.2-1.2*back(q)})`;if(q>0&&q<1)s._ac.style.marginTop=(Math.sin(r*80)*6)+'px';else s._ac.style.marginTop='0'}
   s._bu.forEach((x,i)=>{const q=eo(C((r-x._at)/.45));x.style.opacity=q>0?1:0;x.style.transform=`translate(${(1-q)*(i%2?-900:900)}px,${(1-q)*-120}px) rotate(${lerp(i%2?-25:25,i%2?-7:5,q)}deg)`});
   if(s._lc){const L=s.live;const tt=Math.max(0,t-(L.t0||0));const n=(L.from||0)+Math.floor(tt/(L.every||2));const fr=(tt%(L.every||2));s._lc.children[2].textContent=n.toLocaleString('en-US');s._lc.children[2].style.transform=`scale(${fr<.18&&tt>.2?1.12-fr*.6:1})`;s._lc.children[2].style.color=L.col||(fr<.25&&tt>.2?'#ff5c7a':'#fff');s._lc.style.opacity=C(r/.25);s._lc.children[0].children[0].style.opacity=.4+.6*Math.abs(Math.sin(t*3))}},
+ week(s,r,t){const D=s.t1-s.t0,k=eio(r/Math.max(D,2.5));const a=s.ang||[-18,16,-5,8];dustUp(s._d,t);s._lk.style.transform=`translate(${Math.sin(t*.5)*70}px,${Math.cos(t*.4)*50}px)`;
+  const m0=s.hopAt||.6,gp=s.gap||.62,N=(s.days||[1,1,1,1,1,1,1]).length;let row=0,lift=0,shown=0;
+  if(s.stay!=null){row=s.stay;const q=C((r-(s.noteAt||.2))/.4);lift=(1-back(q))*1;s._n.style.opacity=q>0?1:0}
+  else{for(let i=1;i<N;i++){const q=C((r-m0-(i-1)*gp)/.34);if(q>0){row=i-1+eio(q);lift=Math.sin(q*Math.PI);shown=i}}
+   s._sc.forEach((sc,i)=>{const q=C((r-m0-i*gp-.12)/.25);sc.style.opacity=q;sc.querySelector('i').style.width=(C((r-m0-i*gp-.2)/.25)*100+6)+'%'})}
+  const y=96+row*120+8;s._n.style.top=y+'px';s._n.style.transform=`translateZ(${lift*140}px) rotate(${-2+lift*(row%2?8:-8)+Math.sin(t*2)*.4}deg) scale(${1+lift*.08})`;
+  const fol=s.follow!=null?s.follow:.45;const cy=(s.dy||0)-fol*(row*120-360)*(s.stay!=null?0:1);
+  s._w.style.transform=`translate(${s.dx||0}px,${cy}px) translateZ(${(s.z||-200)+k*(s.push||170)}px) rotateZ(${lerp((s.roll||[-3,0])[0],(s.roll||[-3,0])[1],k)}deg) rotateY(${lerp(a[0],a[2],k)}deg) rotateX(${lerp(a[1],a[3],k)}deg) scale(${s.sc||.84})`;
+  if(s._tk){const q=C((r-(s.doneAt||1.5))/.3);s._tk.style.opacity=q;s._tk.style.transform=`translateZ(60px) scale(${2-back(q)})`;const q2=C((r-(s.doneAt||1.5)-.25)/.35);s._ok.style.opacity=q2;s._ok.style.transform=`translateZ(80px) translateY(${(1-eo(q2))*30}px)`}
+  const cn=s.count||[0,6,'×'];const n=s.stay!=null?cn[0]:Math.min(cn[1],cn[0]+shown);s._hd.children[1].textContent=(s.pre||'')+n+(cn[2]||'');s._hd.style.opacity=C(r/.3);
+  s._hd.children[1].style.transform=`scale(${s.stay==null&&r>m0&&((r-m0)%gp)<.12&&shown<N-1?1.08:1})`;
+  const qq=s._hd.children[2];if(s.excuses&&s.stay==null&&shown>0){qq.style.opacity=1;qq.innerHTML=(s.qpre||'')+s.excuses[Math.min(shown-1,s.excuses.length-1)]}else if(s.q){qq.style.opacity=C((r-(s.qAt||.4))/.3);qq.innerHTML=s.q}else qq.style.opacity=0
+  if(s._tag){const q=C((r-(s.tagAt||4.5))/.25);s._tag.style.opacity=q;s._tag.style.transform=`rotate(-6deg) scale(${1.7-.7*back(q)})`}},
  year(s,r,t){const D=s.t1-s.t0,k=eio(r/Math.max(D,2.5));const a=s.ang||[-20,16,-6,8];
   s._yp.style.transform=`translate(${s.dx||0}px,${s.dy||0}px) translateZ(${(s.z||-220)+k*170}px) rotateZ(${lerp((s.roll||[-3,0])[0],(s.roll||[-3,0])[1],k)}deg) rotateY(${lerp(a[0],a[2],k)}deg) rotateX(${lerp(a[1],a[3],k)}deg) scale(${s.sc||.86})`;
   s._lk.style.transform=`translate(${Math.sin(t*.5)*70}px,${Math.cos(t*.4)*50}px)`;dustUp(s._d,t);
