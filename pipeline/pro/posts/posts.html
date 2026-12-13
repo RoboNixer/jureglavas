@@ -67,6 +67,13 @@ th{font:800 34px 'Inter Display';letter-spacing:.01em;padding:26px 0}
 .ln i{width:76px;height:76px;border-radius:20px;flex:none;display:grid;place-items:center;font-style:normal;font-size:44px}
 .ln .t1{font:700 32px 'Inter Display'}.ln .t2{font:500 30px/1.25 Inter,var(--emoji);opacity:.9}
 .ln .tm{margin-left:auto;font:500 24px Inter;opacity:.7;align-self:flex-start}
+/* receipt (2026-12-13): thermal-paper receipt for a habit + the fix */
+.t-receipt{background:radial-gradient(1100px 900px at 50% 30%,#2a2f3a,#0e1015 75%);color:#13222b}
+.rcpt{width:760px;background:#fbfaf6;padding:56px 56px 70px;font:500 34px/1.35 'JetBrains Mono';position:relative;transform:rotate(-1.5deg);box-shadow:0 40px 90px rgba(0,0,0,.55);
+ -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 22px) no-repeat,radial-gradient(circle at 50% 0,transparent 12px,#000 13px) bottom/34px 22px repeat-x}
+.rcpt .rw{display:flex;justify-content:space-between;gap:20px}.rcpt hr{border:0;border-top:3px dashed #b9b3a6;margin:22px 0}
+.rcpt .tt{font:800 44px 'JetBrains Mono';letter-spacing:.02em}
+.rstamp{position:absolute;right:-30px;top:30px;border:7px solid #16a34a;color:#16a34a;font:800 54px 'Inter Display';padding:8px 22px;border-radius:14px;transform:rotate(-12deg);letter-spacing:.04em;background:rgba(251,250,246,.6)}
 </style></head><body><div class="stage" id="S"></div>
 <script>
 const D=Object.assign({type:'brand',size:'tall'},window.DATA||{});if(D.size=='feed')document.body.classList.add('feed');
@@ -126,6 +133,12 @@ venn:d=>`<div class="top" style="text-align:center;margin-top:${H>1400?260:90}px
  <div style="position:absolute;left:70px;top:44%;font:800 44px/1.1 'Inter Display';color:#fff">${d.a||'Things you<br>promise'}</div><div style="position:absolute;right:70px;top:44%;font:800 44px/1.1 'Inter Display';color:#fff;text-align:right">${d.b||'Things you<br>actually do'}</div>
  <div class="mascot" style="position:absolute;left:430px;top:${H>1400?220:170}px;width:220px;height:200px"></div><div style="position:absolute;left:440px;width:200px;top:${H>1400?430:375}px;text-align:center"><span style="background:#1f1846;color:#fff;font:800 38px 'Inter Display';padding:10px 22px;border-radius:30px">Memopai</span></div></div>
  <div class="hand" style="font-size:62px;margin-top:30px">↑ ${d.c||'life with Memopai'}</div><div style="font:500 38px Inter;color:var(--ink2);margin-top:${H>1400?50:14}px">${d.s||'You send a message. It reminds you. You do it.'}</div>${CTA()}`,
+receipt:d=>`<div class="top" style="text-align:center;color:#fff;margin-top:${H>1400?200:70}px"><div class="kicker" style="color:#ffd43b">${d.k||'Your receipt for'}</div><div class="disp" style="font-size:${H>1400?120:96}px;margin-top:16px">${d.h1||'“I’ll do it later.”'}</div></div>
+ <div class="rcpt" style="margin-top:${H>1400?70:36}px"><div style="text-align:center;font:700 28px 'JetBrains Mono';letter-spacing:.2em;color:#6b6457">${d.shop||'THE LATER SHOP'}</div><div style="text-align:center;font:500 24px 'JetBrains Mono';color:#8a8375;margin-top:6px">${d.date||'SUN 13 DEC 2026 · 08:00'}</div><hr>
+ ${(d.rows||[['Gran’s scarf (in basket)','€34.90'],['Days in basket','24'],['Mum asked','3×'],['Sundays ruined','1']]).map(r=>`<div class="rw"><span>${r[0]}</span><span>${r[1]}</span></div>`).join('')}<hr>
+ <div style="font:600 26px 'JetBrains Mono';color:#6b6457;margin-bottom:12px">${d.fixk||'FIX · 1 WhatsApp message:'}</div><div style="background:#d9fdd3;border-radius:18px;padding:16px 20px;font:500 30px/1.3 Inter,var(--emoji)">${d.m1||'Remind me at 12: order Gran’s present 🎁'}</div><div style="background:#fff;border:2px solid #ece7dc;border-radius:18px;padding:14px 20px;font:500 28px Inter,var(--emoji);margin-top:12px;width:max-content">${d.m2||'Got it! ✅ Today at 12:00'}</div><hr>
+ <div class="rw tt"><span>${d.tk||'TOTAL'}</span><span>${d.tv||'ORDERED 12:01'}</span></div><div class="rstamp">${d.stamp||'DONE ✓'}</div></div>
+ <div class="mascot" style="position:absolute;right:60px;top:${H>1400?1330:1010}px;width:210px;height:195px;transform:rotate(10deg)"></div>${CTA({cls:'wa',urlc:'#c9c0ff'})}`,
 lock:d=>`<div class="top" style="text-align:center;margin-top:${H>1400?230:80}px"><div style="font:600 40px Inter;opacity:.85">${d.day||'Sunday, 13 December'}</div><div class="disp" style="font-size:250px;font-weight:700;letter-spacing:-.04em;margin-top:6px">${d.time||'23:47'}</div></div>
  <div style="margin-top:${H>1400?70:30}px">${(d.items||[['📞','#22c55e','Mum (3)','Missed calls','2h ago'],['⚡','#f59e0b','Electricity','Payment overdue · €48','5h ago'],['🦷','#38bdf8','Dental clinic','You missed your 09:00 appointment','14h ago']]).slice(0,H>1400?3:2).map(n=>`<div class="ln"><i style="background:${n[1]}">${n[0]}</i><div><div class="t1">${n[2]}</div><div class="t2">${n[3]}</div></div><div class="tm">${n[4]}</div></div>`).join('')}</div>
  <div class="disp" style="font-size:76px;text-align:center;margin-top:${H>1400?70:30}px;letter-spacing:-.04em">${d.h1||'Your lock screen<br><span style="color:#ffd43b">doesn’t have to look like this.</span>'}</div>${CTA({cls:'wa',urlc:'#d9d2ff'})}`

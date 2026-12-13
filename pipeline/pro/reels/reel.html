@@ -65,6 +65,20 @@ body{background:#000}
 .stars i{position:absolute;width:4px;height:4px;border-radius:50%;background:#fff}
 /* stat */
 .big{font:400 380px/0.85 Anton;letter-spacing:-.01em;color:#fff}
+/* cart (shop basket screen, 2026-12-13) */
+.shop{position:absolute;inset:0;background:#f4f2ee;color:#13222b}
+.shop .sb2{position:absolute;left:0;right:0;top:0;height:100px;display:flex;justify-content:space-between;align-items:center;padding:6px 56px 0;font:700 30px 'Inter Display';color:#13222b}
+.shop .hd2{position:absolute;left:0;right:0;top:110px;height:120px;display:flex;align-items:center;gap:18px;padding:0 40px;font:800 46px 'Inter Display';letter-spacing:-.03em;border-bottom:2px solid #e4e0d8}
+.shop .hd2 span{font:500 30px Inter;color:#7a7f86;margin-left:auto}
+.itm{position:absolute;left:34px;right:34px;top:270px;height:330px;border-radius:36px;background:#fff;box-shadow:0 10px 40px rgba(0,0,0,.08);display:flex;gap:26px;padding:28px}
+.itm .pic{width:270px;height:274px;border-radius:26px;display:grid;place-items:center;font-size:150px;flex:none}
+.itm .nm{font:800 40px/1.1 'Inter Display';letter-spacing:-.03em;margin-top:6px}
+.itm .pr{font:700 38px Inter;margin-top:14px}
+.itm .ad{display:inline-block;margin-top:22px;font:600 25px Inter;color:#8a6d00;background:#fff3c4;padding:8px 14px;border-radius:12px}
+.tot{position:absolute;left:44px;right:44px;top:650px;display:flex;justify-content:space-between;font:700 38px Inter;color:#13222b;padding-bottom:24px;border-bottom:2px solid #e4e0d8}
+.pbtn{position:absolute;left:34px;right:34px;top:760px;height:132px;border-radius:70px;background:#13222b;color:#fff;font:800 46px 'Inter Display';display:grid;place-items:center;letter-spacing:-.02em}
+.pbtn.ok{background:#16a34a}
+.rip{position:absolute;width:60px;height:60px;border-radius:50%;border:6px solid rgba(255,255,255,.9);left:50%;top:50%;margin:-30px}
 /* light leak + flash */
 .leak{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen}
 </style></head><body><div id="R"></div>
@@ -117,6 +131,18 @@ const B={
   if(s.head){const hd=h('div','head','<div class="k">'+(s.head.k||'')+'</div><div class="h '+(s.head.iri?'iri':'')+'">'+(s.head.h||'')+'</div><div class="s">'+(s.head.s||'')+'</div>');e.append(hd);s._hd=hd;s._fit=1}
   if(s.notif){const n=h('div','nt notif','<div class="ic"><i></i></div><div style="flex:1"><div style="display:flex"><div class="app">WHATSAPP</div><div class="tm">'+(s.notif[0]||'now')+'</div></div><div class="who">Memopai</div><div class="msg">'+s.notif[1]+'</div></div>');if(s.zoom){ph.append(n);n.style.top=(s.notifY||760)+'px'}else e.append(n);s._nt=n}
   if(s.zoom)e.append(h('div','dof'));e.append(h('div','vig','', 'background:radial-gradient(120% 80% at 50% 40%,transparent 50%,rgba(0,0,0,.6))'))},
+ cart(s,e){// online-shop basket on the 3D phone: item with an 'Added <date>' chip, big day counter headline, optional order tap (done)
+  e.append(h('div','atm','', 'background:radial-gradient(900px 1100px at 50% 40%,'+(s.bg||'#2a1b12')+',#060403 72%)'));const lk=h('div','L','', 'left:300px;top:300px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,'+(s.glow||'rgba(255,170,80,.22)')+',transparent 65%)');e.append(lk);s._lk=lk;s._d=dust(e,22,'rgba(255,210,150,.55)');
+  const p=h('div','persp');const ph=h('div','ph');ph.append(h('div','edge'));const sc=h('div','scr');const sh=h('div','shop');sc.append(sh);sc.append(h('div','isl'));
+  sh.append(h('div','sb2','<span>'+(s.clock||'08:01')+'</span><span style="letter-spacing:4px">▮▮▮</span>'));
+  sh.append(h('div','hd2','<span style="font:400 54px Inter;color:#13222b;margin:0">‹</span>Basket ('+(s.n||1)+')<span>'+(s.shop||'gift shop')+'</span>'));
+  const it=s.item||{};sh.append(h('div','itm','<div class="pic" style="background:'+(it.bg||'linear-gradient(140deg,#fde2e4,#f8b4c0)')+'">'+(it.emo||'🧣')+'</div><div><div class="nm">'+(it.name||'Cashmere scarf')+'</div><div style="font:500 28px Inter;color:#7a7f86;margin-top:8px">'+(it.sub||'')+'</div><div class="pr">'+(it.price||'€34.90')+'</div><div class="ad">'+(it.added||'Added 19 Nov')+'</div></div>'));
+  sh.append(h('div','tot','<span>Total</span><span>'+(it.price||'€34.90')+'</span>'));
+  const bt=h('div','pbtn','<span>'+(s.btn||'Place order')+'</span>');sh.append(bt);s._bt=bt;if(s.done){const r=h('div','rip');bt.append(r);s._rip=r}
+  sc.append(h('div','glare'));ph.append(sc);p.append(ph);e.append(p);s._ph=ph;
+  if(s.head){const hd=h('div','head','<div class="k">'+(s.head.k||'')+'</div><div class="h">'+(s.head.h||'')+'</div><div class="s">'+(s.head.s||'')+'</div>');e.append(hd);s._hd=hd}
+  if(s.tag){s._tag=h('div','tag',s.tag);s._tag.style.top='1290px';s._tag.style.right='120px';e.append(s._tag)}
+  e.append(h('div','vig','', 'background:radial-gradient(120% 80% at 50% 40%,transparent 50%,rgba(0,0,0,.6))'))},
  stat(s,e){const a=h('div','atm');(ATM[s.atm||'violet'])(a);e.append(a);s._d=dust(e,20);e.append(h('div','L','<div class="big">'+s.big+'</div><div style="font:800 64px/1.05 Inter Display;letter-spacing:-.03em;color:#fff;margin-top:26px">'+(s.sub||'')+'</div>','left:150px;right:150px;top:520px;text-align:center'));s._bx=e.lastChild;e.append(h('div','vig'))},
  end(s,e){e.append(h('div','endbg'));const st=h('div','stars');for(let i=0;i<40;i++){const p=h('i');p.style.left=rnd(i)*1080+'px';p.style.top=rnd(i+40)*1920+'px';st.append(p)}e.append(st);s._st=st;e.append(h('div','halo'));
   const m=h('div','mascot L','', 'left:330px;top:470px;width:420px;height:390px');e.append(m);s._m=m;
@@ -137,6 +163,13 @@ const U={
   const typing=(s.msgs||[]).some(m=>!m.me&&r>(m.at||0)-.8&&r<(m.at||0));s._top.textContent=typing?'typing…':'online';
   if(s._hd){const p=C((r-(s.head.at||0))/.35);const hh=s._hd.children[1];if(s._fit){s._fit=0;hh.style.whiteSpace='nowrap';hh.style.display='inline-block';let fs=128;while(hh.scrollWidth>760&&fs>60){fs-=4;hh.style.fontSize=fs+'px'}}s._hd.children[0].style.opacity=p;hh.style.clipPath=`inset(0 ${100-eo(p)*100}% 0 0)`;hh.style.transform=`translateY(${(1-eo(p))*30}px)`;s._hd.children[2].style.opacity=C((r-(s.head.at||0)-.4)/.3);if(s.head.iri)hh.style.backgroundPosition=`${(t*30)%300}% 0`}
   if(s._nt){const p=C((r-(s.notifAt||1))/.45);s._nt.style.opacity=C(p*2);s._nt.style.transform=s.zoom?`translateZ(70px) translateX(${(1-back(p))*-900}px)`:`translateY(${(1-back(p))*-260}px) rotate(${(1-p)*-3}deg)`}},
+ cart(s,r,t){const D=s.t1-s.t0,k=eio(r/Math.max(D,2.5));const a=s.ang||[24,12,8,6];const zm=s.zoom?lerp(s.zoom[0],s.zoom[1],k):1;
+  s._ph.style.transform=`translate(${s.dx||0}px,${s.dy||0}px) translateZ(${(s.z||-160)+k*90}px) rotateZ(${lerp((s.roll||[3,0])[0],(s.roll||[3,0])[1],k)}deg) rotateY(${lerp(a[0],a[2],k)}deg) rotateX(${lerp(a[1],a[3],k)}deg) scale(${zm})`;
+  s._lk.style.transform=`translate(${Math.sin(t*.5)*70}px,${Math.cos(t*.4)*50}px)`;dustUp(s._d,t);
+  if(s._hd){const p=C((r-(s.head.at||.1))/.35);const hh=s._hd.children[1];let txt=s.head.h||'';if(s.count){const c=s.count;const n=Math.round(lerp(c[0],c[1],eo(C((r-(s.head.at||.1))/(c[2]||1.4)))));txt=n+(c[3]!=null?c[3]:' DAYS')}hh.textContent=txt;
+   s._hd.children[0].style.opacity=p;hh.style.opacity=p;hh.style.transform=`translateY(${(1-eo(p))*30}px) scale(${1+(s.count&&r<(s.head.at||.1)+(s.count[2]||1.4)? 0.04*Math.sin(t*40):0)})`;s._hd.children[2].style.opacity=C((r-(s.head.at||.1)-.5)/.3)}
+  if(s._tag){const p=C((r-(s.tagAt||1.2))/.25);s._tag.style.opacity=p;s._tag.style.transform=`rotate(-4deg) scale(${1.6-.6*back(p)})`}
+  if(s.done){const ta=s.tapAt||.4,p=C((r-ta)/.45);if(s._rip){s._rip.style.opacity=r>ta?1-p:0;s._rip.style.transform=`scale(${1+p*4})`}const on=r>ta+.15;s._bt.classList.toggle('ok',on);s._bt.firstChild.textContent=on?(s.btnDone||'✓ Order placed'):(s.btn||'Place order');s._bt.style.transform=`scale(${r>ta&&r<ta+.15?.95:1})`}},
  stat(s,r,t){dustUp(s._d,t);const p=C(r/.5);s._bx.style.transform=`scale(${1.25-.25*back(p)})`;s._bx.style.opacity=p},
  end(s,r,t){s._m.style.transform=`translateY(${Math.sin(t*2)*14-(1-back(C(r/.6)))*200}px) rotate(${Math.sin(t*1.3)*3}deg) scale(${.6+.4*back(C(r/.6))})`;s._m.style.opacity=C(r/.3);
   [...s._w.children].forEach((c,i)=>{const p=C((r-.35-i*.18)/.35);c.style.opacity=p;c.style.transform=`translateY(${(1-eo(p))*40}px)`});[...s._st.children].forEach((p,i)=>p.style.opacity=.2+.6*Math.abs(Math.sin(t*1.5+i)))}};

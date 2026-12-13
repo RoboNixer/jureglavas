@@ -1,0 +1,47 @@
+{
+ "total": 20.03,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 3.235,
+   "text": "Gran's present has been in your basket for 24 days.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.435,
+   "t1": 6.358,
+   "text": "Mum's asked three times. You keep saying: later.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 6.658,
+   "t1": 10.449,
+   "text": "So turn later into a time. Text Memopai: remind me at 12.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 10.649,
+   "t1": 12.689,
+   "text": "At noon, it pings. You tap order.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 12.889,
+   "t1": 15.596,
+   "text": "Gran gets her present. Mum stops asking.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 15.946,
+   "t1": 18.425,
+   "text": "Memopai. Your reminder friend in WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
