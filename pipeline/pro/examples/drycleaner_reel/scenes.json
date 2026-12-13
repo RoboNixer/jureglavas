@@ -1,0 +1,18 @@
+{"cover":{"k":"SATURDAY · 13:01","h":"The dry cleaner just closed. <em>Your suit’s inside.</em>","size":100,"y":470},
+ "caps":{"h1":"Dry cleaner: closed. Your suit for *tonight’s party* is inside.",
+         "h2":"Last night: “I’ll grab it in the *morning.*”",
+         "s4":"10:15. Open. Suit’s *in your hand.*"},
+ "scenes":[
+  {"at":"h1","dt":-0.2,"kind":"maps","cut":0,"k":"SATURDAY","time":"13:01","clock":"13:01","capY":470,"tag":"CLOSED","tagAt":1.25,"tagY":1130,
+   "place":{"name":"Clean &amp; Press","sub":"Dry cleaning · ★ 4.7 · 0.4 km","st":"Closed","when":"Opens Mon 08:00"}},
+  {"at":"h2","dt":-0.15,"kind":"stamp","atm":"night","obj":"bedside","k":"FRIDAY · NIGHT","time":"23:40","note":"suit… tomorrow morning 👔","capY":1060},
+  {"at":"s1","dt":-0.15,"kind":"chat","cap":0,"leak":1,"clock":"23:41","ang":[-26,12,-15,9],"head":{"k":"THAT’S WHY THERE’S","h":"Memopai","iri":1,"s":"a reminder friend in your WhatsApp","at":0.15},"msgs":[]},
+  {"at":"s2","dt":-0.1,"kind":"chat","cap":0,"cut":0,"clock":"23:41","ang":[-15,9,-8,6],"head":{"h":"You text.","s":"or send a voice note 🎙️","at":0.05},
+   "msgs":[{"me":1,"vn":1,"at":0.35,"tm":"23:41"},{"me":0,"text":"Got it! ✅ Saturday · 10:00<br>👔 Pick up the suit","at":1.9,"tm":"23:41"}]},
+  {"at":"s3","dt":-0.1,"kind":"chat","cap":0,"cut":0,"clock":"10:00","ang":[-12,8,-6,5],"roll":[-4,-2],"zoom":[1.22,1.3],"dx":-40,"dy":150,"z":0,
+   "head":{"h":"It reminds you.","s":"Saturday · 10:00","at":0.05},"notifAt":0.45,"notifY":390,"notif":["10:00","👔 Pick up the suit!"],
+   "msgs":[{"me":1,"vn":1,"at":-1,"tm":"23:41"},{"me":0,"text":"Got it! ✅ Saturday · 10:00<br>👔 Pick up the suit","at":-1,"tm":"23:41"}]},
+  {"at":"s4","dt":-0.1,"kind":"maps","k":"SATURDAY","time":"10:15","clock":"10:15","capY":470,"bg":"#0c3a22","glow":"rgba(80,255,150,.2)","pinAt":0.05,"cardAt":0.2,"tag":"PICKED UP ✓","tagCol":"#16a34a","tagAt":1.3,"tagY":1130,"ang":[16,12,4,6],"roll":[3,0],"leak":1,
+   "place":{"name":"Clean &amp; Press","sub":"Dry cleaning · ★ 4.7 · 0.4 km","st":"Open","stCol":"#188038","when":"Closes 13:00"}},
+  {"at":"cta","dt":-0.3,"kind":"end","leak":1}
+ ]}

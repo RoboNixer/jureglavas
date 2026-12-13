@@ -1,0 +1,54 @@
+{
+ "total": 24.91,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.662,
+   "text": "Saturday, 1:01 PM. The dry cleaner just closed. Your suit for tonight's party is inside.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.912,
+   "t1": 8.296,
+   "text": "Last night you said: I'll grab it in the morning.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.596,
+   "t1": 11.804,
+   "text": "That's why there's Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 12.004,
+   "t1": 15.236,
+   "text": "You send a voice note: Saturday at ten, remind me, the suit.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 15.436,
+   "t1": 17.809,
+   "text": "Ten o'clock. It pings. You go.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 18.009,
+   "t1": 21.243,
+   "text": "Ten fifteen. Shop's open. Suit's in your hand.",
+   "tag": "s4",
+   "voice": "her_w"
+  },
+  {
+   "t0": 21.593,
+   "t1": 23.306,
+   "text": "Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

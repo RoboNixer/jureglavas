@@ -79,6 +79,23 @@ body{background:#000}
 .pbtn{position:absolute;left:34px;right:34px;top:760px;height:132px;border-radius:70px;background:#13222b;color:#fff;font:800 46px 'Inter Display';display:grid;place-items:center;letter-spacing:-.02em}
 .pbtn.ok{background:#16a34a}
 .rip{position:absolute;width:60px;height:60px;border-radius:50%;border:6px solid rgba(255,255,255,.9);left:50%;top:50%;margin:-30px}
+/* maps (place card on a map app, 2026-12-13 12:00) */
+.mapw{position:absolute;inset:-200px;background:#e9e6df;transform-origin:50% 45%}
+.mapw .rd{position:absolute;background:#fff;box-shadow:0 0 0 3px #dcd8cf;border-radius:8px}
+.mapw .lb{position:absolute;font:600 22px Inter;color:#7d8590;letter-spacing:.02em;white-space:nowrap}
+.mpin{position:absolute;left:50%;top:430px;width:84px;height:84px;margin-left:-42px;border-radius:50% 50% 50% 0;background:#ea4335;transform-origin:50% 50%;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.mpin:after{content:'';position:absolute;left:28px;top:28px;width:28px;height:28px;border-radius:50%;background:#7a1610}
+.mshd{position:absolute;left:50%;top:520px;width:60px;height:16px;margin-left:-30px;border-radius:50%;background:rgba(0,0,0,.28);filter:blur(3px)}
+.udot{position:absolute;left:170px;top:700px;width:34px;height:34px;border-radius:50%;background:#1a73e8;border:6px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.uring{position:absolute;left:187px;top:717px;border-radius:50%;background:rgba(26,115,232,.18)}
+.msrch{position:absolute;left:30px;right:30px;top:110px;height:96px;border-radius:48px;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.15);display:flex;align-items:center;gap:20px;padding:0 34px;font:500 36px Inter;color:#202124;z-index:3}
+.mcard{position:absolute;left:0;right:0;top:640px;bottom:0;border-radius:44px 44px 0 0;background:#fff;box-shadow:0 -10px 40px rgba(0,0,0,.18);padding:22px 40px;color:#202124;z-index:3}
+.mcard .gb{width:80px;height:9px;border-radius:5px;background:#dadce0;margin:0 auto 22px}
+.mcard .nm{font:800 50px/1.05 'Inter Display';letter-spacing:-.03em}
+.mcard .sb{font:500 29px Inter;color:#5f6368;margin-top:12px}
+.mcard .st{font:600 40px Inter;margin-top:14px}
+.mcard .bt{display:flex;gap:14px;margin-top:26px}.mcard .bt span{padding:16px 26px;border-radius:40px;border:2px solid #dadce0;font:700 27px Inter;color:#1a73e8;white-space:nowrap}.mcard .bt span:first-child{background:#1a73e8;color:#fff;border-color:#1a73e8}
+.mcard .ph3{display:flex;gap:14px;margin-top:28px}.mcard .ph3 i{flex:1;height:200px;border-radius:24px;display:grid;place-items:center;font-size:96px;font-style:normal}
 /* light leak + flash */
 .leak{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen}
 .tch{position:absolute;left:540px;top:960px;white-space:nowrap;padding:18px 32px;border-radius:999px;background:rgba(210,250,255,.10);border:2px solid rgba(190,245,255,.22);color:#e6fbff;font:600 42px Inter;box-shadow:0 10px 40px rgba(0,0,0,.35)}
@@ -150,6 +167,22 @@ const B={
   if(s.head){const hd=h('div','head','<div class="k">'+(s.head.k||'')+'</div><div class="h">'+(s.head.h||'')+'</div><div class="s">'+(s.head.s||'')+'</div>');e.append(hd);s._hd=hd}
   if(s.tag){s._tag=h('div','tag',s.tag);s._tag.style.top='1290px';s._tag.style.right='120px';e.append(s._tag)}
   e.append(h('div','vig','', 'background:radial-gradient(120% 80% at 50% 40%,transparent 50%,rgba(0,0,0,.6))'))},
+ maps(s,e){// 2026-12-13: map app on the 3D phone: search bar, pin drop, place card with Open/Closed status (any 'the shop closed' story)
+  e.append(h('div','atm','', 'background:radial-gradient(900px 1100px at 50% 45%,'+(s.bg||'#3a0d14')+',#070203 72%)'));const lk=h('div','L','', 'left:250px;top:700px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,'+(s.glow||'rgba(255,60,80,.22)')+',transparent 65%)');e.append(lk);s._lk=lk;s._d=dust(e,20,'rgba(255,200,200,.5)');
+  const p=h('div','persp');const ph=h('div','ph');ph.append(h('div','edge'));const sc=h('div','scr');sc.style.background='#e9e6df';
+  const mw=h('div','mapw');const R2=(a,b,c,d,rot)=>mw.append(h('div','rd','', `left:${a}px;top:${b}px;width:${c}px;height:${d}px;transform:rotate(${rot||0}deg)`));
+  mw.append(h('div','L','', 'left:-100px;top:980px;width:1300px;height:150px;background:#a8d2f0;transform:rotate(-8deg)'));mw.append(h('div','L','', 'left:560px;top:250px;width:340px;height:260px;border-radius:40px;background:#c8e6c0'));mw.append(h('div','L','', 'left:40px;top:420px;width:220px;height:200px;border-radius:30px;background:#c8e6c0'));
+  for(let i=0;i<7;i++)R2(-200,120+i*190,1500,i%3==0?34:20,-8);for(let i=0;i<6;i++)R2(60+i*190,-300,i%2?20:34,2400,14);R2(-200,650,1500,46,24);
+  for(let i=0;i<28;i++)mw.append(h('div','L','', `left:${(rnd(i)*1000)|0}px;top:${(rnd(i+50)*1700)|0}px;width:${60+rnd(i+9)*70|0}px;height:${50+rnd(i+19)*60|0}px;border-radius:8px;background:#dedad2;transform:rotate(${(rnd(i+3)-.5)*20}deg)`));
+  (s.streets||['Market St','Elm Rd','River Walk','Station Sq']).forEach((n,i)=>mw.append(h('div','lb',n, `left:${[260,620,120,700][i]}px;top:${[330,640,1060,880][i]}px;transform:rotate(${[-8,14,-8,-8][i]}deg)`)));
+  sc.append(mw);s._mw=mw;const ur=h('div','uring');sc.append(ur);s._ur=ur;sc.append(h('div','udot'));const sd=h('div','mshd');sc.append(sd);s._sd=sd;const pin=h('div','mpin');sc.append(pin);s._pin=pin;
+  sc.append(h('div','msrch','<span style="font-size:34px">🔍</span>'+(s.q||'dry cleaner')));sc.append(h('div','isl'));
+  sc.append(h('div','sbar','<span style="color:#202124">'+(s.clock||'13:01')+'</span><u><i style="height:10px;background:#202124"></i><i style="height:15px;background:#202124"></i><i style="height:20px;background:#202124"></i><b style="border-color:#202124"></b></u>'));
+  const pl=s.place||{};const cd=h('div','mcard','<div class="gb"></div><div class="nm">'+(pl.name||'Clean &amp; Press')+'</div><div class="sb">'+(pl.sub||'Dry cleaning · ★ 4.7 (312) · 0.4 km')+'</div><div class="st"><b style="color:'+(pl.stCol||'#d93025')+'">'+(pl.st||'Closed')+'</b> · '+(pl.when||'Opens Mon 08:00')+'</div><div class="bt"><span>Directions</span><span>Call</span><span>Save</span><span>Share</span></div><div class="ph3"><i style="background:linear-gradient(140deg,#dbeafe,#93c5fd)">👔</i><i style="background:linear-gradient(140deg,#fef3c7,#fcd34d)">🧺</i><i style="background:linear-gradient(140deg,#fce7f3,#f9a8d4)">🏪</i></div>');sc.append(cd);s._cd=cd;
+  sc.append(h('div','glare'));ph.append(sc);p.append(ph);e.append(p);s._ph=ph;
+  e.append(h('div','vig','', 'background:radial-gradient(120% 80% at 50% 40%,transparent 50%,rgba(0,0,0,.6))'));
+  if(s.time)e.append(h('div','stamp','<div class="k">'+(s.k||'')+'</div><div class="tm">'+s.time+'</div>'));
+  if(s.tag){s._tag=h('div','tag',s.tag);s._tag.style.top=(s.tagY||1250)+'px';s._tag.style.right='150px';s._tag.style.fontSize='64px';if(s.tagCol){s._tag.style.background=s.tagCol;s._tag.style.boxShadow='0 10px 30px '+s.tagCol+'88'}e.append(s._tag)}},
  stat(s,e){const a=h('div','atm');(ATM[s.atm||'violet'])(a);e.append(a);s._a=a;s._d=dust(e,20);s._rg=[];for(let i=0;i<4;i++){const g=h('div','ring');e.append(g);s._rg.push(g)}
   e.append(h('div','L',(s.k?'<div style="font:700 32px JetBrains Mono;letter-spacing:.22em;color:#fff;opacity:.8;margin-bottom:34px">'+s.k+'</div>':'')+'<div class="big" style="font-size:'+(s.bigSize||(s.count?290:380))+'px">'+s.big+'</div><div style="font:800 64px/1.05 Inter Display;letter-spacing:-.03em;color:#fff;margin-top:64px">'+(s.sub||'')+'</div>','left:110px;right:110px;top:'+(s.y||520)+'px;text-align:center'));s._bx=e.lastChild;s._big=s._bx.querySelector('.big');
   if(s.src){e.append(h('div','srcchip','<span>'+s.src+'</span>'));s._src=e.lastChild}if(s.tag){s._tag=h('div','tag',s.tag);e.append(s._tag)}e.append(h('div','vig'))},
@@ -188,6 +221,14 @@ const U={
    s._hd.children[0].style.opacity=p;hh.style.opacity=p;hh.style.transform=`translateY(${(1-eo(p))*30}px) scale(${1+(s.count&&r<(s.head.at||.1)+(s.count[2]||1.4)? 0.04*Math.sin(t*40):0)})`;s._hd.children[2].style.opacity=C((r-(s.head.at||.1)-.5)/.3)}
   if(s._tag){const p=C((r-(s.tagAt||1.2))/.25);s._tag.style.opacity=p;s._tag.style.transform=`rotate(-4deg) scale(${1.6-.6*back(p)})`}
   if(s.done){const ta=s.tapAt||.4,p=C((r-ta)/.45);if(s._rip){s._rip.style.opacity=r>ta?1-p:0;s._rip.style.transform=`scale(${1+p*4})`}const on=r>ta+.15;s._bt.classList.toggle('ok',on);s._bt.firstChild.textContent=on?(s.btnDone||'✓ Order placed'):(s.btn||'Place order');s._bt.style.transform=`scale(${r>ta&&r<ta+.15?.95:1})`}},
+ maps(s,r,t){const D=s.t1-s.t0,k=eio(r/Math.max(D,2.5));const a=s.ang||[-18,14,-6,6];const sc_=s.sc||.86;
+  s._ph.style.transform=`translate(${s.dx||0}px,${s.dy||260}px) translateZ(${(s.z||-140)+k*80}px) rotateZ(${lerp((s.roll||[-3,0])[0],(s.roll||[-3,0])[1],k)}deg) rotateY(${lerp(a[0],a[2],k)}deg) rotateX(${lerp(a[1],a[3],k)}deg) scale(${sc_})`;
+  s._lk.style.transform=`translate(${Math.sin(t*.5)*70}px,${Math.cos(t*.4)*50}px)`;dustUp(s._d,t);
+  s._mw.style.transform=`scale(${lerp(s.mz?s.mz[0]:1.35,s.mz?s.mz[1]:1.1,eo(r/1.6))}) translate(${Math.sin(r*.6)*14}px,${-r*10}px)`;
+  const q=((r*.8)%1),d=40+q*120;s._ur.style.width=s._ur.style.height=d+'px';s._ur.style.marginLeft=s._ur.style.marginTop=(-d/2)+'px';s._ur.style.opacity=1-q;
+  const pp=C((r-(s.pinAt||.25))/.45);s._pin.style.opacity=pp>0?1:0;s._pin.style.transform=`translateY(${(1-back(pp))*-320}px) rotate(-45deg) scale(${.8+.2*back(pp)})`;s._sd.style.opacity=pp*.9;s._sd.style.transform=`scale(${.4+.6*pp})`;
+  const cp=C((r-(s.cardAt||.55))/.45);s._cd.style.transform=`translateY(${(1-back(cp))*780}px)`;
+  if(s._tag){const q2=C((r-(s.tagAt||1.2))/.25);s._tag.style.opacity=q2;s._tag.style.transform=`rotate(-6deg) scale(${1.7-.7*back(q2)})`}},
  stat(s,r,t){dustUp(s._d,t);const D=s.t1-s.t0;const p=C(r/.5);s._bx.style.transform=`scale(${(1.25-.25*back(p))*(1+.06*r/D)})`;s._bx.style.opacity=p;s._a.style.transform=`scale(${1.04+.08*r/D}) rotate(${r*.6}deg)`;
   if(s.count){const c=s.count;const n=Math.round(lerp(c[0],c[1],eo(C((r-(c[3]||0))/(c[2]||1.6)))));s._big.textContent=n.toLocaleString('en-US')+(c[4]||'');s._big.style.transform=`scale(${r<(c[3]||0)+(c[2]||1.6)?1+.03*Math.sin(t*45):1})`}
   s._rg.forEach((g,i)=>{const q=((r*.35+i*.25)%1);const d=300+q*1300;g.style.width=g.style.height=d+'px';g.style.marginLeft=g.style.marginTop=(-d/2)+'px';g.style.opacity=(1-q)*.8});
