@@ -1,0 +1,54 @@
+{
+ "total": 33.98,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 5.391,
+   "text": "You promised the family a homemade tiramisu. You brought a Swiss roll... from the petrol station.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.591,
+   "t1": 9.254,
+   "text": "Rewind. December first. You typed: I'll make it myself!",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.504,
+   "t1": 14.146,
+   "text": "Then Dad writes: tiramisu means pick me up. You picked it up. At a petrol station.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 14.446,
+   "t1": 21.351,
+   "text": "This year, text Memopai, a reminder friend in your WhatsApp: on the twenty-fourth at ten, remind me to make the tiramisu.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 21.551,
+   "t1": 24.578,
+   "text": "Christmas Eve, ten o'clock. Ping. You make it.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 24.778,
+   "t1": 28.813,
+   "text": "Christmas Day. Same chat. This time, Dad wants the recipe.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 29.163,
+   "t1": 32.379,
+   "text": "Promised the dessert? Text Memopai before Christmas Eve.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

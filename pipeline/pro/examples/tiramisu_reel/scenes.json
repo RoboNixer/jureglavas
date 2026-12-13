@@ -1,0 +1,367 @@
+{
+ "cover": {
+  "k": "CHRISTMAS DAY · FAMILY CHAT",
+  "h": "You promised <em>homemade.</em>",
+  "size": 68,
+  "y": 290,
+  "t": 3.2
+ },
+ "caps": {},
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.25,
+   "kind": "thread",
+   "cap": 0,
+   "cut": 0,
+   "k": "CHRISTMAS DAY · 13:52",
+   "time": "You promised <em>homemade.</em>",
+   "ang": [
+    -8,
+    7,
+    3,
+    2
+   ],
+   "msgs": [
+    {
+     "date": "Friday 25 December",
+     "at": -1
+    },
+    {
+     "who": "Mum",
+     "col": "#c2185b",
+     "text": "Everyone's here! Where's the dessert? 🎄",
+     "at": -1,
+     "tm": "13:50"
+    },
+    {
+     "me": 1,
+     "img": {
+      "kind": "swissroll",
+      "lab": "⛽ Swiss roll"
+     },
+     "text": "Dessert's on its way! 🍰",
+     "at": -1,
+     "tm": "13:52"
+    },
+    {
+     "who": "Ivan",
+     "col": "#1565c0",
+     "text": "Is that from the PETROL STATION? ⛽",
+     "at": 1.5,
+     "tm": "13:52",
+     "rx": "😂 5",
+     "rxAt": 2.3
+    },
+    {
+     "who": "Mum",
+     "col": "#c2185b",
+     "text": "That's not tiramisu 😐",
+     "at": 3.7,
+     "tm": "13:53"
+    }
+   ]
+  },
+  {
+   "at": "h2",
+   "dt": -0.2,
+   "kind": "thread",
+   "cap": 0,
+   "atm": "violet",
+   "k": "⏪ REWIND",
+   "time": "Tuesday 1 December",
+   "ang": [
+    7,
+    6,
+    -2,
+    2
+   ],
+   "roll": [
+    1.5,
+    0
+   ],
+   "tag": "FAMOUS LAST WORDS",
+   "tagAt": 2.6,
+   "tagY": 1440,
+   "tagX": 150,
+   "msgs": [
+    {
+     "date": "Tuesday 1 December",
+     "at": -1
+    },
+    {
+     "who": "Mum",
+     "col": "#c2185b",
+     "text": "Christmas lunch at mine! Who brings what? 🎄",
+     "at": -1,
+     "tm": "19:02"
+    },
+    {
+     "who": "Aunt Vesna",
+     "col": "#2e7d32",
+     "text": "Sarma 🥬",
+     "at": -1,
+     "tm": "19:03"
+    },
+    {
+     "who": "Dad",
+     "col": "#e65100",
+     "text": "Wine 🍷",
+     "at": -1,
+     "tm": "19:03"
+    },
+    {
+     "me": 1,
+     "text": "Dessert! I'll make a tiramisu 🍰",
+     "at": 0.3,
+     "tm": "19:04"
+    },
+    {
+     "who": "Mum",
+     "col": "#c2185b",
+     "text": "Homemade?! 😍",
+     "at": 1.2,
+     "tm": "19:04"
+    },
+    {
+     "me": 1,
+     "text": "Of course. I'll make it myself 😎",
+     "at": 1.9,
+     "tm": "19:05",
+     "rx": "❤️ 4",
+     "rxAt": 2.4
+    }
+   ]
+  },
+  {
+   "at": "h3",
+   "dt": -0.2,
+   "kind": "thread",
+   "cap": 0,
+   "k": "CHRISTMAS DAY · 13:55",
+   "time": "Then Dad. 👀",
+   "ang": [
+    -5,
+    6,
+    4,
+    1
+   ],
+   "zoomAt": 2.6,
+   "zoomK": 0.035,
+   "msgs": [
+    {
+     "date": "Friday 25 December",
+     "at": -1
+    },
+    {
+     "me": 1,
+     "img": {
+      "kind": "swissroll",
+      "lab": "⛽ Swiss roll"
+     },
+     "text": "Dessert's on its way! 🍰",
+     "at": -1,
+     "tm": "13:52"
+    },
+    {
+     "who": "Ivan",
+     "col": "#1565c0",
+     "text": "Is that from the PETROL STATION? ⛽",
+     "at": -1,
+     "tm": "13:52",
+     "rx": "😂 5",
+     "rxAt": -1
+    },
+    {
+     "who": "Mum",
+     "col": "#c2185b",
+     "text": "That's not tiramisu 😐",
+     "at": -1,
+     "tm": "13:53"
+    },
+    {
+     "who": "Dad",
+     "col": "#e65100",
+     "text": "Tiramisù literally means “pick me up” 🇮🇹",
+     "at": 0.7,
+     "tm": "13:55"
+    },
+    {
+     "who": "Dad",
+     "col": "#e65100",
+     "text": "You picked it up. At a petrol station.",
+     "at": 2.3,
+     "tm": "13:55",
+     "typ": 1,
+     "rx": "😂 7",
+     "rxAt": 3.2
+    },
+    {
+     "who": "Aunt Vesna",
+     "col": "#2e7d32",
+     "text": "💀💀💀",
+     "at": 3.8,
+     "tm": "13:56"
+    }
+   ],
+   "dy": -25,
+   "push": 60
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "20:14",
+   "ang": [
+    -26,
+    12,
+    -12,
+    8
+   ],
+   "head": {
+    "k": "TUESDAY 1 DECEMBER · THIS YEAR",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "On Dec 24 at 10, remind me: make the tiramisu 🍰",
+     "at": 3.0,
+     "tm": "20:14"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Thu 24 Dec · 10:00 · 🍰 Make the tiramisu",
+     "at": 4.8,
+     "tm": "20:14"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "10:00",
+   "ang": [
+    -12,
+    8,
+    -6,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "THURSDAY 24 DECEMBER",
+    "h": "10:00. Ping.",
+    "s": "you make the tiramisu",
+    "at": 0.05
+   },
+   "notifAt": 0.75,
+   "notifY": 545,
+   "notif": [
+    "10:00",
+    "🍰 Make the tiramisu"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "On Dec 24 at 10, remind me: make the tiramisu 🍰",
+     "at": -1,
+     "tm": "20:14"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Thu 24 Dec · 10:00 · 🍰 Make the tiramisu",
+     "at": -1,
+     "tm": "20:14"
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.15,
+   "kind": "thread",
+   "cap": 0,
+   "atm": "dawn",
+   "k": "CHRISTMAS DAY · 13:52",
+   "time": "Same chat. 🎄",
+   "ang": [
+    6,
+    6,
+    -2,
+    1
+   ],
+   "roll": [
+    1,
+    0
+   ],
+   "tag": "HOMEMADE ✅",
+   "tagCol": "#16a34a",
+   "tagAt": 3.0,
+   "tagY": 1440,
+   "tagX": 150,
+   "msgs": [
+    {
+     "date": "Friday 25 December",
+     "at": -1
+    },
+    {
+     "who": "Mum",
+     "col": "#c2185b",
+     "text": "Everyone's here! Where's the dessert? 🎄",
+     "at": -1,
+     "tm": "13:50"
+    },
+    {
+     "me": 1,
+     "img": {
+      "kind": "tiramisu",
+      "lab": "🍰 Homemade"
+     },
+     "text": "Made it myself 😌",
+     "at": 0.3,
+     "tm": "13:52"
+    },
+    {
+     "who": "Dad",
+     "col": "#e65100",
+     "text": "OK. I take it back.",
+     "at": 1.5,
+     "tm": "13:52"
+    },
+    {
+     "who": "Dad",
+     "col": "#e65100",
+     "text": "Recipe? 🙏",
+     "at": 2.4,
+     "tm": "13:53",
+     "typ": 0,
+     "rx": "❤️ 6",
+     "rxAt": 2.9
+    }
+   ]
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}
