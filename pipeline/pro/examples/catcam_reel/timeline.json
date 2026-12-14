@@ -1,0 +1,54 @@
+{
+ "total": 28.31,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.99,
+   "text": "Your neighbour's away. You promised to feed her cat at seven... and she's watching on the cat cam.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.24,
+   "t1": 8.26,
+   "text": "Forget, and it's 8:04. She's talking to him through it.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.56,
+   "t1": 11.927,
+   "text": "So tonight, text Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 12.127,
+   "t1": 15.706,
+   "text": "Tomorrow at 6:45, remind me: feed Biscuit next door.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 15.906,
+   "t1": 19.365,
+   "text": "6:45. It pings with what to do, and where her key is.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 19.565,
+   "t1": 23.274,
+   "text": "Seven o'clock. He's eating... and she's watching that, too.",
+   "tag": "s4",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.624,
+   "t1": 26.707,
+   "text": "Feeding a neighbour's cat? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

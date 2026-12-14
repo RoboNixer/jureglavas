@@ -1,0 +1,343 @@
+{
+ "cover": {
+  "k": "IF YOU FORGET · CAT CAM · 08:04",
+  "h": "Breakfast was at 7. <em>She’s watching.</em>",
+  "size": 112,
+  "t": 2.2,
+  "y": 520
+ },
+ "caps": {
+  "h1": "Your neighbour's away. You promised: *her cat's breakfast at 7.* 📹",
+  "h2": "Forget, and it's 8:04. *She's talking to him through it.*",
+  "s1": "So tonight, *text Memopai.*",
+  "s4": "7:00. He's eating… *and she's watching that too.* 🐱"
+ },
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.2,
+   "kind": "petcam",
+   "cut": 0,
+   "mode": "ir",
+   "k": "IF YOU FORGET",
+   "time": "08:04",
+   "clock": [
+    8,
+    4
+   ],
+   "osd": [
+    2026,
+    12,
+    15,
+    8,
+    4,
+    12
+   ],
+   "osdX": 580,
+   "osdY": 318,
+   "capY": 540,
+   "cat": {
+    "name": "Biscuit"
+   },
+   "path": [
+    [
+     0,
+     540,
+     1420,
+     1.05
+    ],
+    [
+     2.2,
+     470,
+     1720,
+     1.55
+    ]
+   ],
+   "blinkOff": 0.4,
+   "bowlAt": [
+    610,
+    1500,
+    1
+   ],
+   "chip": {
+    "t": "🍽️ BREAKFAST 7:00 · 64 MIN LATE",
+    "at": 3.0,
+    "y": 1480,
+    "x": 150,
+    "col": "#e11d48"
+   },
+   "ptz": [
+    0,
+    0,
+    1.02,
+    -10,
+    -30,
+    1.1
+   ]
+  },
+  {
+   "at": "h2",
+   "dt": -0.15,
+   "kind": "petcam",
+   "mode": "ir",
+   "k": "IF YOU FORGET",
+   "time": "08:05",
+   "clock": [
+    8,
+    5
+   ],
+   "osd": [
+    2026,
+    12,
+    15,
+    8,
+    5,
+    3
+   ],
+   "osdX": 580,
+   "osdY": 318,
+   "capY": 540,
+   "cat": {
+    "name": "Biscuit"
+   },
+   "path": [
+    [
+     0,
+     500,
+     1860,
+     1.85
+    ]
+   ],
+   "tilt": 1,
+   "bowlAt": [
+    640,
+    1560,
+    1
+   ],
+   "blinkOff": 1.2,
+   "say": {
+    "t": "“They’re coming, Biscuit… aren’t they? 🙂”",
+    "at": 0.7,
+    "x": 150,
+    "y": 1240,
+    "w": 700,
+    "dur": 2.4
+   },
+   "ptz": [
+    0,
+    0,
+    1.0,
+    0,
+    -40,
+    1.08
+   ],
+   "zoomAt": 1.9,
+   "zk": 0.12,
+   "zx": 40,
+   "zy": 60
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "stamp",
+   "atm": "night",
+   "obj": "calendar",
+   "dayname": "TUESDAY",
+   "daynum": "15",
+   "month": "DECEMBER",
+   "k": "TONIGHT · MONDAY",
+   "time": "22:00",
+   "tag": "FOR TOMORROW",
+   "capY": 1200,
+   "tagAt": 0.25
+  },
+  {
+   "at": "s1",
+   "dt": 1.05,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "22:01",
+   "ang": [
+    -26,
+    12,
+    -15,
+    9
+   ],
+   "head": {
+    "k": "SO TONIGHT, TEXT",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "a reminder friend in your WhatsApp",
+    "at": 0.15
+   },
+   "msgs": []
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "22:01",
+   "ang": [
+    -15,
+    9,
+    -8,
+    6
+   ],
+   "head": {
+    "h": "Tonight.",
+    "s": "one message · 10 seconds",
+    "at": 0.05
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 6:45, remind me: feed Biscuit next door (key's on the hook 🔑)",
+     "at": 0.3,
+     "tm": "22:01"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Tue 15 Dec · 06:45<br>🐱 Feed Biscuit · key on the hook 🔑",
+     "at": 2.0,
+     "tm": "22:01"
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "06:45",
+   "ang": [
+    -12,
+    8,
+    -6,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "h": "It reminds you.",
+    "s": "what to do + where the key is 🔑",
+    "at": 0.05
+   },
+   "notifAt": 0.45,
+   "notifY": 390,
+   "notif": [
+    "06:45",
+    "🐱 Feed Biscuit next door (key’s on the hook 🔑)"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 6:45, remind me: feed Biscuit next door (key's on the hook 🔑)",
+     "at": -1,
+     "tm": "22:01"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Tue 15 Dec · 06:45<br>🐱 Feed Biscuit · key on the hook 🔑",
+     "at": -1,
+     "tm": "22:01"
+    }
+   ]
+  },
+  {
+   "at": "s4",
+   "dt": -0.15,
+   "kind": "petcam",
+   "mode": "day",
+   "leak": 1,
+   "k": "TUESDAY",
+   "time": "07:02",
+   "clock": [
+    7,
+    2
+   ],
+   "osd": [
+    2026,
+    12,
+    15,
+    7,
+    1,
+    48
+   ],
+   "osdX": 580,
+   "osdY": 318,
+   "capY": 540,
+   "cat": {
+    "name": "Biscuit"
+   },
+   "path": [
+    [
+     0,
+     680,
+     1340,
+     0.8
+    ],
+    [
+     0.9,
+     500,
+     1440,
+     0.9
+    ]
+   ],
+   "bowlAt": [
+    380,
+    1450,
+    1
+   ],
+   "dip": 260,
+   "eat": 2.1,
+   "doorAt": 0.0,
+   "legs": {
+    "at": 0.15,
+    "x0": 1150,
+    "x1": 660,
+    "y": -60,
+    "dur": 1.1
+   },
+   "pourAt": 1.1,
+   "notif": {
+    "who": "Mrs Horvat",
+    "text": "He's eating!! You're a star ⭐🙂",
+    "at": 2.4,
+    "y": 770,
+    "tm": "07:02"
+   },
+   "tag": "FED 07:02 ✓",
+   "tagCol": "#16a34a",
+   "tagAt": 3.0,
+   "tagY": 1000,
+   "tagX": 500,
+   "ptz": [
+    0,
+    0,
+    1.0,
+    -20,
+    -20,
+    1.08
+   ]
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}
