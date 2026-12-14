@@ -1,0 +1,61 @@
+{
+ "total": 31.88,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.745,
+   "text": "Gran knitted you a scarf. Your thank-you call? After Christmas.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.945,
+   "t1": 8.456,
+   "text": "Scientists tested that. One small job, due in the two days after Christmas Eve.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.656,
+   "t1": 11.722,
+   "text": "Students who just meant to do it? 32 percent did.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 11.922,
+   "t1": 15.421,
+   "text": "Students who picked an exact time and place? 71 percent.",
+   "tag": "h4",
+   "voice": "her"
+  },
+  {
+   "t0": 15.721,
+   "t1": 20.066,
+   "text": "So give Gran a time. Just say it to Memopai, your reminder friend in WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 20.266,
+   "t1": 24.083,
+   "text": "Saturday, 10 AM. Ping. You call. She's over the moon.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 24.283,
+   "t1": 27.295,
+   "text": "After Christmas isn't a time. Saturday at ten is.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.645,
+   "t1": 30.283,
+   "text": "Give it a time. Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
