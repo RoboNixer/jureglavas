@@ -1,0 +1,54 @@
+{
+ "total": 30.15,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 5.036,
+   "text": "You promised Mum you'd set up her new TV. Sunday, eleven. It's now one o'clock.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.236,
+   "t1": 9.605,
+   "text": "Don't worry. Luka from next door did it. He's twelve. Took him four minutes.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.855,
+   "t1": 13.74,
+   "text": "Rewind to last night. You said, I'll remember. Then you slept till noon.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 14.04,
+   "t1": 18.473,
+   "text": "So this time, you text Memopai, a reminder friend in your WhatsApp. Once.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.673,
+   "t1": 21.323,
+   "text": "Sunday, ten o'clock. Ping. You're up.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.523,
+   "t1": 25.363,
+   "text": "Eleven sharp, it works. Sorry, Luka. Not this Sunday.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 25.713,
+   "t1": 28.549,
+   "text": "Keep your promise to Mum. Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

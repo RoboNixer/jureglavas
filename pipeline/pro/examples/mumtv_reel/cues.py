@@ -1,0 +1,12 @@
+CAPFIX={'Memo Pie':'Memopai'}
+beat(0,DUR,turn=T('s1'),seed=1214,key=54)
+def pop(t,g=.3): add(sfx,tone(990,.14,.05,(1,2))*.5,t,g);add(sfx,tone(1480,.1,.03)*.3,t,g)
+def popme(t,g=.25): add(sfx,tone(660,.16,.06,(1,2))*.5,t,g)
+A=T('h1')-.25; pop(A+1.0); pop(A+2.3)
+B=T('h2')-.2; pop(B+2.0); add(sfx,impact(.5),B+3.4,.22)
+add(sfx,whoosh(.6),T('h3')-.25,.3)
+add(sfx,whoosh(.5),T('s1')-.25,.3)
+D=T('s1')-.2; popme(D+2.0); pop(D+3.7); chime(D+3.75)
+buzz(T('s2')-.1+.65,.4); chime(T('s2')-.1+.7)
+F=T('s3')-.15; popme(F+.3); pop(F+1.5); pop(F+2.7); sparkle(F+2.9)
+add(sfx,whoosh(.6),T('cta')-.4,.3); chime(T('cta'))

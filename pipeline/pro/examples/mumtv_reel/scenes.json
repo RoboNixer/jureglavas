@@ -1,0 +1,299 @@
+{
+ "cover": {
+  "k": "SUNDAY · MUM'S CHAT",
+  "h": "Mum's TV? <em>Luka, 12, did it.</em>",
+  "size": 64,
+  "y": 290,
+  "t": 3.4
+ },
+ "caps": {},
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.25,
+   "kind": "thread",
+   "cap": 0,
+   "cut": 0,
+   "atm": "sunday",
+   "group": {
+    "name": "Mum ❤️",
+    "sub": "online",
+    "av": "🌷"
+   },
+   "k": "SUNDAY · 13:04",
+   "time": "You promised <em>11:00.</em>",
+   "ang": [
+    -8,
+    7,
+    3,
+    2
+   ],
+   "msgs": [
+    {
+     "date": "Sunday",
+     "at": -1
+    },
+    {
+     "text": "Ready when you are 🙂",
+     "at": -1,
+     "tm": "11:00"
+    },
+    {
+     "text": "Kettle's on ☕🙂",
+     "at": -1,
+     "tm": "11:40"
+    },
+    {
+     "text": "Don't worry, love. Luka from next door did it 🙂",
+     "at": 1.0,
+     "tm": "12:58"
+    },
+    {
+     "img": {
+      "kind": "tvset",
+      "lab": "📺 Luka did it"
+     },
+     "text": "",
+     "at": 2.3,
+     "tm": "12:58"
+    }
+   ]
+  },
+  {
+   "at": "h2",
+   "dt": -0.2,
+   "kind": "thread",
+   "cap": 0,
+   "cut": 0,
+   "atm": "sunday",
+   "group": {
+    "name": "Mum ❤️",
+    "sub": "online",
+    "av": "🌷"
+   },
+   "k": "13:04 · MUM'S CHAT",
+   "time": "<em>Luka, 12,</em> did it.",
+   "ang": [
+    6,
+    6,
+    -2,
+    2
+   ],
+   "roll": [
+    1.5,
+    0
+   ],
+   "zoomAt": 3.2,
+   "zoomK": 0.035,
+   "tag": "REPLACED 🙂",
+   "tagAt": 3.4,
+   "tagY": 1440,
+   "tagX": 150,
+   "msgs": [
+    {
+     "text": "Ready when you are 🙂",
+     "at": -1,
+     "tm": "11:00"
+    },
+    {
+     "text": "Kettle's on ☕🙂",
+     "at": -1,
+     "tm": "11:40"
+    },
+    {
+     "text": "Don't worry, love. Luka from next door did it 🙂",
+     "at": -1,
+     "tm": "12:58"
+    },
+    {
+     "img": {
+      "kind": "tvset",
+      "lab": "📺 Luka did it"
+     },
+     "text": "",
+     "at": -1,
+     "tm": "12:58"
+    },
+    {
+     "text": "He's 12. Took him 4 minutes 🙂",
+     "at": 2.0,
+     "tm": "12:59",
+     "rx": "😂 1",
+     "rxAt": 3.0
+    }
+   ]
+  },
+  {
+   "at": "h3",
+   "dt": -0.2,
+   "kind": "stamp",
+   "atm": "night",
+   "obj": "bedside",
+   "k": "⏪ REWIND · SATURDAY NIGHT",
+   "time": "23:40",
+   "note": "Mum's TV… tomorrow 11 📺",
+   "capY": 1060
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "23:41",
+   "ang": [
+    -26,
+    12,
+    -12,
+    8
+   ],
+   "head": {
+    "k": "THIS TIME · SATURDAY 23:41",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 10, remind me: Mum's TV at 11 📺",
+     "at": 2.0,
+     "tm": "23:41"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Sunday · 10:00 · 📺 Mum's TV at 11",
+     "at": 3.7,
+     "tm": "23:41"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "10:00",
+   "ang": [
+    -12,
+    8,
+    -6,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "SUNDAY · 10:00",
+    "h": "It reminds you.",
+    "s": "ping · you're up",
+    "at": 0.05
+   },
+   "notifAt": 0.7,
+   "notifY": 545,
+   "notif": [
+    "10:00",
+    "📺 Mum's TV at 11"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 10, remind me: Mum's TV at 11 📺",
+     "at": -1,
+     "tm": "23:41"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Sunday · 10:00 · 📺 Mum's TV at 11",
+     "at": -1,
+     "tm": "23:41"
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.15,
+   "kind": "thread",
+   "cap": 0,
+   "atm": "sunday",
+   "group": {
+    "name": "Mum ❤️",
+    "sub": "online",
+    "av": "🌷"
+   },
+   "k": "SUNDAY · 11:06 · TAKE TWO",
+   "time": "11 sharp. <em>It works.</em>",
+   "ang": [
+    6,
+    6,
+    -2,
+    1
+   ],
+   "roll": [
+    1,
+    0
+   ],
+   "tag": "SET UP ✅",
+   "tagCol": "#16a34a",
+   "tagAt": 2.6,
+   "tagY": 1440,
+   "tagX": 150,
+   "msgs": [
+    {
+     "date": "Sunday",
+     "at": -1
+    },
+    {
+     "text": "Ready when you are 🙂",
+     "at": -1,
+     "tm": "10:30"
+    },
+    {
+     "me": 1,
+     "text": "On my way! 🚗",
+     "at": -1,
+     "tm": "10:31"
+    },
+    {
+     "me": 1,
+     "img": {
+      "kind": "tvset",
+      "lab": "📺 Done"
+     },
+     "text": "It works! 📺",
+     "at": 0.3,
+     "tm": "11:06"
+    },
+    {
+     "text": "My clever child ❤️",
+     "at": 1.5,
+     "tm": "11:06",
+     "typ": 0
+    },
+    {
+     "text": "Shall I tell Luka he's fired? 😂",
+     "at": 2.7,
+     "tm": "11:07",
+     "rx": "❤️ 1",
+     "rxAt": 3.3
+    }
+   ]
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}
