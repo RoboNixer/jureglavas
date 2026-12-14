@@ -1,0 +1,47 @@
+{
+ "total": 29.59,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 5.58,
+   "text": "It was your week to clear the snow off the steps. So the neighbours built a snowman... holding your flat number.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.78,
+   "t1": 11.324,
+   "text": "Rewind to Sunday. You typed: on it, first thing tomorrow! Then tomorrow happened. Three times.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 11.624,
+   "t1": 17.417,
+   "text": "So this time, the second you type on it, send Memopai a quick voice note. It's a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.617,
+   "t1": 20.967,
+   "text": "Monday, seven o'clock. It pings. You grab the shovel.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.167,
+   "t1": 24.458,
+   "text": "Same chat, Monday morning. The snowman got a new job.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 24.808,
+   "t1": 27.99,
+   "text": "Said first thing tomorrow? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
