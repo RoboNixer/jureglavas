@@ -109,12 +109,41 @@ th{font:800 34px 'Inter Display';letter-spacing:.01em;padding:26px 0}
 .ym .dg{display:grid;grid-template-columns:repeat(7,1fr);margin-top:8px;font:600 15px/23px Inter;color:#9aa0a6;text-align:center}
 .ym .c1{position:absolute;width:54px;height:54px;border-radius:50%}
 .ym .ch{margin-top:8px;border-radius:12px;padding:6px 8px;font:700 18px/1.15 Inter,var(--emoji);text-align:center;white-space:nowrap;overflow:hidden}
+/* 2026-12-14 13:00: nag (dark WhatsApp 1:1 chat: your unanswered nags + their 'k'; green result mode) + accept (the other person's phone: Memopai reminder request with Accept) */
+.t-nag{background:radial-gradient(900px 800px at 50% 20%,var(--nb1,#0f5560),var(--nb2,#04161c) 75%);color:#fff}
+.t-accept{background:radial-gradient(800px 700px at 50% 0,#5b2aa8,#1a0d38 60%,#07040f);color:#fff}
+.t-accept:before{content:'';position:absolute;left:-40px;right:-40px;top:70px;height:18px;border-radius:10px;background:linear-gradient(90deg,#b14dff,#4de1ff,#b14dff);box-shadow:0 0 40px #b14dff,0 0 120px rgba(120,80,255,.8)}
+body.feed .t-accept:before{top:30px}
+.ngk{font:700 30px 'JetBrains Mono';letter-spacing:.2em;opacity:.8}
+.ngp{width:860px;border-radius:40px;background:#0b141a;box-shadow:0 50px 110px rgba(0,0,0,.6),0 0 0 8px #1c1c22;overflow:hidden;position:relative}
+.ngp .hd{display:flex;align-items:center;gap:18px;background:#1f2c34;padding:22px 30px;font:700 36px 'Inter Display',var(--emoji);color:#e9edef}
+.ngp .hd i{width:66px;height:66px;border-radius:50%;background:#2a3942;display:grid;place-items:center;font-style:normal;font-size:38px}
+.ngp .hd small{display:block;font:500 22px Inter;color:#8696a0}
+.ngp .bd{padding:14px 24px 26px;display:flex;flex-direction:column;gap:12px}
+.ngp .dt{align-self:center;background:#182229;color:#8696a0;font:600 22px Inter;padding:6px 18px;border-radius:10px}
+.ngp .b{max-width:640px;padding:14px 24px 10px;border-radius:22px;font:500 38px/1.25 Inter,var(--emoji);color:#e9edef;background:#202c33;align-self:flex-start}
+.ngp .b.me{background:#005c4b;align-self:flex-end}
+.ngp .b small{display:block;text-align:right;font:500 19px Inter;color:#8fb3aa;margin-top:2px}
+.ngp .b .ph{width:520px;height:300px;border-radius:14px;margin:2px -8px 8px;overflow:hidden;position:relative;font-size:150px;display:grid;place-items:center;background:linear-gradient(180deg,#ffb36b,#f0816a 45%,#7a5aa8 66%,#3e7a52 66%,#2c5a3c)}
+.ngst{position:absolute;right:30px;bottom:-40px;font:800 46px 'Inter Display';padding:10px 22px;border-radius:14px;transform:rotate(-6deg);color:#fff;background:#e11d48;box-shadow:0 14px 36px rgba(0,0,0,.4)}
+.ngchip{display:inline-block;margin-top:24px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.22);border-radius:40px;padding:12px 26px;font:600 30px Inter,var(--emoji)}
+.acc{width:820px;border-radius:30px;background:#202c33;color:#e9edef;overflow:hidden;box-shadow:0 50px 110px rgba(0,0,0,.6)}
+.acc .ah{display:flex;gap:18px;align-items:center;padding:24px 28px 8px}.acc .ah .mascot{width:76px;height:70px;flex:none}.acc .ah b{font:800 38px 'Inter Display'}.acc .ah span{display:block;font:500 24px Inter;opacity:.7}
+.acc .ab{padding:6px 28px 18px;font:500 34px/1.3 Inter,var(--emoji)}.acc .rem{margin-top:14px;padding:16px 20px;border-radius:14px;background:rgba(0,168,132,.16);border-left:7px solid #00a884;font:700 34px Inter,var(--emoji)}
+.acc .btn{padding:24px;text-align:center;font:800 40px Inter;background:#00a884;color:#fff}
 </style></head><body><div class="stage" id="S"></div>
 <script>
 const D=Object.assign({type:'brand',size:'tall'},window.DATA||{});if(D.size=='feed')document.body.classList.add('feed');
 const S=document.getElementById('S');const H=D.size=='feed'?1350:1920;
 const CTA=(o={})=>`<div class="foot"><div class="cta ${o.cls||''}">${D.cta||'Start on WhatsApp · €3.99/mo'} <span>→</span></div>${o.url===0?'':`<div class="url" style="${o.urlc?'color:'+o.urlc:''}">memopai.com</div>`}</div>`;
 const T={
+nag:d=>{const big=H>1400;if(d.green)S.style.setProperty('--nb1','#16603a'),S.style.setProperty('--nb2','#04170c');const B=(d.msgs||[]).map(m=>m.date?`<div class="dt">${m.date}</div>`:`<div class="b${m.me?' me':''}">${m.pic?`<div class="ph">${m.pic}</div>`:''}${m.t}<small>${m.tm||''}${m.me?' ✓✓':''}</small></div>`).join('');
+ return `<div class="pad" style="text-align:center;margin-top:${big?220:(d.nocta?110:70)}px"><div class="ngk">${d.k||''}</div><div class="disp" style="font-size:${d.hs||(big?110:92)}px;margin-top:14px;letter-spacing:-.05em">${d.h1}</div>${d.chip?`<div class="ngchip">${d.chip}</div>`:''}</div>
+ <div style="margin-top:${big?60:34}px;position:relative;transform:rotate(${d.rot||-1.2}deg)"><div class="ngp"><div class="hd"><span style="color:#8696a0;font-size:44px">‹</span><i>${d.av||'🧢'}</i><div>${d.who||'Leo 🎧'}<small>${d.st||'last seen today'}</small></div></div><div class="bd">${B}</div></div>${d.stamp?`<div class="ngst" style="${d.stampCol?'background:'+d.stampCol:''}">${d.stamp}</div>`:''}</div>${d.nocta?'':CTA()}`},
+accept:d=>{const big=H>1400;return `<div class="pad" style="text-align:center;margin-top:${big?220:100}px"><div class="ngk">${d.k||'1 TEXT TO MEMOPAI 👇'}</div><div class="disp" style="font-size:${big?100:88}px;margin-top:14px;letter-spacing:-.05em">${d.h1||'It reminds <span class="hl">him.</span>'}</div></div>
+ <div class="pfix" style="margin:${big?50:56}px auto 0;width:820px"><div class="me">${d.m1}</div><div class="ok"><div class="mascot"></div>${d.m2||'Got it! ✅'}</div></div>
+ <div class="ngk" style="margin-top:${big?60:64}px;text-align:center;color:#c9b6ff">${d.k2||'HIS PHONE 👇'}</div>
+ <div class="acc" style="margin:${big?24:24}px auto 0"><div class="ah"><div class="mascot"></div><div><b>Memopai</b><span>Reminder request</span></div></div><div class="ab">${d.txt||'Hi Leo 👋 Your mum asked me to remind you:'}<div class="rem">${d.rem||'🐕 Walk the dog · every day · 17:00'}</div></div><div class="btn">${d.btn||'✓ Accepted'}</div></div>${d.after?`<div style="text-align:center"><div class="ngchip" style="margin-top:${big?50:40}px;font-size:34px;background:rgba(0,168,132,.18);border-color:#00a884">${d.after}</div></div>`:''}${d.nocta?'':CTA()}`},
 search:d=>`<div class="top pad" style="text-align:center"><div class="disp" style="font-size:${H>1400?104:92}px;white-space:nowrap">${d.h1||'Everyone googles it.'}<br><span class="hl">${d.h2||'Few fix it.'}</span></div></div>
  <div class="card search" style="margin-top:${H>1400?90:50}px"><div class="q"><span style="font-size:46px">🔍</span>${d.q||'how do I remember'}<b></b></div>
  ${(d.sugg||['to text mum I’m home','to pay the bills','the parking','the dentist on Thursday','my lunch in the fridge']).slice(0,H>1400?5:3).map(s=>`<div class="s"><span style="font-size:30px;opacity:.5">🔍</span><span>${d.q||'how do I remember'} <em>${s}</em></span></div>`).join('')}</div>

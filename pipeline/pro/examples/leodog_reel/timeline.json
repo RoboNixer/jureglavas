@@ -1,0 +1,54 @@
+{
+ "total": 30.96,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 4.796,
+   "text": "You've texted your son 'walk the dog' nine times this week. His answer? k.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.996,
+   "t1": 9.771,
+   "text": "So, can Memopai remind him instead? Yes. It's a reminder friend in your WhatsApp.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.021,
+   "t1": 14.459,
+   "text": "From your phone, text it once: every day at five, remind Leo to walk the dog.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.659,
+   "t1": 18.335,
+   "text": "Leo gets a message from Memopai. He taps Accept. Once.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 18.535,
+   "t1": 22.104,
+   "text": "Five o'clock. Ping. On his phone. You never touched it.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 22.304,
+   "t1": 26.046,
+   "text": "Ten past five, a photo. And today, you didn't nag once.",
+   "tag": "s4",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.396,
+   "t1": 29.357,
+   "text": "Stop being the reminder. Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

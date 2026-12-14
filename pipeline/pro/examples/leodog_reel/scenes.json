@@ -1,0 +1,318 @@
+{
+ "cover": {
+  "k": "WALK THE DOG · YOUR SON",
+  "h": "9 asks. His answer: <em>k.</em>",
+  "size": 74,
+  "y": 285,
+  "t": 4.5
+ },
+ "caps": {},
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.25,
+   "kind": "thread",
+   "cap": 0,
+   "cut": 0,
+   "dk": 1,
+   "atm": "teal",
+   "group": {
+    "name": "Leo 🎧",
+    "sub": "last seen today at 16:58",
+    "av": "🧢"
+   },
+   "k": "WALK THE DOG · YOUR SON",
+   "time": "Walk the dog. <em>×9</em>",
+   "ang": [
+    -8,
+    7,
+    3,
+    2
+   ],
+   "tag": "HIS ANSWER: k.",
+   "tagAt": 4.2,
+   "tagY": 1440,
+   "tagX": 190,
+   "msgs": [
+    {
+     "date": "Monday",
+     "at": -1
+    },
+    {
+     "me": 1,
+     "text": "Walk the dog pls 🐕",
+     "at": -1,
+     "tm": "17:02"
+    },
+    {
+     "me": 1,
+     "text": "Leo. The dog.",
+     "at": -1,
+     "tm": "18:40"
+    },
+    {
+     "date": "Today",
+     "at": -1
+    },
+    {
+     "me": 1,
+     "text": "Walk the dog!!! 🐕🐕",
+     "at": 0.6,
+     "tm": "17:05"
+    },
+    {
+     "me": 1,
+     "text": "LEO",
+     "at": 1.6,
+     "tm": "17:31"
+    },
+    {
+     "me": 1,
+     "text": "9th time asking 🙃",
+     "at": 2.6,
+     "tm": "18:12"
+    },
+    {
+     "text": "k",
+     "at": 3.9,
+     "tm": "18:47"
+    }
+   ]
+  },
+  {
+   "at": "h2",
+   "dt": -0.25,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "18:50",
+   "ang": [
+    -26,
+    12,
+    -12,
+    8
+   ],
+   "head": {
+    "k": "SO, CAN MEMOPAI",
+    "h": "remind him?",
+    "iri": 1,
+    "s": "Yes. A reminder friend in your WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Can you remind my son? 🙏",
+     "at": -1,
+     "tm": "18:50"
+    },
+    {
+     "me": 0,
+     "text": "Yes! Tell me who, when and what 🙂",
+     "at": -1,
+     "tm": "18:50"
+    }
+   ]
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "18:51",
+   "ang": [
+    -12,
+    8,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "FROM YOUR PHONE",
+    "h": "Once.",
+    "s": "every day · 17:00",
+    "at": 0.05
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Can you remind my son? 🙏",
+     "at": -1,
+     "tm": "18:50"
+    },
+    {
+     "me": 0,
+     "text": "Yes! Tell me who, when and what 🙂",
+     "at": -1,
+     "tm": "18:50"
+    },
+    {
+     "me": 1,
+     "text": "Every day at 5 PM, remind Leo to walk the dog 🐕",
+     "at": 1.0,
+     "tm": "18:51"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ I'll ask Leo to accept. Every day · 17:00 🐕",
+     "at": 2.4,
+     "tm": "18:51"
+    }
+   ],
+   "scroll": 860
+  },
+  {
+   "at": "s2",
+   "dt": -0.2,
+   "kind": "thread",
+   "cap": 0,
+   "dk": 1,
+   "atm": "ledroom",
+   "group": {
+    "name": "Memopai",
+    "sub": "reminder friend",
+    "av": "🔔"
+   },
+   "k": "LEO'S PHONE · 19:02",
+   "time": "He taps <em>Accept.</em> Once.",
+   "ang": [
+    7,
+    6,
+    -2,
+    2
+   ],
+   "roll": [
+    1.5,
+    0
+   ],
+   "msgs": [
+    {
+     "date": "Today",
+     "at": -1
+    },
+    {
+     "acc": {
+      "title": "Memopai",
+      "sub": "Reminder request",
+      "text": "Hi Leo 👋 Your mum asked me to remind you:",
+      "rem": "🐕 Walk the dog · every day · 17:00",
+      "tapAt": 2.3
+     },
+     "at": 0.4,
+     "tm": "19:02",
+     "typ": 0
+    },
+    {
+     "text": "Done ✅ See you at 5 tomorrow 🐕",
+     "at": 3.1,
+     "tm": "19:02",
+     "typ": 0
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "clock": "17:00",
+   "ang": [
+    14,
+    8,
+    6,
+    5
+   ],
+   "roll": [
+    4,
+    2
+   ],
+   "zoom": [
+    1.14,
+    1.2
+   ],
+   "dx": -20,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "NEXT DAY · LEO'S PHONE",
+    "h": "17:00. Ping.",
+    "s": "on his phone · you never touched it",
+    "at": 0.05
+   },
+   "notifAt": 0.6,
+   "notifY": 545,
+   "notif": [
+    "17:00",
+    "🐕 Walk the dog"
+   ],
+   "msgs": [
+    {
+     "me": 0,
+     "text": "✅ Accepted · every day · 17:00 🐕",
+     "at": -1,
+     "tm": "19:02"
+    }
+   ]
+  },
+  {
+   "at": "s4",
+   "dt": -0.15,
+   "kind": "thread",
+   "cap": 0,
+   "dk": 1,
+   "atm": "pine",
+   "group": {
+    "name": "Leo 🎧",
+    "sub": "online",
+    "av": "🧢"
+   },
+   "k": "17:10 · YOUR SON",
+   "time": "Nagged today: <em>0×</em>",
+   "ang": [
+    6,
+    6,
+    -2,
+    1
+   ],
+   "roll": [
+    1,
+    0
+   ],
+   "tag": "NAGS TODAY: 0 ✅",
+   "tagCol": "#16a34a",
+   "tagAt": 2.4,
+   "tagY": 1440,
+   "tagX": 190,
+   "msgs": [
+    {
+     "date": "Today",
+     "at": -1
+    },
+    {
+     "img": {
+      "kind": "dogwalk",
+      "lab": "🐕 17:10"
+     },
+     "text": "walked him",
+     "at": 0.3,
+     "tm": "17:10",
+     "typ": 0
+    },
+    {
+     "me": 1,
+     "text": "Who are you and what have you done with my son? 😳",
+     "at": 1.5,
+     "tm": "17:11",
+     "rx": "😂 1",
+     "rxAt": 2.2
+    }
+   ]
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}
