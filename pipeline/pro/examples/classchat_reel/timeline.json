@@ -1,0 +1,47 @@
+{
+ "total": 25.37,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 4.085,
+   "text": "Twenty-three parents paid for the teacher's gift. One didn't. Guess who.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.285,
+   "t1": 8.189,
+   "text": "Five euros, by noon. You'll pay later... and you know how later goes.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.489,
+   "t1": 14.396,
+   "text": "So you text Memopai, a reminder friend in WhatsApp: at eleven, remind me to pay the five euros.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.596,
+   "t1": 16.978,
+   "text": "Eleven o'clock. Ping. You pay.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.178,
+   "t1": 20.269,
+   "text": "Twenty-four out of twenty-four. Before noon, for once.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 20.619,
+   "t1": 23.772,
+   "text": "Something due today? Text Memopai now, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
