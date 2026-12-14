@@ -67,6 +67,19 @@ th{font:800 34px 'Inter Display';letter-spacing:.01em;padding:26px 0}
 .ln i{width:76px;height:76px;border-radius:20px;flex:none;display:grid;place-items:center;font-style:normal;font-size:44px}
 .ln .t1{font:700 32px 'Inter Display'}.ln .t2{font:500 30px/1.25 Inter,var(--emoji);opacity:.9}
 .ln .tm{margin-left:auto;font:500 24px Inter;opacity:.7;align-self:flex-start}
+/* poll (2026-12-14 08:00): WhatsApp group POLL card (who paid / who's in) -> one Memopai text -> poll complete */
+.t-poll{background:radial-gradient(1000px 1100px at 50% 30%,#3d6f96,#15304a 55%,#060f19 85%);color:#fff}
+.pcard{width:860px;background:#fff;border-radius:34px;padding:34px 40px 20px;color:#111b21;box-shadow:0 50px 110px rgba(0,0,0,.5);position:relative;box-sizing:border-box}
+.pcard .gh{display:flex;align-items:center;gap:18px;font:700 30px 'Inter Display',var(--emoji);color:#54656f;border-bottom:2px solid #eef0f1;padding-bottom:18px;margin-bottom:20px}.pcard .gh i{width:64px;height:64px;border-radius:50%;background:linear-gradient(140deg,#c62f3a,#ef8a3c);display:grid;place-items:center;font-style:normal;font-size:36px}
+.pcard .who{font:700 28px Inter;color:#c2185b}.pcard .q{font:800 44px/1.2 'Inter Display',var(--emoji);letter-spacing:-.02em;margin:6px 0 4px}.pcard .sb{font:500 24px Inter;color:#667781}
+.pop{display:grid;grid-template-columns:50px 1fr auto;align-items:center;gap:0 18px;margin:24px 0 8px}.pop .r{width:42px;height:42px;border-radius:50%;border:4px solid #8696a0;box-sizing:border-box;display:grid;place-items:center;font:900 24px Inter;color:#fff}.pop .r.on{background:#00a884;border-color:#00a884}
+.pop .l{font:600 38px Inter,var(--emoji)}.pop .n{font:800 44px 'Inter Display';font-variant-numeric:tabular-nums}.pop .bar{grid-column:2/4;height:14px;border-radius:8px;background:#e9edef;margin-top:12px;overflow:hidden}.pop .bar i{display:block;height:100%;background:#00a884;border-radius:8px}
+.pcard .vv{border-top:2px solid #eef0f1;margin:16px -40px 0;padding:18px 0 4px;text-align:center;font:700 30px Inter;color:#00a884}
+.pmn{margin-top:18px;display:inline-block;background:#fff;color:#111b21;border-radius:24px;padding:16px 24px;font:600 34px Inter,var(--emoji);box-shadow:0 20px 40px rgba(0,0,0,.35)}.pmn b{color:#027eb5}
+.pfix{width:860px;display:flex;flex-direction:column;gap:14px;align-items:flex-end}
+.pfix .me{background:#d9fdd3;color:#111b21;border-radius:26px 26px 6px 26px;padding:18px 26px;font:600 36px/1.25 Inter,var(--emoji);max-width:700px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.pfix .ok{align-self:flex-start;background:#fff;color:#111b21;border-radius:26px 26px 26px 6px;padding:16px 24px;font:600 32px Inter,var(--emoji);display:flex;gap:14px;align-items:center;box-shadow:0 18px 40px rgba(0,0,0,.35)}.pfix .ok .mascot{width:58px;height:54px;flex:none}
+.pstamp{position:absolute;right:-26px;top:-34px;font:800 52px 'Inter Display';padding:8px 22px;border-radius:14px;transform:rotate(-8deg);color:#fff}
 /* receipt (2026-12-13): thermal-paper receipt for a habit + the fix */
 .t-receipt{background:radial-gradient(1100px 900px at 50% 30%,#2a2f3a,#0e1015 75%);color:#13222b}
 .rcpt{width:760px;background:#fbfaf6;padding:56px 56px 70px;font:500 34px/1.35 'JetBrains Mono';position:relative;transform:rotate(-1.5deg);box-shadow:0 40px 90px rgba(0,0,0,.55);
@@ -176,6 +189,14 @@ week:d=>{const big=H>1400,ok=d.green;const days=d.days||[['MON',7,'gym 🏋️']
  <div class="wkp" style="--rh:${big?112:84}px;--nh:${big?96:72}px;--nf:${big?48:42}px;margin-top:${big?60:26}px;transform:rotate(${ok?1:-1.2}deg)${big?'':' scale(.92)'};transform-origin:top"><div class="rgg"></div><div class="wh">${d.title||'This week'}</div><div class="ws">${d.ws||'7 – 13 December'}</div>${rows}</div>
  ${d.stamp?`<div style="position:absolute;right:${big?110:90}px;top:${big?1380:1040}px;background:${ok?'#16a34a':'#e11d48'};color:#fff;font:800 ${big?56:46}px 'Inter Display';padding:10px 24px;border-radius:14px;transform:rotate(-7deg);box-shadow:0 14px 34px rgba(0,0,0,.4)">${d.stamp}</div>`:''}
  ${d.nocta?'':CTA({cls:'wa',urlc:'#e9e1d4'})}`},
+poll:d=>{const FIX=(d,big)=>`<div class="pfix" style="margin-top:${big?50:24}px"><div style="align-self:flex-start;font:700 30px 'Inter Display';color:#ffd43b;letter-spacing:.04em">${d.fixk||'1 TEXT TO MEMOPAI 👇'}</div><div class="me">${d.m1}</div><div class="ok"><div class="mascot"></div>${d.m2||'Got it! ✅ Today · 11:00'}</div></div>`;const big=H>1400,op=d.opts||[['✅ Paid',23],['⏳ Not yet',1]],tot=Math.max(1,op.reduce((a,o)=>a+o[1],0));
+ return `<div class="top" style="text-align:center;margin-top:${big?280:56}px"><div class="kicker" style="color:#9fd3ff">${d.k||'CLASS 2B PARENTS · TODAY 08:41'}</div><div class="disp" style="font-size:${big?118:84}px;margin-top:14px">${d.h1||'23 paid.<br><em>1 didn’t.</em>'}</div></div>
+ ${d.fixFirst&&d.m1?FIX(d,big):''}<div class="pcard" style="margin-top:${big?(d.fixFirst?70:60):30}px"><div class="gh"><i>${d.av||'🎒'}</i>${d.group||'Class 2B Parents'}</div><div class="who">${d.who||'Petra'}</div><div class="q">${d.q||'Paid €5 for Ms Novak’s gift? 🎁'}</div><div class="sb">${d.qs||'Due today by 12:00'}</div>
+ ${op.map((o,j)=>`<div class="pop"><span class="r${d.my===j?' on':''}">${d.my===j?'✓':''}</span><span class="l">${o[0]}</span><span class="n">${o[1]}</span><div class="bar"><i style="width:${100*o[1]/tot}%"></i></div></div>`).join('')}<div class="vv">View votes</div>
+ ${d.stamp?`<div class="pstamp" style="background:${d.stampCol||'#e11d48'};box-shadow:0 14px 30px ${(d.stampCol||'#e11d48')}88">${d.stamp}</div>`:''}</div>
+ ${d.mention?`<div class="pmn">${d.mention}</div>`:''}
+ ${d.m1&&!d.fixFirst?FIX(d,big):''}${d.res?`<div class="pmn" style="margin-top:${big?44:20}px;font-weight:800">${d.res}</div>`:''}
+ ${d.nocta?'':CTA({cls:'wa',urlc:'#cfe6ff'})}`},
 lock:d=>`<div class="top" style="text-align:center;margin-top:${H>1400?230:80}px"><div style="font:600 40px Inter;opacity:.85">${d.day||'Sunday, 13 December'}</div><div class="disp" style="font-size:250px;font-weight:700;letter-spacing:-.04em;margin-top:6px">${d.time||'23:47'}</div></div>
  <div style="margin-top:${H>1400?70:30}px">${(d.items||[['📞','#22c55e','Mum (3)','Missed calls','2h ago'],['⚡','#f59e0b','Electricity','Payment overdue · €48','5h ago'],['🦷','#38bdf8','Dental clinic','You missed your 09:00 appointment','14h ago']]).slice(0,H>1400?3:2).map(n=>`<div class="ln"><i style="background:${n[1]}">${n[0]}</i><div><div class="t1">${n[2]}</div><div class="t2">${n[3]}</div></div><div class="tm">${n[4]}</div></div>`).join('')}</div>
  <div class="disp" style="font-size:76px;text-align:center;margin-top:${H>1400?70:30}px;letter-spacing:-.04em">${d.h1||'Your lock screen<br><span style="color:#ffd43b">doesn’t have to look like this.</span>'}</div>${CTA({cls:'wa',urlc:'#d9d2ff'})}`

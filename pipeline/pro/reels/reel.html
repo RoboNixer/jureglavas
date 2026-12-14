@@ -147,6 +147,19 @@ body{background:#000}
 .tcount{position:absolute;left:0;right:0;top:300px;text-align:center;color:#fff}.tcount .k{font:700 30px 'JetBrains Mono';letter-spacing:.22em;opacity:.8}.tcount .n{font:400 190px/1 Anton;margin-top:10px;text-shadow:0 0 60px rgba(80,220,255,.45)}
 .ring{position:absolute;left:540px;top:900px;border-radius:50%;border:2px solid rgba(255,255,255,.12)}
 .srcchip{position:absolute;left:0;right:0;top:1470px;text-align:center}.srcchip span{display:inline-block;font:600 28px 'JetBrains Mono';color:#cfefff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:40px;padding:12px 26px}
+/* poll bubble + @mention (2026-12-14 08:00): WhatsApp poll inside a thread message */
+.tb.poll{width:560px;max-width:560px}
+.tb .pq{font:700 35px/1.25 Inter,var(--emoji);color:#111b21;margin:2px 0 4px}
+.tb .psb{font:500 23px Inter;color:#667781;margin-bottom:10px}
+.tb .po{position:relative;margin:12px 0 18px;padding-left:52px}
+.tb .po .rd{position:absolute;left:0;top:2px;width:34px;height:34px;border-radius:50%;border:3px solid #8696a0;box-sizing:border-box;display:grid;place-items:center;font:800 20px Inter;color:#fff}
+.tb .po .rd.on{background:#00a884;border-color:#00a884}
+.tb .po .ol{font:500 32px Inter,var(--emoji);color:#111b21;display:flex;justify-content:space-between;align-items:center}
+.tb .po .ol b{font:700 30px Inter;color:#111b21;font-variant-numeric:tabular-nums}
+.tb .po .av3{display:inline-flex;margin-right:12px}.tb .po .av3 i{width:30px;height:30px;border-radius:50%;border:2px solid #fff;margin-left:-9px;font-style:normal;font-size:17px;display:grid;place-items:center}
+.tb .po .pbar{height:10px;border-radius:6px;background:#e9edef;margin-top:10px;overflow:hidden}.tb .po .pbar i{display:block;height:100%;width:0;border-radius:6px;background:#00a884}
+.tb .pvw{border-top:1px solid #e9edef;margin:4px -22px 0;padding:14px 0 2px;text-align:center;font:600 28px Inter;color:#00a884}
+.tb .mn{color:#027eb5;font-weight:700}
 /* thread (2026-12-13 16:00 CHAT STORY): light WhatsApp group-chat screen-record */
 .thp{position:absolute;left:112px;top:440px;width:776px;height:1180px;border-radius:56px;overflow:hidden;background:#efeae2;box-shadow:0 70px 160px rgba(0,0,0,.7),0 0 0 10px #17151c,0 0 0 12px #5d5866;transform-origin:50% 40%}
 .thp .wall{position:absolute;inset:0;background-color:#efeae2;background-image:radial-gradient(circle at 20px 20px,rgba(120,100,70,.09) 0 7px,transparent 8px),radial-gradient(circle at 70px 60px,rgba(120,100,70,.07) 0 4px,transparent 5px),linear-gradient(45deg,transparent 46%,rgba(120,100,70,.05) 47% 53%,transparent 54%);background-size:110px 110px,110px 110px,90px 90px}
@@ -237,6 +250,10 @@ const ATM={
  teal:(e)=>{e.style.background='radial-gradient(900px 1100px at 50% 38%,#0e5563,#06222b 48%,#020a0d 78%)';e.append(h('div','L','', 'left:-260px;top:1100px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(40,220,200,.18),transparent 65%)'));e.append(h('div','L','', 'left:560px;top:-200px;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,rgba(90,140,255,.2),transparent 65%)'))},
  pine:(e)=>{e.style.background='radial-gradient(900px 1100px at 50% 38%,#11603f,#062619 50%,#020b07 78%)';e.append(h('div','L','', 'left:420px;top:1150px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,212,59,.16),transparent 65%)'))},
  xmas:(e)=>{e.style.background='radial-gradient(900px 1100px at 50% 40%,#5a1620,#1c070b 55%,#070203)';for(let i=0;i<26;i++){const d=40+rnd(i+70)*130;e.append(h('div','L xb','', `left:${(rnd(i+80)*1200-60)|0}px;top:${(rnd(i+90)*2000-40)|0}px;width:${d|0}px;height:${d|0}px;border-radius:50%;background:radial-gradient(circle,${['rgba(255,200,90,.55)','rgba(255,120,90,.4)','rgba(120,220,150,.35)','rgba(255,235,180,.5)'][i%4]},transparent 70%);filter:blur(${(2+rnd(i+60)*6).toFixed(1)}px)`))}},
+ frost:(e)=>{// 2026-12-14: icy Monday morning, steel blue with frost sparkles + cold window light
+  e.style.background='radial-gradient(1000px 1200px at 50% 32%,#3d6f96,#15304a 52%,#060f19 82%)';e.append(h('div','L','', 'left:-200px;top:-260px;width:1500px;height:1100px;background:conic-gradient(from 160deg at 70% 0%,rgba(220,240,255,.28) 0deg,transparent 14deg,rgba(220,240,255,.18) 24deg,transparent 36deg,rgba(220,240,255,.14) 48deg,transparent 60deg);filter:blur(10px)'));
+  for(let i=0;i<34;i++){const d=6+rnd(i+400)*22;e.append(h('div','L xb','', `left:${(rnd(i+410)*1140-30)|0}px;top:${(rnd(i+420)*1960-20)|0}px;width:${d|0}px;height:${d|0}px;border-radius:50%;background:radial-gradient(circle,rgba(235,248,255,${(.35+rnd(i+430)*.5).toFixed(2)}),transparent 70%);filter:blur(${(rnd(i+440)*2).toFixed(1)}px)`))}
+  e.append(h('div','L','', 'left:0;right:0;bottom:0;height:520px;background:linear-gradient(0deg,rgba(200,230,255,.14),transparent)'))},
  violet:(e)=>{e.style.background='radial-gradient(900px 1100px at 50% 30%,#2b1d6e,#0d0a24 70%)'},
  dark:(e)=>{e.style.background='radial-gradient(900px 1100px at 50% 35%,#1c1f26,#06070a 70%)'}};
 function dust(e,n=26,col='rgba(255,255,255,.55)'){const d=h('div','dust');for(let i=0;i<n;i++){const p=h('i');p.style.background=col;d.append(p)}e.append(d);return d}
@@ -423,7 +440,7 @@ const B={
   const W=h('div','L','', 'inset:0;perspective:2000px;perspective-origin:50% 45%');const P=h('div','thp');P.style.top=(s.py||440)+'px';P.style.height=(s.ph||1180)+'px';P.append(h('div','wall'));
   const G=s.group||{};P.append(h('div','thd','<span style="font:400 54px Inter;color:#54656f">‹</span><div class="av">'+(G.av||'🎄')+'</div><div><div class="nm">'+(G.name||'Family 🎄')+'</div><div class="sb">'+(G.sub||'Mum, Dad, Aunt Vesna, Ivan, You')+'</div></div>'));
   const vp=h('div','L','', 'left:0;right:0;top:150px;bottom:120px;overflow:hidden');const bd=h('div','tbody');vp.append(bd);P.append(vp);
-  s._m=[];(s.msgs||[]).forEach(m=>{let b;if(m.date)b=h('div','tdate',m.date);else{b=h('div','tb'+(m.me?' me':'')+(m.rx?' rxd':''));let inner='';if(!m.me&&m.who)inner+='<div class="wh" style="color:'+(m.col||'#1f7a4a')+'">'+m.who+'</div>';if(m.img)inner+='<div class="pic" style="background:'+(m.img.bg||'linear-gradient(150deg,#d9d2c5,#9b8f7d)')+'">'+(m.img.html||PICS[m.img.kind]||m.img.emo||'🍰')+(m.img.lab?'<div class="pl">'+m.img.lab+'</div>':'')+'</div>';if(m.text)inner+='<div>'+m.text+'</div>';inner+='<small>'+(m.tm||'13:52')+'</small>';b.innerHTML=inner;if(m.rx){const r=h('div','rx',m.rx);b.append(r);m._rx=r}}
+  s._m=[];(s.msgs||[]).forEach(m=>{let b;if(m.date)b=h('div','tdate',m.date);else{b=h('div','tb'+(m.me?' me':'')+(m.rx?' rxd':'')+(m.poll?' poll':''));let inner='';if(!m.me&&m.who)inner+='<div class="wh" style="color:'+(m.col||'#1f7a4a')+'">'+m.who+'</div>';if(m.img)inner+='<div class="pic" style="background:'+(m.img.bg||'linear-gradient(150deg,#d9d2c5,#9b8f7d)')+'">'+(m.img.html||PICS[m.img.kind]||m.img.emo||'🍰')+(m.img.lab?'<div class="pl">'+m.img.lab+'</div>':'')+'</div>';if(m.poll){const P0=m.poll;inner+='<div class="pq">'+P0.q+'</div><div class="psb">'+(P0.sub||'Select one')+'</div>'+P0.opts.map((o,j)=>'<div class="po"><span class="rd"></span><div class="ol"><span>'+o[0]+'</span><span><span class="av3">'+(o[4]||'').split(' ').filter(Boolean).map((a,q)=>'<i style="background:'+['#ffd6a5','#caffbf','#bdb2ff','#ffc6ff'][q%4]+'">'+a+'</i>').join('')+'</span><b>0</b></span></div><div class="pbar"><i></i></div></div>').join('')+'<div class="pvw">View votes</div>'}if(m.text)inner+='<div>'+m.text+'</div>';inner+='<small>'+(m.tm||'13:52')+'</small>';b.innerHTML=inner;if(m.rx){const r=h('div','rx',m.rx);b.append(r);m._rx=r}}
    bd.append(b);const ty=(!m.me&&!m.date&&m.typ!==0&&m.at>0.3)?h('div','tb typ','<span></span><span></span><span></span>'):null;if(ty){ty.style.position='absolute';ty.style.left='0';ty.style.opacity=0;vp.append(ty)}s._m.push({m,b,ty})});
   s._bd=bd;s._vp=vp;P.append(h('div','tin','<b>Message</b><i>🎤</i>'));W.append(P);e.append(W);s._P=P;
   if(s.time||s.k)e.append(h('div','thstamp','<div class="k">'+(s.k||'')+'</div><div class="tm">'+(s.time||'')+'</div>'));
@@ -543,6 +560,8 @@ const U={
   s._m.forEach(({m,b,ty})=>{const at=m.at||0;const p=at<=0?1:C((r-at)/.28);const show=at<=0||r>=at;b.style.visibility=show?'visible':'hidden';b.style.opacity=p;b.style.transform=at<=0?'none':`scale(${.75+.25*back(p)})`;
    const bb=b.offsetTop+b.offsetHeight+(m.rx?34:0);if(show){bottom=lerp(prev,bb,eo(p));prev=bb}
    if(ty){const on=r>at-.85&&r<at;ty.style.opacity=on?1:0;if(on){typ=ty;tq=eo(C((r-(at-.85))/.25))}[...ty.children].forEach((d,j)=>d.style.transform=`translateY(${Math.sin(t*12-j*1.1)*6}px)`)}
+   if(m.poll){if(!m._po)m._po=[...b.querySelectorAll('.po')];const cs=m.poll.opts.map(o=>{const q=o[3]==null?1:C((r-o[3])/(m.poll.dur||1.2));return Math.round(lerp(o[1],o[2],eio(q)))});const tot=Math.max(1,cs.reduce((x,y)=>x+y,0));
+    m._po.forEach((el,j)=>{el.querySelector('b').textContent=cs[j];el.querySelector('.pbar i').style.width=(100*cs[j]/tot)+'%';const rd=el.querySelector('.rd');const mine=m.poll.my===j&&(m.poll.myAt==null||r>=m.poll.myAt);rd.classList.toggle('on',mine);rd.textContent=mine?'✓':''})}
    if(m._rx){const q=C((r-(m.rxAt!=null?m.rxAt:at+.6))/.25);m._rx.style.opacity=q;m._rx.style.transform=`scale(${q?(.4+.6*back(q)):0})`}});
   const sy=Math.min(0,vh-(bottom+20+(typ?100*tq:0)));s._bd.style.transform=`translateY(${sy}px)`;
   if(typ){typ.style.top=(prev+10+sy)+'px'}

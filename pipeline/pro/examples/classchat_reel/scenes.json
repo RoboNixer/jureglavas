@@ -1,0 +1,356 @@
+{
+ "cover": {
+  "k": "MONDAY · CLASS CHAT",
+  "h": "23 paid. <em>One didn't.</em>",
+  "size": 76,
+  "y": 290,
+  "t": 3.4
+ },
+ "caps": {},
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.25,
+   "kind": "thread",
+   "cap": 0,
+   "cut": 0,
+   "atm": "frost",
+   "group": {
+    "name": "Class 2B Parents 🎒",
+    "sub": "Petra, Marko, Ana, Ivana, You +19",
+    "av": "🎒"
+   },
+   "k": "MONDAY 14 DEC · 08:41",
+   "time": "23 paid. <em>1 didn't.</em>",
+   "ang": [
+    -8,
+    7,
+    3,
+    2
+   ],
+   "tag": "1 LEFT: YOU",
+   "tagAt": 2.6,
+   "tagY": 1440,
+   "tagX": 150,
+   "msgs": [
+    {
+     "date": "Today",
+     "at": -1
+    },
+    {
+     "who": "Petra",
+     "col": "#c2185b",
+     "text": "Good morning! 🎁 Gift for Ms Novak: €5 each, TODAY by 12:00 please 🙏",
+     "at": -1,
+     "tm": "07:02"
+    },
+    {
+     "who": "Petra",
+     "col": "#c2185b",
+     "poll": {
+      "q": "Paid for Ms Novak's gift? 💶",
+      "sub": "Select one",
+      "opts": [
+       [
+        "✅ Paid",
+        23,
+        23,
+        null,
+        "🙂 😎 🙋"
+       ],
+       [
+        "⏳ Not yet",
+        1,
+        1,
+        null,
+        "🙈"
+       ]
+      ]
+     },
+     "at": -1,
+     "tm": "07:03"
+    },
+    {
+     "who": "Marko",
+     "col": "#1565c0",
+     "text": "<span class=\"mn\">@You</span> 😅",
+     "at": 1.3,
+     "tm": "08:41",
+     "rx": "😂 6",
+     "rxAt": 2.0
+    },
+    {
+     "who": "Ana",
+     "col": "#2e7d32",
+     "text": "<span class=\"mn\">@You</span> coffee first? ☕",
+     "at": 2.9,
+     "tm": "08:41"
+    }
+   ]
+  },
+  {
+   "at": "h2",
+   "dt": -0.2,
+   "kind": "thread",
+   "cap": 0,
+   "cut": 0,
+   "atm": "frost",
+   "group": {
+    "name": "Class 2B Parents 🎒",
+    "sub": "Petra, Marko, Ana, Ivana, You +19",
+    "av": "🎒"
+   },
+   "k": "08:43 · SCHOOL RUN",
+   "time": "€5 by noon. <em>“Later!”</em>",
+   "ang": [
+    6,
+    6,
+    -2,
+    2
+   ],
+   "roll": [
+    1.5,
+    0
+   ],
+   "zoomAt": 2.8,
+   "zoomK": 0.035,
+   "msgs": [
+    {
+     "who": "Petra",
+     "col": "#c2185b",
+     "text": "Good morning! 🎁 Gift for Ms Novak: €5 each, TODAY by 12:00 please 🙏",
+     "at": -1,
+     "tm": "07:02"
+    },
+    {
+     "who": "Petra",
+     "col": "#c2185b",
+     "poll": {
+      "q": "Paid for Ms Novak's gift? 💶",
+      "sub": "Select one",
+      "opts": [
+       [
+        "✅ Paid",
+        23,
+        23,
+        null,
+        "🙂 😎 🙋"
+       ],
+       [
+        "⏳ Not yet",
+        1,
+        1,
+        null,
+        "🙈"
+       ]
+      ]
+     },
+     "at": -1,
+     "tm": "07:03"
+    },
+    {
+     "who": "Marko",
+     "col": "#1565c0",
+     "text": "<span class=\"mn\">@You</span> 😅",
+     "at": -1,
+     "tm": "08:41",
+     "rx": "😂 6",
+     "rxAt": -1
+    },
+    {
+     "who": "Ana",
+     "col": "#2e7d32",
+     "text": "<span class=\"mn\">@You</span> coffee first? ☕",
+     "at": -1,
+     "tm": "08:41"
+    },
+    {
+     "me": 1,
+     "text": "On the school run 🏃 Later!",
+     "at": 0.6,
+     "tm": "08:43"
+    },
+    {
+     "who": "Ivana",
+     "col": "#6a1b9a",
+     "text": "You said that on Friday 👀",
+     "at": 2.3,
+     "tm": "08:43",
+     "rx": "😂 9",
+     "rxAt": 3.0
+    }
+   ]
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "08:44",
+   "ang": [
+    -26,
+    12,
+    -12,
+    8
+   ],
+   "head": {
+    "k": "08:44 · ONE THUMB",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "At 11, remind me: pay €5 for the teacher's gift 🎁",
+     "at": 2.6,
+     "tm": "08:44"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Today · 11:00 · 🎁 Pay €5 for the gift",
+     "at": 4.4,
+     "tm": "08:44"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "11:00",
+   "ang": [
+    -12,
+    8,
+    -6,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "MONDAY 14 DECEMBER",
+    "h": "11:00. Ping.",
+    "s": "you pay the €5",
+    "at": 0.05
+   },
+   "notifAt": 0.7,
+   "notifY": 545,
+   "notif": [
+    "11:00",
+    "🎁 Pay €5 for the teacher's gift"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "At 11, remind me: pay €5 for the teacher's gift 🎁",
+     "at": -1,
+     "tm": "08:44"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Today · 11:00 · 🎁 Pay €5 for the gift",
+     "at": -1,
+     "tm": "08:44"
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.15,
+   "kind": "thread",
+   "cap": 0,
+   "atm": "pine",
+   "group": {
+    "name": "Class 2B Parents 🎒",
+    "sub": "Petra, Marko, Ana, Ivana, You +19",
+    "av": "🎒"
+   },
+   "k": "11:02 · CLASS CHAT",
+   "time": "24 / 24. <em>Before noon.</em>",
+   "ang": [
+    6,
+    6,
+    -2,
+    1
+   ],
+   "roll": [
+    1,
+    0
+   ],
+   "tag": "24/24 ✅",
+   "tagCol": "#16a34a",
+   "tagAt": 2.2,
+   "tagY": 1440,
+   "tagX": 150,
+   "msgs": [
+    {
+     "date": "Today",
+     "at": -1
+    },
+    {
+     "who": "Petra",
+     "col": "#c2185b",
+     "poll": {
+      "q": "Paid for Ms Novak's gift? 💶",
+      "sub": "Select one",
+      "opts": [
+       [
+        "✅ Paid",
+        23,
+        24,
+        0.3,
+        "🙂 😎 🙋"
+       ],
+       [
+        "⏳ Not yet",
+        1,
+        0,
+        0.3,
+        "🙈"
+       ]
+      ],
+      "my": 0,
+      "myAt": 0.3
+     },
+     "at": -1,
+     "tm": "07:03"
+    },
+    {
+     "me": 1,
+     "text": "Sent ✅ €5 🎁",
+     "at": 0.9,
+     "tm": "11:02"
+    },
+    {
+     "who": "Petra",
+     "col": "#c2185b",
+     "text": "Everyone's in! Thank you 🎉",
+     "at": 2.0,
+     "tm": "11:02",
+     "typ": 0,
+     "rx": "❤️ 12",
+     "rxAt": 2.5
+    }
+   ]
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}
