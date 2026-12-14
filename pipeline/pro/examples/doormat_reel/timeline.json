@@ -1,0 +1,61 @@
+{
+ "total": 33.84,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.296,
+   "text": "Your doormat, Sunday night: nine letters. And the red one says final notice.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.546,
+   "t1": 7.831,
+   "text": "It started on Monday. One letter. You'll open it at the weekend.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.081,
+   "t1": 11.684,
+   "text": "Tuesday, two more. Thursday, three. Now there's a late fee.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 11.984,
+   "t1": 19.39,
+   "text": "So you text Memopai, a reminder friend in your WhatsApp, in plain words: every Saturday at ten, remind me to open the post.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 19.59,
+   "t1": 21.952,
+   "text": "Saturday, ten o'clock. It reminds you.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.112,
+   "t1": 24.008,
+   "text": "You open them. You pay the bill.",
+   "tag": "s2b",
+   "voice": "her"
+  },
+  {
+   "t0": 24.208,
+   "t1": 27.717,
+   "text": "Next Saturday, it pings again. Late fees: zero.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 28.067,
+   "t1": 32.243,
+   "text": "Post piling up? Text Memopai on WhatsApp. Three ninety-nine a month.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

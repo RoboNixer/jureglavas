@@ -1,0 +1,113 @@
+{
+ "slides": [
+  {
+   "type": "mat",
+   "size": "feed",
+   "k": "YOUR DOORMAT · SUNDAY",
+   "h1": "9 letters.<br><em>1 final notice.</em>",
+   "letters": [
+    {
+     "k": "",
+     "sd": "Water bill",
+     "x": 130,
+     "y": 180,
+     "r": -8
+    },
+    {
+     "k": "kr",
+     "sd": "Bank",
+     "x": 400,
+     "y": 130,
+     "r": 12
+    },
+    {
+     "k": "bl",
+     "sd": "Insurance",
+     "x": 180,
+     "y": 300,
+     "r": 18
+    },
+    {
+     "k": "fl",
+     "sd": "PIZZA −20%",
+     "x": 540,
+     "y": 290,
+     "r": -14
+    },
+    {
+     "k": "",
+     "sd": "Dentist",
+     "x": 110,
+     "y": 390,
+     "r": 6
+    },
+    {
+     "k": "pc",
+     "sd": "Greetings from Split! ☀️",
+     "x": 590,
+     "y": 400,
+     "r": -20
+    },
+    {
+     "k": "",
+     "sd": "Council",
+     "x": 370,
+     "y": 400,
+     "r": 10
+    },
+    {
+     "k": "kr",
+     "sd": "Phone bill",
+     "x": 450,
+     "y": 210,
+     "r": -4
+    },
+    {
+     "k": "red",
+     "sd": "Water bill",
+     "x": 300,
+     "y": 250,
+     "r": -6
+    }
+   ],
+   "count": 9,
+   "stamp": "LATE FEE €25",
+   "nocta": 1,
+   "chip": "“I’ll open it at the weekend.”",
+   "fh": 760
+  },
+  {
+   "type": "mat",
+   "size": "feed",
+   "fix": 1,
+   "k": "MEMOPAI = YOUR REMINDER IN WHATSAPP",
+   "h1": "One text.<br><em>Every Saturday.</em>",
+   "m1": "Every Saturday at 10, remind me to open the post 📬",
+   "m2": "Got it! ✅ Every Saturday · 10:00 🔁",
+   "notif": "📬 Open the post",
+   "nocta": 1,
+   "res": "You open it. You pay it. <span style=\"color:#86efac\">✅</span>",
+   "fixk": "SUNDAY · 1 TEXT 👇"
+  },
+  {
+   "type": "mat",
+   "size": "feed",
+   "green": 1,
+   "k": "NEXT SATURDAY · 10:04",
+   "h1": "10:00 ping.<br><em>Opened. Paid.</em>",
+   "letters": [
+    {
+     "k": "",
+     "sd": "Water bill",
+     "x": 310,
+     "y": 230,
+     "r": -5,
+     "ok": "Paid"
+    }
+   ],
+   "count": 0,
+   "stamp": "LATE FEES: €0",
+   "fh": 640
+  }
+ ]
+}
