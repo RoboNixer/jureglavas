@@ -1,0 +1,47 @@
+{
+ "total": 28.62,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 4.609,
+   "text": "Door fourteen. Same kid, same calendar... two very different mornings.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.809,
+   "t1": 9.156,
+   "text": "Top you, wiped out every night: I'll fill it after the dishes. Third empty door.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.456,
+   "t1": 14.796,
+   "text": "On December first, bottom you texted Memopai, a reminder friend in your WhatsApp. Once.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.996,
+   "t1": 20.14,
+   "text": "Nine o'clock, it pings. Busy? Reply snooze, it's back in ten. Then you fill the door.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.34,
+   "t1": 23.168,
+   "text": "Fourteen doors. Fourteen happy mornings.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.518,
+   "t1": 27.023,
+   "text": "Advent, school forms, bin night? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

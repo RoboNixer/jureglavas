@@ -1,0 +1,417 @@
+{
+ "cover": {
+  "k": "",
+  "h": "Door 14. <em>Empty.</em>",
+  "size": 130,
+  "y": 840,
+  "t": 3.0
+ },
+ "caps": {
+  "h1": "Door 14. Same kid, same calendar. *Two mornings.*",
+  "h2": "“I’ll fill it after the dishes.” *Third empty door.*",
+  "s3": "14 doors. *14 happy mornings.*"
+ },
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.25,
+   "kind": "advent",
+   "capY": 900,
+   "cut": 0,
+   "top": {
+    "open": 14,
+    "openAt": 0.7,
+    "inside": "",
+    "opened": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "notes": {
+     "9": "IOU 🍫",
+     "11": "IOU 🍫"
+    },
+    "tag": "EMPTY",
+    "tagAt": 1.3,
+    "tagY": 650,
+    "tagX": 150,
+    "say": "Did the elves forget? 🥺",
+    "sayAt": 0.15,
+    "sayX": 660,
+    "sayY": 360,
+    "sc": 0.64,
+    "dx": -150,
+    "py": 350,
+    "sayW": 270,
+    "chip": "MON 14 DEC · 07:05",
+    "chipY": 780
+   },
+   "bot": {
+    "open": 14,
+    "openAt": 0.7,
+    "inside": "⛄",
+    "popAt": 1.0,
+    "opened": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "say": "A snowman!! ⛄",
+    "sayAt": 1.4,
+    "sayX": 600,
+    "sayY": 200,
+    "labY": 560,
+    "sc": 0.64,
+    "dx": -150,
+    "py": 200,
+    "chipY": 60,
+    "labX": 600
+   }
+  },
+  {
+   "at": "h2",
+   "dt": -0.15,
+   "kind": "advent",
+   "capY": 1180,
+   "div0": 960,
+   "div1": 1300,
+   "divAt": 0.1,
+   "top": {
+    "open": 14,
+    "opened": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "notes": {
+     "9": "IOU 🍫",
+     "11": "IOU 🍫"
+    },
+    "count": {
+     "k": "EMPTY DOORS",
+     "from": 0,
+     "to": 3,
+     "at": 1.2,
+     "dur": 2.2,
+     "y": 420,
+     "x": 720
+    },
+    "ang": [
+     -14,
+     14,
+     6,
+     4
+    ],
+    "push": 220,
+    "py": 370,
+    "tag": "AFTER THE DISHES…",
+    "tagAt": 3.0,
+    "tagY": 985,
+    "tagX": 200,
+    "tagCol": "#475569",
+    "sc": 0.74,
+    "dx": -120,
+    "openAt": -1
+   },
+   "bot": {
+    "open": 14,
+    "opened": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "py": 120,
+    "labY": 360,
+    "sc": 0.6,
+    "openAt": -1
+   }
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "21:02",
+   "ang": [
+    -26,
+    12,
+    -12,
+    8
+   ],
+   "head": {
+    "k": "BOTTOM YOU · 1 DECEMBER",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every night at 9, remind me: fill tomorrow’s advent door 🎄",
+     "at": 1.7,
+     "tm": "21:02"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Every day · 21:00 🎄",
+     "at": 3.3,
+     "tm": "21:02"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "21:00",
+   "ang": [
+    -12,
+    8,
+    -6,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.18,
+    1.26
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "EVERY NIGHT",
+    "h": "21:00. Ping.",
+    "s": "busy? reply snooze · back in 10",
+    "at": 0.05
+   },
+   "notifAt": 0.5,
+   "notifY": 545,
+   "notif": [
+    "21:00",
+    "🎄 Fill tomorrow’s advent door"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every night at 9, remind me: fill tomorrow’s advent door 🎄",
+     "at": -1,
+     "tm": "1 Dec"
+    },
+    {
+     "me": 0,
+     "text": "🎄 Reminder: fill tomorrow’s advent door",
+     "at": 0.6,
+     "tm": "21:00"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": 1.9,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "21:00",
+   "ang": [
+    -6,
+    5,
+    -3,
+    3
+   ],
+   "roll": [
+    -2,
+    -1
+   ],
+   "zoom": [
+    1.26,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "EVERY NIGHT",
+    "h": "21:00. Ping.",
+    "s": "busy? reply snooze · back in 10",
+    "at": -1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every night at 9, remind me: fill tomorrow’s advent door 🎄",
+     "at": -1,
+     "tm": "1 Dec"
+    },
+    {
+     "me": 0,
+     "text": "🎄 Reminder: fill tomorrow’s advent door",
+     "at": -1,
+     "tm": "21:00"
+    },
+    {
+     "me": 1,
+     "text": "snooze",
+     "at": 0.25,
+     "tm": "21:00"
+    },
+    {
+     "me": 0,
+     "text": "⏰ Back at 21:10",
+     "at": 1.1,
+     "tm": "21:00"
+    }
+   ],
+   "scroll": 530
+  },
+  {
+   "at": "s3",
+   "dt": -0.15,
+   "kind": "advent",
+   "capY": 1470,
+   "greyAt": 0.1,
+   "div0": 960,
+   "div1": 0,
+   "divAt": 0.5,
+   "divDur": 0.9,
+   "top": {
+    "open": 14,
+    "opened": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "notes": {
+     "9": "IOU 🍫",
+     "11": "IOU 🍫"
+    },
+    "openAt": -1
+   },
+   "bot": {
+    "open": 14,
+    "opened": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "ticks": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "tickAt": 0.9,
+    "tickGap": 0.07,
+    "tag": "14/14 ✅",
+    "tagCol": "#16a34a",
+    "tagAt": 2.1,
+    "tagY": 420,
+    "tagX": 170,
+    "chip": "MON 14 DEC · 07:06",
+    "chipY": 300,
+    "chipAt": 1.4,
+    "ang": [
+     12,
+     10,
+     -4,
+     4
+    ],
+    "push": 200,
+    "labY": 360,
+    "say": "Best calendar ever! 🤩",
+    "sayAt": 2.4,
+    "sayX": 330,
+    "sayY": 1300,
+    "sc": 0.86,
+    "py": 170,
+    "openAt": -1
+   }
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}
