@@ -1,0 +1,54 @@
+{
+ "total": 29.66,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.264,
+   "text": "Training ended at seven. It's 7:42, and your kid's bag is the last one on the bench.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.514,
+   "t1": 8.303,
+   "text": "She's inside with the coach. You forgot it was Tuesday.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.603,
+   "t1": 11.968,
+   "text": "So text Memopai once. It's a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 12.168,
+   "t1": 16.873,
+   "text": "Every Tuesday and Thursday at 6:45, remind me: pick up Ema from football.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.073,
+   "t1": 20.639,
+   "text": "Thursday, 6:45. It pings. You leave on time.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 20.839,
+   "t1": 24.594,
+   "text": "Seven o'clock. Lights still on. And she's already in your car.",
+   "tag": "s4",
+   "voice": "her_w"
+  },
+  {
+   "t0": 24.944,
+   "t1": 28.055,
+   "text": "Training twice a week? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

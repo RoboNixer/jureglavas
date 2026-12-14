@@ -471,6 +471,70 @@ const B={
   e.append(h('div','L','', 'left:0;right:0;top:'+((s.capY||1190)-120)+'px;height:420px;background:radial-gradient(70% 50% at 50% 50%,rgba(2,12,16,.82),transparent 75%)'));const ct=h('div','tcount','<div class="k">'+(s.k||'THOUGHTS TODAY')+'</div><div class="n"></div>');e.append(ct);s._ct=ct;
   if(s.tag){s._tag=h('div','tag',s.tag);s._tag.style.top=(s.tagY||1020)+'px';s._tag.style.right='200px';e.append(s._tag)}
   e.append(h('div','vig','', 'background:radial-gradient(120% 80% at 50% 45%,transparent 45%,rgba(0,0,0,.7))'))},
+ pitch(s,e){// 2026-12-14 20:00 STORY 2: a FLOODLIT NIGHT FOOTBALL PITCH seen from behind the dugout: 4 floodlight towers with light cones + drizzle in the beams, mown stripes, white lines, far goal with net, chain-link fence, clubhouse with lit windows, tree line; a perspex dugout with a bench in the foreground holding ONE backpack (keyring), a ball + bottle. Lights switch off one by one (`offAt` [t per tower, 99 = stays on]) with flicker; live counter 'LIGHTS ON' (`lab`), the pitch darkens as they go. `empty:1` = bench empty (payoff), `cars` [t] headlights sweeping past behind the fence, `notif` {who, text, at, y} WhatsApp banner with buzz-shake, `bag` colour, `rain` (0..1), `k`/`time` stamp, `tag`/`tagAt`/`tagCol`/`tagX`/`tagY`, camera `ang` [ry0,rx0,ry1,rx1]/`roll`/`z`/`push`/`dx`/`dy`/`focus` [x,y]+`focusAt` (pan toward the bench).
+  const a=h('div','atm','','background:linear-gradient(180deg,#02040c 0%,#07102a 38%,#0d1a3a 60%,#0a1424 100%)');e.append(a);
+  const p=h('div','persp');p.style.perspectiveOrigin='50% 60%';const W=h('div','L','','left:0;top:0;width:1080px;height:1920px;transform-origin:50% 62%;transform-style:preserve-3d');p.append(W);e.append(p);s._W=W;
+  // stars + low clouds
+  let st='';for(let i=0;i<46;i++)st+=`<i style="position:absolute;left:${rnd(i+700)*1200-60}px;top:${rnd(i+800)*560}px;width:${2+rnd(i)*3}px;height:${2+rnd(i)*3}px;border-radius:50%;background:#fff;opacity:${.25+rnd(i+5)*.6}"></i>`;W.append(h('div','L',st,'left:0;top:0;width:1080px;height:700px'));
+  W.append(h('div','L','','left:-200px;top:520px;width:1480px;height:260px;background:radial-gradient(50% 60% at 30% 60%,rgba(120,140,190,.16),transparent 70%),radial-gradient(40% 50% at 80% 40%,rgba(120,140,190,.12),transparent 70%)'));
+  // tree line + houses
+  let tl='';for(let i=0;i<26;i++){const w=70+rnd(i+60)*90,ht=70+rnd(i+90)*110;tl+=`<i style="position:absolute;left:${-60+i*48}px;bottom:0;width:${w}px;height:${ht}px;border-radius:50% 50% 10% 10%;background:#050a14"></i>`}
+  W.append(h('div','L',tl,'left:-60px;top:640px;width:1240px;height:200px'));
+  // clubhouse (right) with lit windows + scoreboard (left)
+  W.append(h('div','L','<i style="position:absolute;left:20px;top:40px;width:60px;height:40px;background:#ffcf7a;box-shadow:0 0 30px rgba(255,190,90,.8)"></i><i style="position:absolute;left:100px;top:40px;width:60px;height:40px;background:#ffcf7a;box-shadow:0 0 30px rgba(255,190,90,.8)"></i><i class="cw" style="position:absolute;left:180px;top:40px;width:60px;height:40px;background:#ffcf7a;box-shadow:0 0 30px rgba(255,190,90,.8)"></i><i style="position:absolute;left:-14px;top:-26px;width:290px;height:30px;background:#0c1322;clip-path:polygon(6% 0,94% 0,100% 100%,0 100%)"></i><b style="position:absolute;left:40px;top:96px;font:800 18px Inter;letter-spacing:.12em;color:#8aa0c8">CLUBHOUSE</b>','left:700px;top:742px;width:260px;height:130px;background:#0f1a2e;box-shadow:inset 0 -6px 0 #1b2742'));
+  W.append(h('div','L','<div style="font:700 15px JetBrains Mono;letter-spacing:.14em;color:#94a3b8;text-align:center;margin-top:8px">HOME · AWAY</div><div style="font:400 50px/1 Anton;color:#fbbf24;text-align:center;letter-spacing:.06em;text-shadow:0 0 14px rgba(251,191,36,.7)">0 : 0</div>','left:120px;top:706px;width:170px;height:90px;background:#0b0f19;border:4px solid #1f2937;border-radius:6px'));
+  W.append(h('div','L','','left:198px;top:796px;width:12px;height:80px;background:#1f2937'));
+  // ground: pitch drawn in perspective (SVG)
+  const Y=z=>860+640*((1-z)/(1+2.4*z)),Hw=z=>1080/(1+2.4*z)*.86,X=(u,z)=>540+u*Hw(z);
+  let sv=`<svg width="1080" height="1100" viewBox="0 0 1080 1100" style="position:absolute;left:0;top:0;overflow:visible">`;
+  sv+=`<rect x="-300" y="${Y(1)-0}" width="1680" height="1100" fill="#0e2a17"/>`;
+  for(let i=0;i<14;i++){const z0=i/14,z1=(i+1)/14;sv+=`<polygon points="${X(-1.25,z0)},${Y(z0)} ${X(1.25,z0)},${Y(z0)} ${X(1.25,z1)},${Y(z1)} ${X(-1.25,z1)},${Y(z1)}" fill="${i%2?'#1f6b34':'#2a7f3f'}"/>`}
+  const L=(pts)=>`<polyline points="${pts.map(([u,z])=>X(u,z)+','+Y(z)).join(' ')}" fill="none" stroke="rgba(255,255,255,.88)" stroke-width="5"/>`;
+  sv+=L([[-1,.04],[-1,1],[1,1],[1,.04]]);sv+=L([[-1,.42],[1,.42]]);
+  let cc=[];for(let i=0;i<=40;i++){const an=i/40*Math.PI*2;cc.push([Math.cos(an)*.2,.42+Math.sin(an)*.09])}sv+=L(cc);
+  sv+=L([[-.42,1],[-.42,.84],[.42,.84],[.42,1]]);sv+=L([[-.18,1],[-.18,.95],[.18,.95],[.18,1]]);
+  sv+=`</svg>`;const G=h('div','L',sv,'left:0;top:0;width:1080px;height:1920px');W.append(G);
+  // far goal + net
+  const gx=X(-.11,1),gw=X(.11,1)-gx,gy=Y(1);W.append(h('div','L','',`left:${gx}px;top:${gy-52}px;width:${gw}px;height:52px;border:5px solid #f8fafc;border-bottom:0;box-sizing:border-box;background:repeating-linear-gradient(45deg,rgba(255,255,255,.22) 0 2px,transparent 2px 8px),repeating-linear-gradient(-45deg,rgba(255,255,255,.22) 0 2px,transparent 2px 8px)`));
+  // chain-link fence along the far side
+  W.append(h('div','L','',`left:-100px;top:${gy-112}px;width:1280px;height:112px;opacity:.5;background:repeating-linear-gradient(60deg,rgba(200,210,230,.35) 0 2px,transparent 2px 22px),repeating-linear-gradient(-60deg,rgba(200,210,230,.35) 0 2px,transparent 2px 22px);border-top:5px solid rgba(160,170,190,.6)`));
+  // headlights passing behind the fence
+  s._cars=(s.cars||[]).map(()=>{const c=h('div','L','<i style="position:absolute;left:0;top:0;width:22px;height:14px;border-radius:50%;background:#fffbe6;box-shadow:0 0 30px 10px rgba(255,245,200,.8)"></i><i style="position:absolute;left:44px;top:0;width:22px;height:14px;border-radius:50%;background:#fffbe6;box-shadow:0 0 30px 10px rgba(255,245,200,.8)"></i>',`left:-200px;top:${gy-60}px;width:70px;height:16px`);W.append(c);return c});
+  // floodlight towers: [x foot, lamp y, height scale]
+  const TW=[[150,380,1],[350,560,.62],[730,560,.62],[930,380,1]];s._T=[];
+  const cones=h('div','L','','left:0;top:0;width:1080px;height:1920px;mix-blend-mode:screen');
+  TW.forEach(([x,ly,sc],i)=>{const foot=i==0||i==3?1000:880;
+    W.append(h('div','L','',`left:${x-7*sc}px;top:${ly}px;width:${14*sc}px;height:${foot-ly}px;background:linear-gradient(90deg,#1b2333,#3a465c,#1b2333)`));
+    let bulbs='';for(let r=0;r<3;r++)for(let c=0;c<4;c++)bulbs+=`<i style="position:absolute;left:${8+c*30}px;top:${8+r*26}px;width:24px;height:20px;border-radius:4px;background:#fff"></i>`;
+    const lamp=h('div','L',bulbs,`left:${x-64}px;top:${ly-80}px;width:128px;height:90px;background:#1f2937;border-radius:6px;transform:scale(${sc}) rotate(${i<2?6:-6}deg);transform-origin:50% 100%`);W.append(lamp);
+    const glow=h('div','L','',`left:${x-170*sc}px;top:${ly-150*sc}px;width:${340*sc}px;height:${260*sc}px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,240,.9),rgba(220,235,255,.25) 40%,transparent 70%);mix-blend-mode:screen`);W.append(glow);
+    const tx=i<2?x+260:x-260;const cone=h('div','L','',`left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(225,235,255,.34),rgba(225,235,255,.05) 85%);clip-path:polygon(${x-30}px ${ly-30}px,${x+30}px ${ly-30}px,${tx+(i<2?320:120)}px 1500px,${tx-(i<2?120:320)}px 1500px)`);cones.append(cone);
+    s._T.push({lamp,glow,cone,bulbs:[...lamp.children]})});
+  W.append(cones);
+  // drizzle in the beams
+  const rn=h('div','L','','left:0;top:0;width:1080px;height:1920px;mix-blend-mode:screen');let rs='';const RN=Math.round(90*(s.rain!=null?s.rain:1));for(let i=0;i<RN;i++)rs+=`<i style="position:absolute;width:2px;height:${30+rnd(i+300)*30}px;background:linear-gradient(180deg,transparent,rgba(230,240,255,.75));transform:rotate(12deg)"></i>`;rn.innerHTML=rs;W.append(rn);s._rn=[...rn.children];
+  // darkness that grows as lights go off
+  const dk=h('div','L','','left:-200px;top:-200px;width:1480px;height:2320px;background:#02040a;opacity:0');W.append(dk);s._dk=dk;
+  // the dugout (foreground): perspex shelter + bench + bag/ball/bottle
+  const D=h('div','L','','left:120px;top:1040px;width:860px;height:400px');
+  D.append(h('div','L','','left:0;top:0;width:860px;height:300px;border-radius:120px 120px 0 0;background:linear-gradient(180deg,rgba(180,210,255,.22),rgba(180,210,255,.06));border:6px solid rgba(220,230,250,.5);border-bottom:0;box-sizing:border-box'));
+  D.append(h('div','L','','left:60px;top:40px;width:180px;height:120px;border-radius:60px 0 0 0;background:linear-gradient(135deg,rgba(255,255,255,.35),transparent 60%)'));
+  D.append(h('div','L','','left:30px;top:250px;width:800px;height:34px;border-radius:8px;background:linear-gradient(180deg,#2563eb,#1e3a8a);box-shadow:0 14px 20px rgba(0,0,0,.5)'));
+  for(let i=0;i<8;i++)D.append(h('div','L','',`left:${44+i*98}px;top:200px;width:84px;height:56px;border-radius:14px 14px 4px 4px;background:linear-gradient(180deg,#3b82f6,#1d4ed8);box-shadow:inset 0 -6px 0 rgba(0,0,0,.25)`));
+  D.append(h('div','L','','left:80px;top:284px;width:14px;height:90px;background:#475569'));D.append(h('div','L','','left:766px;top:284px;width:14px;height:90px;background:#475569'));
+  const bc=s.bag||'#a21caf';
+  const bag=h('div','L',`<div style="position:absolute;left:0;top:30px;width:150px;height:170px;border-radius:44px 44px 22px 22px;background:linear-gradient(160deg,${bc},#4a044e);box-shadow:inset -14px -10px 0 rgba(0,0,0,.18),0 18px 24px rgba(0,0,0,.5)"></div><div style="position:absolute;left:28px;top:110px;width:94px;height:64px;border-radius:16px;background:rgba(0,0,0,.18);border:3px solid rgba(255,255,255,.25)"></div><div style="position:absolute;left:44px;top:6px;width:62px;height:44px;border:9px solid #3b0764;border-bottom:0;border-radius:30px 30px 0 0;box-sizing:border-box"></div><div style="position:absolute;left:56px;top:96px;width:38px;height:6px;border-radius:3px;background:#e9d5ff"></div><div class="kr" style="position:absolute;left:118px;top:120px;transform-origin:50% 0"><i style="display:block;width:4px;height:30px;margin-left:16px;background:#cbd5e1"></i><b style="display:block;font-size:40px;line-height:1">⭐</b></div>`,'left:300px;top:58px;width:170px;height:200px');D.append(bag);s._bag=bag;s._kr=bag.querySelector('.kr');
+  const ball=h('div','L','<div style="width:110px;height:110px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 30%,#d1d5db 70%,#6b7280);box-shadow:0 14px 18px rgba(0,0,0,.5);position:relative;overflow:hidden"><i style="position:absolute;left:38px;top:36px;width:34px;height:32px;background:#111827;clip-path:polygon(50% 0,100% 38%,82% 100%,18% 100%,0 38%)"></i><i style="position:absolute;left:-6px;top:72px;width:26px;height:26px;background:#111827;clip-path:polygon(50% 0,100% 38%,82% 100%,18% 100%,0 38%)"></i><i style="position:absolute;left:84px;top:6px;width:26px;height:26px;background:#111827;clip-path:polygon(50% 0,100% 38%,82% 100%,18% 100%,0 38%)"></i></div>','left:520px;top:270px;width:110px;height:110px');D.append(ball);s._ball=ball;
+  const bot=h('div','L','<div style="width:46px;height:110px;border-radius:12px 12px 8px 8px;background:linear-gradient(90deg,#f472b6,#fbcfe8 45%,#db2777);box-shadow:0 10px 14px rgba(0,0,0,.4)"></div><div style="position:absolute;left:10px;top:-18px;width:26px;height:22px;border-radius:5px;background:#831843"></div>','left:500px;top:140px;width:46px;height:110px');D.append(bot);s._bot=bot;
+  if(s.empty){bag.style.display='none';ball.style.display='none';bot.style.display='none'}
+  W.append(h('div','L','','left:-200px;top:1400px;width:1480px;height:700px;background:linear-gradient(180deg,#0f2c18,#06120a)'));W.append(D);s._D=D;
+  W.append(h('div','L','','left:120px;top:1390px;width:860px;height:40px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.6),transparent)'));
+  e.append(h('div','vig'));
+  e.append(h('div','L','',`left:0;right:0;top:${(s.capY||520)-90}px;height:330px;background:radial-gradient(80% 50% at 50% 50%,rgba(2,4,12,.62),transparent 80%)`));
+  if(s.time)e.append(h('div','stamp','<div class="k">'+(s.k||'')+'</div><div class="tm">'+s.time+'</div>'));
+  if(s.offAt||s.lab){const ct=h('div','L',`<div style="font:700 22px JetBrains Mono;letter-spacing:.16em;color:#cbd5e1">${s.lab||'LIGHTS ON'}</div><div style="display:flex;gap:10px;margin-top:12px"></div>`,'right:180px;top:332px;text-align:right');s._ct=ct;s._dots=[];for(let i=0;i<4;i++){const d=h('i','','', 'display:block;width:34px;height:34px;border-radius:50%;background:#fde68a;box-shadow:0 0 18px rgba(253,230,138,.9)');ct.children[1].append(d);s._dots.push(d)}e.append(ct)}
+  if(s.notif){const n=s.notif;const nb=h('div','L',`<div style="display:flex;gap:18px;align-items:center"><div style="width:64px;height:64px;border-radius:16px;background:#25d366;display:grid;place-items:center;font-size:38px">💬</div><div style="flex:1;min-width:0"><div style="display:flex;justify-content:space-between;font:700 24px Inter;color:#e2e8f0"><span>${n.app||'WhatsApp'}</span><span style="font:600 22px Inter;color:#94a3b8">${n.tm||'now'}</span></div><div style="font:800 32px Inter;color:#fff;margin-top:4px">${n.who||'Coach'}</div><div style="font:500 30px/1.3 Inter;color:#e2e8f0;margin-top:2px">${n.text||''}</div></div></div>`,`left:150px;top:${n.y||690}px;width:780px;box-sizing:border-box;padding:24px 26px;border-radius:30px;background:rgba(30,41,59,.72);backdrop-filter:blur(14px);border:1.5px solid rgba(255,255,255,.18);box-shadow:0 30px 60px rgba(0,0,0,.5)`);e.append(nb);s._nb=nb}
+  if(s.tag){const tg=h('div','tag',s.tag);if(s.tagCol){tg.style.background=s.tagCol;tg.style.boxShadow='0 10px 30px rgba(0,0,0,.35)'}tg.style.top=(s.tagY!=null?s.tagY:1180)+'px';if(s.tagX!=null){tg.style.right='auto';tg.style.left=s.tagX+'px'}e.append(tg);s._tag=tg}},
  windscreen(s,e){// 2026-12-13 20:00 STORY 2: YOUR CAR from the kerb: windscreen in 3D on a city street (skyline with lit windows, street lamp, NO PARKING / STREET CLEANING sign, a street sweeper that drives past with an amber beacon), parking-fine ticket tucked under the wiper that flutters. mode day (blue hour, frost) | night (sodium lamp, sign lit) | clear (sunny, no ticket). ticket {amt,what,when}, sign {l1,big,l2}, col (car), frost, sweep (0/1), swAt, swDur, tkAt, tag/tagAt/tagX/tagY/tagCol
   const md=s.mode||'day';const a=h('div','atm');
   a.style.background=md=='night'?'linear-gradient(180deg,#040817 0%,#0b1533 40%,#1d1f3d 66%,#2c2433)':md=='clear'?'linear-gradient(180deg,#4f86c6 0%,#9cc3ea 42%,#ffe0b5 70%,#f4c896)':'linear-gradient(180deg,#14234a 0%,#34558c 38%,#b88e95 64%,#f0b98d)';e.append(a);s._a=a;
@@ -681,6 +745,19 @@ const U={
    s._hc.style.transform=`translate(-50%,-50%) translate3d(${x}px,${y}px,${z}px) rotate(${(1-pin)*-8+ps*-10}deg) scale(${1+.04*Math.sin(t*3)*(1-ps)})`;s._hc.style.opacity=r<ha?0:1-ps*.7;s._hc.style.filter=ps>0?`blur(${(ps*7).toFixed(1)}px) saturate(${1-ps*.7})`:'none'}
   if(s.count){const c=s.count;s._ct.children[1].textContent=Math.round(lerp(c[0],c[1],k)).toLocaleString('en-US')}
   s._ct.style.opacity=C(r/.3);if(s._tag){const q=C((r-(s.tagAt||2.6))/.25);s._tag.style.opacity=q;s._tag.style.transform=`rotate(-4deg) scale(${1.6-.6*back(q)})`}},
+ pitch(s,r,t){const D=s.t1-s.t0,k=eio(r/Math.max(D,2.5));const a=s.ang||[-6,3,2,1];const f=s.focus?eio(C((r-(s.focusAt||0))/1.4)):0;const fo=s.focus||[0,0];
+  s._W.style.transform=`translate(${(s.dx||0)+f*fo[0]}px,${(s.dy||0)+f*fo[1]}px) translateZ(${(s.z||-80)+k*(s.push||200)}px) rotateY(${lerp(a[0],a[2],k)}deg) rotateX(${lerp(a[1],a[3],k)}deg) rotateZ(${lerp((s.roll||[-1.2,0])[0],(s.roll||[-1.2,0])[1],k)}deg)`;
+  const off=s.offAt||[];let on=0;
+  s._T.forEach((T,i)=>{const at=off[i]==null?99:off[i];let lv=1;if(r>=at){const q=r-at;lv=q<.08?0:q<.16?1:q<.22?0:q<.28?.7:0}else if(at-r<.5&&at<90)lv=.85+.15*Math.sin(r*90);
+   if(lv>.5)on++;T.glow.style.opacity=lv;T.cone.style.opacity=lv;T.bulbs.forEach(b=>{b.style.background=lv>.5?'#fff':'#374151';b.style.boxShadow=lv>.5?'0 0 16px #fff':'none'})});
+  const N=s._T.length;s._dk.style.opacity=((N-on)/N*.72).toFixed(3);
+  if(s._dots)s._dots.forEach((d,i)=>{const lit=i<on;d.style.background=lit?'#fde68a':'#334155';d.style.boxShadow=lit?'0 0 18px rgba(253,230,138,.9)':'none'});
+  if(s._ct){s._ct.style.opacity=C(r/.3);if(on<=1){s._ct.children[0].style.color='#fda4af'}}
+  s._rn.forEach((d,i)=>{const sp=900+rnd(i+11)*500;const x=(rnd(i+40)*1300-100+r*60)%1200;const y=((rnd(i+70)*1700+r*sp)%1500)+200;d.style.transform=`translate(${x}px,${y}px) rotate(12deg)`;d.style.opacity=on/N*.9});
+  if(s._kr)s._kr.style.transform=`rotate(${Math.sin(t*2.2)*10}deg)`;
+  (s.cars||[]).forEach((c0,i)=>{const q=C((r-c0)/2.6);s._cars[i].style.left=lerp(-200,1250,q)+'px';s._cars[i].style.opacity=q>0&&q<1?1:0});
+  if(s._nb){const n=s.notif;const q=C((r-(n.at||.8))/.4);s._nb.style.opacity=q;s._nb.style.transform=`translateY(${(1-eo(q))*-160}px) translateX(${q>0&&q<1?Math.sin(r*70)*6:0}px)`}
+  if(s._tag){const q=C((r-(s.tagAt||2.4))/.25);s._tag.style.opacity=q;s._tag.style.transform=`rotate(-4deg) scale(${1.6-.6*back(q)})`}},
  windscreen(s,r,t){const D=s.t1-s.t0,k=eio(r/Math.max(D,2.5));const a=s.ang||[-9,7,-2,3];
   s._car.style.transform=`translate(${s.dx||0}px,${s.dy||0}px) translateZ(${(s.z||-60)+k*(s.push||170)}px) rotateY(${lerp(a[0],a[2],k)}deg) rotateX(${lerp(a[1],a[3],k)}deg) rotateZ(${lerp((s.roll||[-1.5,0])[0],(s.roll||[-1.5,0])[1],k)}deg)`;
   s._sk.style.transform=`translateX(${lerp(40,-60,k)}px) scale(${1.03+k*.05})`;s._sg.style.transform=`translateX(${lerp(20,-70,k)}px) scale(${s.signS||1})`;dustUp(s._d,t);
