@@ -1,0 +1,288 @@
+{
+ "cover": {
+  "k": "PSYCHOLOGY · 1991",
+  "h": "Couples split one memory. <em>Christmas dinner</em> fell through the gap.",
+  "size": 92,
+  "y": 300,
+  "t": 0.35
+ },
+ "caps": {},
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.2,
+   "kind": "heads",
+   "cap": 0,
+   "k": "PSYCHOLOGY · TRANSACTIVE MEMORY",
+   "h": "Couples split <em>one</em> memory.",
+   "hAt": 0.55,
+   "hSize": 78,
+   "items": [
+    {
+     "t": "🎂 Birthdays",
+     "s": 0,
+     "at": -1
+    },
+    {
+     "t": "📶 Wi-Fi password",
+     "s": 1,
+     "at": -1
+    }
+   ],
+   "gap": {
+    "t": "🎄 Book Christmas dinner",
+    "at": -1,
+    "fallAt": 2.75
+   },
+   "tag": "NOT BOOKED",
+   "tagAt": 3.25,
+   "tagY": 1440,
+   "tagX": 330,
+   "cam": [
+    12,
+    -16,
+    5,
+    6
+   ],
+   "push": 170,
+   "pan": [
+    0,
+    40,
+    0,
+    -10
+   ],
+   "top": 720
+  },
+  {
+   "at": "h2",
+   "dt": -0.15,
+   "kind": "heads",
+   "k": "AT YOURS",
+   "h": "Sam: passwords. <em>You: birthdays.</em>",
+   "cap": 0,
+   "items": [
+    {
+     "t": "📶 Wi-Fi password",
+     "s": 1,
+     "at": 0.15
+    },
+    {
+     "t": "🎂 Birthdays",
+     "s": 0,
+     "at": 1.55
+    },
+    {
+     "t": "🚗 Car service",
+     "s": 1,
+     "at": 2.25
+    },
+    {
+     "t": "👟 Kids' shoe sizes",
+     "s": 0,
+     "at": 2.75
+    }
+   ],
+   "cam": [
+    -4,
+    14,
+    2,
+    -8
+   ],
+   "push": 120,
+   "pan": [
+    30,
+    0,
+    -30,
+    20
+   ],
+   "top": 720
+  },
+  {
+   "at": "h3",
+   "dt": -0.15,
+   "kind": "stat",
+   "cap": 0,
+   "atm": "violet",
+   "k": "A 1991 STUDY · 59 DATING COUPLES",
+   "big": "+14%",
+   "sub": "more remembered<br>by couples who split it<br>their own way than<br>by two strangers",
+   "src": "Wegner, Erber & Raymond · 1991",
+   "srcAt": 1.0,
+   "bigSize": 300,
+   "y": 440
+  },
+  {
+   "at": "h4",
+   "dt": -0.15,
+   "kind": "heads",
+   "cap": 0,
+   "k": "THE WEEK BEFORE CHRISTMAS",
+   "h": "Christmas dinner: <em>nobody's job.</em>",
+   "items": [
+    {
+     "t": "🎂 Birthdays",
+     "s": 0,
+     "at": -1
+    },
+    {
+     "t": "👟 Kids' shoe sizes",
+     "s": 0,
+     "at": -1
+    },
+    {
+     "t": "📶 Wi-Fi password",
+     "s": 1,
+     "at": -1
+    },
+    {
+     "t": "🚗 Car service",
+     "s": 1,
+     "at": -1
+    }
+   ],
+   "gap": {
+    "t": "🎄 Book Christmas dinner",
+    "at": 0.15,
+    "fallAt": 3.0
+   },
+   "say": [
+    {
+     "s": 0,
+     "t": "Sam booked it 🙂",
+     "at": 1.0,
+     "y": -115
+    },
+    {
+     "s": 1,
+     "t": "You booked it 🙂",
+     "at": 2.1,
+     "y": -115
+    }
+   ],
+   "tag": "FULLY BOOKED",
+   "tagAt": 3.45,
+   "tagY": 1440,
+   "tagX": 310,
+   "cam": [
+    4,
+    12,
+    8,
+    -6
+   ],
+   "push": 140,
+   "zoomAt": 2.4,
+   "zoomK": 0.08,
+   "top": 720
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "21:12",
+   "day": "MONDAY",
+   "ang": [
+    -26,
+    12,
+    -12,
+    8
+   ],
+   "scroll": 860,
+   "head": {
+    "k": "SO TEXT ONCE",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Remind me and Sam on Tuesday at 10:00: book Christmas dinner for 6 🎄",
+     "at": 0.9,
+     "tm": "21:12"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Tue 15 Dec · 10:00 → you + Sam 🎄<br>I've asked Sam to tap Accept once.",
+     "at": 2.7,
+     "tm": "21:12"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.15,
+   "kind": "heads",
+   "cap": 0,
+   "atm": "studio",
+   "k": "TUESDAY 15 DEC · 10:00",
+   "h": "Both phones. <em>Ping.</em>",
+   "items": [
+    {
+     "t": "🎂 Birthdays",
+     "s": 0,
+     "at": -1
+    },
+    {
+     "t": "👟 Kids' shoe sizes",
+     "s": 0,
+     "at": -1
+    },
+    {
+     "t": "📶 Wi-Fi password",
+     "s": 1,
+     "at": -1
+    },
+    {
+     "t": "🚗 Car service",
+     "s": 1,
+     "at": -1
+    }
+   ],
+   "gap": {
+    "t": "🎄 Book Christmas dinner",
+    "at": -1,
+    "catchAt": 1.3,
+    "ok": "✓ Booked for 6",
+    "noQ": 1
+   },
+   "pings": [
+    {
+     "s": 0,
+     "k": "MEMOPAI · 10:00",
+     "t": "🎄 Book Christmas dinner for 6",
+     "at": 0.35,
+     "y": -150
+    },
+    {
+     "s": 1,
+     "k": "MEMOPAI · 10:00",
+     "t": "🎄 Book Christmas dinner for 6",
+     "at": 0.55,
+     "y": -40
+    }
+   ],
+   "tag": "BOOKED ✓",
+   "tagAt": 2.9,
+   "tagCol": "#16a34a",
+   "tagY": 1440,
+   "tagX": 360,
+   "cam": [
+    6,
+    -10,
+    2,
+    8
+   ],
+   "push": 150,
+   "top": 720
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}

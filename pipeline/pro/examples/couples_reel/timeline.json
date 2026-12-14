@@ -1,0 +1,54 @@
+{
+ "total": 33.18,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.359,
+   "text": "Psychologists say couples split one memory. Christmas dinner just fell through the gap.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.559,
+   "t1": 8.072,
+   "text": "At yours, Sam keeps the Wi-Fi password. You keep the birthdays.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.272,
+   "t1": 14.299,
+   "text": "It works: in a 1991 study, couples who split it their own way remembered more than strangers.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 14.499,
+   "t1": 18.584,
+   "text": "Until a job lands in the middle. You thought Sam booked dinner. Sam thought you did.",
+   "tag": "h4",
+   "voice": "her"
+  },
+  {
+   "t0": 18.834,
+   "t1": 23.999,
+   "text": "So text Memopai, your reminder in WhatsApp. It pings you both. Sam taps Accept once.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 24.199,
+   "t1": 28.41,
+   "text": "Tuesday, 10:00. Both phones ping. Sam books a table for six.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 28.71,
+   "t1": 31.58,
+   "text": "Share the memory, not the blame. Text Memopai.",
+   "tag": "cta",
+   "voice": "her_w"
+  }
+ ]
+}

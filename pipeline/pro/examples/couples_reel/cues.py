@@ -1,0 +1,12 @@
+beat(0,DUR,turn=T('s1'),seed=1814,key=54)
+def pop(t,g=.3): add(sfx,tone(990,.14,.05,(1,2))*.5,t,g);add(sfx,tone(1480,.1,.03)*.3,t,g)
+def popme(t,g=.25): add(sfx,tone(660,.16,.06,(1,2))*.5,t,g)
+A=T('h1')-.2; add(sfx,whoosh(.6),A+2.75,.35); add(sfx,impact(.5),A+3.25,.25)
+B=T('h2')-.15
+for d in (.15,1.55,2.25,2.75): pop(B+d+.6,.2)
+add(sfx,whoosh(.45),T('h3')-.2,.3)
+D=T('h4')-.15; popme(D+1.0); popme(D+2.1); add(sfx,whoosh(.6),D+3.0,.35); add(sfx,impact(.5),D+3.45,.25)
+add(sfx,whoosh(.5),T('s1')-.25,.3)
+E=T('s1')-.2; popme(E+.9); pop(E+2.7); chime(E+2.75)
+F=T('s2')-.15; buzz(F+.35,.3); buzz(F+.55,.3); chime(F+.6); sparkle(F+1.8); chime(F+2.9)
+add(sfx,whoosh(.6),T('cta')-.4,.3); chime(T('cta'))
