@@ -7,6 +7,21 @@ body.feed,body.feed .stage{height:1350px}
 .foot{position:absolute;left:0;right:0;bottom:var(--fb,330px);display:flex;flex-direction:column;align-items:center;gap:30px}
 body.feed .foot{--fb:90px}
 .top{margin-top:var(--tt,250px)} body.feed .top{--tt:110px}
+/* pills: day-by-day tablet organiser, problem -> text -> result (2026-12-15) */
+.t-pills{background:radial-gradient(900px 700px at 50% 22%,#fff6ea,#f6d9c6 75%)}
+.plb{width:820px;border-radius:44px;padding:24px;box-sizing:border-box;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;background:linear-gradient(150deg,#fff,#dbe9e9);box-shadow:0 6px 0 #b9d0d0,0 16px 0 #96b4b6,0 60px 80px rgba(90,40,10,.35)}
+.plc{position:relative;height:150px;border-radius:24px;background:linear-gradient(170deg,#c3d9d9,#e7f2f1 70%);box-shadow:inset 0 10px 18px rgba(20,60,66,.3)}
+.plc:after{content:'';position:absolute;inset:0;border-radius:24px;border:2px solid #fff;background:linear-gradient(155deg,rgba(255,255,255,.6),rgba(90,185,190,.22) 40%)}
+.plc b{position:absolute;left:16px;top:12px;font:800 22px 'Inter Display';color:#0c4a50;letter-spacing:.05em;z-index:2}.plc u{position:absolute;right:16px;top:8px;font:900 40px/1 'Inter Display';color:#0c4a50;text-decoration:none;z-index:2}
+.plc i{position:absolute;left:50%;top:80px;width:96px;height:40px;margin-left:-48px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.65) 4%,transparent 38%,rgba(0,0,0,.22)),linear-gradient(90deg,#e11d48 50%,#fffaf2 50%);box-shadow:0 8px 10px rgba(20,40,44,.35)}
+.plc.x{outline:8px solid #e11d48;z-index:3}.plc.x s{position:absolute;left:0;right:0;top:78px;text-align:center;font:900 34px 'Inter Display';color:#e11d48;text-decoration:none;z-index:3}
+.stp{display:flex;gap:26px;align-items:center;width:840px}.stp>em{flex:none;width:76px;height:76px;border-radius:50%;background:var(--ink);color:#fff;font:900 42px/76px 'Inter Display';text-align:center;font-style:normal}
+/* trio: What is Memopai in three numbered cards (2026-12-15) */
+.t-trio{background:radial-gradient(900px 800px at 20% 8%,#e4fff1,transparent 70%),linear-gradient(180deg,#d3f5e6,#b9e6e8)}
+.trc{position:relative;width:840px;border-radius:44px;background:#fff;box-shadow:0 36px 70px rgba(10,80,70,.18);padding:34px 40px 36px 130px;box-sizing:border-box}
+.trc>em{position:absolute;left:30px;top:34px;width:74px;height:74px;border-radius:50%;background:#ffd43b;color:var(--ink);font:900 42px/74px 'Inter Display';text-align:center;font-style:normal}
+.trc h5{margin:8px 0 22px;font:800 52px/1 'Inter Display',var(--emoji);letter-spacing:-.04em}
+.trc .mb{background:var(--wa-bubble);border-radius:26px 26px 6px 26px;padding:20px 26px;font:600 37px/1.25 Inter,var(--emoji)}
 /* search */
 .t-search{background:linear-gradient(180deg,#eef1ff 0%,#f7f7fc 60%,#fbfbfd 100%)}
 .search{width:880px;overflow:hidden}
@@ -160,6 +175,17 @@ accept:d=>{const big=H>1400;return `<div class="pad" style="text-align:center;ma
  <div class="pfix" style="margin:${big?50:56}px auto 0;width:820px"><div class="me">${d.m1}</div><div class="ok"><div class="mascot"></div>${d.m2||'Got it! ✅'}</div></div>
  <div class="ngk" style="margin-top:${big?60:64}px;text-align:center;color:#c9b6ff">${d.k2||'HIS PHONE 👇'}</div>
  <div class="acc" style="margin:${big?24:24}px auto 0"><div class="ah"><div class="mascot"></div><div><b>Memopai</b><span>Reminder request</span></div></div><div class="ab">${d.txt||'Hi Leo 👋 Your mum asked me to remind you:'}<div class="rem">${d.rem||'🐕 Walk the dog · every day · 17:00'}</div></div><div class="btn">${d.btn||'✓ Accepted'}</div></div>${d.after?`<div style="text-align:center"><div class="ngchip" style="margin-top:${big?50:40}px;font-size:34px;background:rgba(0,168,132,.18);border-color:#00a884">${d.after}</div></div>`:''}${d.nocta?'':CTA()}`},
+pills:d=>{const D0=[['TUE',15],['WED',16],['THU',17],['FRI',18],['SAT',19],['SUN',20],['MON',21],['TUE',22],['WED',23],['THU',24],['FRI',25],['SAT',26]];const f=d.full||10;
+ return `<div class="pad" style="text-align:center;margin-top:${H>1400?255:70}px"><div class="disp" style="font-size:112px;letter-spacing:-.05em">${d.h1}</div></div>
+ <div class="plb" style="margin-top:56px;transform:rotate(-2deg)">${D0.map((q,i)=>`<div class="plc${i<f?'':' x'}"><b>${q[0]}</b><u>${q[1]}</u>${i<f?'<i></i>':'<s>EMPTY</s>'}</div>`).join('')}</div>
+ <div class="stp" style="margin-top:84px"><em>1</em><div class="pfix" style="align-items:flex-start;width:auto"><div class="ngk" style="font-size:26px;letter-spacing:.1em">TEXT MEMOPAI, YOUR REMINDER IN WHATSAPP</div><div class="me" style="box-shadow:0 16px 34px rgba(90,40,10,.2)">${d.m1}</div></div></div>
+ <div class="stp" style="margin-top:30px"><em>2</em><div class="notif" style="flex:1;box-sizing:border-box;padding:20px 26px"><div class="ic"><i></i></div><div><div class="who" style="margin-top:2px">${d.nt||'17:00 · Memopai'}</div><div class="msg">${d.nm}</div></div></div></div>
+ <div class="stp" style="margin-top:30px"><em style="background:#16a34a">✓</em><div class="disp" style="font-size:56px;letter-spacing:-.04em">${d.res}</div></div>${d.nocta?`<div class="foot" style="--fb:236px"><div class="url">memopai.com · €3.99/mo</div></div>`:CTA()}`},
+trio:d=>`<div class="pad" style="text-align:center;margin-top:${H>1400?262:70}px"><div class="disp" style="font-size:116px;letter-spacing:-.055em">${d.h1||'What is Memopai?'}</div><div style="font:600 44px Inter;margin-top:22px;color:var(--ink2)">${d.sub||'Your reminder friend in WhatsApp'}</div></div>
+ <div class="trc" style="margin-top:50px"><em>1</em><h5>${d.s1||'You text it 💬'}</h5><div class="mb">${d.m1}</div></div>
+ <div class="trc" style="margin-top:28px"><em>2</em><h5>${d.s2||'It pings ⏰'}</h5><div class="notif" style="padding:20px 24px;background:#eef4f3;box-shadow:none;border-radius:28px"><div class="ic"><i></i></div><div><div class="who" style="margin-top:2px">${d.nt}</div><div class="msg">${d.nm}</div></div></div></div>
+ <div class="trc" style="margin-top:28px;background:#0f3b32;color:#fff"><em style="background:#25d366">3</em><h5 style="margin-bottom:8px">${d.s3||'Done ✅'}</h5><div style="font:600 38px/1.25 Inter,var(--emoji);opacity:.85">${d.r3}</div></div>
+ <div class="mascot" style="position:absolute;right:70px;top:${d.my||768}px;width:170px;height:158px;transform:rotate(10deg)"></div>${CTA({cls:'wa'})}`,
 search:d=>`<div class="top pad" style="text-align:center"><div class="disp" style="font-size:${H>1400?104:92}px;white-space:nowrap">${d.h1||'Everyone googles it.'}<br><span class="hl">${d.h2||'Few fix it.'}</span></div></div>
  <div class="card search" style="margin-top:${H>1400?90:50}px"><div class="q"><span style="font-size:46px">🔍</span>${d.q||'how do I remember'}<b></b></div>
  ${(d.sugg||['to text mum I’m home','to pay the bills','the parking','the dentist on Thursday','my lunch in the fridge']).slice(0,H>1400?5:3).map(s=>`<div class="s"><span style="font-size:30px;opacity:.5">🔍</span><span>${d.q||'how do I remember'} <em>${s}</em></span></div>`).join('')}</div>

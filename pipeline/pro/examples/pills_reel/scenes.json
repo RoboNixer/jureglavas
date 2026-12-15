@@ -1,0 +1,425 @@
+{
+ "cover": {
+  "k": "TUESDAY 15 DECEMBER",
+  "h": "Grandad’s tablets run out on <em>Christmas Eve.</em>",
+  "size": 84,
+  "y": 290,
+  "t": 2.9
+ },
+ "caps": {},
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.2,
+   "kind": "pillbox",
+   "cap": 0,
+   "cut": 0,
+   "days": [
+    [
+     "TUE",
+     "15"
+    ],
+    [
+     "WED",
+     "16"
+    ],
+    [
+     "THU",
+     "17"
+    ],
+    [
+     "FRI",
+     "18"
+    ],
+    [
+     "SAT",
+     "19"
+    ],
+    [
+     "SUN",
+     "20"
+    ],
+    [
+     "MON",
+     "21"
+    ],
+    [
+     "TUE",
+     "22"
+    ],
+    [
+     "WED",
+     "23"
+    ],
+    [
+     "THU",
+     "24",
+     "🎄"
+    ],
+    [
+     "FRI",
+     "25",
+     "🎁"
+    ],
+    [
+     "SAT",
+     "26"
+    ]
+   ],
+   "full": [
+    0,
+    10
+   ],
+   "countAt": 0.35,
+   "gap": 0.2,
+   "empty": [
+    10,
+    11
+   ],
+   "emAt": -1,
+   "k": "TUESDAY 15 DECEMBER",
+   "n": [
+    10,
+    10
+   ],
+   "nSuf": " left",
+   "q": "💊 Grandad’s tablets · one a day",
+   "ang": [
+    34,
+    -7,
+    20,
+    1
+   ],
+   "focus": [
+    600,
+    550,
+    3.0,
+    1.15
+   ],
+   "dx": -28,
+   "tag": "CHRISTMAS DAY: 0",
+   "tagAt": 3.7,
+   "tagY": 1470
+  },
+  {
+   "at": "h2",
+   "dt": -0.12,
+   "kind": "shopdoor",
+   "cap": 0,
+   "name": "PHARMACY",
+   "cross": 1,
+   "k": "THIS CHRISTMAS",
+   "time": "",
+   "title": "Christmas hours 🎄",
+   "hours": [
+    [
+     "Fri 25 Dec",
+     "CLOSED",
+     1,
+     0.35
+    ],
+    [
+     "Sat 26 Dec",
+     "CLOSED",
+     1,
+     0.7
+    ],
+    [
+     "Sun 27 Dec",
+     "CLOSED",
+     1,
+     1.05
+    ]
+   ],
+   "hang": "CLOSED"
+  },
+  {
+   "at": "h3",
+   "dt": -0.12,
+   "kind": "pillbox",
+   "cap": 0,
+   "days": [
+    [
+     "TUE",
+     "15"
+    ],
+    [
+     "WED",
+     "16"
+    ],
+    [
+     "THU",
+     "17"
+    ],
+    [
+     "FRI",
+     "18"
+    ],
+    [
+     "SAT",
+     "19"
+    ],
+    [
+     "SUN",
+     "20"
+    ],
+    [
+     "MON",
+     "21"
+    ],
+    [
+     "TUE",
+     "22"
+    ],
+    [
+     "WED",
+     "23"
+    ],
+    [
+     "THU",
+     "24",
+     "🎄"
+    ],
+    [
+     "FRI",
+     "25",
+     "🎁"
+    ],
+    [
+     "SAT",
+     "26"
+    ]
+   ],
+   "full": [
+    0,
+    10
+   ],
+   "empty": [
+    10,
+    11
+   ],
+   "emAt": -1,
+   "k": "GRANDAD SAYS",
+   "h": "“Plenty!”",
+   "nSize": 170,
+   "q": "He’s got ten.",
+   "dx": -28,
+   "ang": [
+    18,
+    4,
+    26,
+    -3
+   ],
+   "notes": [
+    {
+     "t": "Plenty left! 👍",
+     "by": "Grandad",
+     "x": 60,
+     "y": 200,
+     "r": -7,
+     "at": 0.45
+    },
+    {
+     "t": "Order tablets… later!",
+     "by": "you",
+     "col": "#ff9ecb",
+     "col2": "#ff7ab8",
+     "x": 450,
+     "y": 430,
+     "r": 6,
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "08:00",
+   "ang": [
+    -26,
+    12,
+    -12,
+    8
+   ],
+   "head": {
+    "k": "08:00 · ONE TEXT",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "At 10, remind me: order Grandad’s repeat prescription 💊",
+     "at": 1.2,
+     "tm": "08:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Today · 10:00 · 💊 Order Grandad’s repeat prescription",
+     "at": 3.7,
+     "tm": "08:00"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "10:00",
+   "ang": [
+    -12,
+    8,
+    -6,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "TUESDAY 15 DECEMBER",
+    "h": "10:00. Ping.",
+    "s": "you order it",
+    "at": 0.05
+   },
+   "notifAt": 0.55,
+   "notifY": 545,
+   "notif": [
+    "10:00",
+    "💊 Order Grandad’s repeat prescription"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "At 10, remind me: order Grandad’s repeat prescription 💊",
+     "at": -1,
+     "tm": "08:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Today · 10:00 · 💊 Order Grandad’s repeat prescription",
+     "at": -1,
+     "tm": "08:00"
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.15,
+   "kind": "pillbox",
+   "cap": 0,
+   "days": [
+    [
+     "TUE",
+     "15"
+    ],
+    [
+     "WED",
+     "16"
+    ],
+    [
+     "THU",
+     "17"
+    ],
+    [
+     "FRI",
+     "18"
+    ],
+    [
+     "SAT",
+     "19"
+    ],
+    [
+     "SUN",
+     "20"
+    ],
+    [
+     "MON",
+     "21"
+    ],
+    [
+     "TUE",
+     "22"
+    ],
+    [
+     "WED",
+     "23"
+    ],
+    [
+     "THU",
+     "24",
+     "🎄"
+    ],
+    [
+     "FRI",
+     "25",
+     "🎁"
+    ],
+    [
+     "SAT",
+     "26"
+    ]
+   ],
+   "full": [
+    0,
+    10
+   ],
+   "taken": [
+    0,
+    1,
+    2
+   ],
+   "drop": [
+    [
+     10,
+     0.35
+    ],
+    [
+     11,
+     0.75
+    ]
+   ],
+   "k": "FRIDAY 18 DECEMBER",
+   "n": [
+    7,
+    37,
+    0.35,
+    0.9
+   ],
+   "nSuf": " left",
+   "green": 1,
+   "q": "💊 New pack of 30. Sorted.",
+   "dx": -28,
+   "ang": [
+    20,
+    1,
+    30,
+    -4
+   ],
+   "tag": "PLENTY ✓",
+   "tagCol": "#16a34a",
+   "tagAt": 1.4,
+   "tagY": 1440
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}

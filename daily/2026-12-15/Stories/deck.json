@@ -1,0 +1,39 @@
+{
+ "slides": [
+  {
+   "type": "pills",
+   "size": "tall",
+   "nocta": 1,
+   "h1": "<span style=\"font-size:104px\">10 tablets left.<br><span style=\"color:#e11d48\">0 for Christmas.</span></span>",
+   "m1": "At 17:00, remind me: order Grandad’s repeat prescription 💊",
+   "nt": "17:00 · Memopai",
+   "nm": "💊 Order Grandad’s repeat prescription",
+   "res": "You order it. Christmas sorted."
+  },
+  {
+   "type": "search",
+   "size": "tall",
+   "h1": "<span style=\"font-size:90px\">Grandad says: plenty.</span>",
+   "h2": "<span style=\"font-size:90px\">The box says: two.</span>",
+   "q": "grandad says",
+   "sugg": [
+    "he’s got plenty left",
+    "he’ll order it himself",
+    "he’s fine, stop asking",
+    "he took it already"
+   ],
+   "ak": "One text to Memopai",
+   "a": "“Every 1st, remind me:<br>order his tablets 💊”<br><span style=\"font-size:40px;opacity:.85\">It pings. You order. ✅</span>"
+  },
+  {
+   "type": "trio",
+   "size": "tall",
+   "m1": "Tomorrow at 10, remind me: order Grandad’s tablets 💊",
+   "s2": "10:00. It pings ⏰",
+   "nt": "Memopai",
+   "nm": "💊 Order Grandad’s tablets",
+   "s3": "You order them ✅",
+   "r3": "Grandad’s got plenty. For real this time."
+  }
+ ]
+}
