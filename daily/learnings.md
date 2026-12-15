@@ -17,6 +17,13 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-15 13:05 (14:00 HALF-HALF run)
+Buffer, IG/TT/FB since Dec 12 17:00 UTC (python, list_posts first:100): same reads as the 12:10 run, today's reels still 0 (lag). HALF-HALF in PRO: check-in (two lock screens) 117 IG / 3.5 s, TT 374 / 2.4 s; advent (two calendars) 43 IG / 5.25 s, TT 10 / 2.5 s, FB 35. Best PRO for comparison: tiramisu 1,151 / 13.4 s, planner 378 / 7.7 s, cat cam 128 / 9.9 s. No Buffer errors.
+Series vs series: HALF-HALF is bottom-half on watch. Both PRO splits were UP/DOWN and their two halves looked alike at a glance (two phones, two red calendars), the same fault as the Dec 2 alarm split (316 views). Earlier experiment settled: 'object instead of lock screens' = 5.25 s vs 3.5 s, target 7 s MISSED; sad-kid line alone is not enough, it needs a JOKE.
+What the data says: tiramisu = the only breakout = wrong food on a family table + social embarrassment. Copy that mechanic with a new object.
+Trend check: cakes with the wrong words on them are an evergreen share genre (Publix / Walmart / Carvel cake fails on TODAY, Food Network, NBC, Daily Dot). We copy the genre, not any real cake, shop or footage.
+Test now (14:00): WRONG-NAME CAKE as a muted joke readable in frame 1, first PRO LEFT/RIGHT split with halves that differ at a glance (beige retirement cake vs green dinosaur cake), and the punchline character (Keith) called back in the spoken CTA. If IG avg watch >= 8 s at 24 h (advent 5.25 s), HALF-HALF keeps 'two funny objects side by side' and drops phones/calendars.
+
 ### Update 2026-12-15 12:10 (13:00 WHAT IS MEMOPAI run)
 Buffer, IG/TT/FB since Dec 12 14:00 UTC (python, list_posts first:100): same reads as the 11:05 run, today's reels still 0 (lag). PRO table (IG views / avg watch): CHAT STORY tiramisu 1,151 / 13.4 s, LIFE gran planner 378 / 7.7 s, STORY 2 windscreen 135 / 7.8 s, STORY Mum's TV 131 / 6.7 s, 22 cat cam 128 / 9.9 s, 08 basket 117 / 5.0 s, HALF check-in 117 / 3.5 s, FF2 couples 117 / 6.6 s, WHAT IS Leo 114 / 8.0 s, 22 tabs 114 / 3.5 s, STORY 2 pitch 112 / 8.5 s, WHAT IS year 111 / 6.1 s, CHAT snowman 109 / 6.9 s, 08 class chat 108 / 5.9 s, FF2 fridge 106 / 4.5 s, HALF advent 43 / 5.2 s, STORY map 42 / 2.1 s, FF bins 36 / 2.5 s, FF Gran scarf 15 / 3.2 s, LIFE doormat 14 / 3.5 s. Buffer: no errors.
 Series vs series: WHAT IS is mid-table for views (111 -> 114) but climbing in watch (6.1 -> 8.0 s). Most PRO reels stop at ~105-135 IG views = the seed audience; only family embarrassment (tiramisu) and Gran (planner) got past it, so a product question needs a family-table stake, not a product screen, as frame 1.
