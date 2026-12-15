@@ -1,0 +1,61 @@
+{
+ "total": 30.86,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 4.107,
+   "text": "Someone wrote 'wash me' on your car. Then your mum wrote... I agree.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.357,
+   "t1": 7.411,
+   "text": "By Friday, the neighbours are playing noughts and crosses on it.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.661,
+   "t1": 11.567,
+   "text": "You'll wash it Saturday, you said. In October. Every Saturday, you forget.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 11.917,
+   "t1": 17.593,
+   "text": "So text Memopai, your reminder friend in WhatsApp. One sentence: every Saturday at ten, wash the car.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.843,
+   "t1": 20.943,
+   "text": "Saturday, ten o'clock. Ping. You grab the sponge.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.493,
+   "t1": 23.614,
+   "text": "Turns out... your car's red.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.964,
+   "t1": 25.521,
+   "text": "Your mum's still writing on it, though.",
+   "tag": "s4",
+   "voice": "her"
+  },
+  {
+   "t0": 26.271,
+   "t1": 29.263,
+   "text": "Saying 'Saturday' again? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

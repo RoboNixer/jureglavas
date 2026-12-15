@@ -1,0 +1,571 @@
+{
+ "cover": {
+  "k": "YOUR CAR, THIS WEEK",
+  "h": "Your mum<br><em>agrees.</em>",
+  "size": 132,
+  "y": 290,
+  "t": 3.75,
+  "shade": 1,
+  "shadeCol": "18,26,46"
+ },
+ "caps": {
+  "h1": "“Wash me.” And your mum… *“I agree.”*",
+  "h2": "The neighbours play *noughts and crosses.*",
+  "h3": "“I’ll wash it Saturday.” *Every Saturday, you forget.*",
+  "s2": "10:00. Ping. *You grab the sponge.*",
+  "s3": "Turns out… *your car’s red.*",
+  "s4": "Your mum’s *still writing* on it, though."
+ },
+ "scenes": [
+  {
+   "kind": "carback",
+   "capY": 1452,
+   "cy": 985,
+   "at": "h1",
+   "dt": -0.25,
+   "cut": 0,
+   "sky": "drizzle",
+   "dirt": 1,
+   "k": "MONDAY 7 DECEMBER",
+   "time": "07:45",
+   "ang": [
+    -13,
+    3,
+    -3,
+    1
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1000,
+     1.0
+    ],
+    [
+     1.0,
+     540,
+     980,
+     1.02
+    ],
+    [
+     2.3,
+     540,
+     900,
+     1.14
+    ]
+   ],
+   "writes": [
+    {
+     "t": "WASH ME",
+     "x": 540,
+     "y": 790,
+     "fs": 118,
+     "w": 530,
+     "r": -2,
+     "at": 0.0,
+     "dur": 1.1,
+     "from": 0.45,
+     "hand": "anon"
+    }
+   ]
+  },
+  {
+   "kind": "carback",
+   "capY": 1452,
+   "cy": 985,
+   "at": "h1",
+   "dt": 1.95,
+   "sky": "sunset",
+   "dirt": 1,
+   "k": "WEDNESDAY 9 DECEMBER",
+   "time": "16:10",
+   "ang": [
+    11,
+    1,
+    2,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     1.06
+    ],
+    [
+     1.2,
+     540,
+     900,
+     1.18
+    ],
+    [
+     2.3,
+     540,
+     900,
+     1.24
+    ]
+   ],
+   "writes": [
+    {
+     "t": "WASH ME",
+     "x": 540,
+     "y": 790,
+     "fs": 118,
+     "w": 530,
+     "r": -2,
+     "at": -1,
+     "dur": 1
+    },
+    {
+     "t": "I agree. ♥ Mum",
+     "x": 540,
+     "y": 908,
+     "fs": 80,
+     "w": 500,
+     "r": -1,
+     "at": 0.42,
+     "dur": 1.05,
+     "hand": "mum"
+    }
+   ]
+  },
+  {
+   "kind": "carback",
+   "capY": 1452,
+   "cy": 1010,
+   "at": "h2",
+   "dt": -0.15,
+   "sky": "snow",
+   "dirt": 1,
+   "k": "FRIDAY 11 DECEMBER",
+   "time": "17:30",
+   "ang": [
+    -9,
+    0,
+    7,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     980,
+     1.0
+    ],
+    [
+     0.9,
+     540,
+     1040,
+     1.14
+    ],
+    [
+     3.2,
+     540,
+     1040,
+     1.2
+    ]
+   ],
+   "writes": [
+    {
+     "t": "WASH ME",
+     "x": 540,
+     "y": 790,
+     "fs": 118,
+     "w": 530,
+     "r": -2,
+     "at": -1,
+     "dur": 1
+    },
+    {
+     "t": "I agree. ♥ Mum",
+     "x": 540,
+     "y": 908,
+     "fs": 80,
+     "w": 500,
+     "r": -1,
+     "at": -1,
+     "dur": 1
+    }
+   ],
+   "paws": 0.2,
+   "game": {
+    "marks": [
+     [
+      4,
+      "X",
+      0.5
+     ],
+     [
+      0,
+      "O",
+      0.85
+     ],
+     [
+      2,
+      "X",
+      1.15
+     ],
+     [
+      8,
+      "O",
+      1.45
+     ],
+     [
+      6,
+      "X",
+      1.8
+     ]
+    ],
+    "line": [
+     2,
+     6,
+     2.2
+    ],
+    "l": "Ana 3",
+    "r": "Ivo 2"
+   }
+  },
+  {
+   "kind": "carback",
+   "capY": 1452,
+   "cy": 985,
+   "at": "h3",
+   "dt": -0.2,
+   "sky": "lapse",
+   "dirt": 1,
+   "k": "SATURDAY, 10:00",
+   "time": "10 OCT",
+   "ang": [
+    8,
+    3,
+    -6,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1000,
+     1.0
+    ],
+    [
+     2.9,
+     540,
+     1000,
+     1.06
+    ],
+    [
+     4,
+     540,
+     980,
+     1.12
+    ]
+   ],
+   "writes": [
+    {
+     "t": "WASH ME",
+     "x": 540,
+     "y": 790,
+     "fs": 118,
+     "w": 530,
+     "r": -2,
+     "at": -1,
+     "dur": 1
+    },
+    {
+     "t": "I agree. ♥ Mum",
+     "x": 540,
+     "y": 908,
+     "fs": 80,
+     "w": 500,
+     "r": -1,
+     "at": -1,
+     "dur": 1
+    }
+   ],
+   "sprout": [
+    0.15,
+    1,
+    0.6,
+    2.6
+   ],
+   "sats": [
+    "10 OCT",
+    "17 OCT",
+    "24 OCT",
+    "31 OCT",
+    "7 NOV",
+    "14 NOV",
+    "21 NOV",
+    "28 NOV",
+    "5 DEC",
+    "12 DEC"
+   ],
+   "satAt": 0.9,
+   "satDur": 2.2,
+   "tag": "FORGOT ×10",
+   "tagAt": 3.15,
+   "tagY": 500
+  },
+  {
+   "at": "s1",
+   "dt": -0.3,
+   "kind": "chat",
+   "suds": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "18:58",
+   "day": "TODAY",
+   "ang": [
+    18,
+    10,
+    7,
+    7
+   ],
+   "head": {
+    "k": "TODAY, 15 DECEMBER",
+    "h": "One sentence.",
+    "s": "Memopai, your reminder in WhatsApp",
+    "at": 0.15
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every Saturday at 10, remind me: wash the car 🚗",
+     "at": 0.95,
+     "tm": "18:58"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Every Saturday · 10:00 🔁<br>🚗 Wash the car<br>First one: Sat 19 Dec",
+     "at": 3.9,
+     "tm": "18:58"
+    }
+   ]
+  },
+  {
+   "kind": "carback",
+   "capY": 1452,
+   "cy": 985,
+   "at": "s2",
+   "dt": -0.15,
+   "sky": "sun",
+   "dirt": 1,
+   "k": "SATURDAY 19 DECEMBER",
+   "time": "10:00",
+   "ang": [
+    -8,
+    2,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     1.0
+    ],
+    [
+     1.5,
+     540,
+     980,
+     1.0
+    ],
+    [
+     3.4,
+     540,
+     1010,
+     1.1
+    ]
+   ],
+   "writes": [
+    {
+     "t": "WASH ME",
+     "x": 540,
+     "y": 790,
+     "fs": 118,
+     "w": 530,
+     "r": -2,
+     "at": -1,
+     "dur": 1
+    },
+    {
+     "t": "I agree. ♥ Mum",
+     "x": 540,
+     "y": 908,
+     "fs": 80,
+     "w": 500,
+     "r": -1,
+     "at": -1,
+     "dur": 1
+    }
+   ],
+   "sprout": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "pings": [
+    {
+     "time": "10:00",
+     "t": "🚗 Wash the car",
+     "at": 0.3,
+     "y": 520,
+     "out": 1.75
+    }
+   ],
+   "foam": [
+    0,
+    0.8,
+    1.75,
+    1.7
+   ]
+  },
+  {
+   "kind": "carback",
+   "capY": 1452,
+   "cy": 985,
+   "at": "s3",
+   "dt": -0.3,
+   "cut": 0,
+   "sky": "sun",
+   "dirt": 1,
+   "k": "SATURDAY 19 DECEMBER",
+   "time": "10:25",
+   "ang": [
+    7,
+    0,
+    -5,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     990,
+     1.08
+    ],
+    [
+     1.2,
+     540,
+     990,
+     1.1
+    ],
+    [
+     1.7,
+     540,
+     980,
+     1.0
+    ],
+    [
+     2.6,
+     540,
+     980,
+     1.06
+    ]
+   ],
+   "writes": [
+    {
+     "t": "WASH ME",
+     "x": 540,
+     "y": 790,
+     "fs": 118,
+     "w": 530,
+     "r": -2,
+     "at": -1,
+     "dur": 1
+    },
+    {
+     "t": "I agree. ♥ Mum",
+     "x": 540,
+     "y": 908,
+     "fs": 80,
+     "w": 500,
+     "r": -1,
+     "at": -1,
+     "dur": 1
+    }
+   ],
+   "foam": [
+    0.8,
+    1,
+    -0.01,
+    0.8
+   ],
+   "rinseAt": 1.15,
+   "shine": 1.75
+  },
+  {
+   "kind": "carback",
+   "capY": 1452,
+   "cy": 985,
+   "at": "s4",
+   "dt": -0.2,
+   "sky": "frost",
+   "mist": 1,
+   "tree": 1,
+   "shine": 0.3,
+   "k": "MONDAY 21 DECEMBER",
+   "time": "07:45",
+   "ang": [
+    -11,
+    3,
+    -2,
+    1
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     980,
+     1.0
+    ],
+    [
+     1.2,
+     540,
+     920,
+     1.1
+    ],
+    [
+     2.8,
+     540,
+     900,
+     1.2
+    ]
+   ],
+   "writes": [
+    {
+     "t": "Finally.",
+     "x": 540,
+     "y": 806,
+     "fs": 176,
+     "w": 430,
+     "r": -2,
+     "at": 0.35,
+     "dur": 0.75,
+     "hand": "mum"
+    },
+    {
+     "t": "♥ Mum",
+     "x": 600,
+     "y": 912,
+     "fs": 100,
+     "w": 210,
+     "r": -1,
+     "at": 1.12,
+     "dur": 0.4
+    }
+   ]
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. It’s red. 🚗",
+   "psAt": 1.5
+  }
+ ]
+}

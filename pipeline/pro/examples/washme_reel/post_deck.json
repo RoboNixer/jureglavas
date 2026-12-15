@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "type": "dust",
+   "size": "feed",
+   "h1": "Your mum <em style='font-style:normal;color:#ffd43b'>agrees.</em>",
+   "k": "YOUR CAR, THIS WEEK",
+   "notes": [
+    [
+     "WASH ME",
+     540,
+     790,
+     118
+    ],
+    [
+     "I agree. ♥ Mum",
+     540,
+     908,
+     80
+    ]
+   ],
+   "paws": 1,
+   "chip": "Memopai = your reminder in WhatsApp 👉",
+   "nocta": 1
+  },
+  {
+   "type": "dust",
+   "size": "feed",
+   "fix": 1,
+   "k": "TEXT MEMOPAI, IN WHATSAPP",
+   "h1": "One sentence.",
+   "m1": "Every Saturday at 10, remind me: wash the car 🚗",
+   "m2": "Got it! ✅<br>Every Saturday · 10:00 🔁",
+   "nk": "SATURDAY",
+   "nm": "🚗 Wash the car",
+   "res": "You grab the sponge. 🧽",
+   "nocta": 1
+  },
+  {
+   "type": "dust",
+   "size": "feed",
+   "green": 1, "hs": 108,
+   "h1": "Turns out… <em style='font-style:normal;color:#ffd43b'>it’s red.</em>",
+   "notes": [
+    [
+     "Finally.",
+     540,
+     800,
+     160
+    ],
+    [
+     "♥ Mum",
+     600,
+     908,
+     96
+    ]
+   ],
+   "shade": 330
+  }
+ ]
+}

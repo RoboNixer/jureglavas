@@ -1,0 +1,16 @@
+import json
+W1=lambda **k:dict(dict(t="WASH ME",x=540,y=790,fs=118,w=530,r=-2,at=-1,dur=1),**k)
+W2=lambda **k:dict(dict(t="I agree. ♥ Mum",x=540,y=908,fs=80,w=500,r=-1,at=-1,dur=1),**k)
+C=dict(kind="carback",capY=1452,cy=985)
+sc=[
+ dict(C,at="h1",dt=-.25,cut=0,sky="drizzle",dirt=1,k="MONDAY 7 DECEMBER",time="07:45",ang=[-13,3,-3,1],focus=[[0,540,1000,1.0],[1.0,540,980,1.02],[2.3,540,900,1.14]],writes=[W1(at=0.0,**{"from":.45},dur=1.1,hand="anon")]),
+ dict(C,at="h1",dt=1.95,sky="sunset",dirt=1,k="WEDNESDAY 9 DECEMBER",time="16:10",ang=[11,1,2,0],focus=[[0,540,960,1.06],[1.2,540,900,1.18],[2.3,540,900,1.24]],writes=[W1(),W2(at=.42,dur=1.05,hand="mum")]),
+ dict(C,at="h2",dt=-.15,sky="snow",dirt=1,k="FRIDAY 11 DECEMBER",time="17:30",ang=[-9,0,7,0],focus=[[0,540,980,1.0],[.9,540,1040,1.14],[3.2,540,1040,1.2]],cy=1010,writes=[W1(),W2()],paws=.2,game=dict(marks=[[4,"X",.5],[0,"O",.85],[2,"X",1.2],[6,"O",1.55],[3,"X",1.85],[5,"O",2.1],[8,"O",-9] if False else [7,"X",2.1],[1,"X",2.3]][:6]+[[1,"X",2.3],[7,"X",99]][:1],line=[2,6,99],l="Ana 3",r="Ivo 2")),
+ dict(C,at="h3",dt=-.2,sky="lapse",dirt=1,k="SATURDAY, 10:00",time="10 OCT",ang=[8,3,-6,0],focus=[[0,540,1000,1.0],[2.9,540,1000,1.06],[4,540,980,1.12]],writes=[W1(),W2()],sprout=[.15,1,.6,2.6],sats=["10 OCT","17 OCT","24 OCT","31 OCT","7 NOV","14 NOV","21 NOV","28 NOV","5 DEC","12 DEC"],satAt=.9,satDur=2.2,tag="FORGOT ×10",tagAt=3.15,tagY=500),
+ dict(at="s1",dt=-.3,kind="chat",suds=1,cap=0,leak=1,clock="18:58",day="TODAY",ang=[18,10,7,7],head=dict(k="TODAY, 15 DECEMBER",h="One sentence.",s="Memopai, your reminder in WhatsApp",at=.15),msgs=[dict(me=1,text="Every Saturday at 10, remind me: wash the car 🚗",at=0.95,tm="18:58"),dict(me=0,text="Got it! ✅<br>Every Saturday · 10:00 🔁<br>🚗 Wash the car<br>First one: Sat 19 Dec",at=3.9,tm="18:58")]),
+ dict(C,at="s2",dt=-.15,sky="sun",dirt=1,k="SATURDAY 19 DECEMBER",time="10:00",ang=[-8,2,4,0],focus=[[0,540,960,1.0],[1.5,540,980,1.0],[3.4,540,1010,1.1]],writes=[W1(),W2()],sprout=[1,1,0,1],pings=[dict(time="10:00",t="🚗 Wash the car",at=.3,y=520,out=1.75)],foam=[0,.8,1.75,1.7]),
+ dict(C,at="s3",dt=-.3,cut=0,sky="sun",dirt=1,k="SATURDAY 19 DECEMBER",time="10:25",ang=[7,0,-5,0],focus=[[0,540,990,1.08],[1.2,540,990,1.1],[1.7,540,980,1.0],[2.6,540,980,1.06]],writes=[W1(),W2()],foam=[.8,1,-.01,.8],rinseAt=1.15,shine=1.75),
+ dict(C,at="s4",dt=-.2,sky="frost",mist=1,tree=1,shine=.3,k="MONDAY 21 DECEMBER",time="07:45",ang=[-11,3,-2,1],focus=[[0,540,980,1.0],[1.2,540,920,1.1],[2.8,540,900,1.2]],writes=[dict(t="Finally.",x=540,y=806,fs=176,w=430,r=-2,at=.35,dur=.75,hand="mum"),dict(t="♥ Mum",x=600,y=912,fs=100,w=210,r=-1,at=1.12,dur=.4)]),
+ dict(at="cta",dt=-.3,kind="end",leak=1,ps="P.S. It’s red. 🚗",psAt=1.5)]
+g=sc[2]["game"];g["marks"]=[[4,"X",.5],[0,"O",.85],[2,"X",1.15],[8,"O",1.45],[6,"X",1.8]];g["line"]=[2,6,2.2]
+json.dump(dict(cover=dict(k="YOUR CAR, THIS WEEK",h="Your mum<br><em>agrees.</em>",size=132,y=290,t=3.75,shade=1,shadeCol="18,26,46"),caps=dict(h1="“Wash me.” And your mum… *“I agree.”*",h2="The neighbours play *noughts and crosses.*",h3="“I’ll wash it Saturday.” *Every Saturday, you forget.*",s2="10:00. Ping. *You grab the sponge.*",s3="Turns out… *your car’s red.*",s4="Your mum’s *still writing* on it, though."),scenes=sc),open("scenes.json","w"),indent=1,ensure_ascii=False)
