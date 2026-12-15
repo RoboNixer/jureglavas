@@ -1,0 +1,47 @@
+{
+ "total": 31.53,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 5.441,
+   "text": "Your mother-in-law wore her pearls... to a kebab van. You had one job: book the restaurant.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.691,
+   "t1": 10.657,
+   "text": "She asks for the wine list. He says: red, or white? He means ketchup... or mayo.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 11.257,
+   "t1": 17.034,
+   "text": "So this time, text Memopai, a reminder friend in your WhatsApp: tomorrow at eleven, book the table.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.234,
+   "t1": 21.253,
+   "text": "Monday, eleven o'clock. Ping, and the number's right there. One call.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.503,
+   "t1": 26.088,
+   "text": "Next Saturday: candles, a real wine list... and now she misses the mayo.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.038,
+   "t1": 29.93,
+   "text": "Said you'd book it? Just text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "cover": {
+  "k": "YOU HAD ONE JOB",
+  "h": "She wore her pearls.<br><em>To a kebab van.</em>",
+  "size": 66,
+  "y": 284,
+  "t": 4.2
+ },
+ "caps": {
+  "h1": "Pearls. *At a kebab van.* Your one job: *book a table.*",
+  "s3": "Candles. *A real wine list.*​​​​​​​​​​​​​​​​​​"
+ },
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.25,
+   "kind": "viewer",
+   "cut": 0,
+   "art": "van",
+   "capY": 1462,
+   "from": {
+    "name": "Robert (father-in-law)",
+    "when": "Saturday, 19:34",
+    "av": "🧔"
+   },
+   "cam": [
+    [
+     0,
+     600,
+     820,
+     1.2
+    ],
+    [
+     1.4,
+     620,
+     820,
+     1.24
+    ],
+    [
+     2.6,
+     540,
+     950,
+     1.0
+    ],
+    [
+     5.6,
+     520,
+     930,
+     1.07
+    ]
+   ],
+   "upAt": 2.3,
+   "nodAt": 2.5,
+   "shrink": 0.3
+  },
+  {
+   "at": "h2",
+   "dt": -0.2,
+   "kind": "thread",
+   "cap": 0,
+   "atm": "kebabn",
+   "group": {
+    "name": "Fancy dinner 🍷",
+    "sub": "Diane, Robert, Sam, You, +4",
+    "av": "🥂"
+   },
+   "k": "DINNER WITH THE IN-LAWS",
+   "time": "<span style=\"font-size:.74em\">She wants <em>the wine list.</em></span>",
+   "ang": [
+    -7,
+    6,
+    3,
+    2
+   ],
+   "zoomAt": 3.5,
+   "zoomK": 0.03,
+   "msgs": [
+    {
+     "who": "Robert (father-in-law)",
+     "col": "#1565c0",
+     "img": {
+      "kind": "art",
+      "art": "van"
+     },
+     "text": "Table for eight 🥙",
+     "at": -1,
+     "tm": "19:34"
+    },
+    {
+     "who": "Robert (father-in-law)",
+     "col": "#1565c0",
+     "q": {
+      "who": "You · Tuesday",
+      "text": "I'll book it tomorrow 👍"
+     },
+     "text": "Which tomorrow? 🙂",
+     "at": -1,
+     "tm": "19:35"
+    },
+    {
+     "who": "Diane (mother-in-law)",
+     "col": "#c2185b",
+     "text": "I asked for the wine list.",
+     "at": 0.55,
+     "typ": 0,
+     "tm": "19:36"
+    },
+    {
+     "who": "Diane (mother-in-law)",
+     "col": "#c2185b",
+     "text": "He said: red or white?",
+     "at": 1.9,
+     "tm": "19:36"
+    },
+    {
+     "who": "Diane (mother-in-law)",
+     "col": "#c2185b",
+     "img": {
+      "kind": "sauces",
+      "lab": "🍷 the wine list"
+     },
+     "at": 3.45,
+     "tm": "19:37",
+     "rx": "😂 8",
+     "rxAt": 4.3
+    }
+   ],
+   "cut": 0
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "linen": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "10:12",
+   "day": "Sun 13 Dec",
+   "ang": [
+    -24,
+    12,
+    -10,
+    7
+   ],
+   "head": {
+    "k": "THIS TIME · SUNDAY 10:12",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 11, remind me: book a table for 8, Sat 19:30 ☎️ 555 0142",
+     "at": 1.7,
+     "tm": "10:12"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Mon 14 Dec, 11:00<br>🍷 Book a table for 8<br>Sat 19:30 ☎️ 555 0142",
+     "at": 3.7,
+     "tm": "10:12"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "linen": 1,
+   "cap": 0,
+   "cut": 0,
+   "clock": "11:00",
+   "day": "Sun 13 Dec",
+   "ang": [
+    -10,
+    7,
+    -5,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.16,
+    1.24
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "MONDAY 14 DECEMBER",
+    "h": "11:00. Ping.",
+    "s": "the number’s right there",
+    "at": 0.05
+   },
+   "notifAt": 0.5,
+   "notifY": 395,
+   "notif": [
+    "11:00",
+    "🍷 Book a table for 8<br>Sat 19:30 ☎️ <span style=\"color:#0a7cff;text-decoration:underline\">555 0142</span>"
+   ],
+   "call": {
+    "at": 2.5,
+    "a": "You’re calling…",
+    "doneAt": 3.6,
+    "b": "Booked. Table for 8",
+    "y": 1490
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 11, remind me: book a table for 8, Sat 19:30 ☎️ 555 0142",
+     "at": -1,
+     "tm": "10:12"
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.15,
+   "kind": "viewer",
+   "art": "bistro",
+   "capY": 1448,
+   "from": {
+    "name": "Robert (father-in-law)",
+    "when": "Next Saturday, 19:34",
+    "av": "🧔"
+   },
+   "cam": [
+    [
+     0,
+     550,
+     930,
+     1.12
+    ],
+    [
+     2.6,
+     540,
+     950,
+     1.0
+    ]
+   ],
+   "upAt": 0.5,
+   "nodAt": 0.9,
+   "nod": 9,
+   "shrink": 0.3
+  },
+  {
+   "at": "s3",
+   "dt": 2.35,
+   "kind": "thread",
+   "cap": 0,
+   "atm": "bistron",
+   "group": {
+    "name": "Fancy dinner 🍷",
+    "sub": "Diane, Robert, Sam, You, +4",
+    "av": "🥂"
+   },
+   "k": "NEXT SATURDAY",
+   "time": "<span style=\"font-size:.74em\">Same chat. <em>Real table.</em></span>",
+   "ang": [
+    6,
+    6,
+    -2,
+    1
+   ],
+   "roll": [
+    1,
+    0
+   ],
+   "msgs": [
+    {
+     "who": "Robert (father-in-law)",
+     "col": "#1565c0",
+     "img": {
+      "kind": "art",
+      "art": "bistro"
+     },
+     "text": "An actual table! 👏",
+     "at": -1,
+     "tm": "19:34"
+    },
+    {
+     "who": "Diane (mother-in-law)",
+     "col": "#c2185b",
+     "text": "Lovely wine list 🍷",
+     "at": 0.1,
+     "typ": 0,
+     "tm": "19:36"
+    },
+    {
+     "who": "Diane (mother-in-law)",
+     "col": "#c2185b",
+     "text": "Do they have mayo? 🙂",
+     "at": 1.35,
+     "tm": "19:37",
+     "rx": "😂 8",
+     "rxAt": 2.1
+    }
+   ],
+   "cut": 0
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1,
+   "ps": "Red or white? 🙂",
+   "psAt": 3.0
+  }
+ ]
+}
