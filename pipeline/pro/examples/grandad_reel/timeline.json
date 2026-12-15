@@ -1,0 +1,54 @@
+{
+ "total": 31.7,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 4.714,
+   "text": "New Year's, one a.m. You forgot the taxi. So... Grandad's driving.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.114,
+   "t1": 9.079,
+   "text": "Top speed? Six. A sausage dog... just overtook you.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.529,
+   "t1": 12.788,
+   "text": "You kept saying, I'll book one tomorrow. Now they're all taken.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 13.188,
+   "t1": 18.264,
+   "text": "So tonight, text Memopai, your reminder friend in WhatsApp. Tomorrow at ten, book the taxi.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.614,
+   "t1": 21.51,
+   "text": "Ten o'clock. Ping. You call. It's booked.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.96,
+   "t1": 26.171,
+   "text": "New Year's. Your taxi's here. And Grandad... wants a race.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.771,
+   "t1": 30.097,
+   "text": "Out on New Year's Eve? Text Memopai tonight, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
