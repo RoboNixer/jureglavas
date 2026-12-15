@@ -1,0 +1,54 @@
+{
+ "total": 27.85,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.259,
+   "text": "Your daughter saved you a seat. The concert's already started.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.459,
+   "t1": 7.591,
+   "text": "You took a photo of the poster, so you'd remember. Then forty photos of the dog.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.841,
+   "t1": 11.401,
+   "text": "In a museum study, people remembered less of what they photographed.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 11.651,
+   "t1": 15.688,
+   "text": "And a photo can't tap you on the shoulder. Memopai can, right in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 16.138,
+   "t1": 20.134,
+   "text": "So this time: Thursday, 5 PM. Ping. You grab your coat.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.434,
+   "t1": 22.293,
+   "text": "Row two. Seat taken.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.493,
+   "t1": 26.251,
+   "text": "Don't just photograph the date. Text it to Memopai.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

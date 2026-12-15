@@ -1,0 +1,225 @@
+{
+ "cover": {
+  "k": "THURSDAY · 18:05",
+  "h": "She saved<br>you <em>a seat.</em>",
+  "size": 124,
+  "y": 290,
+  "t": 1.0,
+  "shade": 1
+ },
+ "caps": {},
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.2,
+   "kind": "hall",
+   "cap": 0,
+   "cut": 0,
+   "k": "SCHOOL CONCERT · THU 17 DEC",
+   "time": "18:05",
+   "sad": 1,
+   "ang": [
+    -9,
+    3,
+    4,
+    0
+   ],
+   "push": 110,
+   "say": [
+    {
+     "t": "Where’s Dad? 🥺",
+     "at": 1.75,
+     "x": 400,
+     "y": 478,
+     "tail": 140
+    }
+   ],
+   "focus": [
+    540,
+    1180,
+    0.1,
+    1.06
+   ],
+   "banner": 0,
+   "tag": "STARTED 18:00",
+   "tagAt": 0.9,
+   "tagY": 360,
+   "tagX": 165
+  },
+  {
+   "at": "h2",
+   "dt": -0.12,
+   "kind": "snap",
+   "cap": 0,
+   "poster": {
+    "top": "SCHOOL HALL PRESENTS",
+    "title": "Winter<br>Concert",
+    "when": "Thu 17 Dec · 18:00",
+    "where": "Doors open 17:45",
+    "emo": "⛄🎶"
+   },
+   "h": "“I’ll <em>remember.</em>”",
+   "snapAt": 1.25,
+   "pile": [
+    0,
+    40,
+    2.5,
+    1.5
+   ],
+   "k2": "SINCE THAT PHOTO",
+   "nSuf": " 🐶",
+   "q2": "Concert? Somewhere under the dog."
+  },
+  {
+   "at": "h3",
+   "dt": -0.12,
+   "kind": "museum",
+   "cap": 0,
+   "k": "A REAL MUSEUM STUDY",
+   "h": "Snap it, and you may remember <span style='color:#e11d48'>less.</span>",
+   "flash": [
+    0.5,
+    1.15,
+    1.8,
+    2.45
+   ],
+   "goodAt": 2.1,
+   "src": "Henkel · Psychological Science, 2014",
+   "srcAt": 0.6
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "08:12",
+   "day": "TODAY",
+   "ang": [
+    24,
+    11,
+    9,
+    7
+   ],
+   "scroll": 860,
+   "head": {
+    "k": "THIS TIME · TEXT THE DATE",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Thursday at 5, remind me: Nora’s concert at 6, school hall 🎶",
+     "at": 0.9,
+     "tm": "08:12"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Thu 17 Dec · 17:00<br>🎶 Nora’s concert at 6, school hall",
+     "at": 2.7,
+     "tm": "08:12"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "17:00",
+   "day": "TODAY",
+   "ang": [
+    9,
+    7,
+    -5,
+    5
+   ],
+   "roll": [
+    4,
+    2
+   ],
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "THURSDAY 17 DECEMBER",
+    "h": "17:00. Ping.",
+    "s": "you grab your coat 🧥",
+    "at": 0.05
+   },
+   "notifAt": 1.5,
+   "notifY": 545,
+   "notif": [
+    "17:00",
+    "🎶 Nora’s concert at 6, school hall"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Thursday at 5, remind me: Nora’s concert at 6, school hall 🎶",
+     "at": -1,
+     "tm": "08:12"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Thu 17 Dec · 17:00<br>🎶 Nora’s concert at 6, school hall",
+     "at": -1,
+     "tm": "08:12"
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.2,
+   "kind": "hall",
+   "cap": 0,
+   "leak": 1,
+   "k": "THIS TIME · THURSDAY",
+   "time": "17:58",
+   "ang": [
+    8,
+    1,
+    -4,
+    0
+   ],
+   "push": 120,
+   "sitAt": 0.55,
+   "waveAt": 1.25,
+   "say": [
+    {
+     "t": "Dad! You came! 🥹",
+     "at": 1.35,
+     "x": 400,
+     "y": 478,
+     "tail": 140
+    }
+   ],
+   "tag": "SEAT TAKEN ✓",
+   "tagCol": "#16a34a",
+   "tagAt": 1.9,
+   "tagY": 1490,
+   "tagX": 300,
+   "focus": [
+    540,
+    1180,
+    0.1,
+    1.06
+   ],
+   "banner": 0
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}
