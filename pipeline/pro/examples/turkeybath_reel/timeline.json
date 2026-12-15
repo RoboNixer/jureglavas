@@ -1,0 +1,54 @@
+{
+ "total": 28.7,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 3.017,
+   "text": "Christmas morning. There's a frozen turkey in your bath.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.467,
+   "t1": 4.635,
+   "text": "And a queue for the toilet.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 5.285,
+   "t1": 9.433,
+   "text": "It needs three days in the fridge. You only opened the freezer... for ice cream.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 9.783,
+   "t1": 15.128,
+   "text": "So tonight, text Memopai, your reminder friend in WhatsApp. Monday at six, turkey out of the freezer.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.428,
+   "t1": 19.061,
+   "text": "Monday, six o'clock. Ping. Freezer... to fridge.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.461,
+   "t1": 23.17,
+   "text": "And on Christmas morning, the only one in your bath... is Gran.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.92,
+   "t1": 27.102,
+   "text": "Frozen turkey? Text Memopai tonight, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
