@@ -17,6 +17,13 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-15 18:05 (19:00 LIFE run)
+Buffer, IG/TT/FB due since Dec 12 17:00 UTC (python, newest 100 sent posts): same reads as the 17:20 run, today's reels still null (lag, not measured). No errors in the sent list. LIFE in PRO: gran planner 378 / 7.7 s (Dec 13) vs doormat 14 / 3.5 s (Dec 14, the weakest PRO reel so far on views). Grid posts and Stories return no metrics at all in Buffer, so posts can't be ranked this run.
+Series vs series: CHAT STORY (1,151 / 109) and LIFE (378 / 14) are the two most uneven series; the good one of each pair has a NAMED RELATIVE who reacts (parents at the table, Gran texting first), the bad one has only an object (snowman photo, doormat). Two pairs, so a hint, not proof.
+What it changed here: an object alone is not enough for LIFE. The object (a filthy car) now carries the relative's handwriting.
+Trend check (one standard search): result pages were only round-up titles, nothing read in detail, so no trend is claimed; the 'wash me' dust joke and cleaning reveals are evergreen genres, script and art are original.
+Test now (19:00 LIFE): object + a relative's DEADPAN NOTE written on it + a SATISFYING WIPE that reveals a surprise (the car is red). If IG avg watch >= 8 s at 24 h (doormat 3.5 s, planner 7.7 s), LIFE always needs a relative's reaction AND a reveal in the second half; if < 5 s, the relative must speak in a chat, not on the object.
+
 ### Update 2026-12-15 17:20 (18:00 FUN FACT 2 run)
 Buffer, IG/TT/FB due since Dec 12 19:00 UTC (python, newest 100 posts only). Settled reads (>= 24 h): CHAT STORY tiramisu 1,151 IG / 13.4 s, LIFE gran planner 378 / 7.7 s, STORY 2 windscreen 135 / 7.8 s, STORY Mum's TV 131 / 6.7 s, HALF check-in 117 / 3.5 s, WHAT IS Leo 114 / 8.0 s, CHAT snowman 109 / 6.9 s, FF2 fridge door 106 / 4.5 s. Dec 14 evening reels, just under or at 24 h: 22 cat cam 128 / 9.9 s, FF2 couples 117 / 6.6 s (TT 306 / 4.4 s, 8 likes; FB 217), STORY 2 pitch 112 / 8.5 s, LIFE doormat 14 / 3.5 s. Today's reels still read 0 or null (lag, not measured). No Buffer errors in the list.
 FF2 series: 4.5 s -> 6.6 s on IG. It is climbing, but views stay at the ~110 seed audience. Earlier experiment filled in: FF2 'couples' glass heads = 6.6 s, better than the fridge door, below STORY 2 / cat cam.
