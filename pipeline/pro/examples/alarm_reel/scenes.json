@@ -1,0 +1,358 @@
+{
+ "cover": {
+  "k": "SUNDAY LUNCH · 13:00",
+  "h": "“Don’t forget!!!”<br><em>Forget what?</em>",
+  "size": 100,
+  "y": 330,
+  "t": 1.5
+ },
+ "caps": {
+  "h1": "Your alarm says “don’t forget!” *Forget… what?*",
+  "h2": "Behind you, the roast *goes up in smoke.*",
+  "s3": "Dad took it out. *You get the credit.*",
+  "s2": "13:00. It pings *you both.*"
+ },
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.2,
+   "kind": "kitchen",
+   "cut": 0,
+   "k": "SUNDAY LUNCH",
+   "time": "13:00",
+   "capY": 1460,
+   "ang": [
+    -8,
+    3,
+    5,
+    0
+   ],
+   "alarm": {
+    "time": "13:00",
+    "label": "DON’T<br>FORGET!!!",
+    "stopAt": 99
+   },
+   "burn": [
+    0.05,
+    0.5,
+    0.8,
+    3.0
+   ],
+   "smoke": [
+    0.2,
+    0.6,
+    0.2,
+    3.6
+   ],
+   "focus": [
+    [
+     0,
+     530,
+     1000,
+     1.0
+    ],
+    [
+     4.3,
+     545,
+     1010,
+     1.1
+    ]
+   ],
+   "cy": 960,
+   "rx": 190
+  },
+  {
+   "at": "h2",
+   "dt": -0.12,
+   "kind": "kitchen",
+   "k": "SUNDAY LUNCH",
+   "time": "13:00",
+   "livek": 1,
+   "capY": 1505,
+   "ang": [
+    7,
+    1,
+    -5,
+    0
+   ],
+   "alarm": {
+    "time": "13:00",
+    "label": "DON’T<br>FORGET!!!",
+    "stopAt": 0.7
+   },
+   "oclock": [
+    780,
+    820,
+    0.9,
+    1.0
+   ],
+   "burn": [
+    0.5,
+    1,
+    0.9,
+    1.1
+   ],
+   "smoke": [
+    0.75,
+    1,
+    0.8,
+    1.6
+   ],
+   "beepAt": 1.7,
+   "focus": [
+    [
+     0,
+     540,
+     1010,
+     1.08
+    ],
+    [
+     0.8,
+     540,
+     1010,
+     1.08
+    ],
+    [
+     1.7,
+     560,
+     1010,
+     1.15
+    ],
+    [
+     3.7,
+     575,
+     985,
+     1.21
+    ]
+   ],
+   "cy": 960,
+   "say": [
+    {
+     "who": "Dad, from the sofa",
+     "t": "Smells… smoky 🙂",
+     "at": 1.9,
+     "x": 170,
+     "y": 520,
+     "fs": 52
+    }
+   ],
+   "rx": 150
+  },
+  {
+   "at": "h3",
+   "dt": -0.15,
+   "kind": "alarms",
+   "cap": 0,
+   "k": "BUT HANG ON…",
+   "h": "Why not just<br>an alarm?",
+   "hSize": 104,
+   "rows": [
+    [
+     "07:00",
+     "Alarm"
+    ],
+    [
+     "09:15",
+     "IMPORTANT"
+    ],
+    [
+     "13:00",
+     "DON’T FORGET!!!"
+    ],
+    [
+     "13:05",
+     "SERIOUSLY"
+    ],
+    [
+     "16:20",
+     "???"
+    ],
+    [
+     "18:00",
+     "the thing",
+     0
+    ],
+    [
+     "18:02",
+     "THE THING!!"
+    ]
+   ],
+   "sc0": 0,
+   "sc1": 324,
+   "scDur": 3.4,
+   "when": 0.75,
+   "what": 1.95,
+   "chips": [
+    [
+     "WHEN",
+     1,
+     0.95,
+     150
+    ],
+    [
+     "WHAT",
+     0,
+     2.2,
+     402
+    ],
+    [
+     "DAD",
+     0,
+     3.2,
+     656
+    ]
+   ],
+   "chY": 1440
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "13:52",
+   "day": "TODAY",
+   "ang": [
+    -20,
+    10,
+    -8,
+    7
+   ],
+   "tile": 1,
+   "scroll": 860,
+   "head": {
+    "k": "SO NEXT TIME, TEXT",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.3
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Sunday at 1, remind me and Dad: roast out, potatoes in",
+     "at": 1.0,
+     "tm": "13:52"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Sun 20 Dec · 13:00<br>🍗 Roast out, potatoes in<br>👥 You + Dad (he taps Accept once)",
+     "at": 3.2,
+     "tm": "13:52"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.3,
+   "kind": "kitchen",
+   "k": "NEXT SUNDAY",
+   "time": "13:00",
+   "ang": [
+    -7,
+    2,
+    3,
+    0
+   ],
+   "burn": [
+    0,
+    0.02,
+    0,
+    1
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     1010,
+     1.08
+    ],
+    [
+     2.4,
+     560,
+     1000,
+     1.16
+    ]
+   ],
+   "cy": 960,
+   "pings": [
+    {
+     "k": "YOUR PHONE",
+     "at": 0.45,
+     "y": 505,
+     "t": "🍗 Roast out, potatoes in"
+    },
+    {
+     "k": "DAD’S PHONE",
+     "col": "#25d366",
+     "at": 1.15,
+     "y": 735,
+     "t": "🍗 Roast out, potatoes in"
+    }
+   ],
+   "capY": 1460
+  },
+  {
+   "at": "s3",
+   "dt": -0.25,
+   "kind": "kitchen",
+   "leak": 1,
+   "k": "NEXT SUNDAY",
+   "time": "13:01",
+   "capY": 1480,
+   "ang": [
+    8,
+    1,
+    -5,
+    0
+   ],
+   "inoven": "spuds",
+   "out": 1,
+   "outAt": 0,
+   "mittAt": 0.7,
+   "focus": [
+    [
+     0,
+     540,
+     1130,
+     1.35
+    ],
+    [
+     1.0,
+     540,
+     1110,
+     1.2
+    ],
+    [
+     3.2,
+     545,
+     1040,
+     1.08
+    ]
+   ],
+   "cy": 1010,
+   "say": [
+    {
+     "who": "Dad, oven glove on",
+     "t": "Smells… amazing.<br>You’re welcome 😎",
+     "at": 1.0,
+     "x": 170,
+     "y": 510,
+     "fs": 50
+    }
+   ],
+   "oclock": [
+    781,
+    781,
+    0,
+    1
+   ]
+  },
+  {
+   "at": "cta",
+   "dt": -0.35,
+   "kind": "end",
+   "leak": 1
+  }
+ ]
+}

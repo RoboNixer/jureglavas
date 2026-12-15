@@ -1,0 +1,75 @@
+{
+ "slides": [
+  {
+   "type": "alarms",
+   "size": "feed",
+   "h1": "“Don’t forget!!!”<br>Forget what?",
+   "rows": [
+    [
+     "13:00",
+     "DON’T FORGET!!!"
+    ],
+    [
+     "13:05",
+     "SERIOUSLY"
+    ],
+    [
+     "16:20",
+     "???"
+    ],
+    [
+     "18:00",
+     "the thing"
+    ]
+   ],
+   "chip": "Memopai = your reminder in WhatsApp 👉",
+   "nocta": 1
+  },
+  {
+   "type": "alarms",
+   "size": "feed",
+   "fix": 1,
+   "k": "TEXT MEMOPAI, IN WHATSAPP",
+   "h1": "When. What. Who.",
+   "m1": "Sunday at 1, remind me and Dad: roast out, potatoes in",
+   "m2": "Got it! ✅ Sun 20 Dec · 13:00<br>You + Dad (he taps Accept once)",
+   "pings": [
+    [
+     "YOUR PHONE",
+     "13:00 · Memopai",
+     "🍗 Roast out, potatoes in"
+    ],
+    [
+     "DAD’S PHONE",
+     "13:00 · Memopai",
+     "🍗 Roast out, potatoes in"
+    ]
+   ],
+   "res": "Dad took it out. You get the credit. 😎",
+   "nocta": 1
+  },
+  {
+   "type": "alarms",
+   "size": "feed",
+   "vs": 1,
+   "h1": "Why not just<br>an alarm?",
+   "rows": [
+    [
+     "When",
+     "✓ 13:00",
+     "✓ 13:00"
+    ],
+    [
+     "What",
+     "“DON’T FORGET!!!”",
+     "🍗 Roast out, potatoes in"
+    ],
+    [
+     "Dad",
+     "on the sofa 🛋️",
+     "✓ pinged too"
+    ]
+   ]
+  }
+ ]
+}

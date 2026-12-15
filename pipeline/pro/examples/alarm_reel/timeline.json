@@ -1,0 +1,54 @@
+{
+ "total": 28.91,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.289,
+   "text": "Sunday lunch. Your alarm says, don't forget! Forget... what?",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.489,
+   "t1": 7.926,
+   "text": "So you hit Stop. And behind you, the roast goes up in smoke.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.276,
+   "t1": 12.072,
+   "text": "An alarm knows when. But you never type in what. And it can't tell Dad.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.372,
+   "t1": 17.76,
+   "text": "So next time, text Memopai, a reminder friend in your WhatsApp. When, what... and who.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.36,
+   "t1": 20.341,
+   "text": "One o'clock. It pings you both.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.841,
+   "t1": 23.347,
+   "text": "Dad took the roast out. You get the credit.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 24.347,
+   "t1": 27.313,
+   "text": "When, what, and who. Just text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
