@@ -1,0 +1,54 @@
+{
+ "total": 28.82,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.917,
+   "text": "You forgot the family Christmas photo. So Gran... taped you in.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.117,
+   "t1": 7.542,
+   "text": "You said, I'll be there. Everyone else was. Even the dog.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.792,
+   "t1": 10.936,
+   "text": "And now it's on forty Christmas cards. Your boss got one.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 11.236,
+   "t1": 16.636,
+   "text": "New photo on Sunday. This time, the second Gran says when, you text Memopai, right in WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.136,
+   "t1": 20.704,
+   "text": "Sunday, 2 PM. It pings. You grab the red jumper.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.054,
+   "t1": 22.859,
+   "text": "And there you are. No tape.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.959,
+   "t1": 27.217,
+   "text": "Promised to be somewhere? Text it to Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
