@@ -1,0 +1,54 @@
+{
+ "total": 31.25,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 3.888,
+   "text": "Your tuna spent Christmas in the office fridge... and it's got a name now.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.138,
+   "t1": 9.195,
+   "text": "To be fair, someone left a fruitcake in Antarctica. A hundred and six years later: almost edible.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.445,
+   "t1": 12.586,
+   "text": "Yours had seventeen days. Gerald's already got a hat.",
+   "tag": "h3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 12.986,
+   "t1": 18.473,
+   "text": "Rewind. Text Memopai, a reminder friend in your WhatsApp: Friday at four, take the tuna home.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.723,
+   "t1": 21.564,
+   "text": "Friday, four o'clock. Ping. You take it home.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.814,
+   "t1": 26.13,
+   "text": "January again. One clean shelf... and nobody ever meets Gerald.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.58,
+   "t1": 29.653,
+   "text": "Leaving something behind? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

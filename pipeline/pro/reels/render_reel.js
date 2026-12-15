@@ -6,7 +6,7 @@ const {chromium}=require('playwright');const fs=require('fs'),path=require('path
 const P=path.resolve(process.argv[2]),mode=process.argv[3];const TL=JSON.parse(fs.readFileSync(P+'/timeline.json'));const SC=JSON.parse(fs.readFileSync(P+'/scenes.json'));
 SC.scenes.forEach(s=>{if(s.src&&s.kind=='film')s.src='file://'+path.resolve(P,s.src);if(s.frames)s.frames.dir='file://'+path.resolve(P,s.frames.dir)});
 const lines=TL.lines.map(l=>Object.assign({},l,{cap:(SC.caps||{})[l.tag]}));const REEL={dur:SC.dur||TL.total,lines,scenes:SC.scenes,cover:SC.cover};
-(async()=>{const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1080,height:1920}});
+(async()=>{const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1080,height:1920}});pg.on('pageerror',e=>console.error('PAGEERR',e.message,(e.stack||'').slice(0,300)));
  await pg.addInitScript('window.REEL='+JSON.stringify(REEL));await pg.goto('file://'+path.join(__dirname,'reel.html'));await pg.waitForFunction('window.READY===1');await pg.waitForTimeout(300);
  if(mode=='preview'){const ts=process.argv.slice(4).map(Number);for(const t of ts){if(t<0){await pg.evaluate(async()=>{await render(REEL.cover&&REEL.cover.t||0.7);showCover(1)})}else await pg.evaluate(async t=>{showCover(0);await render(t)},t);await pg.screenshot({path:`${P}/prev_${t}.jpg`,type:'jpeg',quality:85})}
   await b.close();const list=ts.map(t=>`${P}/prev_${t}.jpg`).join(' ');execSync(`python3 -c "

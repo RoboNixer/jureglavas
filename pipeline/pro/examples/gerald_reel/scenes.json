@@ -1,0 +1,388 @@
+{
+ "cover": {
+  "k": "MONDAY, BACK AT THE OFFICE",
+  "h": "Your tuna has<br><em>a name now.</em>",
+  "size": 104,
+  "y": 286,
+  "t": 3.0,
+  "shade": 1,
+  "shadeCol": "6,26,38"
+ },
+ "caps": {
+  "h1": "Your tuna spent Christmas *here.* It's got *a name now.*",
+  "h2": "Fruitcake in *Antarctica.* 106 years: *almost edible.*",
+  "h3": "Yours had *17 days.* Gerald's already got *a hat.*",
+  "s2": "16:00. Ping. *You take it home.*",
+  "s3": "One clean shelf. *Nobody ever meets Gerald.*"
+ },
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.25,
+   "kind": "fridge",
+   "mode": "gerald",
+   "cut": 0,
+   "k": "MONDAY 4 JANUARY",
+   "time": "08:58",
+   "capY": 1452,
+   "door": [
+    0.5,
+    1,
+    0,
+    0.7
+   ],
+   "ang": [
+    -9,
+    3,
+    5,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     520,
+     960,
+     1.04
+    ],
+    [
+     1.0,
+     520,
+     980,
+     1.0
+    ],
+    [
+     2.3,
+     520,
+     980,
+     1.03
+    ],
+    [
+     3.7,
+     505,
+     960,
+     1.2
+    ]
+   ],
+   "cy": 975,
+   "grow": [
+    0.8,
+    1,
+    0.4,
+    3
+   ],
+   "burpAt": 3.5,
+   "notes": [
+    {
+     "t": "Whose is this??",
+     "x": 690,
+     "y": 790,
+     "r": 5,
+     "w": 190,
+     "fs": 46,
+     "at": -1
+    },
+    {
+     "t": "It moved.",
+     "by": "Priya",
+     "x": 132,
+     "y": 775,
+     "r": -6,
+     "w": 212,
+     "fs": 50,
+     "col": "#ffb3cf",
+     "at": 1.3
+    }
+   ]
+  },
+  {
+   "at": "h2",
+   "dt": -0.15,
+   "kind": "hut",
+   "mode": "out",
+   "k": "MEANWHILE, IN ANTARCTICA",
+   "n": [
+    0,
+    106,
+    1.3,
+    2.0
+   ],
+   "nSize": 220,
+   "q": "one forgotten fruitcake, still inside",
+   "capY": 1450,
+   "cam": [
+    [
+     0,
+     600,
+     960,
+     1.06
+    ],
+    [
+     1.6,
+     540,
+     930,
+     1.0
+    ],
+    [
+     3.6,
+     500,
+     1000,
+     1.14
+    ]
+   ]
+  },
+  {
+   "at": "h2",
+   "dt": 3.55,
+   "kind": "hut",
+   "mode": "in",
+   "k": "106 YEARS LATER",
+   "h": "*“almost edible”*",
+   "hSize": 112,
+   "src": "Antarctic Heritage Trust, 2017 · NPR",
+   "srcAt": 0.5,
+   "srcY": 566,
+   "lidAt": 0.25,
+   "capY": 1450,
+   "cam": [
+    [
+     0,
+     520,
+     1060,
+     1.0
+    ],
+    [
+     2.2,
+     520,
+     1080,
+     1.16
+    ]
+   ]
+  },
+  {
+   "at": "h3",
+   "dt": -0.2,
+   "kind": "fridge",
+   "mode": "gerald",
+   "k": "18 DEC → 4 JAN",
+   "time": "17 days",
+   "capY": 1452,
+   "ang": [
+    7,
+    0,
+    -4,
+    1
+   ],
+   "focus": [
+    [
+     0,
+     505,
+     960,
+     1.1
+    ],
+    [
+     1.5,
+     505,
+     940,
+     1.16
+    ],
+    [
+     2.9,
+     505,
+     905,
+     1.22
+    ]
+   ],
+   "cy": 975,
+   "burpAt": 0.5,
+   "look": 1,
+   "yogEat": 1,
+   "notes": [
+    {
+     "t": "Whose is this??",
+     "x": 690,
+     "y": 790,
+     "r": 5,
+     "w": 190,
+     "fs": 46,
+     "at": -1
+    },
+    {
+     "t": "It moved.",
+     "by": "Priya",
+     "x": 132,
+     "y": 775,
+     "r": -6,
+     "w": 212,
+     "fs": 50,
+     "col": "#ffb3cf",
+     "at": -1
+    },
+    {
+     "t": "He ate my yoghurt.",
+     "by": "Dave",
+     "x": 645,
+     "y": 748,
+     "r": 4,
+     "w": 215,
+     "fs": 50,
+     "col": "#9be7ff",
+     "at": 1.35
+    }
+   ]
+  },
+  {
+   "at": "s1",
+   "dt": -0.3,
+   "kind": "chat",
+   "desk": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "17:58",
+   "day": "TODAY",
+   "ang": [
+    -22,
+    11,
+    -8,
+    7
+   ],
+   "head": {
+    "k": "⏪ REWIND · TODAY, 15 DECEMBER",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.15
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Friday at 4, remind me: take my tuna out of the office fridge 🐟",
+     "at": 1.05,
+     "tm": "17:58"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Fri 18 Dec · 16:00<br>🐟 Take my tuna out of the office fridge",
+     "at": 3.3,
+     "tm": "17:58"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.15,
+   "kind": "fridge",
+   "mode": "fresh",
+   "k": "FRIDAY 18 DECEMBER",
+   "time": "16:00",
+   "capY": 1452,
+   "ang": [
+    -7,
+    2,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     505,
+     1010,
+     1.12
+    ],
+    [
+     1.4,
+     505,
+     1010,
+     1.12
+    ],
+    [
+     3,
+     505,
+     980,
+     1.0
+    ]
+   ],
+   "cy": 975,
+   "takeAt": 1.45,
+   "pings": [
+    {
+     "time": "16:00",
+     "t": "🐟 Take my tuna out of the office fridge",
+     "at": 0.35,
+     "y": 560
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.2,
+   "kind": "fridge",
+   "mode": "clean",
+   "leak": 1,
+   "k": "MONDAY 4 JANUARY",
+   "time": "08:58",
+   "capY": 1452,
+   "door": [
+    0.5,
+    1,
+    0,
+    0.7
+   ],
+   "ang": [
+    -9,
+    3,
+    5,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     520,
+     960,
+     1.04
+    ],
+    [
+     1,
+     520,
+     980,
+     1.0
+    ],
+    [
+     4.4,
+     505,
+     960,
+     1.16
+    ]
+   ],
+   "cy": 975,
+   "notes": [
+    {
+     "t": "Best shelf ever.",
+     "by": "Priya",
+     "x": 395,
+     "y": 930,
+     "r": -4,
+     "w": 270,
+     "fs": 62,
+     "col": "#b9f5c8",
+     "at": 1.0
+    }
+   ],
+   "chip": {
+    "t": "Geralds: 0 ✓",
+    "x": 560,
+    "y": 700,
+    "at": 2.6,
+    "col": "#22c55e",
+    "ink": "#fff"
+   }
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1,
+   "ps": "Goodbye, Gerald. 🥳",
+   "psAt": 1.6
+  }
+ ]
+}
