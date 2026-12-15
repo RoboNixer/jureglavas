@@ -17,6 +17,13 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-15 21:00 (22:00 REMINDER FOR TOMORROW run)
+Buffer, IG/TT/FB due since Dec 12 21:00 UTC (python, newest 100 sent posts). **First reads of today's IG reels (19:12 UTC, 1-12 h old, will move): HALF-HALF Keith cake 243 / 19.6 s (best avg watch of any PRO reel), STORY taped-in photo 169 / 10.9 s (4 likes, 1 save), FF saved seat 156 / 9.6 s, LIFE wash-me car 148 / 9.4 s after ONE hour, CHAT kebab 125 / 10.7 s, WHAT IS alarm 124 / 7.4 s, FF2 Gerald 49 / 8.1 s, 08 tablets 4 / 1.5 s (4 people: not a result).** 22:00 series: cat cam 129 / 9.8 s vs tabs 114 / 3.5 s. TikTok: saved seat 296 / 5.0 s, couples 359 / 4.6 s (13 likes), everything after 11:00 still 0-1 (lag). FB: no reads today. No Buffer errors. Posts and Stories return no metrics.
+Today's experiment targets, early: Keith >= 8 s HIT (19.6), saved seat >= 8 s HIT (9.6), taped-in >= 10 s HIT (10.9), kebab >= 10 s HIT (10.7), wash-me >= 8 s HIT so far (9.4, 111 people), alarm >= 9 s MISSED so far (7.4), Gerald >= 9 s just under (8.1 on 34 people). Re-read at 24 h before calling any of them.
+Series vs series: HALF-HALF went from worst (3.5 / 5.1 s) to best (19.6 s) in one reel. What changed was not the split but a WRONG THING readable on mute + a named punchline character who comes back at the end (Keith).
+What the data says: yesterday 5 of 10 reels opened on a phone screen and held 3-8 s; today 8 of 10 opened on a funny place or object and most hold 8-20 s. Keep phones out of the first 8 s. Views still sit at the ~110-170 seed audience, so watch time is solved before reach.
+Trend check (two standard searches): only round-up titles came back, nothing read in detail, so no trend is claimed.
+
 ### Update 2026-12-15 19:00 (20:00 STORY 2 run)
 Buffer, IG/TT/FB due since Dec 12 19:00 UTC (python, newest 100 sent posts): same reads as the 18:05 run, all of today's reels still null (lag, not measured), no errors. STORY / STORY 2 in PRO, IG: windscreen 135 / 7.8 s, Mum's TV 131 / 6.7 s (TT 262 / 3.1 s), pitch 112 / 8.5 s (TT 1 view), dry cleaner 42 / 2.2 s (TT 498 / 2.9 s). So STORY 2 has the steadier watch time (7.8-8.5 s) but has never left the ~110-130 seed audience; only tiramisu (1,151 / 13.4 s) did.
 What the data says: STORY 2 so far = sad consequence + an object (ticket, bag on a bench). Tiramisu = a funny wrong thing + family. Nobody has laughed at a STORY 2 yet, so that is what this one changes. One winner only, so a hint, not proof.
