@@ -1,0 +1,304 @@
+{
+ "cover": {
+  "k": "",
+  "h": "She’s 7.  Her cake says:<br><em>“Happy Retirement, Keith.”</em>",
+  "size": 69,
+  "y": 262,
+  "t": 1.6,
+  "shade": 1
+ },
+ "caps": {
+  "h1": "She turns 7 today.  *“Happy retirement, Keith.”*",
+  "h2": "You meant to order one. *This was the last cake left.*",
+  "h3": "Keith *forgot it too.*",
+  "s2": "Ping. *You* order the cake.",
+  "s3": "Right cake. *Right name.*"
+ },
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.25,
+   "kind": "cakes",
+   "capY": 1450,
+   "cut": 0,
+   "l": {
+    "cake": "keith",
+    "cold": 1,
+    "say": "Who’s Keith? 🥺",
+    "sayAt": -1,
+    "sayY": 392,
+    "saySz": 40,
+    "x": [
+     314,
+     398
+    ],
+    "sc": [
+     0.92,
+     1.14
+    ]
+   },
+   "r": {
+    "cake": "dino",
+    "up": 1,
+    "say": "A DINO!! 🤩",
+    "sayAt": 0.5,
+    "sayY": 392,
+    "saySz": 40,
+    "x": [
+     766,
+     838
+    ],
+    "sc": [
+     0.92,
+     0.78
+    ],
+    "sayOut": 2.4
+   },
+   "div0": 540,
+   "div1": 690,
+   "divAt": 2.35,
+   "divDur": 0.7
+  },
+  {
+   "at": "h2",
+   "dt": -0.1,
+   "kind": "bakery",
+   "mode": "empty",
+   "k": "LEFT YOU · SATURDAY",
+   "time": "14:40",
+   "capY": 1475,
+   "ang": [
+    -13,
+    5
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     840,
+     0.92
+    ],
+    [
+     2.2,
+     540,
+     910,
+     1.12
+    ],
+    [
+     4.3,
+     540,
+     1000,
+     1.5
+    ],
+    [
+     4.9,
+     540,
+     1060,
+     2.0
+    ],
+    [
+     7,
+     540,
+     1070,
+     2.1
+    ]
+   ],
+   "cy": 900,
+   "stAt": 5.35,
+   "ord": {
+    "no": "114",
+    "name": "KEITH",
+    "due": "collect Thursday!!",
+    "st": "NOT COLLECTED"
+   },
+   "stampOut": 4.0
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "party": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "20:12",
+   "ang": [
+    -24,
+    12,
+    -10,
+    7
+   ],
+   "head": {
+    "k": "RIGHT YOU · THE DAY YOU BOOKED",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Wednesday at 10, remind me: order Mia’s dinosaur cake 🦕",
+     "at": 1.2,
+     "tm": "20:12"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Wed 16 Dec · 10:00<br>🦕 Order Mia’s dinosaur cake",
+     "at": 3.2,
+     "tm": "20:12"
+    }
+   ],
+   "day": "Sun 13 Dec"
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "party": 1,
+   "cap": 0,
+   "cut": 0,
+   "clock": "10:00",
+   "ang": [
+    -10,
+    7,
+    -5,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.18,
+    1.26
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "WEDNESDAY 16 DECEMBER",
+    "h": "10:00. Ping.",
+    "s": "three days before the party",
+    "at": 0.05
+   },
+   "notifAt": 0.45,
+   "notifY": 545,
+   "notif": [
+    "10:00",
+    "🦕 Order Mia’s dinosaur cake"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Wednesday at 10, remind me: order Mia’s dinosaur cake 🦕",
+     "at": -1,
+     "tm": "Sun"
+    },
+    {
+     "me": 0,
+     "text": "🦕 Reminder: order Mia’s dinosaur cake",
+     "at": 0.6,
+     "tm": "10:00"
+    }
+   ],
+   "day": "This week"
+  },
+  {
+   "at": "s2",
+   "dt": 1.75,
+   "kind": "bakery",
+   "mode": "full",
+   "k": "WEDNESDAY",
+   "time": "10:07",
+   "capY": 1475,
+   "ang": [
+    12,
+    -4
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     900,
+     0.96
+    ],
+    [
+     2,
+     540,
+     920,
+     1.1
+    ]
+   ],
+   "slip": [
+    [
+     "NAME",
+     "Mia"
+    ],
+    [
+     "CAKE",
+     "Dinosaur 🦕"
+    ],
+    [
+     "AGE",
+     "7"
+    ],
+    [
+     "DAY",
+     "Saturday"
+    ]
+   ],
+   "slipIn": 0.05,
+   "slipAt": 0.35,
+   "slipGap": 0.22
+  },
+  {
+   "at": "s3",
+   "dt": -0.15,
+   "kind": "cakes",
+   "capY": 1480,
+   "div0": 540,
+   "div1": 0,
+   "divAt": 0.35,
+   "divDur": 0.8,
+   "l": {
+    "cake": "keith",
+    "cold": 1
+   },
+   "r": {
+    "cake": "dino",
+    "up": 1,
+    "x": [
+     766,
+     540
+    ],
+    "sc": [
+     0.92,
+     1.24
+    ],
+    "y": 930,
+    "conf": 1.0,
+    "say": "That’s MY name! 🦕",
+    "sayAt": 1.1,
+    "sayY": 400,
+    "saySz": 54,
+    "lab": "WITH Memopai 😌",
+    "labY": 300,
+    "tag": "RIGHT CAKE ✓",
+    "tagCol": "#16a34a",
+    "tagAt": 1.7,
+    "tagY": 1215,
+    "tagX": 165,
+    "ky": 322,
+    "ks": 0.68
+   }
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1,
+   "ps": "You too, Keith. ⛳",
+   "psAt": 3.4
+  }
+ ]
+}

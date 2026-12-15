@@ -1,0 +1,54 @@
+{
+ "total": 29.31,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 4.507,
+   "text": "Your daughter turns seven today. And her cake says... happy retirement, Keith.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.757,
+   "t1": 9.123,
+   "text": "Left you was going to order one. Then it was Saturday, and this was the last cake in the shop.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.423,
+   "t1": 11.199,
+   "text": "Turns out, Keith forgot it too.",
+   "tag": "h3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 11.549,
+   "t1": 16.921,
+   "text": "Right you texted Memopai, a reminder friend in your WhatsApp. One message, the day you booked the party.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.121,
+   "t1": 20.026,
+   "text": "Wednesday, ten o'clock, it pings. You order the cake.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.576,
+   "t1": 23.193,
+   "text": "Saturday. Right cake. Right name.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.693,
+   "t1": 27.708,
+   "text": "Something to order this week? Text Memopai on WhatsApp. You too, Keith.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
