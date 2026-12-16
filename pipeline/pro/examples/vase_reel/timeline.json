@@ -1,0 +1,54 @@
+{
+ "total": 31.88,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.48,
+   "text": "Your best friend loves her present. She should. She made it.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.93,
+   "t1": 8.961,
+   "text": "You forgot to buy one, so you wrapped a vase off your own shelf. Her vase. From last Christmas.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.411,
+   "t1": 12.76,
+   "text": "So now you're pretending the video froze. Shame about the dog.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 13.46,
+   "t1": 17.148,
+   "text": "Rewind. You text Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.848,
+   "t1": 21.312,
+   "text": "Thursday, five o'clock, it pings. You go and buy the present.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.862,
+   "t1": 26.211,
+   "text": "Same call. She really loves this one. So she made you... another one.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.111,
+   "t1": 30.278,
+   "text": "Still one present to buy? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
