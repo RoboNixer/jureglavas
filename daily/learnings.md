@@ -17,6 +17,14 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-16 09:10 (10:00 FUN FACT run)
+Buffer, IG/TT/FB, newest 100 sent posts, due Dec 13 12:00 to Dec 16 07:00 UTC (python; older pages not read). Same reads as the 07:00 run: today's 08:00 potato and last night's turkey/grandad are still empty on IG (lag, not measured). No errors in the list.
+FUN FACT in PRO, IG: saved seat 156 / 9.6 s, missed GP slot 106 / 4.5 s, couples 117 / 6.6 s, Gerald 49 / 8.1 s, gran scarf 15 / 3.2 s. TikTok: couples 359 / 4.6 s, saved seat 338 / 5.6 s, GP 49 / 1.5 s.
+Series vs series: FUN FACTs that OPEN ON THE NUMBER or the study hold 1.5-6.6 s; the two that open on a thing or a person (empty seat, Gerald) hold 8-9.6 s. Five reels, so a hint, not proof.
+Trend check (one standard search): only round-up titles came back, none opened, no trend claimed.
+Test now (10:00): the FACT ITSELF is the funny object in frame 1 (a lawnmower on a train seat), no study, no number first. If IG avg watch >= 10 s at 24 h (best FUN FACT 9.6 s), fun facts should be picked for the object you can draw, not for the science; if < 7 s, the fact needs a family member in frame 1.
+Dropped on the way: doorway effect (Nov 11 + egg reel), a ham forgotten since 1902 (too close to Gerald yesterday; good idea for January, Isle of Wight County Museum).
+
 ### Update 2026-12-16 07:00 (08:00 REMINDER OF THE DAY run)
 Buffer, IG/TT/FB due since Dec 13 (python, newest 100 sent posts; more pages exist, not read). **Dec 15 reels at ~9-21 h, IG: HALF-HALF Keith cake 243 / 19.6 s (best PRO avg watch), STORY taped-in 169 / 10.9 s (4 likes, 1 save), FF saved seat 156 / 9.6 s, LIFE wash-me 148 / 9.4 s, CHAT kebab 125 / 10.7 s, WHAT IS alarm 124 / 7.4 s, FF2 Gerald 49 / 8.1 s, 08 tablets 4 / 1.5 s (4 people: no result, not a verdict).** STORY 2 turkey and 22:00 grandad: IG still empty (lag). TikTok woke up: couples 359 / 4.6 s (13 likes), saved seat 338 / 5.6 s (7 likes), turkey 294 / 4.5 s after ~10 h. FB: kebab 217, alarm 212, taped-in 175. No new Buffer errors (the 4 in the error list are from Dec 1-12).
 08:00 series, IG: basket 117 / 5.0 s (Dec 13 read), class poll 108 / 5.9 s, tablets 4 / 1.5 s = the weakest slot, and the only series where nothing has been FUNNY yet. All three were guilt + an object or a screen.
