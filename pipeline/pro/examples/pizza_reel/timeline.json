@@ -1,0 +1,54 @@
+{
+ "total": 29.89,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.833,
+   "text": "Your best friend's wedding. And your speech... is a pizza menu.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.133,
+   "t1": 7.325,
+   "text": "Marriage is like garlic bread. Two for one, on Tuesdays.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.775,
+   "t1": 10.617,
+   "text": "You had eleven weeks. You wrote... hi.",
+   "tag": "h3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 11.067,
+   "t1": 15.387,
+   "text": "The other you texted Memopai, a reminder friend in your WhatsApp. One text.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 16.087,
+   "t1": 18.914,
+   "text": "Thursday, seven o'clock, it pings. You write the speech.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.614,
+   "t1": 22.942,
+   "text": "Same wedding. Everybody's crying. The good kind.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.842,
+   "t1": 28.294,
+   "text": "Got a speech to write? Text Memopai on WhatsApp. Garlic bread not included.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

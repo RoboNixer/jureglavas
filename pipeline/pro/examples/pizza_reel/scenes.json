@@ -1,0 +1,528 @@
+{
+ "theme": "menu",
+ "cover": {
+  "k": "THE BEST MAN’S SPEECH",
+  "h": "You forgot it.<br><em>So… pizza menu.</em>",
+  "size": 96,
+  "y": 275,
+  "t": 2000.8
+ },
+ "caps": {
+  "h1": "Your best friend’s wedding.\n*Your speech: pizza menu.*",
+  "h2": "“Marriage is like garlic bread.\n*Two for one on Tuesdays.”*",
+  "h3": "You had eleven weeks.\n*You wrote… “Hi.”*",
+  "s2": "Thursday, 7 pm. Ping.\n*You write the speech.*",
+  "s3": "Everybody’s crying.\n*The good kind.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "wedsplit",
+   "cut": 0,
+   "capY": 1458,
+   "div0": 930,
+   "labAt": -1,
+   "top": {
+    "focus": [
+     [
+      0,
+      560,
+      840,
+      0.97
+     ],
+     [
+      1.6,
+      540,
+      850,
+      0.92
+     ],
+     [
+      2.3,
+      540,
+      850,
+      0.92
+     ],
+     [
+      3.7,
+      570,
+      850,
+      0.96
+     ]
+    ],
+    "cy": 590,
+    "ang": [
+     -5,
+     1,
+     4,
+     0
+    ],
+    "rdAt": 2.2,
+    "say": [
+     {
+      "t": "Dear Tom and…<br>Margherita?",
+      "at": 0.12,
+      "x": 520,
+      "y": 278,
+      "tail": "l",
+      "fs": 46
+     }
+    ]
+   },
+   "bot": {
+    "focus": [
+     [
+      0,
+      540,
+      880,
+      0.74
+     ],
+     [
+      3.8,
+      560,
+      880,
+      0.8
+     ]
+    ],
+    "cy": 1225,
+    "ang": [
+     5,
+     1,
+     -4,
+     0
+    ]
+   },
+   "t1": 3.883
+  },
+  {
+   "t0": 3.883,
+   "kind": "wedding",
+   "capY": 1458,
+   "cy": 900,
+   "ang": [
+    -6,
+    1,
+    6,
+    0
+   ],
+   "rdAt": 0.1,
+   "glAt": 1.9,
+   "focus": [
+    [
+     0,
+     330,
+     800,
+     1.2
+    ],
+    [
+     1.7,
+     350,
+     820,
+     1.28
+    ],
+    [
+     2.3,
+     760,
+     860,
+     1.3
+    ],
+    [
+     4.2,
+     790,
+     870,
+     1.42
+    ]
+   ],
+   "say": [
+    {
+     "t": "“Garlic bread.<br>2 for 1. Tuesdays.”",
+     "at": 0.5,
+     "out": 1.75,
+     "x": 470,
+     "y": 300,
+     "tail": "l",
+     "fs": 50
+    },
+    {
+     "t": "Is that… <br>a menu?",
+     "at": 2.35,
+     "x": 150,
+     "y": 330,
+     "tail": "r",
+     "fs": 58
+    }
+   ],
+   "t1": 7.525
+  },
+  {
+   "t0": 7.525,
+   "kind": "speechdesk",
+   "capY": 1458,
+   "hand": 0,
+   "cy": 900,
+   "ang": [
+    -4,
+    10,
+    4,
+    4
+   ],
+   "k": "“TOMORROW 👍”",
+   "time": "3 OCT",
+   "mx": 900,
+   "my": 1330,
+   "leaves": [
+    [
+     0,
+     "3 OCT"
+    ],
+    [
+     0.5,
+     "31 OCT"
+    ],
+    [
+     1.0,
+     "21 NOV"
+    ],
+    [
+     1.5,
+     "12 DEC"
+    ]
+   ],
+   "boxes": [
+    0.12,
+    0.55,
+    1.05,
+    1.5
+   ],
+   "slideAt": 2.292,
+   "lines": [
+    [
+     "Hi.",
+     -2,
+     -1,
+     90,
+     260
+    ]
+   ],
+   "focus": [
+    [
+     0,
+     520,
+     930,
+     0.98
+    ],
+    [
+     1.7,
+     520,
+     930,
+     1.06
+    ],
+    [
+     2.4720000000000013,
+     520,
+     930,
+     1.06
+    ],
+    [
+     2.9720000000000013,
+     480,
+     900,
+     1.2
+    ]
+   ],
+   "t1": 10.767
+  },
+  {
+   "t0": 10.767,
+   "kind": "chat",
+   "wed": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "13:00",
+   "day": "TODAY",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "TODAY · 16 DECEMBER",
+    "h": "Text Memopai.",
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.15
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Thursday at 7 pm, remind me: write Tom’s speech 🎤",
+     "at": 0.6,
+     "tm": "13:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Thu 17 Dec · 19:00<br>🎤 Write Tom’s speech",
+     "at": 99,
+     "tm": "13:00"
+    }
+   ],
+   "t1": 13.217
+  },
+  {
+   "t0": 13.217,
+   "kind": "chat",
+   "wed": 1,
+   "cap": 0,
+   "clock": "13:00",
+   "day": "TODAY",
+   "ang": [
+    -9,
+    7,
+    5,
+    4
+   ],
+   "head": {
+    "k": "ONE TEXT",
+    "h": "Got it! ✅",
+    "s": "it will ping you on Thursday at 7 pm",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Thursday at 7 pm, remind me: write Tom’s speech 🎤",
+     "at": -1,
+     "tm": "13:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Thu 17 Dec · 19:00<br>🎤 Write Tom’s speech",
+     "at": 0.25,
+     "tm": "13:00"
+    }
+   ],
+   "cut": 0,
+   "roll": [
+    -3,
+    1
+   ],
+   "zoom": [
+    1.16,
+    1.26
+   ],
+   "dx": -20,
+   "dy": 150,
+   "z": 0,
+   "t1": 15.787
+  },
+  {
+   "t0": 15.787,
+   "kind": "speechdesk",
+   "mode": "write",
+   "capY": 1458,
+   "cy": 900,
+   "ang": [
+    5,
+    8,
+    -4,
+    3
+   ],
+   "k": "THURSDAY 17 DEC",
+   "time": "19:00",
+   "leaves": [
+    [
+     0,
+     "19:00"
+    ],
+    [
+     2.2,
+     "19:20"
+    ],
+    [
+     3.0,
+     "19:40"
+    ]
+   ],
+   "mx": 840,
+   "my": 1180,
+   "flickAt": 1.15,
+   "pings": [
+    {
+     "time": "19:00",
+     "t": "🎤 Write Tom’s speech",
+     "at": 0.25,
+     "out": 1.45,
+     "y": 560
+    }
+   ],
+   "lines": [
+    [
+     "Hi. I’m Tom’s oldest friend.",
+     1.45,
+     1.95
+    ],
+    [
+     "He once drove three hours",
+     1.98,
+     2.4
+    ],
+    [
+     "to bring me soup.",
+     2.43,
+     2.75
+    ],
+    [
+     "Ella, you got a good one. ♥",
+     2.8,
+     3.3
+    ]
+   ],
+   "focus": [
+    [
+     0,
+     520,
+     900,
+     0.98
+    ],
+    [
+     1.4,
+     520,
+     900,
+     1.0
+    ],
+    [
+     3.4,
+     500,
+     930,
+     1.16
+    ]
+   ],
+   "t1": 19.264
+  },
+  {
+   "t0": 19.264,
+   "kind": "wedsplit",
+   "capY": 1458,
+   "leak": 1,
+   "div0": 930,
+   "div1": 0,
+   "divAt": 0.3,
+   "divDur": 0.75,
+   "top": {
+    "focus": [
+     [
+      0,
+      540,
+      850,
+      0.92
+     ],
+     [
+      1,
+      540,
+      850,
+      0.92
+     ]
+    ],
+    "cy": 590,
+    "cy1": 200,
+    "ang": [
+     3,
+     0,
+     0,
+     0
+    ]
+   },
+   "bot": {
+    "focus": [
+     [
+      0,
+      540,
+      880,
+      0.8
+     ],
+     [
+      1.05,
+      540,
+      900,
+      1.0
+     ],
+     [
+      1.9,
+      540,
+      900,
+      1.0
+     ],
+     [
+      2.9,
+      740,
+      900,
+      1.2
+     ],
+     [
+      4.4,
+      770,
+      900,
+      1.26
+     ]
+    ],
+    "cy": 1225,
+    "cy1": 930,
+    "ang": [
+     5,
+     1,
+     -5,
+     0
+    ],
+    "conf": 0.5,
+    "say": [
+     {
+      "t": "That was beautiful 😭",
+      "at": 1.35,
+      "out": 2.75,
+      "x": 330,
+      "y": 286,
+      "tail": "r",
+      "fs": 54
+     },
+     {
+      "t": "…is there garlic bread?",
+      "at": 2.95,
+      "x": 220,
+      "y": 286,
+      "tail": "r",
+      "fs": 58
+     }
+    ]
+   },
+   "t1": 23.542
+  },
+  {
+   "t0": 23.542,
+   "kind": "end",
+   "leak": 1,
+   "ps": "Garlic bread not included. 🥖",
+   "psAt": 3.0,
+   "t1": 30.89
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "wedding",
+   "rdAt": 0.2,
+   "cy": 1080,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     900,
+     1.0
+    ]
+   ]
+  }
+ ]
+}
