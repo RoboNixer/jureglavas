@@ -1,0 +1,23 @@
+beat(0,DUR,turn=T('s1'),seed=1613,key=53)
+def pop(t,g=.3): add(sfx,tone(990,.14,.05,(1,2))*.5,t,g);add(sfx,tone(1480,.1,.03)*.3,t,g)
+def popme(t,g=.25): add(sfx,tone(660,.16,.06,(1,2))*.5,t,g)
+def clink(t,g=.2): 
+    for f,q in ((2350,0),(3520,.012),(5100,.02)): add(sfx,tone(f,.16,.035,(1,1.51,2.7))*.4,t+q,g)
+def thud(t,g=.3): add(sfx,impact(.16),t,g);add(sfx,tone(150,.14,.05,(1,1.5))*.7,t,g)
+def boing(t,g=.2):
+    for i in range(5): add(sfx,tone(420+i*70,.09,.04,(1,2))*.4,t+i*.045,g*(1-i*.13))
+def tick(t,g=.2): add(sfx,tone(1900,.03,.008,(1,2.3))*.5,t,g)
+add(sfx,whoosh(1.2),.2,.3); thud(1.35,.22); pop(.6,.28); add(sfx,whoosh(.5),2.3,.2)
+B=T('h2')-.25; add(sfx,whoosh(.4),B-.05,.24)
+for q in (.65,1.25,1.85): add(sfx,whoosh(.16),B+q-.04,.14)
+for q in (.15,.85,1.55): popme(B+q,.2)
+for q in (.45,.75,1.05,1.35,1.65,1.95,2.25): clink(B+q+.2,.2)
+D=T('s1')-.3; add(sfx,whoosh(.7),D-.15,.34); thud(D+.5,.16); thud(D+.8,.1); popme(D+1.0); pop(D+3.0); chime(D+3.05)
+E_=T('s2')-.2; buzz(E_+.3,.4); chime(E_+.35); popme(E_+1.75); pop(E_+2.35)
+for i in range(6): tick(E_+2.6+i*.19)
+for i in range(5): add(sfx,tone(2100 if i%2 else 1750,.07,.04,(1,2))*.4,E_+3.75+i*.06,.2)
+buzz(E_+3.82,.3); add(sfx,whoosh(.5),E_+4.25,.34)
+F=T('s3')-.25; thud(F+1.5,.26); popme(F+1.0,.12)
+sy=F+E('s3')-T('s3')+.25-.75
+pop(sy,.3); boing(sy+.4,.24); add(sfx,whoosh(.7),sy+.35,.26)
+add(sfx,whoosh(.6),T('cta')-.4,.3); chime(T('cta')); pop(T('cta')+1.1)

@@ -8,7 +8,7 @@ SC.scenes.forEach(s=>{if(s.src&&s.kind=='film')s.src='file://'+path.resolve(P,s.
 const lines=TL.lines.map(l=>Object.assign({},l,{cap:(SC.caps||{})[l.tag]}));const REEL={dur:SC.dur||TL.total,lines,scenes:SC.scenes,cover:SC.cover,theme:SC.theme};
 (async()=>{const b=await chromium.launch({args:['--run-all-compositor-stages-before-draw','--disable-checker-imaging','--disable-partial-raster','--disable-new-content-rendering-timeout','--disable-threaded-animation','--disable-threaded-scrolling']});const pg=await b.newPage({viewport:{width:1080,height:1920}});pg.on('pageerror',e=>console.error('PAGEERR',e.message,(e.stack||'').slice(0,300)));
  await pg.addInitScript('window.REEL='+JSON.stringify(REEL));await pg.goto('file://'+path.join(__dirname,'reel.html'));await pg.waitForFunction('window.READY===1');await pg.waitForTimeout(300);
- if(mode=='preview'){const ts=process.argv.slice(4).map(Number);for(const t of ts){if(t<0){await pg.evaluate(async()=>{await render(REEL.cover&&REEL.cover.t||0.7);showCover(1)})}else await pg.evaluate(async t=>{showCover(0);await render(t)},t);await pg.screenshot({path:`${P}/prev_${t}.jpg`,type:'jpeg',quality:85})}
+ if(mode=='preview'){const ts=process.argv.slice(4).map(Number);for(const t of ts){if(t<0){await pg.evaluate(async()=>{await render(REEL.cover&&REEL.cover.t||0.7);showCover(1)})}else await pg.evaluate(async t=>{showCover(0);await render(t)},t);await pg.screenshot({path:`${P}/prev_${t}.jpg`,type:'jpeg',quality:+process.env.Q||85})}
   await b.close();const list=ts.map(t=>`${P}/prev_${t}.jpg`).join(' ');execSync(`python3 -c "
 import sys;from PIL import Image,ImageDraw
 fs=sys.argv[1:];ims=[Image.open(f).resize((270,480)) for f in fs];c=min(8,len(ims));r=(len(ims)+c-1)//c;S=Image.new('RGB',(c*270,r*480))

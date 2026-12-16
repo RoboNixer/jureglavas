@@ -1,0 +1,47 @@
+{
+ "total": 28.55,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 3.62,
+   "text": "Your son's got a beard now. Because you said... in a minute.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.12,
+   "t1": 6.55,
+   "text": "And you meant it. But there's always one more plate.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.0,
+   "t1": 11.538,
+   "text": "So text Memopai, your reminder friend in WhatsApp. Tonight at six, game with Theo.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 11.938,
+   "t1": 16.571,
+   "text": "It pings at a bad time? Just reply, snooze. Ten minutes later... it's back.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.021,
+   "t1": 22.446,
+   "text": "Ten past six. You're playing. Now it's Theo's turn. And he says... in a minute.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.746,
+   "t1": 26.95,
+   "text": "Stop saying, in a minute. Text Memopai now, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

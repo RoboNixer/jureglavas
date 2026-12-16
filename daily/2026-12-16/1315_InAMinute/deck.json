@@ -1,0 +1,56 @@
+{
+ "slides": [
+  {
+   "type": "leaf",
+   "size": "feed",
+   "img": "file:///root/vid/beard/post/prev_3.3.jpg",
+   "iy": -292,
+   "k": "YOU SAID “IN A MINUTE.”",
+   "h1": "That was<br><em>in October.</em>",
+   "hs": 100,
+   "mt": 50
+  },
+  {
+   "type": "leaf",
+   "size": "feed",
+   "k": "MEMOPAI = YOUR REMINDER IN WHATSAPP",
+   "h1": "Bad moment?<br><em>Reply “snooze.”</em>",
+   "hs": 92,
+   "mt": 60,
+   "rows": [
+    [
+     "You text it once",
+     [
+      "me",
+      "Today at 6, remind me:<br>game with Theo 🎲"
+     ]
+    ],
+    [
+     "18:00, it pings. Hands full?",
+     [
+      "me",
+      "snooze 😴"
+     ]
+    ],
+    [
+     "10 minutes later, it’s back",
+     [
+      "mp",
+      "⏰ 18:10 · Game with Theo 🎲"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "leaf",
+   "size": "feed",
+   "img": "file:///root/vid/beard/post/prev_11.3.jpg",
+   "iy": -330,
+   "k": "18:10. YOU’RE PLAYING.",
+   "h1": "Now it’s <em>his turn.</em>",
+   "hs": 92,
+   "mt": 44,
+   "cta1": 1
+  }
+ ]
+}
