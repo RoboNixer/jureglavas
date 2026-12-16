@@ -1,0 +1,54 @@
+{
+ "total": 30.18,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.832,
+   "text": "Your hotel doesn't take dogs. So... meet Uncle Rob.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.732,
+   "t1": 7.637,
+   "text": "He was doing so well. Then he met the breakfast sausages.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.237,
+   "t1": 12.638,
+   "text": "All because you said, I'll book the sitter tomorrow. Until she was full.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 13.188,
+   "t1": 17.668,
+   "text": "So say tomorrow to Memopai instead. Just text it, like a friend... and it means it.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.368,
+   "t1": 20.72,
+   "text": "Tomorrow at six, it pings. And you book her.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.77,
+   "t1": 23.572,
+   "text": "Same hotel. No uncle.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 25.572,
+   "t1": 28.58,
+   "text": "Still saying tomorrow? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
