@@ -17,6 +17,13 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-16 13:00 (14:00 HALF-HALF run)
+Buffer, IG/TT/FB, newest 100 sent posts, due Dec 13 13:00 to Dec 16 11:00 UTC (python; older pages not read). Same IG reads as the 12:00 run; today's 10:00, 12:00 and 13:00 reels are still empty (lag, not measured). No errors in the sent list.
+HALF-HALF in PRO, IG views / avg watch: check-in fee 117 / 3.5 s (up/down, two lock screens), advent door 54 / 5.1 s (up/down), Keith cake 268 / 18.6 s (left/right). TikTok: check-in 374 / 2.4 s, advent 10 / 2.5 s, Keith empty. Experiment from Dec 15 (wrong-name cake, target 8 s) = HIT at 24 h on watch time; views still under 300.
+Series vs series: Keith (18.6) and tiramisu (13.4) hold longest, then wash-me (12.6), taped-in (10.9), potato (10.9, 6 h), kebab (10.3). In the top three the wrong WORDS or the wrong FOOD are the joke, in front of people you know. A handful of reels at 130-1,150 views, so a hint, not proof.
+Trend check (one standard search on best man speech fails): clip titles about forgotten best man speeches came back; none opened, so only 'the genre exists' is claimed. The script and jokes are ours.
+Test now (14:00): the wrong words are SPOKEN. The narrator reads the pizza menu as a wedding speech in line 2 ('Marriage is like garlic bread. Two for one on Tuesdays.') and garlic bread comes back twice. Back to an up/down split on purpose, so we see whether Keith won because of the joke or because of left/right. If IG avg watch >= 10 s at 24 h, up/down is fine and the joke carries HALF-HALF; if < 6 s (the two earlier up/downs: 3.5 and 5.1 s), HALF-HALF stays left/right.
+
 ### Update 2026-12-16 12:00 (13:00 WHAT IS MEMOPAI run)
 Buffer, IG/TT/FB, newest 100 sent posts, due Dec 13 13:00 to Dec 16 09:30 UTC (python; older pages not read). Same reads as the 11:00 run; today's 10:00 lawnmower is still 0 (lag, not measured). No errors in the list.
 WHAT IS in PRO, IG views / avg watch: year planner (not in this page, earlier read 111 / 6.1 s), Leo 114 / 8.0 s, alarm 126 / 7.4 s at 22 h. The alarm experiment aimed at 9 s = MISS: the objection ('why not an alarm?') is fair but it opened on a phone.
