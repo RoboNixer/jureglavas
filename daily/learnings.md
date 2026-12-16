@@ -17,6 +17,13 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-16 17:10 (18:00 FUN FACT 2 run)
+Buffer, IG/TT/FB, newest 100 sent posts, due Dec 13 19:00 to Dec 16 16:00 UTC (python; older pages not read). Nothing new since the 15:05 read: today's 10:00 to 16:00 reels are still 0 or empty on IG (lag, not measured). No errors in the list.
+FF2 in PRO, IG views / avg watch: fridge door 106 / 4.5 s (earlier read, not on this page), couples 118 / 6.6 s (TT 359 / 4.6 s, 13 likes), Gerald the tuna 121 / 7.8 s at 24 h (TT 0, no result). **Gerald experiment (target 9 s) = MISS, but the series climbs every day: 4.5 -> 6.6 -> 7.8 s.** A talking forgotten object WITHOUT people you know held shorter than the family/friends reels.
+Series vs series (last 3 days, IG avg watch): HALF Keith 18.6, LIFE wash-me 12.6 (304 views, most on the page), STORY taped-in 10.9, 08 potato 10.9, CHAT kebab 10.3, 22:00 cat cam 9.8, FUN FACT saved seat 9.6, STORY 2 turkey 9.5. The top ones pair a person you know with words written on an object. Small numbers (110-300 views each), a hint, not proof.
+Trend check (one standard search on drained-canal / December short-video trends): generic round-ups came back, none opened, so no trend is claimed. The story is ours.
+Test now (18:00 FF2): people first, fact second, and the fact is the SAME mistake as yours (a forgotten plug: your inflatable Santa, a whole canal in 1978). Frame 1 = children holding a funeral for a flat Santa + a handwritten sign ('He was full of love. And air.'). If IG avg watch >= 10 s at 24 h (best FF2 7.8 s), FF2 keeps 'your mistake, then the same mistake in history'; if < 7 s, the history beat goes and FF2 becomes a pure STORY with one line of fact.
+
 ### Update 2026-12-16 15:05 (16:00 CHAT STORY run)
 Buffer, IG/TT/FB, newest 100 sent posts, due Dec 13 18:00 to Dec 16 13:00 UTC (python; older pages not read). Nothing moved since the 13:00 read: today's 10:00, 12:00, 13:00 and 14:00 reels are still empty (lag, not measured). No errors in the list.
 CHAT STORY in PRO, IG views / avg watch: tiramisu 1,151 / 13.4 s (earlier read, not on this page), snow rota 109 / 6.9 s, kebab van 133 / 10.3 s at 24 h. TikTok: snow rota 284 / 2.7 s, kebab 1 view (no result). FB reach: snow rota 239, kebab 208. Kebab experiment from Dec 15 (target avg watch >= 10 s or > 300 views) = HIT on watch time (10.3), MISS on views.
