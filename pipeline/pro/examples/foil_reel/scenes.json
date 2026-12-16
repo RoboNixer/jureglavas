@@ -1,0 +1,418 @@
+{
+ "theme": "paper",
+ "cover": {
+  "k": "YOU FORGOT THE WRAPPING PAPER",
+  "h": "Dad thinks it’s<br><em>a baked potato.</em>",
+  "size": 112,
+  "y": 276,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "Dad just put sour cream\n*on his present.*",
+  "h2": "No wrapping paper…\n*So you used tin foil.*",
+  "h3": "He thinks it’s a potato.\n*It’s socks.*",
+  "h4": "“Tomorrow.”\n*Then the shop ran out.*",
+  "s2": "17:00. Ping.\n*You grab three rolls.*",
+  "s3": "Christmas Eve.\n*All wrapped.*",
+  "s4": "Dad gets his socks…\n*and a potato.*"
+ },
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.25,
+   "kind": "spud",
+   "mode": "foil",
+   "cut": 0,
+   "capY": 1466,
+   "k": "CHRISTMAS EVE",
+   "time": "19:20",
+   "ang": [
+    -8,
+    3,
+    4,
+    1
+   ],
+   "cy": 1000,
+   "focus": [
+    [
+     0,
+     520,
+     1060,
+     1.16
+    ],
+    [
+     1.2,
+     530,
+     1040,
+     1.08
+    ],
+    [
+     3,
+     540,
+     1000,
+     1.0
+    ]
+   ],
+   "plopAt": -0.5,
+   "say": [
+    {
+     "t": "Needs chives. 🤔",
+     "at": 0.9,
+     "x": 150,
+     "y": 500,
+     "tail": "r",
+     "fs": 44
+    }
+   ]
+  },
+  {
+   "at": "h2",
+   "dt": -0.2,
+   "kind": "wrapped",
+   "mode": "foil",
+   "capY": 1462,
+   "k": "UNDER YOUR TREE",
+   "time": "24 DEC",
+   "ang": [
+    9,
+    1,
+    -6,
+    0
+   ],
+   "cy": 1020,
+   "focus": [
+    [
+     0,
+     420,
+     1250,
+     1.45
+    ],
+    [
+     1.3,
+     420,
+     1200,
+     1.3
+    ],
+    [
+     2.5,
+     540,
+     1010,
+     1.0
+    ],
+    [
+     3.6,
+     540,
+     1000,
+     1.02
+    ]
+   ]
+  },
+  {
+   "at": "h3",
+   "dt": -0.25,
+   "kind": "spud",
+   "mode": "foil",
+   "capY": 1466,
+   "k": "CHRISTMAS EVE",
+   "time": "19:21",
+   "ang": [
+    5,
+    2,
+    -5,
+    0
+   ],
+   "cy": 1000,
+   "focus": [
+    [
+     0,
+     540,
+     1030,
+     1.04
+    ],
+    [
+     1.3,
+     540,
+     1010,
+     1.08
+    ],
+    [
+     2.8,
+     560,
+     980,
+     1.13
+    ]
+   ],
+   "plopAt": -5,
+   "liftAt": 1.35,
+   "say": [
+    {
+     "t": "Bit… chewy.",
+     "at": 2.0,
+     "x": 160,
+     "y": 500,
+     "tail": "r",
+     "fs": 48
+    }
+   ]
+  },
+  {
+   "at": "h4",
+   "dt": -0.25,
+   "kind": "rolls",
+   "capY": 1462,
+   "k": "THE SHOP",
+   "time": "WED 16",
+   "ang": [
+    -7,
+    2,
+    5,
+    0
+   ],
+   "cy": 1000,
+   "focus": [
+    [
+     0,
+     540,
+     1010,
+     1.0
+    ],
+    [
+     3.2,
+     540,
+     1010,
+     1.07
+    ]
+   ],
+   "days": [
+    [
+     "WED 16",
+     0,
+     16
+    ],
+    [
+     "SAT 19",
+     0.7,
+     9
+    ],
+    [
+     "TUE 22",
+     1.35,
+     3
+    ],
+    [
+     "THU 24",
+     1.95,
+     0
+    ]
+   ],
+   "soldAt": 2.25,
+   "lies": [
+    [
+     "“tomorrow 👍”",
+     0.35,
+     170,
+     760
+    ],
+    [
+     "“tomorrow 👍”",
+     0.95,
+     540,
+     1190
+    ],
+    [
+     "“tomorrow 👍”",
+     1.55,
+     200,
+     1130
+    ]
+   ]
+  },
+  {
+   "at": "s1",
+   "dt": -0.25,
+   "kind": "chat",
+   "gift": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "8:04",
+   "day": "TODAY",
+   "ang": [
+    -16,
+    9,
+    -5,
+    6
+   ],
+   "head": {
+    "k": "TODAY · 16 DECEMBER",
+    "h": "Just say it.",
+    "s": "to Memopai, right in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "“Today at 5, remind me: buy wrapping paper 🎁”",
+     "at": 0.9,
+     "tm": "8:04"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Today · 17:00<br>🎁 Buy wrapping paper",
+     "at": 2.6,
+     "tm": "8:04"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.2,
+   "kind": "rolls",
+   "capY": 1462,
+   "k": "WED 16 DECEMBER",
+   "time": "17:00",
+   "ang": [
+    6,
+    1,
+    -5,
+    0
+   ],
+   "cy": 1000,
+   "focus": [
+    [
+     0,
+     540,
+     1010,
+     1.0
+    ],
+    [
+     1.5,
+     560,
+     1040,
+     1.03
+    ],
+    [
+     3,
+     540,
+     1010,
+     1.06
+    ]
+   ],
+   "pings": [
+    {
+     "time": "17:00",
+     "t": "🎁 Buy wrapping paper",
+     "at": 0.4,
+     "y": 470,
+     "out": 2.6
+    }
+   ],
+   "takeAt": 1.45
+  },
+  {
+   "at": "s3",
+   "dt": -0.2,
+   "kind": "wrapped",
+   "mode": "paper",
+   "capY": 1462,
+   "k": "CHRISTMAS EVE",
+   "time": "24 DEC",
+   "pop": 0.02,
+   "ang": [
+    -8,
+    1,
+    4,
+    0
+   ],
+   "cy": 1020,
+   "focus": [
+    [
+     0,
+     540,
+     1010,
+     1.0
+    ],
+    [
+     2,
+     480,
+     1080,
+     1.12
+    ]
+   ]
+  },
+  {
+   "at": "s4",
+   "dt": -0.2,
+   "kind": "spud",
+   "mode": "both",
+   "capY": 1466,
+   "k": "CHRISTMAS EVE",
+   "time": "19:20",
+   "ang": [
+    -7,
+    3,
+    4,
+    1
+   ],
+   "cy": 1000,
+   "focus": [
+    [
+     0,
+     540,
+     1030,
+     1.06
+    ],
+    [
+     3.4,
+     540,
+     1000,
+     1.0
+    ]
+   ],
+   "plopAt": 1.5,
+   "sockAt": 0.15,
+   "say": [
+    {
+     "t": "Best Christmas ever! 🥔",
+     "at": 2.1,
+     "x": 150,
+     "y": 470,
+     "tail": "r",
+     "fs": 40
+    }
+   ]
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. He tried the socks too. 🧦",
+   "psAt": 1.5
+  },
+  {
+   "t0": 2000,
+   "kind": "spud",
+   "mode": "foil",
+   "gar": 0,
+   "cap": 0,
+   "cut": 0,
+   "ang": [
+    -6,
+    2,
+    -6,
+    2
+   ],
+   "cy": 1105,
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     1.0
+    ]
+   ],
+   "plopAt": -5
+  }
+ ]
+}
