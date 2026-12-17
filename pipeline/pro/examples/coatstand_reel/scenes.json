@@ -1,0 +1,514 @@
+{
+ "theme": "optic",
+ "cover": {
+  "k": "MEETING THE MUM",
+  "h": "You hugged<br><em>the coat stand.</em>",
+  "size": 106,
+  "y": 250,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "Meet your partner’s mum.\n*You hug the coat stand.*",
+  "h2": "New glasses? Ready.\n*You said: tomorrow.*",
+  "s2": "It pings at twelve.\n*You pick them up.*",
+  "s3": "Same door. Right mum.\n*But the coat stand…*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "hughall",
+   "gl": 0,
+   "cut": 0,
+   "capY": 1462,
+   "cy": 985,
+   "k": "SATURDAY, 7 PM",
+   "time": "MEET THE MUM",
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "sq": [
+    0.35,
+    1.5,
+    2.9,
+    4.1
+   ],
+   "dropAt": 3.9,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "m": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      1.5,
+      "wow"
+     ],
+     [
+      3.6,
+      "dead"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   },
+   "stampOut": 2.55,
+   "say": [
+    {
+     "t": "I love your coat!",
+     "w": "y",
+     "d": 1.0,
+     "at": 2.75,
+     "out": 4.05,
+     "x": 160,
+     "y": 420,
+     "tail": "l",
+     "fs": 56
+    },
+    {
+     "t": "Over here, dear.",
+     "w": "m",
+     "d": 0.9,
+     "at": 4.1,
+     "x": 440,
+     "y": 420,
+     "tail": "r",
+     "fs": 56
+    }
+   ],
+   "focus": [
+    [
+     0,
+     490,
+     940,
+     1.12
+    ],
+    [
+     1.3,
+     540,
+     985,
+     1.0
+    ],
+    [
+     2.6,
+     540,
+     985,
+     1.0
+    ],
+    [
+     3.9,
+     500,
+     960,
+     1.05
+    ],
+    [
+     5.1499999999999995,
+     580,
+     950,
+     1.08
+    ]
+   ],
+   "t1": 5.15
+  },
+  {
+   "t0": 5.15,
+   "kind": "optic",
+   "capY": 1462,
+   "cy": 985,
+   "k": "GLASSES READY SINCE",
+   "time": "MON 14 DEC",
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "leaves": [
+    [
+     0,
+     "MON 14 DEC",
+     "READY SINCE"
+    ],
+    [
+     3.31,
+     "THU 17 DEC",
+     "TODAY"
+    ]
+   ],
+   "walks": [
+    [
+     0.25,
+     2.9,
+     130,
+     1080
+    ],
+    [
+     3.41,
+     4.36,
+     150,
+     706
+    ]
+   ],
+   "bonkAt": 4.36,
+   "sadAt": 1.9,
+   "hop": 1,
+   "say": [
+    {
+     "t": "Tomorrow 👍",
+     "at": 1.0,
+     "out": 2.5,
+     "x": 300,
+     "y": 560,
+     "tail": "r",
+     "fs": 54
+    }
+   ],
+   "focus": [
+    [
+     0,
+     536,
+     1040,
+     1.14
+    ],
+    [
+     1.0,
+     540,
+     985,
+     1.0
+    ],
+    [
+     3.41,
+     540,
+     985,
+     1.0
+    ],
+    [
+     4.41,
+     600,
+     930,
+     1.09
+    ],
+    [
+     5.605999999999999,
+     600,
+     930,
+     1.11
+    ]
+   ],
+   "t1": 10.756
+  },
+  {
+   "t0": 10.756,
+   "kind": "chat",
+   "lens": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "22:00",
+   "day": "TODAY · 17 DECEMBER",
+   "clearAt": 1.35,
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "CAN’T SEE YOUR PHONE?",
+    "h": "Just say it.",
+    "s": "a voice note to Memopai, in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "“Tomorrow at 12, remind me: pick up my new glasses!”",
+     "at": 1.0,
+     "tm": "22:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅",
+     "at": 99,
+     "tm": "22:00"
+    }
+   ],
+   "t1": 13.41
+  },
+  {
+   "t0": 13.41,
+   "kind": "chat",
+   "lens": 1,
+   "cap": 0,
+   "clock": "22:00",
+   "day": "TODAY · 17 DECEMBER",
+   "ang": [
+    -6,
+    6,
+    4,
+    2
+   ],
+   "cut": 0,
+   "roll": [
+    -3,
+    1
+   ],
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "dx": -20,
+   "dy": 60,
+   "z": 0,
+   "head": {
+    "k": "IN YOUR WHATSAPP",
+    "h": "Got it! ✅",
+    "s": "no app to download",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "“Tomorrow at 12, remind me: pick up my new glasses!”",
+     "at": -1,
+     "tm": "22:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Tomorrow · 12:00<br>👓 Pick up my new glasses",
+     "at": 0.2,
+     "tm": "22:00"
+    }
+   ],
+   "t1": 16.027
+  },
+  {
+   "t0": 16.027,
+   "kind": "eyechart",
+   "capY": 1462,
+   "cy": 985,
+   "k": "TOMORROW, FRI 18 DEC",
+   "time": "12:00",
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "onAt": 2.1,
+   "pings": [
+    {
+     "time": "12:00",
+     "t": "👓 Pick up my new glasses",
+     "at": 0.3,
+     "out": 1.55,
+     "y": 620
+    }
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     985,
+     1.02
+    ],
+    [
+     2.1,
+     540,
+     985,
+     1.0
+    ],
+    [
+     3.6430000000000007,
+     540,
+     940,
+     1.07
+    ]
+   ],
+   "t1": 19.67
+  },
+  {
+   "t0": 19.67,
+   "kind": "hughall",
+   "gl": 1,
+   "capY": 1462,
+   "cy": 985,
+   "k": "WITH Memopai",
+   "time": "MEET THE MUM",
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "sq": [
+    0.5,
+    1.4,
+    5.489999999999999
+   ],
+   "sadAt": 2.24,
+   "pokeAt": 4.64,
+   "hugAt": 5.39,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      4.79,
+      "sideR"
+     ],
+     [
+      5.39,
+      "cheese"
+     ]
+    ],
+    "m": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.64,
+      "sideL"
+     ],
+     [
+      5.39,
+      "cheese"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "stampOut": 2.14,
+   "say": [
+    {
+     "t": "Hello, dear!",
+     "w": "m",
+     "d": 0.8,
+     "at": 0.5,
+     "out": 2.14,
+     "x": 560,
+     "y": 476,
+     "tail": "r",
+     "fs": 50
+    },
+    {
+     "t": "…no hug?",
+     "at": 2.89,
+     "out": 5.49,
+     "x": 150,
+     "y": 404,
+     "tail": "l",
+     "fs": 58
+    }
+   ],
+   "focus": [
+    [
+     0,
+     690,
+     900,
+     1.3
+    ],
+    [
+     1.1,
+     600,
+     960,
+     1.06
+    ],
+    [
+     2.14,
+     540,
+     985,
+     1.0
+    ],
+    [
+     2.74,
+     400,
+     940,
+     1.14
+    ],
+    [
+     4.64,
+     430,
+     950,
+     1.12
+    ],
+    [
+     6.291,
+     540,
+     980,
+     1.0
+    ]
+   ],
+   "t1": 25.961
+  },
+  {
+   "t0": 25.961,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. It’s invited for Christmas. 🧥",
+   "psAt": 2.0,
+   "t1": 31.04
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "hughall",
+   "gl": 0,
+   "cy": 1240,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "m": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     985,
+     1
+    ]
+   ]
+  }
+ ]
+}
