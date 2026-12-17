@@ -1,0 +1,57 @@
+{
+ "slides": [
+  {
+   "type": "dyebox",
+   "size": "feed",
+   "img": "file:///root/vid/dye/post/prev_3.3.jpg",
+   "iy": -300,
+   "k": "YOU LEFT THE HAIR DYE IN",
+   "h1": "Now <em>you’re</em><br>the tree.",
+   "hs": 124,
+   "mt": 48,
+   "chip": "The box said 30 minutes. ⏳"
+  },
+  {
+   "type": "dyebox",
+   "size": "feed",
+   "k": "MEMOPAI = YOUR REMINDER IN WHATSAPP",
+   "h1": "Hands full?<br><em>Just say it.</em>",
+   "hs": 104,
+   "mt": 54,
+   "rows": [
+    [
+     "Send a voice note",
+     [
+      "vn",
+      "“In 30 minutes, remind me:<br>rinse the hair dye!”"
+     ]
+    ],
+    [
+     "It writes back",
+     [
+      "mp",
+      "Got it! ✅ Today · 15:30"
+     ]
+    ],
+    [
+     "30 minutes later: ping!",
+     [
+      "mp",
+      "⏰ Rinse the hair dye 💇"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "dyebox",
+   "size": "feed",
+   "img": "file:///root/vid/dye/post/prev_14.5.jpg",
+   "iy": -260,
+   "k": "YOU RINSED. YOUR HAIR’S PERFECT.",
+   "h1": "Dad borrowed<br><em>the box.</em>",
+   "hs": 96,
+   "mt": 44,
+   "cta1": 1
+  }
+ ]
+}

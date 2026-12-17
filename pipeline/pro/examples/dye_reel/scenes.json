@@ -1,0 +1,512 @@
+{
+ "theme": "dye",
+ "cover": {
+  "k": "YOU LEFT THE DYE IN",
+  "h": "Now <em>you’re</em><br>the tree.",
+  "size": 128,
+  "y": 282,
+  "t": 2000.9
+ },
+ "caps": {
+  "s1": "Gloves full of dye?\n*Don’t type.*",
+  "h1": "You forgot to rinse the dye.\n*And now… you’re the tree.*",
+  "h2": "The box said 30 minutes.\n*You said: one episode.*",
+  "s2": "30 minutes later, it pings.\n*You rinse.*",
+  "s3": "Now your hair’s perfect.\n*Dad… borrowed the box.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "treehair",
+   "cut": 0,
+   "capY": 1462,
+   "k": "IF YOU FORGET",
+   "time": "24 Dec",
+   "cy": 985,
+   "ang": [
+    -6,
+    2,
+    5,
+    0
+   ],
+   "starAt": 1.75,
+   "bbs": [
+    -1,
+    -1,
+    0.5,
+    -1,
+    -1,
+    1.2
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      1.5,
+      "sideR"
+     ],
+     [
+      2.4,
+      "nerv"
+     ]
+    ],
+    "m": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     900,
+     1.06
+    ],
+    [
+     1.2,
+     540,
+     940,
+     1.0
+    ],
+    [
+     2.4,
+     540,
+     940,
+     1.0
+    ],
+    [
+     3.7,
+     540,
+     880,
+     1.07
+    ]
+   ],
+   "t1": 3.948
+  },
+  {
+   "t0": 3.948,
+   "kind": "dyebath",
+   "capY": 1462,
+   "k": "DYE IN SINCE 15:00",
+   "time": "15:00",
+   "cy": 985,
+   "ang": [
+    5,
+    1,
+    -5,
+    0
+   ],
+   "eps": [
+    [
+     "15:00",
+     0
+    ],
+    [
+     "15:30",
+     1.75
+    ],
+    [
+     "16:15",
+     2.75
+    ],
+    [
+     "17:00",
+     3.45
+    ]
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "sideL"
+     ],
+     [
+      1.75,
+      "cheese"
+     ],
+     [
+      2.5,
+      "sideL"
+     ],
+     [
+      4.2,
+      "wow"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     985,
+     1.0
+    ],
+    [
+     1.6,
+     540,
+     1000,
+     1.05
+    ],
+    [
+     3.0,
+     540,
+     960,
+     1.0
+    ],
+    [
+     4.6,
+     540,
+     900,
+     1.07
+    ]
+   ],
+   "t1": 9.073
+  },
+  {
+   "t0": 9.073,
+   "kind": "dyebath",
+   "mode": "ping",
+   "capY": 1462,
+   "k": "REWIND",
+   "time": "15:00",
+   "cy": 985,
+   "ang": [
+    -6,
+    2,
+    4,
+    0
+   ],
+   "pauseAt": 0,
+   "rinseAt": 99,
+   "redAt": 99,
+   "mood": {
+    "y": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      1.1,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     1000,
+     1.12
+    ],
+    [
+     2.2,
+     540,
+     960,
+     1.0
+    ]
+   ],
+   "t1": 11.223
+  },
+  {
+   "t0": 11.223,
+   "kind": "chat",
+   "dye": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "15:00",
+   "day": "TODAY",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "HANDS FULL?",
+    "h": "Just say it.",
+    "s": "Memopai, your WhatsApp reminder",
+    "at": 0.15
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "“In 30 minutes, remind me: rinse the hair dye!”",
+     "at": 0.35,
+     "tm": "15:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅",
+     "at": 99,
+     "tm": "15:00"
+    }
+   ],
+   "t1": 14.559
+  },
+  {
+   "t0": 14.559,
+   "kind": "chat",
+   "dye": 1,
+   "cap": 0,
+   "clock": "15:00",
+   "day": "TODAY",
+   "ang": [
+    -6,
+    6,
+    4,
+    2
+   ],
+   "cut": 0,
+   "roll": [
+    -3,
+    1
+   ],
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "dx": -20,
+   "dy": 60,
+   "z": 0,
+   "head": {
+    "k": "HANDS FULL?",
+    "h": "Just say it.",
+    "s": "Memopai, your WhatsApp reminder",
+    "at": -1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "“In 30 minutes, remind me: rinse the hair dye!”",
+     "at": -1,
+     "tm": "15:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Today · 15:30<br>💇 Rinse the hair dye",
+     "at": 0.15,
+     "tm": "15:00"
+    }
+   ],
+   "t1": 16.159
+  },
+  {
+   "t0": 16.159,
+   "kind": "dyebath",
+   "mode": "ping",
+   "capY": 1462,
+   "k": "30 MINUTES LATER",
+   "time": "15:30",
+   "cy": 985,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "pauseAt": 0.75,
+   "rinseAt": 1.75,
+   "redAt": 2.65,
+   "mood": {
+    "y": [
+     [
+      0,
+      "sideL"
+     ],
+     [
+      0.5,
+      "wow"
+     ],
+     [
+      1.75,
+      "dead"
+     ],
+     [
+      2.65,
+      "cheese"
+     ]
+    ]
+   },
+   "pings": [
+    {
+     "time": "15:30",
+     "t": "💇 Rinse the hair dye",
+     "at": 0.3,
+     "out": 1.6,
+     "y": 500
+    }
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     985,
+     1.0
+    ],
+    [
+     1.5,
+     540,
+     985,
+     1.03
+    ],
+    [
+     2.5,
+     540,
+     900,
+     1.04
+    ],
+    [
+     3.3,
+     540,
+     920,
+     1.1
+    ]
+   ],
+   "t1": 19.227
+  },
+  {
+   "t0": 19.227,
+   "kind": "treehair",
+   "who": "dad",
+   "leak": 1,
+   "capY": 1462,
+   "k": "CHRISTMAS EVE",
+   "time": "24 Dec",
+   "cy": 985,
+   "ang": [
+    -5,
+    1,
+    5,
+    0
+   ],
+   "dadAt": 2.03,
+   "bbAt": 3.48,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.3805,
+      "sideR"
+     ],
+     [
+      3.5305,
+      "wow"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "d": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     360,
+     920,
+     1.12
+    ],
+    [
+     1.9304999999999999,
+     400,
+     930,
+     1.1
+    ],
+    [
+     2.4805,
+     540,
+     950,
+     1.0
+    ],
+    [
+     4.2305,
+     590,
+     960,
+     1.07
+    ]
+   ],
+   "say": [
+    {
+     "t": "It said 5 minutes?",
+     "at": 2.7805,
+     "out": 4.6305,
+     "x": 275,
+     "y": 478,
+     "tail": "r",
+     "fs": 48
+    }
+   ],
+   "t1": 23.838
+  },
+  {
+   "t0": 23.838,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The beard gets a star too. 🎄",
+   "psAt": 2.4,
+   "t1": 29.76
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "treehair",
+   "k": "",
+   "time": "",
+   "cy": 1180,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "starAt": -1,
+   "bbs": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -1,
+    -1
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     985,
+     0.97
+    ]
+   ]
+  }
+ ]
+}
