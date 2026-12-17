@@ -1,0 +1,54 @@
+{
+ "total": 26.32,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.921,
+   "text": "You forgot the family pyjamas. So yours say... Happy Easter.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.371,
+   "t1": 5.733,
+   "text": "Even the dog matches.",
+   "tag": "h2",
+   "voice": "her_w"
+  },
+  {
+   "t0": 6.183,
+   "t1": 9.256,
+   "text": "You kept saying, tomorrow. Until only the bunny was left.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 9.656,
+   "t1": 13.041,
+   "text": "So today, text Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.741,
+   "t1": 16.199,
+   "text": "Five o'clock, it pings. You grab all five.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 16.699,
+   "t1": 20.579,
+   "text": "Same stairs. You all match. Well... the dog wanted the bunny.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 21.579,
+   "t1": 24.716,
+   "text": "Don't end up a bunny. Text Memopai today, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

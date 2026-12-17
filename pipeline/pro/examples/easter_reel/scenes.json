@@ -1,0 +1,569 @@
+{
+ "theme": "pyjama",
+ "cover": {
+  "k": "YOU FORGOT THE FAMILY PYJAMAS",
+  "h": "One size left:<br><em>bunny.</em>",
+  "size": 104,
+  "y": 286,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "You forgot the pyjamas.\n*Yours say “Happy Easter.”*",
+  "h2": "Even the dog\n*matches.*",
+  "h3": "You said “tomorrow.”\n*Only the bunny was left.*",
+  "s2": "Five o’clock. It pings.\n*You grab all five.*",
+  "s3": "Same stairs. You all match.\n*The dog wanted the bunny.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "stairs",
+   "you": "bunny",
+   "dog": "pj",
+   "cut": 0,
+   "capY": 1462,
+   "k": "IF YOU FORGET",
+   "time": "25 Dec",
+   "cy": 985,
+   "ang": [
+    -5,
+    2,
+    4,
+    0
+   ],
+   "flash": [
+    3.8
+   ],
+   "mood": {
+    "g": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      1.9,
+      "sideR"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.3,
+      "sideL"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "dead"
+     ],
+     [
+      2.2,
+      "nerv"
+     ]
+    ]
+   },
+   "droopAt": 2.75,
+   "focus": [
+    [
+     0,
+     540,
+     1010,
+     1.0
+    ],
+    [
+     1.5,
+     540,
+     1000,
+     1.0
+    ],
+    [
+     2.4,
+     540,
+     960,
+     1.22
+    ],
+    [
+     3.9,
+     540,
+     980,
+     1.12
+    ]
+   ],
+   "say": [
+    {
+     "t": "Is it Easter already?",
+     "at": 2.35,
+     "out": 3.75,
+     "x": 140,
+     "y": 476,
+     "tail": "l",
+     "fs": 48
+    }
+   ],
+   "t1": 4.121
+  },
+  {
+   "t0": 4.121,
+   "kind": "stairs",
+   "you": "bunny",
+   "dog": "pj",
+   "capY": 1462,
+   "cy": 1000,
+   "ang": [
+    6,
+    1,
+    -3,
+    0
+   ],
+   "smugAt": 0.75,
+   "droopAt": -2,
+   "mood": {
+    "g": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "sideR"
+     ],
+     [
+      0.9,
+      "dead"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     680,
+     1170,
+     1.24
+    ],
+    [
+     0.8,
+     725,
+     1195,
+     1.42
+    ],
+    [
+     1.9,
+     730,
+     1200,
+     1.5
+    ]
+   ],
+   "t1": 5.933
+  },
+  {
+   "t0": 5.933,
+   "kind": "pjrail",
+   "capY": 1462,
+   "k": "THE SHOP",
+   "time": "Thu 17 Dec",
+   "cy": 985,
+   "ang": [
+    -5,
+    1,
+    5,
+    0
+   ],
+   "days": [
+    [
+     "Thu 17 Dec",
+     0,
+     8
+    ],
+    [
+     "Sat 19 Dec",
+     0.75,
+     4
+    ],
+    [
+     "Tue 22 Dec",
+     1.45,
+     0
+    ]
+   ],
+   "soldAt": 1.95,
+   "bx": 560,
+   "lies": [
+    [
+     "“tomorrow 👍”",
+     0.15,
+     150,
+     1130
+    ],
+    [
+     "“tomorrow 👍”",
+     0.8,
+     470,
+     1210
+    ],
+    [
+     "“tomorrow 👍”",
+     1.4,
+     300,
+     1010
+    ]
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     1.0
+    ],
+    [
+     1.7,
+     540,
+     960,
+     1.0
+    ],
+    [
+     2.6,
+     555,
+     945,
+     1.1
+    ],
+    [
+     3.6,
+     555,
+     940,
+     1.14
+    ]
+   ],
+   "t1": 9.406
+  },
+  {
+   "t0": 9.406,
+   "kind": "chat",
+   "pjs": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "8:04",
+   "day": "TODAY",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "TODAY, THU 17 DEC",
+    "h": "Text Memopai.",
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.15
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Today at 5, remind me: get the family pyjamas 🎄",
+     "at": 0.35,
+     "tm": "8:04"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Today · 17:00<br>Get the family pyjamas 🎄",
+     "at": 99,
+     "tm": "8:04"
+    }
+   ],
+   "t1": 11.306
+  },
+  {
+   "t0": 11.306,
+   "kind": "chat",
+   "pjs": 1,
+   "cap": 0,
+   "clock": "8:04",
+   "day": "TODAY",
+   "ang": [
+    -9,
+    7,
+    5,
+    4
+   ],
+   "head": {
+    "k": "ONE TEXT",
+    "h": "Got it! ✅",
+    "s": "like texting a friend, no app to open",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Today at 5, remind me: get the family pyjamas 🎄",
+     "at": -1,
+     "tm": "8:04"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Today · 17:00<br>Get the family pyjamas 🎄",
+     "at": 0.2,
+     "tm": "8:04"
+    }
+   ],
+   "cut": 0,
+   "roll": [
+    -3,
+    1
+   ],
+   "zoom": [
+    1.16,
+    1.26
+   ],
+   "dx": -20,
+   "dy": 150,
+   "z": 0,
+   "t1": 13.391
+  },
+  {
+   "t0": 13.391,
+   "kind": "pjrail",
+   "capY": 1462,
+   "k": "TODAY, 17 DEC",
+   "time": "17:00",
+   "cy": 985,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "takeAt": 1.35,
+   "gap": 0.18,
+   "dogIn": 0.9,
+   "loveAt": 2.05,
+   "pings": [
+    {
+     "time": "17:00",
+     "t": "🎄 Get the family pyjamas",
+     "at": 0.25,
+     "out": 1.5,
+     "y": 506
+    }
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     1.0
+    ],
+    [
+     1.3,
+     540,
+     985,
+     1.04
+    ],
+    [
+     2.2,
+     585,
+     980,
+     1.05
+    ],
+    [
+     3.1,
+     610,
+     975,
+     1.07
+    ]
+   ],
+   "t1": 16.449
+  },
+  {
+   "t0": 16.449,
+   "kind": "stairs",
+   "you": "pj",
+   "dog": "bunny",
+   "leak": 1,
+   "capY": 1462,
+   "k": "SAME STAIRS",
+   "time": "25 Dec",
+   "cy": 985,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "dogAt": 2.38,
+   "smugAt": 3.48,
+   "flash": [
+    0.95,
+    4.13
+   ],
+   "mood": {
+    "g": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.88,
+      "wow"
+     ],
+     [
+      3.88,
+      "cheese"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      3.08,
+      "sideR"
+     ],
+     [
+      3.88,
+      "cheese"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.88,
+      "sideR"
+     ],
+     [
+      3.88,
+      "cheese"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     1010,
+     1.0
+    ],
+    [
+     2.38,
+     540,
+     1000,
+     1.03
+    ],
+    [
+     3.28,
+     620,
+     1060,
+     1.14
+    ],
+    [
+     4.38,
+     600,
+     1030,
+     1.08
+    ]
+   ],
+   "say": [
+    {
+     "t": "Is it Easter already?",
+     "at": 3.33,
+     "x": 140,
+     "y": 476,
+     "tail": "l",
+     "fs": 48
+    }
+   ],
+   "t1": 21.279
+  },
+  {
+   "t0": 21.279,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. He wears it better. 🥕",
+   "psAt": 2.74,
+   "t1": 27.32
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "stairs",
+   "you": "bunny",
+   "dog": "pj",
+   "k": "",
+   "time": "",
+   "cy": 1120,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "smugAt": -1,
+   "mood": {
+    "g": [
+     [
+      0,
+      "sideR"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "sideL"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     0.98
+    ]
+   ]
+  }
+ ]
+}

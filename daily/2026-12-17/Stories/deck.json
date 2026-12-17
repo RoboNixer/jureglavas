@@ -1,0 +1,66 @@
+{
+ "slides": [
+  {
+   "type": "family",
+   "size": "tall",
+   "h1": "Everyone matches.<br><span style=\"color:#d01f38\">Except you.</span>",
+   "steps": [
+    "Text: “At 5: get the pyjamas” 💬",
+    "17:00 in WhatsApp: ping! ⏰",
+    "Five pyjamas. No bunny. ✅"
+   ],
+   "nocta": 1,
+   "sc": 0.68,
+   "fl": 1062,
+   "sy": 1092,
+   "hs": 92
+  },
+  {
+   "type": "receipt",
+   "size": "tall",
+   "k": "Your receipt for",
+   "h1": "“I’ll get them tomorrow.”",
+   "shop": "FAMILY PYJAMAS",
+   "date": "22 DEC 2026 · 17:58",
+   "rows": [
+    [
+     "5 family pyjamas",
+     "SOLD OUT"
+    ],
+    [
+     "1 bunny suit",
+     "last one"
+    ],
+    [
+     "Said “tomorrow”",
+     "3×"
+    ]
+   ],
+   "fixk": "The better way",
+   "m1": "Today at 5, remind me: get the family pyjamas 🎄",
+   "m2": "Got it! ✅ Today · 17:00",
+   "tk": "17:00 PING",
+   "tv": "ALL FIVE ✓",
+   "stamp": "OOPS",
+   "stampCss": "right:34px;top:322px;font-size:44px;padding:4px 18px;border-color:#d01f38;color:#d01f38;transform:rotate(-7deg)"
+  },
+  {
+   "type": "hangers",
+   "size": "tall",
+   "tags": [
+    [
+     "1. You text it 💬",
+     "“At 5, remind me: get the pyjamas 🎄”"
+    ],
+    [
+     "2. It pings ⏰",
+     "17:00, right in your WhatsApp"
+    ],
+    [
+     "3. You do it ✅",
+     "You all match. (The dog wanted the bunny.)"
+    ]
+   ]
+  }
+ ]
+}
