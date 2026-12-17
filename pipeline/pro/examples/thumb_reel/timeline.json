@@ -1,0 +1,54 @@
+{
+ "total": 31.48,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 3.759,
+   "text": "You made Gran a photo calendar. January... is your thumb.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.159,
+   "t1": 7.7,
+   "text": "February's where you parked. March... is the wifi password.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.15,
+   "t1": 12.579,
+   "text": "You kept saying, I'll pick the photos tonight. So at midnight... it picked them for you.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 13.029,
+   "t1": 16.414,
+   "text": "So today, text Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.914,
+   "t1": 20.403,
+   "text": "Eight o'clock, it pings. You pick twelve good ones.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.853,
+   "t1": 25.502,
+   "text": "Now Gran's crying. The happy kind. But she did ask... where's the thumb?",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.502,
+   "t1": 29.882,
+   "text": "Keep your thumb to yourself. Text Memopai today, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

@@ -1,0 +1,577 @@
+{
+ "theme": "album",
+ "cover": {
+  "k": "A PHOTO CALENDAR FOR GRAN",
+  "h": "January:<br><em>your thumb.</em>",
+  "size": 124,
+  "y": 296,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "Gran’s photo calendar.\n*January… is your thumb.*",
+  "h2": "February: where you parked.\n*March: the wifi password.*",
+  "h3": "“I’ll pick them tonight.”\n*So it picked them for you.*",
+  "s2": "8 o’clock. It pings.\n*You pick twelve good ones.*",
+  "s3": "Gran’s crying. Happy crying.\n*But… where’s the thumb?*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "grancal",
+   "cut": 0,
+   "capY": 1462,
+   "k": "IF YOU FORGET",
+   "time": "25 Dec",
+   "cy": 985,
+   "ang": [
+    -6,
+    2,
+    5,
+    0
+   ],
+   "pages": [
+    [
+     0,
+     "thumb",
+     "JANUARY"
+    ]
+   ],
+   "mood": {
+    "g": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "sideL"
+     ],
+     [
+      1.0,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     1.0
+    ],
+    [
+     1.5,
+     540,
+     975,
+     1.0
+    ],
+    [
+     2.4,
+     540,
+     1000,
+     1.07
+    ],
+    [
+     3.8,
+     540,
+     1010,
+     1.1
+    ]
+   ],
+   "t1": 3.939
+  },
+  {
+   "t0": 3.939,
+   "kind": "grancal",
+   "capY": 1462,
+   "k": "IF YOU FORGET",
+   "time": "25 Dec",
+   "cy": 985,
+   "ang": [
+    5,
+    1,
+    -5,
+    0
+   ],
+   "pages": [
+    [
+     0,
+     "thumb",
+     "JANUARY"
+    ],
+    [
+     0.12,
+     "park",
+     "FEBRUARY"
+    ],
+    [
+     2.0,
+     "wifi",
+     "MARCH"
+    ]
+   ],
+   "mood": {
+    "g": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      1.2,
+      "cheese"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      2.1,
+      "dead"
+     ],
+     [
+      3.2,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     1010,
+     1.1
+    ],
+    [
+     1.8,
+     540,
+     1010,
+     1.13
+    ],
+    [
+     2.1,
+     540,
+     1000,
+     1.06
+    ],
+    [
+     4,
+     540,
+     985,
+     1.0
+    ]
+   ],
+   "say": [
+    {
+     "t": "Ooh! Modern art!",
+     "at": 2.7,
+     "x": 500,
+     "y": 372,
+     "tail": "l",
+     "fs": 46
+    }
+   ],
+   "t1": 7.9
+  },
+  {
+   "t0": 7.9,
+   "kind": "photopick",
+   "capY": 1462,
+   "k": "ORDER BY MIDNIGHT",
+   "time": "Mon 14 Dec",
+   "cy": 985,
+   "ang": [
+    -5,
+    1,
+    5,
+    0
+   ],
+   "days": [
+    [
+     "Mon 14 Dec",
+     0
+    ],
+    [
+     "Wed 16 Dec",
+     0.95
+    ],
+    [
+     "Fri 18 Dec",
+     1.8
+    ],
+    [
+     "00:00",
+     3.33
+    ]
+   ],
+   "spin0": 1.8,
+   "sleepAt": 2.15,
+   "fillAt": 3.33,
+   "lies": [
+    [
+     "“tonight 👍”",
+     0.35,
+     170,
+     700
+    ],
+    [
+     "“tonight 👍”",
+     1.15,
+     480,
+     850
+    ],
+    [
+     "“tonight 👍”",
+     1.95,
+     230,
+     1000
+    ]
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "sideL"
+     ],
+     [
+      1.2,
+      "cheese"
+     ],
+     [
+      2.15,
+      "dead"
+     ]
+    ]
+   },
+   "btn": [
+    "Pick your photos",
+    "Filled it for you! ✨"
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     985,
+     1.0
+    ],
+    [
+     1.8,
+     540,
+     1000,
+     1.04
+    ],
+    [
+     3.23,
+     540,
+     960,
+     1.0
+    ],
+    [
+     4.03,
+     540,
+     1010,
+     1.06
+    ]
+   ],
+   "t1": 12.779
+  },
+  {
+   "t0": 12.779,
+   "kind": "chat",
+   "album": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "12:00",
+   "day": "TODAY",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "TODAY · 17 DECEMBER",
+    "h": "Text Memopai.",
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.15
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tonight at 8, remind me: pick the photos for Gran’s calendar 📅",
+     "at": 0.35,
+     "tm": "12:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Today · 20:00<br>📅 Photos for Gran’s calendar",
+     "at": 99,
+     "tm": "12:00"
+    }
+   ],
+   "t1": 15.129
+  },
+  {
+   "t0": 15.129,
+   "kind": "chat",
+   "album": 1,
+   "cap": 0,
+   "clock": "12:00",
+   "day": "TODAY",
+   "ang": [
+    -9,
+    7,
+    5,
+    4
+   ],
+   "head": {
+    "k": "NO APP TO OPEN",
+    "h": "Got it! ✅",
+    "s": "plain words, like texting a friend",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tonight at 8, remind me: pick the photos for Gran’s calendar 📅",
+     "at": -1,
+     "tm": "12:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Today · 20:00<br>📅 Photos for Gran’s calendar",
+     "at": 0.2,
+     "tm": "12:00"
+    }
+   ],
+   "cut": 0,
+   "roll": [
+    -3,
+    1
+   ],
+   "zoom": [
+    1.12,
+    1.2
+   ],
+   "dx": -20,
+   "dy": 60,
+   "z": 0,
+   "t1": 17.014
+  },
+  {
+   "t0": 17.014,
+   "kind": "photopick",
+   "good": 1,
+   "capY": 1462,
+   "k": "TODAY, 17 DEC",
+   "time": "20:00",
+   "cy": 985,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "gap": 0.085,
+   "fillAt": 1.75,
+   "mood": {
+    "y": [
+     [
+      0,
+      "dead"
+     ],
+     [
+      0.5,
+      "wow"
+     ],
+     [
+      1.6,
+      "sideL"
+     ],
+     [
+      2.8,
+      "cheese"
+     ]
+    ]
+   },
+   "btn": [
+    "Pick your photos",
+    "Ordered! ✓"
+   ],
+   "pings": [
+    {
+     "time": "20:00",
+     "t": "📅 Photos for Gran’s calendar",
+     "at": 0.4,
+     "out": 1.65,
+     "y": 506
+    }
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     985,
+     1.0
+    ],
+    [
+     0.8,
+     540,
+     975,
+     1.04
+    ],
+    [
+     1.9,
+     540,
+     950,
+     1.0
+    ],
+    [
+     3.4,
+     540,
+     930,
+     1.06
+    ]
+   ],
+   "t1": 20.603
+  },
+  {
+   "t0": 20.603,
+   "kind": "grancal",
+   "leak": 1,
+   "cry": 1,
+   "capY": 1462,
+   "k": "CHRISTMAS DAY",
+   "time": "25 Dec",
+   "cy": 985,
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "pages": [
+    [
+     0,
+     "fam",
+     "JANUARY"
+    ]
+   ],
+   "thumbAt": 5.02,
+   "mood": {
+    "g": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.9989999999999974,
+      "sideR"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      3.8989999999999974,
+      "wow"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Where’s the thumb?",
+     "at": 4.0,
+     "out": 5.1,
+     "x": 490,
+     "y": 372,
+     "tail": "l",
+     "fs": 46
+    }
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1010,
+     1.1
+    ],
+    [
+     1.6,
+     540,
+     985,
+     1.0
+    ],
+    [
+     3.2989999999999973,
+     540,
+     985,
+     1.02
+    ],
+    [
+     3.9989999999999974,
+     520,
+     1000,
+     1.07
+    ]
+   ],
+   "t1": 26.202
+  },
+  {
+   "t0": 26.202,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The thumb’s on her fridge. 💜",
+   "psAt": 2.78,
+   "t1": 32.480000000000004
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "grancal",
+   "k": "",
+   "time": "",
+   "cy": 1130,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "pages": [
+    [
+     0,
+     "thumb",
+     "JANUARY"
+    ]
+   ],
+   "mood": {
+    "g": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     985,
+     0.97
+    ]
+   ]
+  }
+ ]
+}
