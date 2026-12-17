@@ -1,0 +1,47 @@
+{
+ "total": 29.98,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.897,
+   "text": "It's July. And your dad's putting sun cream... on the Christmas tree.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.497,
+   "t1": 9.515,
+   "text": "In January, you said: this weekend. By December, the neighbour says... wow, your tree's up early!",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.065,
+   "t1": 14.692,
+   "text": "So text Memopai, the WhatsApp chat that reminds you. Sixth of January: tree down!",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.342,
+   "t1": 19.208,
+   "text": "Three weeks later, ping. Tree's down. And look... you've got a window!",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.058,
+   "t1": 23.805,
+   "text": "July again. No tree. So now... it's the cat's turn.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 25.305,
+   "t1": 28.383,
+   "text": "Don't let your tree see July. Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

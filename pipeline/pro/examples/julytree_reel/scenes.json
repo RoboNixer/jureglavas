@@ -1,0 +1,635 @@
+{
+ "theme": "lotion",
+ "cover": {
+  "k": "IT’S JULY",
+  "h": "Dad’s sun-creaming<br><em>the Christmas tree.</em>",
+  "size": 84,
+  "y": 276,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "It’s July. Dad’s putting\n*sun cream on the tree.*",
+  "h2": "“I’ll do it this weekend.”\n*By December: “Up early!”*",
+  "s2": "Three weeks later, ping.\n*Look: you’ve got a window!*",
+  "s3": "July again. No tree.\n*So it’s the cat’s turn.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "yeartree",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 985,
+   "k": "IF YOU FORGET THE TREE",
+   "time": "JULY 2027",
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "months": [
+    [
+     0,
+     "jul"
+    ]
+   ],
+   "who": "dad",
+   "you": "sofa",
+   "yp": "lolly",
+   "sweat": 1,
+   "cat": 1,
+   "mood": {
+    "y": [
+     [
+      0,
+      "dead"
+     ],
+     [
+      1.6,
+      "sideR"
+     ],
+     [
+      2.6,
+      "dead"
+     ]
+    ],
+    "d": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Factor 50!",
+     "at": 1.0,
+     "x": 640,
+     "y": 430,
+     "tail": "r",
+     "fs": 56
+    }
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     985,
+     1.14
+    ],
+    [
+     1.5,
+     540,
+     985,
+     1.0
+    ],
+    [
+     2.6,
+     540,
+     985,
+     1.0
+    ],
+    [
+     4.2,
+     520,
+     930,
+     1.08
+    ]
+   ],
+   "t1": 4.197
+  },
+  {
+   "t0": 4.197,
+   "kind": "yeartree",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 985,
+   "k": "WHY?",
+   "time": "6 JANUARY",
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "months": [
+    [
+     0,
+     "jan"
+    ],
+    [
+     2.15,
+     "feb"
+    ],
+    [
+     2.65,
+     "mar"
+    ],
+    [
+     3.15,
+     "oct"
+    ],
+    [
+     3.65,
+     "dec"
+    ]
+   ],
+   "leaves": [
+    [
+     0,
+     "6 JANUARY",
+     "WHY?"
+    ],
+    [
+     2.15,
+     "14 FEBRUARY",
+     "STILL UP"
+    ],
+    [
+     2.65,
+     "28 MARCH",
+     "STILL UP"
+    ],
+    [
+     3.15,
+     "31 OCTOBER",
+     "STILL UP"
+    ],
+    [
+     3.65,
+     "DECEMBER",
+     "STILL. UP."
+    ]
+   ],
+   "who": "nb",
+   "nbAt": 3.55,
+   "you": "sofa",
+   "yp": "thumb",
+   "cat": 1,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.15,
+      "sideR"
+     ],
+     [
+      2.65,
+      "nerv"
+     ],
+     [
+      3.15,
+      "dead"
+     ],
+     [
+      3.65,
+      "sideR"
+     ],
+     [
+      5.15,
+      "nerv"
+     ]
+    ],
+    "n": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      4.05,
+      "wow"
+     ],
+     [
+      4.75,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "This weekend 👍",
+     "at": 0.5,
+     "out": 2.05,
+     "x": 150,
+     "y": 730,
+     "tail": "l",
+     "fs": 52
+    },
+    {
+     "t": "Your tree’s up early!",
+     "at": 4.4,
+     "x": 372,
+     "y": 520,
+     "tail": "r",
+     "fs": 56
+    }
+   ],
+   "focus": [
+    [
+     0,
+     500,
+     985,
+     1.06
+    ],
+    [
+     2.0,
+     540,
+     985,
+     1.0
+    ],
+    [
+     3.65,
+     540,
+     950,
+     1.03
+    ],
+    [
+     4.35,
+     540,
+     985,
+     1.0
+    ],
+    [
+     5.62,
+     600,
+     950,
+     1.1
+    ]
+   ],
+   "t1": 9.815
+  },
+  {
+   "t0": 9.815,
+   "kind": "chat",
+   "towel": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "19:00",
+   "day": "TODAY · 17 DECEMBER",
+   "ang": [
+    18,
+    10,
+    6,
+    6
+   ],
+   "head": {
+    "k": "TEXT MEMOPAI",
+    "h": "Say it now.",
+    "s": "it’s a WhatsApp chat that reminds you",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "On 6 January at 6 pm, remind me: take the tree down 🎄",
+     "at": 0.35,
+     "tm": "19:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅",
+     "at": 99,
+     "tm": "19:00"
+    }
+   ],
+   "t1": 12.315
+  },
+  {
+   "t0": 12.315,
+   "kind": "chat",
+   "towel": 1,
+   "cap": 0,
+   "clock": "19:00",
+   "day": "TODAY · 17 DECEMBER",
+   "ang": [
+    6,
+    6,
+    -4,
+    2
+   ],
+   "cut": 0,
+   "roll": [
+    3,
+    -1
+   ],
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "dx": -20,
+   "dy": 60,
+   "z": 0,
+   "head": {
+    "k": "THREE WEEKS AHEAD",
+    "h": "Got it! ✅",
+    "s": "you’ll forget. Memopai won’t.",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "On 6 January at 6 pm, remind me: take the tree down 🎄",
+     "at": -1,
+     "tm": "19:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Wed 6 Jan · 18:00<br>🎄 Take the tree down",
+     "at": 0.2,
+     "tm": "19:00"
+    }
+   ],
+   "t1": 15.042
+  },
+  {
+   "t0": 15.042,
+   "kind": "yeartree",
+   "capY": 1462,
+   "cy": 985,
+   "k": "6 JANUARY",
+   "time": "18:00",
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "months": [
+    [
+     0,
+     "night"
+    ]
+   ],
+   "winN": 1,
+   "you": "stand",
+   "yp": "phone",
+   "cat": 1,
+   "cx": 318,
+   "foldAt": 1.7999999999999998,
+   "mood": {
+    "y": [
+     [
+      0,
+      "sideL"
+     ],
+     [
+      0.45,
+      "wow"
+     ],
+     [
+      1.1,
+      "cheese"
+     ],
+     [
+      3.05,
+      "wow"
+     ],
+     [
+      3.9499999999999997,
+      "cheese"
+     ]
+    ]
+   },
+   "pings": [
+    {
+     "time": "18:00",
+     "t": "🎄 Take the tree down",
+     "at": 0.3,
+     "out": 1.55,
+     "y": 480
+    }
+   ],
+   "say": [
+    {
+     "t": "We have a window?!",
+     "at": 3.3,
+     "x": 430,
+     "y": 500,
+     "tail": "r",
+     "fs": 54
+    }
+   ],
+   "focus": [
+    [
+     0,
+     600,
+     985,
+     1.06
+    ],
+    [
+     1.2,
+     560,
+     985,
+     1.0
+    ],
+    [
+     2.9499999999999997,
+     540,
+     985,
+     1.0
+    ],
+    [
+     4.05,
+     560,
+     900,
+     1.12
+    ]
+   ],
+   "t1": 19.708
+  },
+  {
+   "t0": 19.708,
+   "kind": "yeartree",
+   "leak": 1,
+   "capY": 1462,
+   "cy": 985,
+   "k": "NO TREE",
+   "time": "JULY 2027",
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "months": [
+    [
+     0,
+     "jul"
+    ]
+   ],
+   "notree": 1,
+   "beam": 1,
+   "who": "dad",
+   "you": "sofa",
+   "yp": "lolly",
+   "cat": "pouf",
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.0,
+      "sideR"
+     ]
+    ],
+    "d": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Factor 50!",
+     "at": 0.5,
+     "out": 2.45,
+     "x": 640,
+     "y": 430,
+     "tail": "r",
+     "fs": 56
+    },
+    {
+     "t": "Help.",
+     "at": 2.75,
+     "x": 330,
+     "y": 560,
+     "tail": "r",
+     "fs": 64
+    }
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     820,
+     1.14
+    ],
+    [
+     1.2,
+     540,
+     985,
+     1.0
+    ],
+    [
+     2.4,
+     540,
+     985,
+     1.0
+    ],
+    [
+     3.6,
+     545,
+     965,
+     1.09
+    ]
+   ],
+   "t1": 24.905
+  },
+  {
+   "t0": 24.905,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. He’s ginger. He needs it. 🧴",
+   "psAt": 1.9,
+   "t1": 29.98
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "yeartree",
+   "cy": 1040,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "months": [
+    [
+     0,
+     "jul"
+    ]
+   ],
+   "who": "dad",
+   "you": "sofa",
+   "yp": "lolly",
+   "sweat": 1,
+   "cat": 1,
+   "mood": {
+    "y": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "d": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     0.97
+    ]
+   ]
+  },
+  {
+   "t0": 3000,
+   "t1": 3010,
+   "kind": "yeartree",
+   "cy": 960,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "months": [
+    [
+     0,
+     "jul"
+    ]
+   ],
+   "notree": 1,
+   "beam": 1,
+   "who": "dad",
+   "you": "sofa",
+   "yp": "lolly",
+   "cat": "pouf",
+   "mood": {
+    "y": [
+     [
+      0,
+      "sideR"
+     ]
+    ],
+    "d": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     1
+    ]
+   ]
+  }
+ ]
+}
