@@ -1,0 +1,54 @@
+{
+ "total": 30.48,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.552,
+   "text": "You forgot to book Santa. So this year... Santa is Gran.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.952,
+   "t1": 6.194,
+   "text": "Nice beard, Santa. Nice slippers.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 6.944,
+   "t1": 11.461,
+   "text": "You said tomorrow. For three weeks. Now the next free Santa is... in July.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 11.911,
+   "t1": 14.858,
+   "text": "Or, text Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 16.358,
+   "t1": 18.927,
+   "text": "Tonight at eight, it pings. You grab the last slot.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.527,
+   "t1": 23.856,
+   "text": "Same kid. Real Santa. And now Gran... has a question too.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 25.756,
+   "t1": 28.883,
+   "text": "Something to book? Text Memopai today, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
