@@ -1,0 +1,54 @@
+{
+ "total": 32.64,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 2.66,
+   "text": "There's a fox in your car. And he's brought the kids.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.41,
+   "t1": 7.577,
+   "text": "You had chips in there last night. So you left the window open... just for a bit.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.977,
+   "t1": 12.092,
+   "text": "To be fair... someone reportedly left the hatch open on a submarine.",
+   "tag": "h3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 12.692,
+   "t1": 17.579,
+   "text": "So text Memopai, a reminder friend in your WhatsApp. Every night at ten: car windows!",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.279,
+   "t1": 21.309,
+   "text": "Ten o'clock, it pings. Window up. Sorry, lads.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.059,
+   "t1": 26.229,
+   "text": "Next morning, the car's all yours. And the foxes? They got the bus.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 27.729,
+   "t1": 31.044,
+   "text": "Don't run a taxi for foxes. Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
