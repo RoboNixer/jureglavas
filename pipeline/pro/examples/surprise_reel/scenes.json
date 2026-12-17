@@ -1,0 +1,837 @@
+{
+ "theme": "party",
+ "cover": {
+  "k": "MUM’S SURPRISE PARTY",
+  "h": "Mum’s hiding<br><em>with you.</em>",
+  "size": 104,
+  "y": 290,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "It’s Mum’s surprise party.\n*And Mum’s hiding too.*",
+  "s2": "Tonight at eight, it pings.\n*New group. Without Mum.*",
+  "s3": "Same sofa. No Mum.\n*But nobody… told Dad.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "hideout",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 985,
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "who": [
+    [
+     "kid",
+     150,
+     892,
+     0.86,
+     5
+    ],
+    [
+     "aunt",
+     718,
+     858,
+     0.94,
+     -3
+    ],
+    [
+     "uncle",
+     914,
+     838,
+     0.92,
+     -5
+    ],
+    [
+     "you",
+     330,
+     806,
+     1.0,
+     3
+    ],
+    [
+     "mum",
+     540,
+     722,
+     1.14,
+     0
+    ]
+   ],
+   "bal": [
+    [
+     150,
+     640,
+     0.72
+    ],
+    [
+     262,
+     660,
+     0.72
+    ]
+   ],
+   "lab": [
+    "☝️ Mum",
+    466,
+    1118,
+    2.0
+   ],
+   "mood": {
+    "mum": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.0,
+      "sideR"
+     ],
+     [
+      2.75,
+      "sideL"
+     ],
+     [
+      3.4,
+      "cheese"
+     ]
+    ],
+    "you": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      1.7,
+      "sideR"
+     ],
+     [
+      2.4,
+      "wow"
+     ],
+     [
+      3.3,
+      "nerv"
+     ]
+    ],
+    "kid": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      1.9,
+      "sideR"
+     ]
+    ],
+    "aunt": [
+     [
+      0,
+      "sideL"
+     ],
+     [
+      2.4,
+      "dead"
+     ]
+    ],
+    "uncle": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      2.0,
+      "sideL"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Who are we waiting for?",
+     "at": 2.05,
+     "x": 170,
+     "y": 330,
+     "tail": "l",
+     "fs": 54
+    }
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     900,
+     1.0
+    ],
+    [
+     1.5,
+     540,
+     890,
+     1.04
+    ],
+    [
+     2.5,
+     490,
+     850,
+     1.2
+    ],
+    [
+     4.6,
+     490,
+     850,
+     1.26
+    ]
+   ],
+   "t1": 4.433
+  },
+  {
+   "t0": 4.433,
+   "kind": "thread",
+   "cap": 0,
+   "atm": "prty",
+   "group": {
+    "name": "Family ❤️",
+    "sub": "Mum, Dad, Aunt Jo, Uncle Ed, Lily",
+    "av": "🏡"
+   },
+   "k": "THE FAMILY CHAT",
+   "time": "<span style=\"font-size:.8em\">Spot the <em>mistake.</em></span>",
+   "ang": [
+    -8,
+    6,
+    3,
+    2
+   ],
+   "zoomAt": 2.2,
+   "zoomK": 0.04,
+   "msgs": [
+    {
+     "date": "Today",
+     "at": -1
+    },
+    {
+     "me": 1,
+     "text": "Surprise party for Mum! 🤫 Saturday, 7 pm",
+     "at": -1,
+     "tm": "15:58"
+    },
+    {
+     "who": "Aunt Jo",
+     "col": "#8434bb",
+     "text": "I’ll do the cake 🎂",
+     "at": 0.35,
+     "typ": 0,
+     "tm": "15:59"
+    },
+    {
+     "who": "Mum",
+     "col": "#d81e68",
+     "text": "Ooh, whose party? I’m free! 🥳",
+     "at": 1.85,
+     "tm": "16:00",
+     "rx": "😂 4",
+     "rxAt": 2.6
+    },
+    {
+     "who": "Mum",
+     "col": "#d81e68",
+     "text": "I’ll bring crisps 🥔",
+     "at": 3.0,
+     "typ": 0,
+     "tm": "16:00"
+    }
+   ],
+   "t1": 7.894
+  },
+  {
+   "t0": 7.894,
+   "kind": "thread",
+   "cap": 0,
+   "dk": 1,
+   "atm": "prty",
+   "group": {
+    "name": "Aunt Jo",
+    "sub": "online",
+    "av": "🙄"
+   },
+   "k": "IF YOU FORGET",
+   "time": "“Later.” <em>Sure.</em>",
+   "ang": [
+    7,
+    6,
+    -2,
+    2
+   ],
+   "msgs": [
+    {
+     "date": "Today",
+     "at": -1
+    },
+    {
+     "text": "Make a NEW group! Your mum’s in that one!!",
+     "at": -1,
+     "tm": "16:01"
+    },
+    {
+     "me": 1,
+     "text": "Later 👍",
+     "at": 0.35,
+     "tm": "16:01"
+    },
+    {
+     "date": "Friday",
+     "at": 0.95
+    },
+    {
+     "text": "Did you make it??",
+     "at": 1.15,
+     "typ": 0,
+     "tm": "18:20"
+    },
+    {
+     "me": 1,
+     "text": "Later 👍",
+     "at": 1.75,
+     "tm": "18:22"
+    }
+   ],
+   "t1": 10.763
+  },
+  {
+   "t0": 10.763,
+   "kind": "chat",
+   "prty": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "16:01",
+   "day": "TODAY",
+   "ang": [
+    18,
+    10,
+    6,
+    6
+   ],
+   "head": {
+    "k": "TODAY · 17 DECEMBER",
+    "h": "Can’t do it now?",
+    "s": "text Memopai · it’s just a WhatsApp chat",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tonight at 8, remind me: new group, no Mum 🤫",
+     "at": 0.35,
+     "tm": "16:01"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅",
+     "at": 99,
+     "tm": "16:01"
+    }
+   ],
+   "t1": 13.363
+  },
+  {
+   "t0": 13.363,
+   "kind": "chat",
+   "prty": 1,
+   "cap": 0,
+   "clock": "16:01",
+   "day": "TODAY",
+   "ang": [
+    6,
+    6,
+    -4,
+    2
+   ],
+   "cut": 0,
+   "roll": [
+    3,
+    -1
+   ],
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "dx": -20,
+   "dy": 60,
+   "z": 0,
+   "head": {
+    "k": "ONE TEXT",
+    "h": "Got it! ✅",
+    "s": "it will ping you at 8 tonight",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tonight at 8, remind me: new group, no Mum 🤫",
+     "at": -1,
+     "tm": "16:01"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Today · 20:00<br>🤫 New group, no Mum",
+     "at": 0.2,
+     "tm": "16:01"
+    }
+   ],
+   "t1": 15.693
+  },
+  {
+   "t0": 15.693,
+   "kind": "newgrp",
+   "capY": 1462,
+   "k": "TONIGHT",
+   "time": "20:00",
+   "cy": 985,
+   "ang": [
+    -6,
+    3,
+    5,
+    0
+   ],
+   "rows": [
+    [
+     "aunt",
+     "Aunt Jo"
+    ],
+    [
+     "kid",
+     "Lily"
+    ],
+    [
+     "uncle",
+     "Uncle Ed"
+    ],
+    [
+     "mum",
+     "Mum"
+    ],
+    [
+     "dad",
+     "Dad"
+    ]
+   ],
+   "tick": [
+    1.3,
+    1.6,
+    1.9,
+    99,
+    99
+   ],
+   "nope": 3,
+   "nopeAt": 2.91,
+   "typeAt": 1.4,
+   "name": "NOT MUM 🤫",
+   "oops": [
+    4,
+    3.78,
+    "…Dad? 🤔"
+   ],
+   "pings": [
+    {
+     "time": "20:00",
+     "t": "🤫 New group, no Mum",
+     "at": 0.2,
+     "out": 1.2,
+     "y": 640
+    }
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     940,
+     0.98
+    ],
+    [
+     1.2,
+     540,
+     950,
+     1.0
+    ],
+    [
+     2.859000000000001,
+     540,
+     960,
+     1.03
+    ],
+    [
+     3.759000000000001,
+     540,
+     985,
+     1.04
+    ]
+   ],
+   "t1": 20.052
+  },
+  {
+   "t0": 20.052,
+   "kind": "hideout",
+   "capY": 1462,
+   "k": "WITH Memopai",
+   "time": "SAT 19 DEC",
+   "cy": 985,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "who": [
+    [
+     "kid",
+     128,
+     900,
+     0.82,
+     5
+    ],
+    [
+     "uncle",
+     664,
+     930,
+     0.76,
+     -5
+    ],
+    [
+     "aunt",
+     232,
+     836,
+     0.84,
+     -3
+    ],
+    [
+     "you",
+     368,
+     826,
+     0.94,
+     3
+    ],
+    [
+     "dad",
+     520,
+     776,
+     1.06,
+     0
+    ]
+   ],
+   "bal": [
+    [
+     138,
+     640,
+     0.6
+    ],
+    [
+     232,
+     656,
+     0.6
+    ]
+   ],
+   "doorAt": 4.8,
+   "liteAt": 5.22,
+   "noarm": [
+    "uncle"
+   ],
+   "mx": 822,
+   "my": 650,
+   "ms": 0.98,
+   "mood": {
+    "dad": [
+     [
+      0,
+      "sideL"
+     ],
+     [
+      1.65,
+      "sideR"
+     ],
+     [
+      2.3499999999999996,
+      "sideL"
+     ],
+     [
+      3.15,
+      "sideR"
+     ],
+     [
+      5.22,
+      "wow"
+     ],
+     [
+      6.02,
+      "cheese"
+     ]
+    ],
+    "you": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.05,
+      "sideR"
+     ],
+     [
+      2.75,
+      "dead"
+     ],
+     [
+      5.22,
+      "cheese"
+     ]
+    ],
+    "kid": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.25,
+      "sideR"
+     ],
+     [
+      5.22,
+      "cheese"
+     ]
+    ],
+    "aunt": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.25,
+      "sideR"
+     ],
+     [
+      5.22,
+      "cheese"
+     ]
+    ],
+    "uncle": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.45,
+      "sideL"
+     ],
+     [
+      5.22,
+      "cheese"
+     ]
+    ],
+    "home": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      5.27,
+      "wow"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Who are we waiting for?",
+     "at": 1.65,
+     "out": 5.12,
+     "x": 170,
+     "y": 330,
+     "tail": "r",
+     "fs": 54
+    },
+    {
+     "t": "SURPRISE!!! 🎉",
+     "at": 5.27,
+     "out": 6.27,
+     "x": 170,
+     "y": 320,
+     "tail": "l",
+     "fs": 78
+    },
+    {
+     "t": "MY CRISPS!!! 😱",
+     "at": 6.369999999999999,
+     "x": 330,
+     "y": 330,
+     "tail": "r",
+     "fs": 68
+    }
+   ],
+   "stampOut": 1.5,
+   "focus": [
+    [
+     0,
+     540,
+     900,
+     1.0
+    ],
+    [
+     1.65,
+     540,
+     890,
+     1.04
+    ],
+    [
+     2.55,
+     545,
+     860,
+     1.16
+    ],
+    [
+     4.75,
+     545,
+     860,
+     1.18
+    ],
+    [
+     5.319999999999999,
+     540,
+     900,
+     1.0
+    ],
+    [
+     6.22,
+     540,
+     900,
+     1.0
+    ],
+    [
+     6.82,
+     640,
+     860,
+     1.14
+    ],
+    [
+     8.219999999999999,
+     650,
+     860,
+     1.18
+    ]
+   ],
+   "t1": 27.723
+  },
+  {
+   "t0": 27.723,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. Dad’s still waiting. 🤷",
+   "psAt": 2.2,
+   "t1": 32.35
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "hideout",
+   "cy": 1040,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "who": [
+    [
+     "kid",
+     150,
+     892,
+     0.86,
+     5
+    ],
+    [
+     "aunt",
+     718,
+     858,
+     0.94,
+     -3
+    ],
+    [
+     "uncle",
+     914,
+     838,
+     0.92,
+     -5
+    ],
+    [
+     "you",
+     330,
+     806,
+     1.0,
+     3
+    ],
+    [
+     "mum",
+     540,
+     722,
+     1.14,
+     0
+    ]
+   ],
+   "bal": [
+    [
+     150,
+     640,
+     0.72
+    ],
+    [
+     262,
+     660,
+     0.72
+    ]
+   ],
+   "lab": [
+    "",
+    -900,
+    0
+   ],
+   "mood": {
+    "mum": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "you": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "kid": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "aunt": [
+     [
+      0,
+      "sideL"
+     ]
+    ],
+    "uncle": [
+     [
+      0,
+      "wow"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     900,
+     1.04
+    ]
+   ]
+  }
+ ]
+}
