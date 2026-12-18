@@ -17,6 +17,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-18 13:05 (14:00 HALF-HALF run)
+Buffer, posts created since Dec 15 (python, 100 posts, 0 errors). IG top unchanged: bunny pyjamas 1,144 / 11.6 s, pizza-menu speech (U/D split) 1,124 / 10.0 s, dye 1,124 / 11.9 s, oops salon 1,121 / 13.8 s, thumb 727 / 13.0 s. Today: Christmas cards 132 / 8.4 s, groomer + elf still 0 (lag). HALF-HALF compared: pizza U/D (YOU humiliated in public, one giant readable prop) 1,124 vs Gran-Santa L/R 284 / 11.9 s vs Keith cake L/R 280: U/D with YOU as the gag wins 4x.
+NEW WARNING: TikTok collapsed: Dec 15-16 slots got 287-531 views, Dec 17 13:00-19:00 got 0-9 and Dec 18 so far 0 (Buffer says sent, no error). Possible lag or reach throttling; check the TikTok app/analytics by hand if it stays at 0 tomorrow.
+Test now (14:00): THE STAND-IN WITH A FACE. U/D split, frame 1 = your kid holding a lead tied to a POTATO with googly eyes (the robot dog you never ordered) vs the same kid with the robot dog; one stand-alone joke ('He's really good at stay.') and a callback payoff (the potato stays as the family pet). Feature = VOICE NOTE (first voice note in PRO HALF-HALF). If IG >= 700 views or avg watch >= 11 s at 24 h, 'cheap stand-in with a face' becomes a HALF default.
+
+
 ### Update 2026-12-18 12:05 (13:00 WHAT IS run)
 Buffer, IG reels created since Dec 15 11:00 UTC (python, 41 IG posts, no errors). IG views / avg watch unchanged at the top: bunny pyjamas 1,144 / 11.6 s, pizza 1,124 / 10.0 s, dye tree 1,124 / 11.9 s, oops 1,121 / 13.8 s, thumb 727 / 12.9 s, wash-me 592 / 17.2 s; Christmas cards (08:00 today) 132 / 8.4 s at ~5 h; groomer (10:00) 0 (lag); fox 97 / 8.2 s = weakest.
 Series: 13:00 WHAT IS has the single hit (dye 1,124) but beard 161 / 9.4 s the day before; the hit had YOU as the gag in front of family, the miss had a kid waiting. Rule holds (5 of 5 hits: YOU are the gag, someone you love watches).
