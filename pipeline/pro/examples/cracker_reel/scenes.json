@@ -1,0 +1,484 @@
+{
+ "theme": "snap",
+ "cover": {
+  "k": "FORGOT IT FRIDAY",
+  "h": "You forgot the crackers.<br><em>So you’re the cracker.</em>",
+  "size": 96,
+  "y": 262,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "You forgot the crackers.\n*So you’re the cracker.*",
+  "h2": "Grandad’s pulling one arm.\n*Your son, the other.*",
+  "h3": "Tomorrow: the last\n*Saturday before Christmas.*",
+  "s2": "10 o’clock, it pings.\n*You grab a box.*",
+  "s3": "Christmas Day.\n*Real crackers.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "crackpull",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 985,
+   "k": "IF YOU FORGET",
+   "time": "25 DEC",
+   "bangAt": 2.85,
+   "crownAt": 3.15,
+   "ang": [
+    -4,
+    1,
+    3,
+    0
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      3.0,
+      "dead"
+     ]
+    ],
+    "g": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      2.5,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "BANG!!",
+     "at": 2.45,
+     "out": 3.876,
+     "x": 720,
+     "y": 640,
+     "tail": "r",
+     "fs": 60
+    }
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     790,
+     1.55
+    ],
+    [
+     1.4,
+     540,
+     830,
+     1.25
+    ],
+    [
+     3.3,
+     540,
+     950,
+     0.95
+    ],
+    [
+     3.976,
+     540,
+     960,
+     0.95
+    ]
+   ],
+   "t1": 3.976
+  },
+  {
+   "t0": 3.976,
+   "kind": "crackpull",
+   "capY": 1462,
+   "cy": 985,
+   "k": "IF YOU FORGET",
+   "time": "25 DEC",
+   "crownAt": -0.5,
+   "ang": [
+    3,
+    1,
+    -3,
+    0
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "g": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Pull harder,<br>Grandad!",
+     "at": 1.3,
+     "out": 3.1510000000000002,
+     "x": 560,
+     "y": 600,
+     "tail": "r",
+     "fs": 50
+    }
+   ],
+   "focus": [
+    [
+     0,
+     300,
+     860,
+     1.45
+    ],
+    [
+     1.2,
+     330,
+     860,
+     1.4
+    ],
+    [
+     2.2,
+     720,
+     880,
+     1.4
+    ],
+    [
+     3.2510000000000003,
+     560,
+     940,
+     1.05
+    ]
+   ],
+   "t1": 7.227
+  },
+  {
+   "t0": 7.227,
+   "kind": "stamp",
+   "atm": "dawn",
+   "obj": "calendar",
+   "dayname": "SATURDAY",
+   "daynum": "19",
+   "month": "DECEMBER",
+   "k": "TOMORROW",
+   "time": "LAST SATURDAY",
+   "capY": 1300,
+   "t1": 10.061
+  },
+  {
+   "t0": 10.061,
+   "kind": "chat",
+   "gift": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "22:00",
+   "day": "TODAY",
+   "ang": [
+    18,
+    10,
+    6,
+    6
+   ],
+   "head": {
+    "k": "TONIGHT, 22:00",
+    "h": "Tell Memopai.",
+    "s": "it’s a WhatsApp chat that reminds you",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 10, remind me: buy Christmas crackers 🎄",
+     "at": 0.5,
+     "tm": "22:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅",
+     "at": 99,
+     "tm": "22:00"
+    }
+   ],
+   "t1": 12.361
+  },
+  {
+   "t0": 12.361,
+   "kind": "chat",
+   "gift": 1,
+   "cap": 0,
+   "clock": "22:00",
+   "day": "TODAY",
+   "ang": [
+    6,
+    6,
+    -4,
+    2
+   ],
+   "cut": 0,
+   "roll": [
+    3,
+    -1
+   ],
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "dx": -20,
+   "dy": 60,
+   "z": 0,
+   "head": {
+    "k": "SAT 19 DEC",
+    "h": "Got it! ✅",
+    "s": "now you can forget it",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 10, remind me: buy Christmas crackers 🎄",
+     "at": -1,
+     "tm": "22:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Sat 19 Dec · 10:00<br>🎄 Buy Christmas crackers",
+     "at": 0.2,
+     "tm": "22:00"
+    }
+   ],
+   "t1": 14.116
+  },
+  {
+   "t0": 14.116,
+   "kind": "crackshelf",
+   "capY": 1462,
+   "cy": 985,
+   "have": [
+    1,
+    2,
+    5,
+    6,
+    9,
+    10
+   ],
+   "gone": [
+    [
+     1,
+     0.5
+    ],
+    [
+     9,
+     0.85
+    ],
+    [
+     5,
+     1.2
+    ],
+    [
+     10,
+     1.55
+    ],
+    [
+     2,
+     1.85
+    ]
+   ],
+   "take": 6,
+   "takeAt": 1.95,
+   "ang": [
+    -3,
+    1,
+    3,
+    0
+   ],
+   "tag": "GOT THEM ✓",
+   "tagAt": 2.6,
+   "tagCol": "#1f8a5a",
+   "tagY": 1180,
+   "pings": [
+    {
+     "time": "10:00",
+     "t": "🎄 Buy Christmas crackers",
+     "at": 0.25,
+     "out": 1.9,
+     "y": 300
+    }
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     820,
+     0.98
+    ],
+    [
+     1.6,
+     620,
+     800,
+     1.12
+    ],
+    [
+     3.032,
+     660,
+     790,
+     1.18
+    ]
+   ],
+   "t1": 17.148
+  },
+  {
+   "t0": 17.148,
+   "kind": "crackpull",
+   "ok": 1,
+   "capY": 1462,
+   "cy": 985,
+   "k": "CHRISTMAS DAY",
+   "time": "13:00",
+   "bangAt": 2.1,
+   "ang": [
+    -3,
+    1,
+    3,
+    0
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.2,
+      "wow"
+     ]
+    ],
+    "g": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.2,
+      "wow"
+     ],
+     [
+      3.0,
+      "cheese"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "I win! 👑",
+     "at": 3.0,
+     "out": 5.515000000000001,
+     "x": 120,
+     "y": 600,
+     "tail": "l",
+     "fs": 56
+    }
+   ],
+   "focus": [
+    [
+     0,
+     400,
+     860,
+     1.5
+    ],
+    [
+     1.9,
+     400,
+     870,
+     1.35
+    ],
+    [
+     3.0,
+     500,
+     940,
+     1.0
+    ],
+    [
+     5.515000000000001,
+     540,
+     960,
+     0.95
+    ]
+   ],
+   "t1": 22.663
+  },
+  {
+   "t0": 22.663,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. Grandad won. Again. 👑",
+   "psAt": 2.0,
+   "t1": 28.13
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "crackpull",
+   "cy": 1190,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "crownAt": null,
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "g": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "wow"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     860,
+     1.18
+    ]
+   ]
+  }
+ ]
+}

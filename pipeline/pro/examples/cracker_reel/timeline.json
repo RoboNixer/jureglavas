@@ -1,0 +1,54 @@
+{
+ "total": 28.13,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.726,
+   "text": "You forgot the Christmas crackers. So this year... you're the cracker.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.226,
+   "t1": 7.027,
+   "text": "Grandad's pulling one arm. Your son's pulling the other.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.527,
+   "t1": 9.861,
+   "text": "Tomorrow's the last Saturday before Christmas.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 10.361,
+   "t1": 13.816,
+   "text": "So tonight, tell Memopai. It's a WhatsApp chat that reminds you.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.416,
+   "t1": 16.698,
+   "text": "Ten o'clock, it pings. You grab a box.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.498,
+   "t1": 21.463,
+   "text": "Christmas Day, real crackers. And Grandad still pulls way too hard.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.063,
+   "t1": 26.531,
+   "text": "Forgot something this week? Text Memopai tonight, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
