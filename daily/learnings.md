@@ -17,6 +17,11 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-18 21:00 (22:00 REMINDER FOR TOMORROW run)
+Buffer, posts created since Dec 15 19:00 UTC (python, 100 posts, 0 errors). IG top unchanged: pyjamas 1,147 / 11.5 s, dye 1,128 / 11.9 s, pizza speech 1,124 / 10.0 s, oops salon 1,121 / 13.8 s, thumb 817 / 13.1 s. Today (IG, lagging): elf 278 / 9.9 s, plants 198 / 11.0 s, cards 147 / 8.2 s, flowers 144 / 9.3 s, potato 134 / 10.2 s, groomer 120 / 8.3 s; taxi, dishwasher, horse not counted yet (Buffer shows null). 22:00 series so far in PRO: coat stand 204 / 10.6 s, boss 138 / 9.2 s: the evening ceiling (~200) still holds.
+Series vs series: REMINDER 08 + STORY 12 lead, 22:00 sits with the other evening slots (97-204). Every 800+ reel = 'You forgot X. So now YOU are Y' in front of family (pyjamas, dye -> tree, elf).
+Test now (22:00 'Forgot it Friday'): the exact winning formula 'You forgot the Christmas crackers. So this year... you're the cracker.' (YOU wrapped as a giant cracker, Grandad and your son pulling your arms) + the 22:00 job (tomorrow = the last Saturday before Christmas, the message to send tonight, the 10:00 ping). If IG >= 250 views or avg watch >= 11 s at 24 h, the YOU-become-the-thing formula beats the 22:00 ceiling (coat stand 204).
+
 ### Update 2026-12-18 19:05 (20:00 STORY 2 run)
 Buffer, posts created since Dec 15 18:00 UTC (python, 100 posts, 0 errors). IG top unchanged: pyjamas 1,147 / 11.5 s, dye 1,128 / 11.9 s, pizza speech 1,124 / 10.0 s, oops salon 1,121 / 13.8 s, thumb 817 / 13.1 s. Today (IG, lagging): elf 278 / 9.9 s, plants 198 / 11.0 s, cards 147 / 8.2 s, flowers 144 / 9.3 s, potato 134 / 10.2 s, groomer 120 / 8.3 s; taxi + dishwasher not counted yet.
 STORY 2 (20:00) vs the rest: Uncle Rob 143 / 6.6 s, hot dog 130 / 9.6 s, coat stand (22:00) 204 / 10.6 s. Every evening reel (17:00-21:00 UTC) sits at 97-204 whatever the format, every 1,100+ reel went out 07:00-13:00 UTC: posting hour is now the biggest confound in the scoreboard, so compare evening reels only with evening reels. TikTok: every post since Dec 17 13:00 UTC = 0-1 views (third day; Buffer says sent, error null) -> the owner should open the TikTok app.
