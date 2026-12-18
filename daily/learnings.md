@@ -17,6 +17,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-18 12:05 (13:00 WHAT IS run)
+Buffer, IG reels created since Dec 15 11:00 UTC (python, 41 IG posts, no errors). IG views / avg watch unchanged at the top: bunny pyjamas 1,144 / 11.6 s, pizza 1,124 / 10.0 s, dye tree 1,124 / 11.9 s, oops 1,121 / 13.8 s, thumb 727 / 12.9 s, wash-me 592 / 17.2 s; Christmas cards (08:00 today) 132 / 8.4 s at ~5 h; groomer (10:00) 0 (lag); fox 97 / 8.2 s = weakest.
+Series: 13:00 WHAT IS has the single hit (dye 1,124) but beard 161 / 9.4 s the day before; the hit had YOU as the gag in front of family, the miss had a kid waiting. Rule holds (5 of 5 hits: YOU are the gag, someone you love watches).
+Experiment results: Christmas cards (real deadline, no YOU-gag) 132 / 8.4 s at 5 h = early MISS so far for 'deadline without a costume'.
+Test now (13:00): THE PRICE IS THE PUNCHLINE. First PRO 'Is Memopai free?' answered honestly, and the answer is the joke: €3.99 a month, a euro less than the €4.99 petrol-station flowers you are holding on your anniversary (YOU are the gag, your partner watches). If IG avg watch >= 11 s at 24 h or views > 500, honest price as a comparison joke becomes a WHAT IS default; if < 9 s, price talk loses the room.
+
 ### Update 2026-12-18 11:00 (12:00 STORY run)
 Buffer, IG reels created since Dec 15 09:00 UTC (python, 41 IG posts, no errors). IG views / avg watch: **bunny pyjamas 1,144 / 11.6 s, pizza menu 1,124 / 10.0 s, dye tree 1,124 / 11.9 s, oops salon 1,121 / 13.8 s**, thumb calendar 727 / 13.0 s, wash-me 592 / 17.2 s, vase 391 / 12.8 s, Mum's party 292 / 11.9 s, Gran-Santa 284 / 11.9 s, Keith 280 / 18.4 s; misses: fox 97 / 8.2 s, Yule Cat 119 / 8.6 s, hot dog 129 / 9.7 s, Christmas cards 132 / 8.4 s (08:00 today, ~3 h old), coat stand 176 / 10.2 s, July tree 139 / 13.0 s.
 Series vs series (IG views, last 3 days): 12:00 STORY 1,121 / 727 (best series), 13:00 WHAT IS 1,124 / 161, 08:00 1,144 / 171 / 132, 14:00 HALF 1,124 / 284 / 280, 16:00 CHAT 391 / 292 / 134, 19:00 LIFE 592 / 164 / 139, 22:00 176 / 151 / 138, 18:00 FF2 138 / 121 / 97, 10:00 FF 122 / 119, 20:00 STORY 2 146 / 143 / 129.
