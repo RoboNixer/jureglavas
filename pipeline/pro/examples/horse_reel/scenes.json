@@ -1,0 +1,547 @@
+{
+ "theme": "stub",
+ "cover": {
+  "k": "TONIGHT · THE CHRISTMAS SHOW",
+  "h": "No tickets.<br><em>So you’re the horse.</em>",
+  "size": 104,
+  "y": 262,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "You forgot the tickets.\n*So you’re the horse.*",
+  "h3": "Back half: your partner.\n*Silent all night.*",
+  "s3": "They loved the real show.\n*Now THEY’RE the horse.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "panto",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 960,
+   "front": "you",
+   "back": "part",
+   "prance": 1,
+   "aud": [
+    [
+     "gran",
+     300,
+     1430
+    ],
+    [
+     "kid",
+     560,
+     1445
+    ],
+    [
+     "dog",
+     800,
+     1455
+    ]
+   ],
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "tix": [
+    [
+     560,
+     1300,
+     "TICKET",
+     0.5
+    ]
+   ],
+   "card": {
+    "n": "2",
+    "x": 300,
+    "y": 1250,
+    "at": 3.3
+   },
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      2.2,
+      "dead"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "This isn’t a theatre.",
+     "at": 2.5,
+     "out": 5.385000000000001,
+     "x": 470,
+     "y": 1120,
+     "tail": "l",
+     "fs": 52
+    }
+   ],
+   "focus": [
+    [
+     0,
+     335,
+     975,
+     1.85
+    ],
+    [
+     1.1,
+     345,
+     985,
+     1.7
+    ],
+    [
+     2.4,
+     520,
+     1020,
+     1.0
+    ],
+    [
+     5.485,
+     525,
+     1030,
+     1.03
+    ]
+   ],
+   "t1": 5.485
+  },
+  {
+   "t0": 5.485,
+   "kind": "seats",
+   "mode": "miss",
+   "cap": 0,
+   "k": "ON SALE",
+   "time": "MON 5 OCT",
+   "fill": [
+    0.3,
+    3.0
+   ],
+   "soldAt": 2.98,
+   "ang": [
+    6,
+    3,
+    -4,
+    0
+   ],
+   "leaves": [
+    [
+     0,
+     "MON 5 OCT",
+     "ON SALE"
+    ],
+    [
+     0.85,
+     "SAT 17 OCT",
+     "THE WEEKEND"
+    ],
+    [
+     1.7,
+     "SUN 8 NOV",
+     "THE WEEKEND"
+    ],
+    [
+     2.5,
+     "TUE 1 DEC",
+     "THE WEEKEND"
+    ]
+   ],
+   "lies": [
+    [
+     "The weekend 👍",
+     0.9,
+     330,
+     1450
+    ],
+    [
+     "The weekend 👍",
+     1.75,
+     330,
+     1450
+    ],
+    [
+     "The weekend 👍",
+     2.55,
+     330,
+     1450
+    ]
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     980,
+     0.86
+    ],
+    [
+     3.5269999999999984,
+     540,
+     990,
+     0.92
+    ]
+   ],
+   "t1": 9.012
+  },
+  {
+   "t0": 9.012,
+   "kind": "panto",
+   "capY": 1462,
+   "cy": 960,
+   "front": "you",
+   "back": "part",
+   "aud": [
+    [
+     "gran",
+     300,
+     1430
+    ],
+    [
+     "kid",
+     560,
+     1445
+    ],
+    [
+     "dog",
+     800,
+     1455
+    ]
+   ],
+   "ang": [
+    3,
+    1,
+    -3,
+    0
+   ],
+   "sulkAt": 0.7,
+   "flickAt": 2.0,
+   "mood": {
+    "y": [
+     [
+      0,
+      "sideR"
+     ],
+     [
+      1.8,
+      "dead"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "…",
+     "at": 1.5,
+     "out": 3.481000000000001,
+     "x": 560,
+     "y": 760,
+     "tail": "l",
+     "fs": 80
+    }
+   ],
+   "focus": [
+    [
+     0,
+     520,
+     1080,
+     1.25
+    ],
+    [
+     1.2,
+     540,
+     1110,
+     1.32
+    ],
+    [
+     3.5810000000000013,
+     545,
+     1115,
+     1.35
+    ]
+   ],
+   "t1": 12.593
+  },
+  {
+   "t0": 12.593,
+   "kind": "chat",
+   "velvet": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "08:12",
+   "day": "TODAY",
+   "ang": [
+    18,
+    10,
+    6,
+    6
+   ],
+   "head": {
+    "k": "NEXT TIME",
+    "h": "Tell Memopai.",
+    "s": "a reminder friend in your WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "Remind me Monday at 9:55: Christmas show tickets go on sale at 10 🎭",
+     "at": 0.5,
+     "tm": "08:12"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅",
+     "at": 99,
+     "tm": "08:12"
+    }
+   ],
+   "t1": 14.993
+  },
+  {
+   "t0": 14.993,
+   "kind": "chat",
+   "velvet": 1,
+   "cap": 0,
+   "clock": "08:12",
+   "day": "TODAY",
+   "ang": [
+    6,
+    6,
+    -4,
+    2
+   ],
+   "cut": 0,
+   "roll": [
+    3,
+    -1
+   ],
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "dx": -20,
+   "dy": 60,
+   "z": 0,
+   "head": {
+    "k": "JUST SAY IT",
+    "h": "Got it! ✅",
+    "s": "no app, no typing",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "Remind me Monday at 9:55: Christmas show tickets go on sale at 10 🎭",
+     "at": -1,
+     "tm": "08:12"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Mon 4 Oct · 09:55<br>🎭 Book the show tickets",
+     "at": 0.2,
+     "tm": "08:12"
+    }
+   ],
+   "t1": 17.514
+  },
+  {
+   "t0": 17.514,
+   "kind": "seats",
+   "mode": "book",
+   "cap": 0,
+   "taken": 0.18,
+   "tapAt": 1.9,
+   "gap": 0.32,
+   "okAt": 3.25,
+   "ang": [
+    -5,
+    3,
+    4,
+    0
+   ],
+   "pings": [
+    {
+     "time": "09:55",
+     "t": "🎭 Show tickets on sale at 10",
+     "at": 0.2,
+     "out": 1.75,
+     "y": 330
+    }
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     0.86
+    ],
+    [
+     1.6,
+     540,
+     1000,
+     0.95
+    ],
+    [
+     4.216999999999999,
+     540,
+     1010,
+     0.97
+    ]
+   ],
+   "t1": 21.731
+  },
+  {
+   "t0": 21.731,
+   "kind": "panto",
+   "ok": 1,
+   "capY": 1462,
+   "cy": 960,
+   "front": "kid",
+   "back": "kid",
+   "hs": 0.5,
+   "hx": 360,
+   "prance": 1,
+   "aud": [
+    [
+     "you",
+     330,
+     1435
+    ],
+    [
+     "part",
+     640,
+     1440
+    ]
+   ],
+   "pop": [
+    850,
+    1470
+   ],
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "mood": {
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Now YOU clap!",
+     "at": 1.7,
+     "out": 5.159000000000004,
+     "x": 420,
+     "y": 930,
+     "tail": "l",
+     "fs": 56
+    }
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     820,
+     1.35
+    ],
+    [
+     1.4,
+     420,
+     1010,
+     1.45
+    ],
+    [
+     3.2,
+     470,
+     1030,
+     1.12
+    ],
+    [
+     5.259000000000004,
+     480,
+     1035,
+     1.14
+    ]
+   ],
+   "t1": 26.99
+  },
+  {
+   "t0": 26.99,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The back half still isn’t talking. 🐴",
+   "psAt": 2.0,
+   "t1": 31.71
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "panto",
+   "cy": 960,
+   "front": "you",
+   "back": "part",
+   "aud": [
+    [
+     "gran",
+     300,
+     1430
+    ],
+    [
+     "kid",
+     560,
+     1445
+    ],
+    [
+     "dog",
+     800,
+     1455
+    ]
+   ],
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "tix": [
+    [
+     560,
+     1300,
+     "TICKET",
+     -1
+    ]
+   ],
+   "card": {
+    "n": "2",
+    "x": 300,
+    "y": 1250,
+    "at": -1
+   },
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     520,
+     1000,
+     0.98
+    ]
+   ]
+  }
+ ]
+}

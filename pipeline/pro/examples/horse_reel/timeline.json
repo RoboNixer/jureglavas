@@ -1,0 +1,54 @@
+{
+ "total": 31.71,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.385,
+   "text": "You forgot the tickets for the kids' Christmas show. So tonight... you're the horse.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.785,
+   "t1": 8.962,
+   "text": "On sale since October. You said: I'll book them at the weekend.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.312,
+   "t1": 12.293,
+   "text": "Your partner's the back half. They haven't said a word all night.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.893,
+   "t1": 17.114,
+   "text": "Next time, tell Memopai, a reminder friend in your WhatsApp. Just say it.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.814,
+   "t1": 21.181,
+   "text": "Next October, it pings at five to ten. You book four seats.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.081,
+   "t1": 25.79,
+   "text": "In December, they love the real show. Now they want to be the horse.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.39,
+   "t1": 30.111,
+   "text": "Got a show to book? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
