@@ -1,0 +1,54 @@
+{
+ "total": 30.82,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.654,
+   "text": "Your mum's dog was ready at the groomer's on Wednesday. It's Friday. You forgot him.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.954,
+   "t1": 11.182,
+   "text": "A 1959 study: distract people, and what they just heard is mostly gone in eighteen seconds.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 11.482,
+   "t1": 13.935,
+   "text": "Mum told you on the phone. Then the kettle boiled.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 14.285,
+   "t1": 18.717,
+   "text": "So the second she says it, voice-note Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 19.117,
+   "t1": 21.773,
+   "text": "Wednesday, half past three, it pings. You go.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.073,
+   "t1": 24.803,
+   "text": "Mum gets her dog back. Without the antlers.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 25.603,
+   "t1": 29.218,
+   "text": "Heard it? Text Memopai on WhatsApp. Before the kettle boils.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
