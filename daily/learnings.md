@@ -17,6 +17,11 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-18 18:00 (19:00 LIFE run)
+Buffer, posts created since Dec 15 17:00 UTC (python, 100 posts, 0 errors). IG top unchanged: pyjamas 1,147 / 11.5 s, pizza speech 1,124 / 10.0 s, dye 1,128 / 11.9 s, oops salon 1,121 / 13.8 s, thumb 817 / 13.1 s (still climbing). Today so far (IG, lagging): elf 278 / 9.9 s (best of the day), sister's plants 198 / 11.0 s, cards 147 / 8.2 s, flowers 144 / 9.3 s, potato 134 / 10.2 s, groomer 120 / 8.3 s. Yesterday's tests settled: tree in July (LIFE) 180 / 13.1 s (best hold of the day, low reach), Gran-Santa 315 / 11.7 s, Mum's party 343 / 11.6 s, hot dog 130 / 9.6 s, coat stand 204 / 10.6 s, fox 97 / 8.2 s.
+Series vs series (IG, 3 days): REMINDER 08 (pyjamas 1,147) and STORY 12 (dye 1,128, oops 1,121, thumb 817, elf 278) lead; LIFE 19 holds best (13.0-13.1 s) but never travels (139-180); FF2 and FF 10 weakest (97-122). Every 800+ reel opens on YOU as the visible gag in front of family ('You forgot X. So now Y'). TikTok: third day at 0-18 views since Dec 17 11:00 UTC = throttled (owner should check the TikTok app); FB metrics null in Buffer.
+Test now (19:00 LIFE): the winning opener inside LIFE = 'You forgot to start the dishwasher. Again. So tonight... soup's in the football trophy.' (YOU eating from your kid's trophy while he protests) + the 'your week' montage told as ONE object per day on the counter (vase, saucepan, frisbee, trophy) + a callback payoff (the dog keeps the trophy). If IG >= 300 views at 24 h (LIFE record 180), LIFE always opens on 'You forgot X. So now Y' with YOU as the gag.
+
 ### Update 2026-12-18 17:05 (18:00 FUN FACT 2 run)
 Buffer, posts created since Dec 15 16:00 UTC (python, 100 posts, 0 errors). IG top unchanged: pyjamas 1,144 / 11.6 s, dye 1,124 / 11.9 s, pizza speech 1,124 / 10.0 s, oops salon 1,121 / 13.8 s, thumb 727 / 13.0 s. Today's 09:00-15:00 UTC reels still 0 on IG (lag); cards 132 / 8.4 s.
 FF2 verdict on yesterday's test: fox in your car 97 / 8.2 s = the rule-of-three line ('Are we there yet?' x3) FAILED (target 11 s); FF2 is the weakest slot again (funeral 136 / 9.6, Gerald 121, fox 97). Tree in July (19:00) 139 / 13.0 s and coat stand (22:00) 176 / 10.2 s.
