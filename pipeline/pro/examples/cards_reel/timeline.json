@@ -1,0 +1,54 @@
+{
+ "total": 27.58,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.747,
+   "text": "Everyone's Christmas cards have landed on your mat. Yours? Still by the door.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.947,
+   "t1": 9.964,
+   "text": "Today, Friday the eighteenth, is the last day for second class. After that, it costs more.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.164,
+   "t1": 11.868,
+   "text": "And you've said 'tomorrow' since the first.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.118,
+   "t1": 17.683,
+   "text": "So text Memopai in WhatsApp, like texting a friend: at twelve, remind me to post the cards.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.843,
+   "t1": 20.331,
+   "text": "Twelve o'clock. Ping. You post them.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.531,
+   "t1": 22.443,
+   "text": "Gran gets yours before Christmas.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.043,
+   "t1": 25.981,
+   "text": "Cards still by the door? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

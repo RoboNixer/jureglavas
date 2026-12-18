@@ -1,0 +1,525 @@
+{
+ "cover": {
+  "k": "FRIDAY 18 DECEMBER",
+  "h": "Everyone's cards arrived.<br><em>Yours never left.</em>",
+  "size": 100,
+  "y": 330,
+  "t": 4.4,
+  "shade": 1,
+  "shadeCol": "20,8,12"
+ },
+ "caps": {
+  "h1": "Everyone's cards are on your mat. *Yours?* Still by the door.",
+  "h2": "Last day for *second class.* After that, it costs more.",
+  "h3": "You've said *'tomorrow'* since the 1st."
+ },
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.2,
+   "kind": "doormat",
+   "cut": 0,
+   "cap": 0,
+   "mode": "night",
+   "letters": [
+    {
+     "kind": "xc",
+     "sd": "From Gran ♥",
+     "x": 360,
+     "y": 200,
+     "rot": -8,
+     "at": 0.25
+    },
+    {
+     "kind": "xg",
+     "sd": "From Aunt Jo",
+     "x": 560,
+     "y": 160,
+     "rot": 12,
+     "at": 0.55
+    },
+    {
+     "kind": "xw",
+     "sd": "The Lees",
+     "x": 420,
+     "y": 330,
+     "rot": 18,
+     "at": 0.85
+    },
+    {
+     "kind": "xc",
+     "sd": "Uncle Ed",
+     "x": 600,
+     "y": 320,
+     "rot": -14,
+     "at": 1.15
+    },
+    {
+     "kind": "xg",
+     "sd": "Nana Rose",
+     "x": 330,
+     "y": 430,
+     "rot": 6,
+     "at": 1.45
+    },
+    {
+     "kind": "xw",
+     "sd": "Sam & Lou",
+     "x": 640,
+     "y": 450,
+     "rot": -20,
+     "at": 1.75
+    },
+    {
+     "kind": "xc",
+     "sd": "The Novaks",
+     "x": 480,
+     "y": 250,
+     "rot": 4,
+     "at": 2.05
+    },
+    {
+     "kind": "xg",
+     "sd": "Leo ★",
+     "x": 540,
+     "y": 420,
+     "rot": 10,
+     "at": 2.35
+    },
+    {
+     "kind": "xc",
+     "sd": "Your boss",
+     "x": 380,
+     "y": 260,
+     "rot": -3,
+     "at": 2.65
+    },
+    {
+     "kind": "xw",
+     "sd": "Mia (age 6)",
+     "x": 600,
+     "y": 230,
+     "rot": 22,
+     "at": 2.9499999999999997
+    },
+    {
+     "kind": "xg",
+     "sd": "Dentist 🦷",
+     "x": 470,
+     "y": 380,
+     "rot": -10,
+     "at": 3.25
+    }
+   ],
+   "stack": {
+    "x": 440,
+    "y": 620,
+    "rot": -6,
+    "n": 10,
+    "note": "POST THESE! since 1 Dec"
+   },
+   "days": [
+    [
+     0,
+     "FRIDAY 18 DEC · 07:40"
+    ]
+   ],
+   "lab": "CARDS ON YOUR MAT",
+   "tag": "YOURS SENT: 0",
+   "tagAt": 3.9,
+   "tagY": 1480,
+   "tagX": 200,
+   "ang": [
+    46,
+    -6,
+    38,
+    -2
+   ],
+   "push": 240,
+   "dy": 330
+  },
+  {
+   "at": "h2",
+   "dt": -0.15,
+   "kind": "shopdoor",
+   "cap": 1,
+   "capY": 1450,
+   "name": "POST OFFICE",
+   "cross": 0,
+   "k": "FRIDAY 18 DECEMBER",
+   "time": "",
+   "title": "Last posting for Christmas (UK)",
+   "hours": [
+    [
+     "2nd class",
+     "TODAY",
+     1,
+     0.4
+    ],
+    [
+     "1st class",
+     "MON 21",
+     0,
+     0.9
+    ],
+    [
+     "Special Del.",
+     "WED 23",
+     0,
+     1.4
+    ]
+   ],
+   "hang": ""
+  },
+  {
+   "at": "h3",
+   "dt": -0.1,
+   "kind": "doormat",
+   "capY": 1440,
+   "mode": "night",
+   "letters": [
+    {
+     "kind": "xc",
+     "sd": "From Gran ♥",
+     "x": 360,
+     "y": 200,
+     "rot": -8,
+     "at": -1
+    },
+    {
+     "kind": "xg",
+     "sd": "From Aunt Jo",
+     "x": 560,
+     "y": 160,
+     "rot": 12,
+     "at": -1
+    },
+    {
+     "kind": "xw",
+     "sd": "The Lees",
+     "x": 420,
+     "y": 330,
+     "rot": 18,
+     "at": -1
+    },
+    {
+     "kind": "xc",
+     "sd": "Uncle Ed",
+     "x": 600,
+     "y": 320,
+     "rot": -14,
+     "at": -1
+    },
+    {
+     "kind": "xg",
+     "sd": "Nana Rose",
+     "x": 330,
+     "y": 430,
+     "rot": 6,
+     "at": -1
+    },
+    {
+     "kind": "xw",
+     "sd": "Sam & Lou",
+     "x": 640,
+     "y": 450,
+     "rot": -20,
+     "at": -1
+    },
+    {
+     "kind": "xc",
+     "sd": "The Novaks",
+     "x": 480,
+     "y": 250,
+     "rot": 4,
+     "at": -1
+    },
+    {
+     "kind": "xg",
+     "sd": "Leo ★",
+     "x": 540,
+     "y": 420,
+     "rot": 10,
+     "at": -1
+    },
+    {
+     "kind": "xc",
+     "sd": "Your boss",
+     "x": 380,
+     "y": 260,
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "kind": "xw",
+     "sd": "Mia (age 6)",
+     "x": 600,
+     "y": 230,
+     "rot": 22,
+     "at": -1
+    },
+    {
+     "kind": "xg",
+     "sd": "Dentist 🦷",
+     "x": 470,
+     "y": 380,
+     "rot": -10,
+     "at": -1
+    }
+   ],
+   "stack": {
+    "x": 440,
+    "y": 620,
+    "rot": -6,
+    "n": 10,
+    "note": "POST THESE! since 1 Dec",
+    "wob": 0.2
+   },
+   "days": [
+    [
+     0,
+     "SINCE 1 DECEMBER"
+    ]
+   ],
+   "lab": "CARDS ON YOUR MAT",
+   "focus": [
+    600,
+    700
+   ],
+   "focusAt": 0,
+   "tag": "TOMORROW 👍",
+   "tagAt": 0.6,
+   "tagY": 1250,
+   "tagX": 220,
+   "ang": [
+    40,
+    4,
+    46,
+    -3
+   ],
+   "push": 300,
+   "dy": 250
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "post": 1,
+   "clock": "07:52",
+   "ang": [
+    -26,
+    12,
+    -12,
+    8
+   ],
+   "head": {
+    "k": "FRIDAY · 07:52",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "At 12, remind me: post the Christmas cards ✉️",
+     "tm": "07:52",
+     "at": 2.3
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Today · 12:00 · ✉️ Post the Christmas cards",
+     "tm": "07:52",
+     "at": 4.3
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "post": 1,
+   "clock": "12:00",
+   "ang": [
+    -12,
+    8,
+    -6,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "FRIDAY 18 DECEMBER",
+    "h": "12:00. Ping.",
+    "s": "you post them",
+    "at": 0.05
+   },
+   "notifAt": 0.5,
+   "notifY": 545,
+   "notif": [
+    "12:00",
+    "✉️ Post the Christmas cards"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "At 12, remind me: post the Christmas cards ✉️",
+     "tm": "07:52",
+     "at": -1
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Today · 12:00 · ✉️ Post the Christmas cards",
+     "tm": "07:52",
+     "at": -1
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.15,
+   "kind": "doormat",
+   "cap": 0,
+   "mode": "day",
+   "letters": [
+    {
+     "kind": "xc",
+     "sd": "From Gran ♥",
+     "x": 360,
+     "y": 200,
+     "rot": -8,
+     "at": -1
+    },
+    {
+     "kind": "xg",
+     "sd": "From Aunt Jo",
+     "x": 560,
+     "y": 160,
+     "rot": 12,
+     "at": -1
+    },
+    {
+     "kind": "xw",
+     "sd": "The Lees",
+     "x": 420,
+     "y": 330,
+     "rot": 18,
+     "at": -1
+    },
+    {
+     "kind": "xc",
+     "sd": "Uncle Ed",
+     "x": 600,
+     "y": 320,
+     "rot": -14,
+     "at": -1
+    },
+    {
+     "kind": "xg",
+     "sd": "Nana Rose",
+     "x": 330,
+     "y": 430,
+     "rot": 6,
+     "at": -1
+    },
+    {
+     "kind": "xw",
+     "sd": "Sam & Lou",
+     "x": 640,
+     "y": 450,
+     "rot": -20,
+     "at": -1
+    },
+    {
+     "kind": "xc",
+     "sd": "The Novaks",
+     "x": 480,
+     "y": 250,
+     "rot": 4,
+     "at": -1
+    },
+    {
+     "kind": "xg",
+     "sd": "Leo ★",
+     "x": 540,
+     "y": 420,
+     "rot": 10,
+     "at": -1
+    },
+    {
+     "kind": "xc",
+     "sd": "Your boss",
+     "x": 380,
+     "y": 260,
+     "rot": -3,
+     "at": -1
+    },
+    {
+     "kind": "xw",
+     "sd": "Mia (age 6)",
+     "x": 600,
+     "y": 230,
+     "rot": 22,
+     "at": -1
+    },
+    {
+     "kind": "xg",
+     "sd": "Dentist 🦷",
+     "x": 470,
+     "y": 380,
+     "rot": -10,
+     "at": -1
+    }
+   ],
+   "stack": {
+    "x": 440,
+    "y": 620,
+    "rot": -6,
+    "n": 10,
+    "note": "POST THESE! since 1 Dec",
+    "goAt": 0.25
+   },
+   "days": [
+    [
+     0,
+     "FRIDAY · 12:20"
+    ]
+   ],
+   "lab": "CARDS ON YOUR MAT",
+   "tag": "YOURS: POSTED ✓",
+   "tagCol": "#16a34a",
+   "tagAt": 0.9,
+   "tagY": 1480,
+   "tagX": 200,
+   "ang": [
+    38,
+    -2,
+    44,
+    -5
+   ],
+   "push": 220,
+   "dy": 330
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. Gran posted hers in November. 🎄",
+   "psAt": 1.0
+  }
+ ]
+}
