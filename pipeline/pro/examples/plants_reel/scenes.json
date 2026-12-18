@@ -1,0 +1,687 @@
+{
+ "cover": {
+  "k": "YOUR SISTER’S BACK FROM HOLIDAY",
+  "h": "You’re painting<br>her plants <em>green.</em>",
+  "size": 92,
+  "y": 290,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "Your sister’s back from holiday.\n*You’re painting her plants.*",
+  "h2": "All week: the same photo.\n*“After work.”*",
+  "s3": "Same door. One week later.\n*She can’t find you.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "plantflat",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    -5,
+    1,
+    4,
+    0
+   ],
+   "plants": [
+    [
+     "fern",
+     190,
+     1150,
+     0.72,
+     0
+    ],
+    [
+     "mon",
+     610,
+     1110,
+     0.9,
+     1,
+     null,
+     140
+    ],
+    [
+     "snake",
+     660,
+     1395,
+     0.62,
+     0
+    ],
+    [
+     "pothos",
+     250,
+     955,
+     0.5,
+     0
+    ]
+   ],
+   "life": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "door": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "sis": {
+    "x": 795,
+    "y": 700,
+    "at": -1
+   },
+   "yx": 300,
+   "yy": 700,
+   "hold": "spray",
+   "hx": 410,
+   "hy": 1000,
+   "mistAt": [
+    0,
+    1.85
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      1.95,
+      "sideR"
+     ],
+     [
+      2.7,
+      "dead"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      2.5,
+      "dead"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Why are my plants… sticky? 🤨",
+     "at": 1.95,
+     "x": 150,
+     "y": 330,
+     "tail": "r",
+     "fs": 50
+    }
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     980,
+     1.0
+    ],
+    [
+     1.8,
+     540,
+     960,
+     1.06
+    ],
+    [
+     3.9,
+     560,
+     940,
+     1.14
+    ]
+   ],
+   "t1": 3.903
+  },
+  {
+   "t0": 3.903,
+   "kind": "thread",
+   "cap": 0,
+   "atm": "sunday",
+   "group": {
+    "name": "Mia 🌴",
+    "sub": "online",
+    "av": "🌴"
+   },
+   "k": "YOUR CHAT WITH MIA",
+   "time": "Same photo. <em>Five times.</em>",
+   "ang": [
+    -8,
+    6,
+    3,
+    2
+   ],
+   "zoomAt": 2.1,
+   "zoomK": 0.035,
+   "msgs": [
+    {
+     "date": "Monday",
+     "at": -1
+    },
+    {
+     "text": "How are my babies? 🥺🌿",
+     "at": -1,
+     "tm": "09:12"
+    },
+    {
+     "me": 1,
+     "img": {
+      "kind": "plants"
+     },
+     "text": "Thriving! 💚",
+     "at": -1,
+     "tm": "21:40"
+    },
+    {
+     "date": "Friday",
+     "at": 0.45
+    },
+    {
+     "me": 1,
+     "img": {
+      "kind": "plants"
+     },
+     "text": "Thriving! 💚",
+     "at": 0.75,
+     "tm": "21:52"
+    },
+    {
+     "text": "Same photo. The cat hasn’t moved in five days 🤨",
+     "at": 1.95,
+     "tm": "21:53",
+     "rx": "😂 1",
+     "rxAt": 2.8
+    },
+    {
+     "me": 1,
+     "text": "Watering them after work 👍",
+     "at": 3.0,
+     "typ": 0,
+     "tm": "21:53"
+    }
+   ],
+   "t1": 8.226
+  },
+  {
+   "t0": 8.226,
+   "kind": "chat",
+   "cap": 0,
+   "clock": "10:15",
+   "day": "MIA'S PHONE",
+   "ang": [
+    18,
+    10,
+    6,
+    6
+   ],
+   "head": {
+    "k": "NEXT HOLIDAY · MIA’S PHONE",
+    "h": "She asks Memopai.",
+    "s": "a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every day at 6, remind Alex: water my plants 🌿",
+     "at": 0.5,
+     "tm": "10:15"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ I’ll ask Alex to accept.<br>Every day · 18:00 🌿",
+     "at": 3.4,
+     "tm": "10:15"
+    }
+   ],
+   "t1": 14.85
+  },
+  {
+   "t0": 14.85,
+   "kind": "thread",
+   "cap": 0,
+   "dk": 1,
+   "atm": "sunday",
+   "group": {
+    "name": "Memopai",
+    "sub": "reminder friend",
+    "av": "🔔"
+   },
+   "k": "YOUR PHONE",
+   "time": "Tap <em>Accept.</em> Once.",
+   "ang": [
+    7,
+    6,
+    -2,
+    2
+   ],
+   "roll": [
+    1.5,
+    0
+   ],
+   "msgs": [
+    {
+     "date": "Today",
+     "at": -1
+    },
+    {
+     "acc": {
+      "title": "Memopai",
+      "sub": "Reminder request",
+      "text": "Hi Alex 👋 Mia asked me to remind you:",
+      "rem": "🌿 Water Mia’s plants · every day · 18:00",
+      "tapAt": 1.7
+     },
+     "at": 0.25,
+     "tm": "10:16",
+     "typ": 0
+    }
+   ],
+   "t1": 17.95
+  },
+  {
+   "t0": 17.95,
+   "kind": "plantflat",
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    4,
+    1,
+    -3,
+    0
+   ],
+   "plants": [
+    [
+     "fern",
+     190,
+     1150,
+     0.72,
+     0
+    ],
+    [
+     "mon",
+     610,
+     1110,
+     0.9,
+     0,
+     null,
+     140
+    ],
+    [
+     "snake",
+     660,
+     1395,
+     0.62,
+     0
+    ],
+    [
+     "pothos",
+     250,
+     955,
+     0.5,
+     0
+    ]
+   ],
+   "life": [
+    0.12,
+    1,
+    0,
+    2.4229999999999983
+   ],
+   "door": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "yx": 300,
+   "yy": 700,
+   "hold": "water",
+   "hx": 430,
+   "hy": 1060,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "k": "EVERY DAY",
+   "time": "MON 18:00",
+   "leaves": [
+    [
+     0,
+     "MON 18:00"
+    ],
+    [
+     0.45,
+     "TUE 18:00"
+    ],
+    [
+     0.9,
+     "WED 18:00"
+    ],
+    [
+     1.35,
+     "THU 18:00"
+    ],
+    [
+     1.8,
+     "FRI 18:00"
+    ]
+   ],
+   "pings": [
+    {
+     "time": "18:00",
+     "t": "🌿 Water Mia’s plants",
+     "at": 0.05,
+     "out": 1.1,
+     "y": 560
+    }
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     980,
+     1.08
+    ],
+    [
+     2.4229999999999983,
+     560,
+     960,
+     1.0
+    ]
+   ],
+   "t1": 20.373
+  },
+  {
+   "t0": 20.373,
+   "kind": "plantflat",
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    -4,
+    1,
+    3,
+    0
+   ],
+   "plants": [
+    [
+     "fern",
+     170,
+     1150,
+     1.0,
+     0
+    ],
+    [
+     "mon",
+     610,
+     1110,
+     1.05,
+     0,
+     null,
+     120
+    ],
+    [
+     "snake",
+     680,
+     1395,
+     0.9,
+     0
+    ],
+    [
+     "pothos",
+     250,
+     955,
+     0.75,
+     0
+    ],
+    [
+     "mon",
+     90,
+     1420,
+     1.1,
+     0
+    ]
+   ],
+   "life": [
+    1.75,
+    1.75,
+    0,
+    1
+   ],
+   "door": [
+    0,
+    1,
+    0.15,
+    0.6
+   ],
+   "sis": {
+    "x": 795,
+    "y": 700,
+    "at": 0.35,
+    "x0": 1000
+   },
+   "yx": 330,
+   "yy": 700,
+   "hold": "water",
+   "hx": 470,
+   "hy": 1060,
+   "hide": {
+    "x": 320,
+    "y": 1500,
+    "s": 0.95,
+    "at": 2.9
+   },
+   "cat": {
+    "x": 610,
+    "y": 1105,
+    "at": 3.7,
+    "s": 0.5
+   },
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      3.0,
+      "cheese"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "sideL"
+     ],
+     [
+      1.6,
+      "sideR"
+     ],
+     [
+      3.2,
+      "wow"
+     ],
+     [
+      4.2,
+      "cheese"
+     ]
+    ]
+   },
+   "k": "WITH Memopai",
+   "time": "ONE WEEK LATER",
+   "stampOut": 1.2,
+   "say": [
+    {
+     "t": "Alex? 👀",
+     "at": 1.1,
+     "out": 2.95,
+     "x": 520,
+     "y": 330,
+     "tail": "r",
+     "fs": 56
+    },
+    {
+     "t": "In here! 🌿",
+     "at": 3.25,
+     "x": 170,
+     "y": 330,
+     "tail": "l",
+     "fs": 60
+    }
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     960,
+     1.0
+    ],
+    [
+     2.6,
+     600,
+     960,
+     1.06
+    ],
+    [
+     3.1,
+     460,
+     980,
+     1.12
+    ],
+    [
+     5.579000000000001,
+     470,
+     980,
+     1.16
+    ]
+   ],
+   "t1": 25.952
+  },
+  {
+   "t0": 25.952,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The cat lives in there now. 🐈",
+   "psAt": 2.2,
+   "t1": 32.25
+  },
+  {
+   "kind": "plantflat",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    -5,
+    1,
+    4,
+    0
+   ],
+   "plants": [
+    [
+     "fern",
+     190,
+     1150,
+     0.72,
+     0
+    ],
+    [
+     "mon",
+     610,
+     1110,
+     0.9,
+     1,
+     null,
+     140
+    ],
+    [
+     "snake",
+     660,
+     1395,
+     0.62,
+     0
+    ],
+    [
+     "pothos",
+     250,
+     955,
+     0.5,
+     0
+    ]
+   ],
+   "life": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "door": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "sis": {
+    "x": 795,
+    "y": 700,
+    "at": -1
+   },
+   "yx": 300,
+   "yy": 700,
+   "hold": "spray",
+   "hx": 410,
+   "hy": 1000,
+   "mistAt": [
+    0,
+    99
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      1.95,
+      "sideR"
+     ],
+     [
+      2.7,
+      "dead"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      2.5,
+      "dead"
+     ]
+    ]
+   },
+   "say": [],
+   "focus": [
+    [
+     0,
+     545,
+     880,
+     1.0
+    ]
+   ],
+   "t0": 2000,
+   "t1": 2010
+  }
+ ]
+}
