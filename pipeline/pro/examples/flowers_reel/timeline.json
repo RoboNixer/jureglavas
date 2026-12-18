@@ -1,0 +1,54 @@
+{
+ "total": 32.43,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 4.82,
+   "text": "It's your anniversary. And your flowers... still have the petrol station price on them.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.22,
+   "t1": 8.681,
+   "text": "You said you'd order real ones tomorrow. Every day. For a week.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.131,
+   "t1": 14.33,
+   "text": "So, is Memopai free? No. It's three ninety-nine a month. A euro less than those flowers.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.63,
+   "t1": 18.725,
+   "text": "It's a reminder friend in your WhatsApp. Sam's birthday is next, so text it now.",
+   "tag": "s1b",
+   "voice": "her"
+  },
+  {
+   "t0": 19.125,
+   "t1": 21.968,
+   "text": "March the second, ten o'clock, it pings. You order.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.468,
+   "t1": 26.95,
+   "text": "Real flowers. Sam's thrilled. And the petrol ones? Still alive.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.85,
+   "t1": 30.833,
+   "text": "Cheaper than guilt flowers. Try Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
