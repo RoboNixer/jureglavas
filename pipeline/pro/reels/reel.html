@@ -438,7 +438,7 @@ body{background:#000}
 .visitor .stamp{background:radial-gradient(ellipse 44px 9px at 50% 18px,#1b1a3a 98%,transparent) no-repeat,linear-gradient(#e8432c 78px,#fff 78px);color:#1b1a3a;text-shadow:none;padding:34px 36px 18px;border-radius:24px;top:286px;transform:rotate(-2deg);text-align:center;box-shadow:0 14px 34px rgba(10,15,70,.4)}.visitor .stamp .k{opacity:1;font-size:28px;letter-spacing:.04em;color:#fff;margin-bottom:14px}.visitor .stamp .tm{font-size:72px;margin-top:4px;white-space:nowrap}
 </style></head><body><div id="R"></div>
 <script src="carback.js"></script><script src="bathkit.js"></script>
-<script src="ridekit.js"></script><script src="pantokit.js"></script><script src="wrapkit.js"></script><script src="trainkit.js"></script><script src="salonkit.js"></script><script src="beardkit.js"></script><script src="wedkit.js"></script><script src="callkit.js"></script><script src="santakit.js"></script><script src="vegkit.js"></script><script src="hotelkit.js"></script><script src="bosskit.js"></script><script src="pjkit.js"></script><script src="yulekit.js"></script><script src="calkit.js"></script><script src="dyekit.js"></script><script src="grottokit.js"></script><script src="foxkit.js"></script><script src="partykit.js"></script><script src="treekit.js"></script><script src="jobkit.js"></script><script src="lenskit.js"></script><script src="postkit.js"></script><script src="groomkit.js"></script><script src="elfkit.js"></script><script src="flowerkit.js"></script><script src="potkit.js"></script><script src="plantkit.js"></script><script src="cabkit.js"></script><script src="dishkit.js"></script><script src="crackkit.js"></script><script src="bedkit.js"></script><script src="standkit.js"></script><script src="roadkit.js"></script>
+<script src="ridekit.js"></script><script src="pantokit.js"></script><script src="wrapkit.js"></script><script src="trainkit.js"></script><script src="salonkit.js"></script><script src="beardkit.js"></script><script src="wedkit.js"></script><script src="callkit.js"></script><script src="santakit.js"></script><script src="vegkit.js"></script><script src="hotelkit.js"></script><script src="bosskit.js"></script><script src="pjkit.js"></script><script src="yulekit.js"></script><script src="calkit.js"></script><script src="dyekit.js"></script><script src="grottokit.js"></script><script src="foxkit.js"></script><script src="partykit.js"></script><script src="treekit.js"></script><script src="jobkit.js"></script><script src="lenskit.js"></script><script src="postkit.js"></script><script src="groomkit.js"></script><script src="elfkit.js"></script><script src="flowerkit.js"></script><script src="potkit.js"></script><script src="plantkit.js"></script><script src="cabkit.js"></script><script src="dishkit.js"></script><script src="crackkit.js"></script><script src="bedkit.js"></script><script src="standkit.js"></script><script src="roadkit.js"></script><script src="sskit.js"></script>
 <script>
 const R=document.getElementById('R');const RE=window.REEL||{scenes:[],lines:[],dur:10};if(RE.theme)R.classList.add(RE.theme);
 const C=v=>Math.max(0,Math.min(1,v)),lerp=(a,b,k)=>a+(b-a)*k,eo=k=>1-Math.pow(1-C(k),3),eio=k=>{k=C(k);return k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2},
@@ -3599,6 +3599,42 @@ U.tabhall=(s,r,t)=>{BKU(s,r,t);const W=s._w,Q=q=>W.querySelector(q),m=s.mode||'l
  const bags=(s.bags||[]).filter(b=>r>=b[0]);const pos=[[830,1495,280,180],[820,1315,240,160],[835,1155,200,140],[825,1015,170,120]];
  Q('.rhb').innerHTML=bags.map((b,i)=>{const p=pos[i],u=back(C((r-b[0])/.35));return `<g transform="translate(${p[0]} ${p[1]-(1-u)*200}) rotate(${(i%2?-3:4)*(1-u*.5)})">${RDCASE(b[1],p[2],p[3])}</g>`}).join('');
  if(s.days&&s._stp){let q=s.days[0];s.days.forEach(d=>{if(r>=d[0])q=d});s._stp.querySelector('.k').innerHTML=q[1];s._stp.querySelector('.tm').innerHTML=q[2]}};
+// ---------- `secretsanta` (2026-12-19 13:00 WHAT IS MEMOPAI) ---------- drawings in sskit.js
+// secretsanta = FAMILY SECRET SANTA IN A TERRACOTTA LIVING ROOM (arched snowy window, star garland, sage sofa, tree on the right, green rug).
+// `mode` 'you' = YOU stand in the middle wrapped as a giant present (SSGIFT, tag 'To: everyone', big yellow bow on your head), sweating;
+// Gran + Grandad on the left of the sofa, your partner on the right, your kid stands right and hops/pokes the box at `poke` [t,...]
+// (the box jolts) | 'ok' = warm light, a pile of presents under the tree, YOU in pyjamas, family happy, the sausage dog wears your bow
+// (`dogAt` = the bow pops onto the dog), wrapping-paper scraps flutter down. `mood` {y,g,d,p,k} PJFACE moods; shared stamp/say/pings/tag/focus/ang.
+// Use it for any 'you forgot to organise the family thing, so you ARE the thing' story (presents, party, quiz night, dinner).
+B.secretsanta=(s,e)=>{const u='ss'+(++BKN),m=s.mode||'you',ok=m=='ok',jy=u+'qy',jk=u+'qk',jp=u+'qp',jg=u+'qg',jd=u+'qd',L=BKB(s,e,ok?'#d9774f':'#b8603e');
+ L(`<defs>${PJPAT(jy,'#2f5fd0','#fff')}${PJPAT(jk,'#e0a72e','#fff')}${PJPAT(jp,'#2e9e62','#fff')}${PJPAT(jg,'#b79ae8','#fff')}${PJPAT(jd,'#c8102e','#fff')}</defs>`+SSROOM(u,{ok}),-200);
+ const gran=`${PJBODY(jg,{sk:'#f2c9b0',nk:'#e0aa90'})}<g class="vhd" transform="translate(0 -118)">${GRANH(false)}</g>`;
+ L(`<g transform="translate(540 1150)">${SSSOFA()}</g>
+  <g class="ssg" transform="translate(${ok?250:240} 1076) scale(.46)">${gran}</g><g class="ssd" transform="translate(${ok?390:370} 1076) scale(.46)">${PJPER('grandad',jd,{})}</g>
+  <g class="ssp" transform="translate(${ok?770:740} 1076) scale(.46)">${PJPER('part',jp,{})}</g>
+  <g transform="translate(540 1150)"><rect x="-290" y="30" width="580" height="130" rx="30" fill="#8bb39a"/><path d="M0 30V160" stroke="#6c947b" stroke-width="6"/><rect x="-370" y="-40" width="100" height="200" rx="40" fill="#6c947b"/><rect x="270" y="-40" width="100" height="200" rx="40" fill="#6c947b"/></g>`,-60);
+ if(!ok)L(`<g class="ssy"><g class="ssyb">${PJPER('you',jy,{})}${SSGIFT(u,{})}<g class="ssbw" transform="translate(0 -236) scale(.62)">${SSBOW()}</g></g>
+   <g class="sssw">${[0,1,2].map(i=>`<path data-i="${i}" d="M0 -16Q12 0 0 6Q-12 0 0 -16Z" fill="#8fe0ff"/>`).join('')}</g></g>
+  <g class="ssk" transform="translate(860 1150) scale(.52)">${PJPER('kid',jk,{la:'M-100 44Q-200 60 -300 30',lh:[-300,30,0]})}</g>`,-10);
+ else L(`<g transform="translate(840 1300) scale(.9)">${SSPILE(u)}</g>
+  <g class="ssy" transform="translate(560 1010) scale(.66)">${PJPER('you',jy,{ra:'M100 44Q170 -40 150 -170',rh:[150,-170,0]})}</g>
+  <g class="ssk" transform="translate(860 1150) scale(.52)">${PJPER('kid',jk,{la:'M-100 44Q-170 -60 -150 -180',lh:[-150,-180,0],ra:'M100 44Q170 -60 150 -180',rh:[150,-180,0]})}</g>
+  <g class="ssdg" transform="translate(300 1400) scale(.72)">${BDDOG()}<g class="ssdb" transform="translate(-110 -70) scale(.42)">${SSBOW()}</g></g>
+  <g class="ssbits">${[...Array(12)].map((_,i)=>`<g data-i="${i}">${SSBIT(i)}</g>`).join('')}</g>`,-10);
+ s._fx=L('',60);WKO(s,e)};
+U.secretsanta=(s,r,t)=>{BKU(s,r,t);const W=s._w,M=s.mood||{},Q=q=>W.querySelector(q),ok=s.mode=='ok';HBLINK(W,t);
+ HMOOD(W,'.ssy',M.y,r,ok?'cheese':'nerv');HMOOD(W,'.ssg',M.g,r,ok?'cheese':'wow');HMOOD(W,'.ssd',M.d,r,ok?'cheese':'sideR');HMOOD(W,'.ssp',M.p,r,ok?'cheese':'dead');HMOOD(W,'.ssk',M.k,r,ok?'cheese':'sideL');
+ W.querySelectorAll('.ssl').forEach(n=>{const i=+n.dataset.i;n.setAttribute('opacity',.35+.65*((Math.sin(t*4+i*1.7)+1)/2))});
+ W.querySelectorAll('.sssn circle').forEach(n=>{const i=+n.dataset.i,q=(t*.12+i*.137)%1;n.setAttribute('cx',270+((i*61)%260)+Math.sin(t+i)*10);n.setAttribute('cy',340+q*420)});
+ let jolt=0,hop=0;(s.poke||[]).forEach(a=>{if(r>a){const q=C((r-a)/.5);jolt=Math.max(jolt,Math.sin(q*Math.PI*3)*(1-q));hop=Math.max(hop,Math.sin(q*Math.PI))}});
+ const y=Q('.ssy');if(!ok){const a=Math.sin(t*1.7)*2+jolt*7;y.setAttribute('transform',`translate(560 ${1000+Math.sin(t*3)*3}) rotate(${a} 0 452) scale(.78)`);
+  W.querySelectorAll('.ssbl,.ssbr').forEach((n,i)=>n.style.transform=`rotate(${(i?1:-1)*Math.sin(t*2.6)*6}deg) scale(${1+Math.sin(t*3.1+i)*.04})`);
+  const tg=Q('.sstag');if(tg)tg.style.transform=`rotate(${Math.sin(t*2.2)*9+jolt*18}deg)`;
+  W.querySelectorAll('.sssw path').forEach(n=>{const i=+n.dataset.i,q=(t*.9+i/3)%1;n.setAttribute('transform',`translate(${626+i*14} ${880+q*70})`);n.setAttribute('opacity',(1-q).toFixed(2))})}
+ else{y.setAttribute('transform',`translate(560 ${1010-Math.abs(Math.sin(t*3))*8}) scale(.66)`);
+  const dg=Q('.ssdg'),da=s.dogAt!=null?C((r-s.dogAt)/.35):1,db=Q('.ssdb');dg.setAttribute('transform',`translate(300 ${1400+Math.sin(t*5)*2}) scale(.72)`);db.setAttribute('transform',`translate(-110 ${-70-(1-back(da))*300}) scale(${.42*Math.max(.01,da)}) rotate(${Math.sin(t*3)*8})`);
+  W.querySelectorAll('.ssbits g[data-i]').forEach(n=>{const i=+n.dataset.i,q=(t*.22+i*.083)%1;n.setAttribute('transform',`translate(${160+(i*83%760)+Math.sin(t*2+i)*30} ${300+q*1100}) rotate(${t*90*(i%2?1:-1)+i*40})`);n.setAttribute('opacity',Math.sin(q*Math.PI).toFixed(2))})}
+ const k=Q('.ssk');let kh=hop;if(ok)kh=Math.abs(Math.sin(t*3.4))*.5;k.setAttribute('transform',`translate(${860-(ok?0:hop*40)} ${1150-kh*50}) scale(.52)`)};
 RE.scenes.forEach(s=>{const e=h('div','sc');R.append(e);s._e=e;B[s.kind](s,e)});
 const capE=h('div','cap');R.append(capE);R.append(h('div','grainL'));const leak=h('div','leak');R.append(leak);
 const hl=(txt)=>txt.replace(/\*([^*]+)\*/g,'<em>$1</em>');

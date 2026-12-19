@@ -1,52 +1,45 @@
 {
- "total": 32.87,
+ "total": 30.12,
  "lines": [
   {
-   "t0": 0.2,
-   "t1": 2.891,
-   "text": "There's a funeral on your front lawn. It's Santa's.",
+   "t0": 0.25,
+   "t1": 5.668,
+   "text": "You ran the family Secret Santa. Then forgot to remind anyone. So this year... you're the present.",
    "tag": "h1",
    "voice": "her_s"
   },
   {
-   "t0": 3.341,
-   "t1": 7.863,
-   "text": "You unplugged him to charge your phone. Just for twenty minutes, you said. That was Wednesday.",
+   "t0": 6.068,
+   "t1": 10.856,
+   "text": "Can Memopai remind the whole family? Yes. Up to ten people, from one message.",
    "tag": "h2",
    "voice": "her"
   },
   {
-   "t0": 8.313,
-   "t1": 14.952,
-   "text": "You're not the first. In 1978, workmen pulled a forgotten plug out of a canal. And the canal... left.",
-   "tag": "h3",
-   "voice": "her"
-  },
-  {
-   "t0": 15.552,
-   "t1": 19.524,
-   "text": "Or... you text Memopai. It's a reminder friend, in your WhatsApp.",
+   "t0": 11.206,
+   "t1": 14.676,
+   "text": "It's a reminder friend in your WhatsApp. Text it like you'd text a friend.",
    "tag": "s1",
    "voice": "her"
   },
   {
-   "t0": 20.124,
-   "t1": 22.894,
-   "text": "Twenty minutes later, it pings. You plug him back in.",
+   "t0": 15.026,
+   "t1": 19.243,
+   "text": "They each tap Accept once. December first, six PM, every phone pings.",
    "tag": "s2",
    "voice": "her"
   },
   {
-   "t0": 23.394,
-   "t1": 27.291,
-   "text": "No funeral. Bit of a shame, really... Lily had learned the song.",
+   "t0": 19.743,
+   "t1": 24.33,
+   "text": "Next Christmas Eve. Real presents. And your bow? The dog kept it.",
    "tag": "s3",
    "voice": "her_w"
   },
   {
-   "t0": 28.441,
-   "t1": 31.267,
-   "text": "Unplugged something? Text Memopai, on WhatsApp.",
+   "t0": 25.23,
+   "t1": 28.519,
+   "text": "One message, the whole family. Try Memopai, on WhatsApp.",
    "tag": "cta",
    "voice": "her"
   }
