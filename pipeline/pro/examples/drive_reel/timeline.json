@@ -1,0 +1,54 @@
+{
+ "total": 34.59,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.277,
+   "text": "You forgot to download the films for the drive to Gran's. So for four hours... you're the TV.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 6.377,
+   "t1": 9.989,
+   "text": "Every night you said: tonight. Then you packed... and fell asleep.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.339,
+   "t1": 13.573,
+   "text": "Now your son keeps pressing your nose. He's changing the channel.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 14.173,
+   "t1": 18.608,
+   "text": "So text Memopai, like you'd text a friend. It's a WhatsApp chat that reminds you.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 19.308,
+   "t1": 22.919,
+   "text": "Wednesday at eight, it pings. You download them, and charge the tablet.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 23.819,
+   "t1": 28.13,
+   "text": "Christmas Eve. Same car. They watch films... and you get a nap.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 30.13,
+   "t1": 32.993,
+   "text": "Long drive coming? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
