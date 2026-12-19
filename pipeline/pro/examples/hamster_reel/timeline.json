@@ -1,0 +1,54 @@
+{
+ "total": 30.57,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.821,
+   "text": "You forgot to take the class hamster home for the holidays. So now... he's the teacher.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.221,
+   "t1": 7.528,
+   "text": "You texted 'on my way'. Then you went shopping.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.828,
+   "t1": 11.613,
+   "text": "Now his teacher posts a photo every day. Today, he cancelled homework.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.213,
+   "t1": 17.648,
+   "text": "Next time, tell Memopai, a reminder friend in WhatsApp. Hands full of shopping? Just say it.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.248,
+   "t1": 20.741,
+   "text": "Friday at three, it pings. You go and get him.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.241,
+   "t1": 24.97,
+   "text": "Same classroom. He's going home with you. And homework's back.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.57,
+   "t1": 28.969,
+   "text": "Say it once. Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
