@@ -1,0 +1,392 @@
+{
+ "theme": "tinlid",
+ "cover": {
+  "k": "CHRISTMAS DAY · 25 DEC",
+  "h": "Gran’s cutting<br>her cake…<br><em>with a saw.</em>",
+  "size": 96,
+  "y": 262,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "Gran’s cutting her cake…\n*with a saw.*",
+  "h2": "“Feed it every Sunday.”\nYou fed it *once.*",
+  "s2": "10:00, it pings.\n*Two spoons. Done.*",
+  "s3": "Christmas Day:\nher knife *glides in.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "xcake",
+   "mode": "saw",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 960,
+   "k": "CHRISTMAS DAY",
+   "time": "25 DEC · 14:00",
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "mood": {
+    "g": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "sideL"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     560,
+     920,
+     1.6
+    ],
+    [
+     1.2,
+     560,
+     930,
+     1.4
+    ],
+    [
+     2.6,
+     540,
+     950,
+     1.0
+    ],
+    [
+     3.87,
+     540,
+     960,
+     0.96
+    ]
+   ],
+   "t1": 3.87
+  },
+  {
+   "t0": 3.87,
+   "kind": "xcake",
+   "mode": "tin",
+   "capY": 1462,
+   "cy": 960,
+   "k": "FED ✓",
+   "time": "SUN 25 OCT",
+   "leaves": [
+    [
+     0.0,
+     "SUN 25 OCT",
+     "FED ✓"
+    ],
+    [
+     0.8196000000000001,
+     "SUN 8 NOV",
+     "LATER"
+    ],
+    [
+     1.6392000000000002,
+     "SUN 22 NOV",
+     "LATER"
+    ],
+    [
+     2.4588000000000005,
+     "SUN 6 DEC",
+     "LATER"
+    ],
+    [
+     3.2784000000000004,
+     "SUN 13 DEC",
+     "LATER"
+    ]
+   ],
+   "dry": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.8196000000000001,
+     0.25
+    ],
+    [
+     1.6392000000000002,
+     0.5
+    ],
+    [
+     2.4588000000000005,
+     0.75
+    ],
+    [
+     3.2784000000000004,
+     1
+    ]
+   ],
+   "ang": [
+    5,
+    2,
+    -3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     900,
+     1.25
+    ],
+    [
+     2.0490000000000004,
+     600,
+     960,
+     1.1
+    ],
+    [
+     4.098000000000001,
+     620,
+     1000,
+     1.0
+    ]
+   ],
+   "t1": 7.968
+  },
+  {
+   "t0": 7.968,
+   "kind": "chat",
+   "cracker": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "21:58",
+   "day": "SAT 19 DEC",
+   "ang": [
+    18,
+    10,
+    6,
+    6
+   ],
+   "head": {
+    "k": "NO ALARM TO SET",
+    "h": "Tell Memopai.",
+    "s": "just text it like a friend",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 10, remind me: feed Gran’s Christmas cake 🥃",
+     "at": 0.5,
+     "tm": "21:58"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅",
+     "at": 99,
+     "tm": "21:58"
+    }
+   ],
+   "t1": 10.468
+  },
+  {
+   "t0": 10.468,
+   "kind": "chat",
+   "cracker": 1,
+   "cap": 0,
+   "clock": "21:58",
+   "day": "SAT 19 DEC",
+   "ang": [
+    6,
+    6,
+    -4,
+    2
+   ],
+   "cut": 0,
+   "roll": [
+    3,
+    -1
+   ],
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "dx": -20,
+   "dy": 60,
+   "z": 0,
+   "head": {
+    "k": "TEXT IT ONCE",
+    "h": "Got it! ✅",
+    "s": "a reminder friend in your WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 10, remind me: feed Gran’s Christmas cake 🥃",
+     "at": -1,
+     "tm": "21:58"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Sun 20 Dec · 10:00<br>🥃 Feed Gran’s cake",
+     "at": 0.2,
+     "tm": "21:58"
+    }
+   ],
+   "t1": 13.256
+  },
+  {
+   "t0": 13.256,
+   "kind": "xcake",
+   "mode": "tin",
+   "dusty": 0,
+   "dryV": 0.75,
+   "capY": 1462,
+   "cy": 960,
+   "k": "TOMORROW · SUN 20 DEC",
+   "time": "10:00",
+   "pourAt": 1.0,
+   "pings": [
+    {
+     "time": "10:00",
+     "t": "🥃 Feed Gran’s cake",
+     "at": 0.2,
+     "out": 1.6,
+     "y": 470
+    }
+   ],
+   "tag": "FED ✓",
+   "tagAt": 2.955000000000001,
+   "tagCol": "#1f7a4a",
+   "tagY": 560,
+   "ang": [
+    -3,
+    1,
+    3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     980,
+     1.0
+    ],
+    [
+     1.4,
+     540,
+     1000,
+     1.2
+    ],
+    [
+     3.755000000000001,
+     540,
+     1010,
+     1.25
+    ]
+   ],
+   "t1": 17.011
+  },
+  {
+   "t0": 17.011,
+   "kind": "xcake",
+   "mode": "ok",
+   "capY": 1462,
+   "cy": 960,
+   "k": "CHRISTMAS DAY",
+   "time": "25 DEC · 14:00",
+   "cutAt": 0.3,
+   "stampOut": 1.6,
+   "mood": {
+    "g": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      1.2,
+      "cheese"
+     ]
+    ]
+   },
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     640,
+     1000,
+     1.5
+    ],
+    [
+     1.4,
+     600,
+     980,
+     1.15
+    ],
+    [
+     4.121000000000002,
+     540,
+     960,
+     0.97
+    ]
+   ],
+   "t1": 21.132
+  },
+  {
+   "t0": 21.132,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The saw’s back in the shed. 🪚",
+   "psAt": 2.0,
+   "t1": 26.14
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "xcake",
+   "mode": "saw",
+   "cy": 960,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     0.97
+    ]
+   ]
+  }
+ ]
+}

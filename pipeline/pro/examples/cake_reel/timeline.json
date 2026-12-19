@@ -1,0 +1,47 @@
+{
+ "total": 26.14,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.27,
+   "text": "Christmas Day. Gran's cutting her cake... with a saw.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.17,
+   "t1": 7.768,
+   "text": "In October she said: feed it brandy every Sunday. You fed it once.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.268,
+   "t1": 13.056,
+   "text": "Tomorrow's the last Sunday. So tonight, text Memopai, a reminder friend in your WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.556,
+   "t1": 16.661,
+   "text": "Ten o'clock, it pings. Two spoons of brandy. Done.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.361,
+   "t1": 20.232,
+   "text": "And on Christmas Day... her knife glides right in.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 21.532,
+   "t1": 24.538,
+   "text": "Promised Gran something? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
