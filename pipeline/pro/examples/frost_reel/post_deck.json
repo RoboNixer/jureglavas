@@ -1,0 +1,94 @@
+{
+ "slides": [
+  {
+   "type": "scraped",
+   "size": "feed",
+   "img": "file:///root/vid/frost_post/prev_3001.jpg",
+   "iy": -330,
+   "hy": 420,
+   "hh": 830,
+   "card": 1,
+   "k": "MONDAY 07:52 · LATE 9 MIN",
+   "h1": "Your ice scraper:<br><em>a loyalty card.</em>",
+   "hs": 92,
+   "mt": 60
+  },
+  {
+   "type": "scraped",
+   "size": "feed",
+   "k": "COVER USED: 0 TIMES",
+   "h1": "This week’s <em>scrapers.</em>",
+   "hs": 96,
+   "mt": 90,
+   "days": [
+    [
+     "MON",
+     "💳",
+     "Loyalty card",
+     "9 MIN LATE"
+    ],
+    [
+     "TUE",
+     "💿",
+     "An old CD",
+     "21 MIN"
+    ],
+    [
+     "WED",
+     "🍳",
+     "A spatula",
+     "34 MIN"
+    ]
+   ],
+   "note": "The cover? In the boot.<br>Every night: “later.” 🙃",
+   "chip": "Fix: one WhatsApp text to Memopai ❄️",
+   "dm": 70
+  },
+  {
+   "type": "scraped",
+   "size": "feed",
+   "img": "file:///root/vid/frost_post/prev_3015.jpg",
+   "iy": -300,
+   "hy": 420,
+   "hh": 830,
+   "ok": 1,
+   "k": "NEXT MONDAY 07:31 · CLEAR ✓",
+   "h1": "Clear glass.<br><em>He’s got your card.</em>",
+   "hs": 92,
+   "mt": 60
+  },
+  {
+   "type": "scraped",
+   "size": "feed",
+   "ok": 1,
+   "k": "SAY IT ONCE",
+   "h1": "Text it <em>once.</em>",
+   "hs": 96,
+   "mt": 56,
+   "rows": [
+    [
+     "You text Memopai (in WhatsApp)",
+     [
+      "me",
+      "Every weeknight at 9, remind me:<br>windscreen cover on ❄️"
+     ]
+    ],
+    [
+     "It writes back",
+     [
+      "mp",
+      "Got it! ✅ Mon–Fri · 21:00"
+     ]
+    ],
+    [
+     "9 pm: ping! Cover on. 30 seconds.",
+     [
+      "mp",
+      "❄️ Windscreen cover on"
+     ]
+    ]
+   ],
+   "cta1": 1
+  }
+ ]
+}

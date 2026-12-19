@@ -1,0 +1,47 @@
+{
+ "total": 34.46,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 6.236,
+   "text": "Every frosty morning, you scrape the car with your loyalty card. Because the windscreen cover is in the boot. Again.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 6.836,
+   "t1": 12.468,
+   "text": "Monday, the card. Tuesday, a CD. Wednesday, a spatula. And every night you said: later.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 13.018,
+   "t1": 18.586,
+   "text": "So text Memopai once, the WhatsApp chat that reminds you: every weeknight at nine, windscreen cover.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 19.186,
+   "t1": 22.442,
+   "text": "Nine o'clock. Ping. You put it on. Thirty seconds.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 23.242,
+   "t1": 28.888,
+   "text": "Next Monday? You pull it off. Clear glass. And your neighbour... is borrowing your loyalty card.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 30.288,
+   "t1": 32.858,
+   "text": "Clear mornings. Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

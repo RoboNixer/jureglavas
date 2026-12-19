@@ -441,7 +441,7 @@ body{background:#000}
 .visitor .stamp{background:radial-gradient(ellipse 44px 9px at 50% 18px,#1b1a3a 98%,transparent) no-repeat,linear-gradient(#e8432c 78px,#fff 78px);color:#1b1a3a;text-shadow:none;padding:34px 36px 18px;border-radius:24px;top:286px;transform:rotate(-2deg);text-align:center;box-shadow:0 14px 34px rgba(10,15,70,.4)}.visitor .stamp .k{opacity:1;font-size:28px;letter-spacing:.04em;color:#fff;margin-bottom:14px}.visitor .stamp .tm{font-size:72px;margin-top:4px;white-space:nowrap}
 </style></head><body><div id="R"></div>
 <script src="carback.js"></script><script src="bathkit.js"></script>
-<script src="ridekit.js"></script><script src="pantokit.js"></script><script src="wrapkit.js"></script><script src="trainkit.js"></script><script src="salonkit.js"></script><script src="beardkit.js"></script><script src="wedkit.js"></script><script src="callkit.js"></script><script src="santakit.js"></script><script src="vegkit.js"></script><script src="hotelkit.js"></script><script src="bosskit.js"></script><script src="pjkit.js"></script><script src="yulekit.js"></script><script src="calkit.js"></script><script src="dyekit.js"></script><script src="grottokit.js"></script><script src="foxkit.js"></script><script src="partykit.js"></script><script src="treekit.js"></script><script src="jobkit.js"></script><script src="lenskit.js"></script><script src="postkit.js"></script><script src="groomkit.js"></script><script src="elfkit.js"></script><script src="flowerkit.js"></script><script src="potkit.js"></script><script src="plantkit.js"></script><script src="cabkit.js"></script><script src="dishkit.js"></script><script src="crackkit.js"></script><script src="bedkit.js"></script><script src="standkit.js"></script><script src="roadkit.js"></script><script src="sskit.js"></script><script src="chairkit.js"></script><script src="classkit.js"></script><script src="labkit.js"></script>
+<script src="ridekit.js"></script><script src="frostkit.js"></script><script src="pantokit.js"></script><script src="wrapkit.js"></script><script src="trainkit.js"></script><script src="salonkit.js"></script><script src="beardkit.js"></script><script src="wedkit.js"></script><script src="callkit.js"></script><script src="santakit.js"></script><script src="vegkit.js"></script><script src="hotelkit.js"></script><script src="bosskit.js"></script><script src="pjkit.js"></script><script src="yulekit.js"></script><script src="calkit.js"></script><script src="dyekit.js"></script><script src="grottokit.js"></script><script src="foxkit.js"></script><script src="partykit.js"></script><script src="treekit.js"></script><script src="jobkit.js"></script><script src="lenskit.js"></script><script src="postkit.js"></script><script src="groomkit.js"></script><script src="elfkit.js"></script><script src="flowerkit.js"></script><script src="potkit.js"></script><script src="plantkit.js"></script><script src="cabkit.js"></script><script src="dishkit.js"></script><script src="crackkit.js"></script><script src="bedkit.js"></script><script src="standkit.js"></script><script src="roadkit.js"></script><script src="sskit.js"></script><script src="chairkit.js"></script><script src="classkit.js"></script><script src="labkit.js"></script>
 <script>
 const R=document.getElementById('R');const RE=window.REEL||{scenes:[],lines:[],dur:10};if(RE.theme)R.classList.add(RE.theme);
 const C=v=>Math.max(0,Math.min(1,v)),lerp=(a,b,k)=>a+(b-a)*k,eo=k=>1-Math.pow(1-C(k),3),eio=k=>{k=C(k);return k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2},
@@ -3752,6 +3752,36 @@ U.lab1879=(s,r,t)=>{BKU(s,r,t);GST(s,r);const W=s._w,Q=(n,q)=>n&&n.querySelector
  if(s._cd){const ck=C((r-(s.cardAt||1))/.45);s._cd.style.opacity=ck;s._cd.style.transform=`translateY(${(1-back(ck))*600}px) rotate(${-2+Math.sin(t*1.3)*.6}deg)`;
   s._cd.querySelectorAll('.lbrw').forEach((n,i)=>{const k=C((r-(s.cardAt||1)-.5-i*(s.gap||.45))/.2);n.style.opacity=k;n.style.transform=`translateX(${(1-k)*-30}px)`});
   const sk=C((r-(s.stampAt||3))/.2),st=Q(s._cd,'.lbcs');st.style.opacity=sk;st.style.transform=`rotate(-8deg) scale(${2.2-1.2*back(sk)})`}};
+// ---------- `frostcar` (2026-12-19 19:00 LIFE 'loyalty card scraper') ---------- drawings in frostkit.js
+// frostcar = YOUR CAR ON A FROSTY STREET from the pavement: dawn (`mode` 'dawn') or night ('night') sky, terrace of houses with frosty roofs, smoking chimneys, lit windows, street lamp, falling snow, your car front-on with a FROSTED windscreen. `tools` [[kind 'card'|'cd'|'spat'|'scr', at, dur]] = your gloved hand scrapes a peep-hole strip with that tool (frost resets for each new tool = a new morning; use `leaves` for the day stamp), `late` [[at, text]] = red 'LATE' chip that updates, `cov` [from,to,at,dur] windscreen cover slides on (0->1) or is pulled off (1->0), `frost`:0 = clear glass, `hlAt` headlights on, `neigh` 'card'|1 = the neighbour scraping his red hatchback in the back (with your loyalty card), `car` paint colour; shared stamp/say/pings/tag/focus/ang/leaves. Use it for any winter-morning / car / 'every morning the same struggle' story.
+B.frostcar=(s,e)=>{const u='fk'+(++BKN),md=s.mode||'dawn',L=BKB(s,e,md=='night'?'#050a1f':'#1c2752');
+ const nc=s.ncar||[860,1000,.82],np=s.npos||[650,1010,.8];s._bk=L(FKSKY(u,md)+FKHOUSES(md)+FKSTREET(u,md)+`<g transform="translate(${nc[0]} ${nc[1]}) scale(${nc[2]})">${FKNCAR()}</g>`+(s.neigh?`<g class="fkn" transform="translate(${np[0]} ${np[1]}) scale(${np[2]} ${Math.abs(np[2])})">${FKNEIGH(s.neigh)}</g>`:''),-320);
+ const cs=s.carS||1;s._md=L(`<g transform="translate(540 1560) scale(${cs}) translate(-540 -1560)">`+FKCAR(u,s.car,md)+(s.frost===0?'':FKFROST(u))+(s.cov?FKCOVER():'')+'</g>',-60);
+ if(s.tools)s._hd=L(`<g class="fkh"><g class="fkt"></g>${FKGLOVE()}</g>`,30);
+ s._fx=L(FKFLAKES()+FKBREATH(),60);
+ if(s.late){s._lt=h('div','L','',`left:150px;top:${s.lateY||560}px;background:#e0322b;color:#fff;font:900 50px 'Inter Display',var(--emoji);letter-spacing:.02em;padding:12px 28px;border-radius:16px;box-shadow:0 14px 34px rgba(224,50,43,.5);opacity:0;transform:rotate(-2deg)`);e.append(s._lt)}
+ BKO(s,e,{c:md=='night'?'5,10,31':'18,24,56'})};
+U.frostcar=(s,r,t)=>{BKU(s,r,t);GST(s,r);const W=s._w,Q=(n,q)=>n&&n.querySelector(q);
+ W.querySelectorAll('.fkst').forEach(n=>A0(n,'opacity',.3+.7*Math.abs(Math.sin(t*1.3+ +n.dataset.i))));
+ W.querySelectorAll('.fkwin').forEach(n=>A0(n,'opacity',.85+.15*Math.sin(t*2+ +n.dataset.i)));
+ W.querySelectorAll('.fksm').forEach(n=>{const i=+n.dataset.i,q=(t*.22+rnd(i+4))%1,x=-60+i*210+137+Math.sin(t+i)*10+q*40,y=560+(i%2)*30-170-q*260;A0(n,'cx',x);A0(n,'cy',y);A0(n,'r',16+q*40);A0(n,'opacity',(1-q)*.45)});
+ W.querySelectorAll('.fkf').forEach(n=>{const i=+n.dataset.i,q=(t*(.08+rnd(i+3)*.08)+rnd(i+20))%1;A0(n,'cx',(rnd(i+50)*1180-50+Math.sin(t*1.1+i)*30));A0(n,'cy',q*1920)});
+ const narm=Q(s._bk,'.fknarm');if(narm)A0(narm,'transform',`rotate(${Math.sin(t*9)*12} 43 -24)`);
+ const hl=s.hlAt!=null&&r>=s.hlAt?C((r-s.hlAt)/.3):0;s._md.querySelectorAll('.fkhl').forEach(n=>A0(n,'opacity',hl*(.85+.15*Math.sin(t*20))));
+ // scraping
+ const scr=Q(s._md,'.fkscr'),fr=Q(s._md,'.fkfr');let hx=null,hy=0,tk=null;
+ if(s.tools&&scr){let cur=null;s.tools.forEach(q=>{if(r>=q[1]-.25)cur=q});
+  if(cur){const p=C((r-cur[1])/(cur[2]||1.4)),w=eo(p)*(s.stripW||460);A0(scr,'x',540-w/2);A0(scr,'width',w);A0(scr,'y',900);A0(scr,'height',p>0?120:0);
+   hx=Math.min(760,540-w/2+w+Math.sin(t*16)*26-50);hy=965+Math.sin(t*32)*10;tk=cur[0];if(p>=1){hx=770;hy=1010}}
+  else{A0(scr,'height',0);hx=1200}}
+ if(fr)A0(fr,'opacity',s.frost===0?0:1);
+ if(s._hd){const g=Q(s._hd,'.fkh'),tt=Q(s._hd,'.fkt');if(tk!==s._tk){s._tk=tk;tt.innerHTML=`<g transform="translate(0 -132) rotate(-12)">${FKTOOL(tk||'card',1)}</g>`}
+  const pop=s.tools&&s.tools.some(q=>r>=q[1]-.25&&r<q[1])?1:0;A0(g,'transform',`translate(${hx==null?1200:hx} ${hy+pop*260}) rotate(${-8+Math.sin(t*16)*6})`)}
+ // breath puffs
+ W.querySelectorAll('.fkbr').forEach(n=>{const i=+n.dataset.i,q=(t*.55+i/3)%1;A0(n,'cx',(hx||540)-140+q*60);A0(n,'cy',1180-q*240);A0(n,'rx',30+q*80);A0(n,'ry',20+q*50);A0(n,'opacity',s.tools?(1-q)*.35:0)});
+ // windscreen cover
+ const cv=Q(s._md,'.fkcov');if(cv&&s.cov){const [a,b,at,d]=s.cov,k=eio(C((r-at)/(d||.8))),c=lerp(a,b,k),off=b<a;A0(cv,'transform',off?`translate(${(1-c)*520} ${(1-c)*-700}) rotate(${(1-c)*28} 540 960)`:`translate(0 ${(1-c)*-520})`);A0(cv,'opacity',C(c*4))}
+ if(s._lt){let cur=null;s.late.forEach(q=>{if(r>=q[0])cur=q});s._lt.style.opacity=cur?1:0;if(cur){if(s._ltx!==cur[1]){s._ltx=cur[1];s._lt.textContent=cur[1]}const u=C((r-cur[0])/.25);s._lt.style.transform=`rotate(-2deg) scale(${1.5-.5*back(u)})`}}};
 RE.scenes.forEach(s=>{const e=h('div','sc');R.append(e);s._e=e;B[s.kind](s,e)});
 const capE=h('div','cap');R.append(capE);R.append(h('div','grainL'));const leak=h('div','leak');R.append(leak);
 const hl=(txt)=>txt.replace(/\*([^*]+)\*/g,'<em>$1</em>');
