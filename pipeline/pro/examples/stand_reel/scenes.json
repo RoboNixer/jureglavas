@@ -1,0 +1,339 @@
+{
+ "theme": "boxlabel",
+ "cover": {
+  "k": "YOU LOST THE TREE STAND",
+  "h": "So this year…<br><em>you’re the stand.</em>",
+  "size": 104,
+  "y": 286,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "You put it somewhere safe.\n*So you’re the stand.*",
+  "h3": "“I’ll remember\n*where it went.*”",
+  "s2": "1 December. It pings.\n*You go and get it.*",
+  "s3": "It stands on its own.\n*You do the star.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "treestand",
+   "mode": "hold",
+   "cut": 0,
+   "capY": 1462,
+   "k": "THIS YEAR",
+   "time": "19:40",
+   "cy": 960,
+   "ang": [
+    -5,
+    2,
+    5,
+    0
+   ],
+   "tag": "STAND: MISSING",
+   "tagAt": 2.9,
+   "tagY": 470,
+   "focus": [
+    [
+     0,
+     500,
+     1320,
+     1.65
+    ],
+    [
+     1.4,
+     520,
+     1200,
+     1.3
+    ],
+    [
+     3.0,
+     540,
+     1040,
+     1.04
+    ]
+   ],
+   "t1": 4.483
+  },
+  {
+   "t0": 4.483,
+   "kind": "stat",
+   "atm": "violet",
+   "cap": 0,
+   "k": "= 2.5 DAYS A YEAR · ONE SURVEY",
+   "big": "60",
+   "count": [
+    0,
+    60,
+    4.6,
+    0.3,
+    " h"
+   ],
+   "bigSize": 300,
+   "sub": "a year, looking for<br>things we put down 🔍",
+   "src": "Pixie survey · 2017",
+   "srcAt": 1.0,
+   "y": 470,
+   "t1": 10.417
+  },
+  {
+   "t0": 10.417,
+   "kind": "treestand",
+   "mode": "pack",
+   "capY": 1462,
+   "k": "LAST JANUARY",
+   "time": "6 Jan",
+   "cy": 960,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "packAt": 0.25,
+   "say": [
+    {
+     "t": "I'll remember 👍",
+     "at": 1.6,
+     "x": 640,
+     "y": 760,
+     "tail": "l"
+    }
+   ],
+   "focus": [
+    [
+     0,
+     440,
+     900,
+     1.25
+    ],
+    [
+     2.5,
+     440,
+     930,
+     1.35
+    ]
+   ],
+   "t1": 13.301
+  },
+  {
+   "t0": 13.301,
+   "kind": "chat",
+   "knit": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "16:05",
+   "day": "NEXT JANUARY",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "THE SECOND YOU PACK IT",
+    "h": "Voice-note it.",
+    "s": "Memopai, your reminder friend in WhatsApp",
+    "at": 0.15
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "On 1 December at 6, remind me: the tree stand is in the garage, in the SHOES box 🎄",
+     "at": 0.3,
+     "tm": "16:05"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Wed 1 Dec · 18:00<br>Tree stand: SHOES box 🎄",
+     "at": 99,
+     "tm": "16:05"
+    }
+   ],
+   "t1": 16.201
+  },
+  {
+   "t0": 16.201,
+   "kind": "chat",
+   "knit": 1,
+   "cap": 0,
+   "clock": "16:05",
+   "day": "NEXT JANUARY",
+   "ang": [
+    -9,
+    7,
+    5,
+    4
+   ],
+   "head": {
+    "k": "NO APP TO OPEN",
+    "h": "Got it! ✅",
+    "s": "plain words, like telling a friend",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "On 1 December at 6, remind me: the tree stand is in the garage, in the SHOES box 🎄",
+     "at": -1,
+     "tm": "16:05"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Wed 1 Dec · 18:00<br>Tree stand: SHOES box 🎄",
+     "at": 0.2,
+     "tm": "16:05"
+    }
+   ],
+   "cut": 0,
+   "roll": [
+    -3,
+    1
+   ],
+   "zoom": [
+    1.12,
+    1.2
+   ],
+   "dx": -20,
+   "dy": 60,
+   "z": 0,
+   "t1": 19.366
+  },
+  {
+   "t0": 19.366,
+   "kind": "treestand",
+   "mode": "find",
+   "capY": 1462,
+   "k": "1 DECEMBER",
+   "time": "18:00",
+   "cy": 960,
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "findAt": 1.6,
+   "pings": [
+    {
+     "time": "18:00",
+     "t": "🎄 Tree stand: garage, SHOES box",
+     "at": 0.4,
+     "out": 1.8,
+     "y": 500
+    }
+   ],
+   "tag": "FOUND ✓",
+   "tagCol": "#16a34a",
+   "tagAt": 3.0,
+   "tagY": 470,
+   "focus": [
+    [
+     0,
+     440,
+     920,
+     1.1
+    ],
+    [
+     2.0,
+     430,
+     880,
+     1.3
+    ],
+    [
+     3.8,
+     430,
+     820,
+     1.3
+    ]
+   ],
+   "t1": 23.734
+  },
+  {
+   "t0": 23.734,
+   "kind": "treestand",
+   "mode": "ok",
+   "leak": 1,
+   "capY": 1462,
+   "k": "NEXT CHRISTMAS",
+   "time": "19:40",
+   "cy": 960,
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "starAt": 0.9,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      1.6,
+      "cheese"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     470,
+     700,
+     1.35
+    ],
+    [
+     1.4,
+     520,
+     820,
+     1.15
+    ],
+    [
+     2.6,
+     540,
+     960,
+     1.0
+    ]
+   ],
+   "t1": 27.304
+  },
+  {
+   "t0": 27.304,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The dog still lies under it. 🐶",
+   "psAt": 3.55,
+   "t1": 34.35
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "treestand",
+   "mode": "hold",
+   "cy": 1060,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1080,
+     1.0
+    ]
+   ]
+  }
+ ]
+}
