@@ -1,0 +1,54 @@
+{
+ "total": 31.75,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 4.808,
+   "text": "In 1879, a chemist forgot to wash his hands before dinner.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.308,
+   "t1": 9.361,
+   "text": "His bread tasted sweet. He'd found saccharin, the first artificial sweetener.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.811,
+   "t1": 11.814,
+   "text": "That's the last time forgetting paid off.",
+   "tag": "h3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 12.364,
+   "t1": 17.025,
+   "text": "Today: no sugar for Gran's biscuits. You said: later. The shop shuts at eight.",
+   "tag": "h4",
+   "voice": "her"
+  },
+  {
+   "t0": 17.525,
+   "t1": 21.75,
+   "text": "Hands in the flour? Send Memopai a voice note, right in WhatsApp. No app.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 22.25,
+   "t1": 26.073,
+   "text": "Six o'clock, it pings. You buy the sugar. Gran's biscuits, sorted.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 26.773,
+   "t1": 30.151,
+   "text": "Forgetting won't make you famous. Just tell Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
