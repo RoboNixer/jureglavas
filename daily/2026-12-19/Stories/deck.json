@@ -1,0 +1,67 @@
+{
+ "slides": [
+  {
+   "type": "checkin",
+   "size": "tall",
+   "k": "SATURDAY 19 DECEMBER",
+   "h1": "Gran arrives tonight.",
+   "title": "GRAN’S CHRISTMAS STAY",
+   "rows": [
+    [
+     "Guest",
+     "Gran ♥"
+    ],
+    [
+     "Check-in",
+     "Today · 18:00"
+    ],
+    [
+     "Bed",
+     "🦩 Pool flamingo",
+     1
+    ]
+   ],
+   "stamp": "AIR BED: FLAT",
+   "steps": [
+    "Text Memopai: <q>At 10, remind me: blow up the air bed 🛏️</q>",
+    "10:00 in WhatsApp: ping! ⏰",
+    "You patch the hole. Gran sleeps well ✅"
+   ]
+  },
+  {
+   "type": "search",
+   "size": "tall",
+   "h1": "11 pm, Gran’s here.",
+   "h2": "The air bed isn’t.",
+   "q": "air bed flat",
+   "sugg": [
+    "at 11pm what do I do",
+    "gran arriving tonight",
+    "can you sleep on a pool float",
+    "is a sofa a bed",
+    "why didn’t I check it"
+   ],
+   "ak": "The fix, this morning",
+   "a": "One WhatsApp to Memopai this morning.<br>10:00: ping. Checked ✅"
+  },
+  {
+   "type": "tags",
+   "size": "tall",
+   "sub": "Your reminder friend in WhatsApp",
+   "tags": [
+    [
+     "You text it 💬",
+     "“At 10, remind me: blow up the air bed for Gran 🛏️”"
+    ],
+    [
+     "10:00: ping! ⏰",
+     "Memopai · 🛏️ Blow up the air bed for Gran"
+    ],
+    [
+     "You do it ✅",
+     "One patch. Gran gets a real bed tonight."
+    ]
+   ]
+  }
+ ]
+}
