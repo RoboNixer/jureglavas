@@ -1,0 +1,54 @@
+{
+ "total": 32.13,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.913,
+   "text": "Christmas lunch. Your brother promised to bring the chairs. So this year... he's the chair.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.363,
+   "t1": 7.929,
+   "text": "Gran says he's comfy. Bit wobbly on the left.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.479,
+   "t1": 11.306,
+   "text": "You reminded him three times. He said: yeah, yeah.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 11.756,
+   "t1": 16.792,
+   "text": "So this time, tell Memopai. A reminder friend in your WhatsApp. It nags him. Not you.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.292,
+   "t1": 20.871,
+   "text": "He taps Accept once. On the twenty-fourth at ten, his phone pings.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.471,
+   "t1": 25.673,
+   "text": "Same lunch. He brings four real chairs. Gran's a little disappointed.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.273,
+   "t1": 30.527,
+   "text": "Done being everyone's reminder? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
