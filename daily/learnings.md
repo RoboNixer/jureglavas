@@ -17,6 +17,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-20 21:00 (22:00 REMINDER FOR TOMORROW run)
+Buffer, posts created since Dec 17 20:00 UTC (python, 100 posts, 0 errors). IG at ~24 h: plants 647 / 10.8 s, elf 323 / 9.7 s, karaoke 270 / 10.7 s, chairs 267 / 9.4 s, films 228 / 10.3 s, frost 193 / 10.4 s, potato 183 / 10.6 s, mince pies 181 / 8.6 s, walnut 158 / 8.2 s, phone storage 156 / 11.0 s, flamingo 145 / 11.4 s, cake saw (last 22:00) 133 / 8.4 s, half-day 132 / 10.9 s, gift cards 124 / 9.1 s, crackers (12-18 22:00) 108 / 4.8 s. Everything posted after 15:00 today still 0 (lag). TikTok: tree stand 440, elf 372, hamster 325, potato 312; all of 12-20 = 0.
+Series vs series: REMINDER FOR TOMORROW (22:00) is the weakest evening slot in PRO (crackers 108, cake 133) vs STORY 2 at 20:00 (121-270) and CHAT STORY (131-647). The 'YOU ARE THE <thing>' picture wins across slots (elf 323, chair 267, TV 228); the shortest reels hold longest (flamingo 11.4 s, phone 11.0 s, half-day 10.9 s).
+Experiment result (12-19 22:00 cake saw, absurd tool in a loved one's hands): IG 133 / 8.4 s at 24 h = FAIL (no bar beaten; Gran sawing reads as Gran's problem, not yours).
+Test now (22:00 Sunday 'Set up your week'): SHORTEST 22:00 EVER (target <= 23 s, 6 lines) + YOU are the hero of frame 1 doing something physical and absurd (juggling the whole Christmas week in your hallway: turkey, presents, Gran's car key, batteries, stockings), one thing DROPS at ~5 s (pattern interrupt), payoff = same hallway, hands free, five green ticks. Bar: IG >= 200 views or avg watch >= 11 s at 24 h.
+
 ### Update 2026-12-20 19:05 (20:00 STORY 2 run)
 Buffer, posts created since Dec 17 18:00 UTC (python, 100 posts, 96 sent, 4 scheduled, 0 errors). IG at ~24 h: karaoke (last STORY 2) 270 / 10.7 s, chairs 267 / 9.4 s, films 228 / 10.3 s, frost 193 / 10.4 s, mince pies 181 / 8.6 s, phone storage 156 / 11.0 s, walnut 158 / 8.2 s, cake saw 133 / 8.4 s, half-day split 132 / 10.9 s, gift cards 124 / 9.1 s; ski/NASA/cat still 0 (lag). TikTok: tree stand 440, elf 372, hamster 325, potato 312; everything posted 12-20 = 0 (throttled again).
 Series vs series: STORY 2 (20:00) climbed to 270 with karaoke = now level with HALF-HALF (267) and above every 12-20 reel so far; CHAT STORY still owns the top (plants 647). Morning slots 12-20 sit 124-181.
