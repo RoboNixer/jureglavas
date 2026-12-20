@@ -17,6 +17,14 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-20 10:05 (12:00 STORY run)
+Buffer, posts created since Dec 17 10:00 UTC (python, 100 posts, 96 sent, 4 scheduled, 0 errors). IG top (3 days): plants 647 / 10.8 s, surprise party 343 / 11.6 s, elf 323 / 9.7 s, chairs 245 / 9.4 s, films 221 / 10.2 s, coat stand 212 / 10.7 s. Yesterday at ~20 h: chairs 245, films 221, frost 161 / 10.3 s, karaoke 166 / 10.1 s (no costume beat horse 121 / crackers 108), tree stand 158, flamingo 145 / 11.4 s, Secret Santa 140, hamster 131, cake saw 127, saccharin 106 / 7.3 s. Today: phone-storage 08:00 141 / 11.3 s at 3 h (26 s reel = 43% retention, best PRO 08:00 retention); gift cards 0 (lag).
+TikTok: tree stand 440, elf 372, hamster 325, potato 312; everything else 0-76 (per-post throttling continues).
+Series vs series: 12:00 STORY holds 9.7-10.2 s on 30 s reels (32-34% retention). Every 30 s PRO reel stalls at ~10 s; the only retention gains came from SHORTER reels (phone storage 26 s, 43%). The two IG hits this week are 'a loved one is about to see / is waiting' social moments (sister back 647, surprise party 343), not costumes.
+Experiment result (12-19 20:00 karaoke, no costume, cross-cut): 166 / 10.1 s = FAIL vs bar 200 / 11 s, but beat the costume evenings (horse 121, crackers 108): keep the no-costume rule in the evening.
+Trend check: 'mince pies for the school carol concert / Christmas fair' is a December parent staple in UK/IE parent groups; format = object-reveal (one empty plate among full ones). No creator script, audio or footage used.
+Test now (12:00 STORY): NO PERSON in frame 1 and NO costume: the SOCIAL picture alone (a carol-concert table full of other parents' mince pies with name flags, ONE empty plate flagged YOU under a spotlight), told in 26 s (shortest PRO 12:00 so far; elf 30.2 s, films ~31 s). Bar: IG avg watch >= 11 s (>= 42% retention) or IG >= 300 at 24 h.
+
 ### Update 2026-12-20 09:05 (10:00 FUN FACT run)
 Buffer, posts created since Dec 17 00:00 UTC (python, 100 posts, 94 sent, 6 scheduled, 0 errors). IG top (3 days): plants 647 / 10.8 s, surprise party 343 / 11.6 s, elf 323 / 9.7 s, Santa-is-Gran 315 / 11.7 s, coat stand 212 / 10.7 s, chairs 202 / 9.6 s. Yesterday at 24 h: chairs 202, July tree 184 (12-17), films 180 / 9.5 s, tree stand 151 / 9.7 s, flamingo 138 / 11.4 s, Secret Santa 126 / 8.3 s; hamster/saccharin/frost/karaoke/cake still 0 (Buffer lag, judge later). TikTok: tree stand 440 (best TT of the week), elf 372, hamster 325, potato 312; everything else 0-76.
 Series vs series: CHAT STORY (16:00) is still the only steady 300+ IG slot; every 30-35 s PRO reel holds 8-12 s no matter the series (retention 25-38%). Length is the lever nobody has pulled hard yet in FUN FACT.
