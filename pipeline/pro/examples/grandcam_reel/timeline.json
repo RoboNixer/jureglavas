@@ -1,0 +1,47 @@
+{
+ "total": 26.41,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.529,
+   "text": "Christmas morning. Your phone's full. So Grandad's the camera.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.029,
+   "t1": 7.588,
+   "text": "It's said 'storage almost full' since March. You keep tapping: later.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.088,
+   "t1": 12.306,
+   "text": "So text Memopai, a reminder chat in WhatsApp, for when you're actually free.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 12.806,
+   "t1": 15.665,
+   "text": "Ten o'clock, coffee in hand, it pings. You clear it.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 16.365,
+   "t1": 20.281,
+   "text": "Christmas morning, you get every second. Grandad just drinks his tea.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 21.681,
+   "t1": 24.809,
+   "text": "Phone full? Text Memopai this morning, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

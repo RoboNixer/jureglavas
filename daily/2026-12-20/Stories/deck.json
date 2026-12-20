@@ -1,0 +1,6 @@
+{"slides":[
+ {"type":"polaroid","size":"tall","k":"Christmas morning, 07:12","hs":88,"h1":"Phone full?<br>Grandad’s the camera.","img":"full.jpg","iz":135,"ix":"86%","iy":"70%","cap":"Christmas 2026 · by Grandad 🖍️",
+  "steps":[["Text Memopai 💬","“At 10, remind me: clear my phone 📸”"],["10:00: ping! ⏰","In your WhatsApp, when you’re free"],["You clear it ✅","Christmas morning: every second"]]},
+ {"type":"alarms","size":"tall","fix":1,"k":"‘STORAGE ALMOST FULL’ SINCE MARCH","h1":"Tap Later<br>one more time?","m1":"At 10, remind me: clear my phone for Christmas 📸","m2":"Got it! ✅ Today · 10:00","pings":[["10:00","Memopai","📸 Clear your phone for Christmas"]],"res":"Cleared over coffee. ✅"},
+ {"type":"trio","size":"tall","h1":"What is Memopai?","sub":"Your reminder friend in WhatsApp","s1":"You text it 💬","m1":"At 10, remind me: clear my phone for Christmas 📸","s2":"10:00: ping! ⏰","nt":"Memopai","nm":"📸 Clear your phone for Christmas","s3":"Done 🎉","r3":"Christmas morning, you film every second. Grandad drinks his tea."}
+]}
