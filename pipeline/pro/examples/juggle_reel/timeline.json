@@ -1,0 +1,47 @@
+{
+ "total": 25.36,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.872,
+   "text": "Christmas week. Five things to remember... and you've got two hands.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.322,
+   "t1": 8.284,
+   "text": "The turkey, the presents, Gran's lift... oops. There go the batteries.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.684,
+   "t1": 13.599,
+   "text": "So tonight, tell Memopai, a reminder friend in WhatsApp. Five texts. Two minutes.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.999,
+   "t1": 17.28,
+   "text": "Each one pings on its day. Dad gets his too: pick up Gran.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.78,
+   "t1": 20.371,
+   "text": "Thursday night: five ticks, and two free hands.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 21.171,
+   "t1": 23.756,
+   "text": "Set up your week. Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
