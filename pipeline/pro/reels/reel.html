@@ -455,7 +455,7 @@ body{background:#000}
 .visitor .stamp{background:radial-gradient(ellipse 44px 9px at 50% 18px,#1b1a3a 98%,transparent) no-repeat,linear-gradient(#e8432c 78px,#fff 78px);color:#1b1a3a;text-shadow:none;padding:34px 36px 18px;border-radius:24px;top:286px;transform:rotate(-2deg);text-align:center;box-shadow:0 14px 34px rgba(10,15,70,.4)}.visitor .stamp .k{opacity:1;font-size:28px;letter-spacing:.04em;color:#fff;margin-bottom:14px}.visitor .stamp .tm{font-size:72px;margin-top:4px;white-space:nowrap}
 </style></head><body><div id="R"></div>
 <script src="carback.js"></script><script src="bathkit.js"></script>
-<script src="ridekit.js"></script><script src="frostkit.js"></script><script src="pantokit.js"></script><script src="wrapkit.js"></script><script src="trainkit.js"></script><script src="salonkit.js"></script><script src="beardkit.js"></script><script src="wedkit.js"></script><script src="callkit.js"></script><script src="santakit.js"></script><script src="vegkit.js"></script><script src="hotelkit.js"></script><script src="bosskit.js"></script><script src="pjkit.js"></script><script src="yulekit.js"></script><script src="calkit.js"></script><script src="dyekit.js"></script><script src="grottokit.js"></script><script src="foxkit.js"></script><script src="partykit.js"></script><script src="treekit.js"></script><script src="jobkit.js"></script><script src="lenskit.js"></script><script src="postkit.js"></script><script src="groomkit.js"></script><script src="elfkit.js"></script><script src="flowerkit.js"></script><script src="potkit.js"></script><script src="plantkit.js"></script><script src="cabkit.js"></script><script src="dishkit.js"></script><script src="crackkit.js"></script><script src="bedkit.js"></script><script src="standkit.js"></script><script src="roadkit.js"></script><script src="sskit.js"></script><script src="chairkit.js"></script><script src="classkit.js"></script><script src="labkit.js"></script><script src="karaokekit.js"></script><script src="cakekit.js"></script><script src="camkit.js"></script><script src="drawerkit.js"></script><script src="piekit.js"></script><script src="walnutkit.js"></script><script src="skikit.js"></script><script src="wakekit.js"></script>
+<script src="ridekit.js"></script><script src="frostkit.js"></script><script src="pantokit.js"></script><script src="wrapkit.js"></script><script src="trainkit.js"></script><script src="salonkit.js"></script><script src="beardkit.js"></script><script src="wedkit.js"></script><script src="callkit.js"></script><script src="santakit.js"></script><script src="vegkit.js"></script><script src="hotelkit.js"></script><script src="bosskit.js"></script><script src="pjkit.js"></script><script src="yulekit.js"></script><script src="calkit.js"></script><script src="dyekit.js"></script><script src="grottokit.js"></script><script src="foxkit.js"></script><script src="partykit.js"></script><script src="treekit.js"></script><script src="jobkit.js"></script><script src="lenskit.js"></script><script src="postkit.js"></script><script src="groomkit.js"></script><script src="elfkit.js"></script><script src="flowerkit.js"></script><script src="potkit.js"></script><script src="plantkit.js"></script><script src="cabkit.js"></script><script src="dishkit.js"></script><script src="crackkit.js"></script><script src="bedkit.js"></script><script src="standkit.js"></script><script src="roadkit.js"></script><script src="sskit.js"></script><script src="chairkit.js"></script><script src="classkit.js"></script><script src="labkit.js"></script><script src="karaokekit.js"></script><script src="cakekit.js"></script><script src="camkit.js"></script><script src="drawerkit.js"></script><script src="piekit.js"></script><script src="walnutkit.js"></script><script src="skikit.js"></script><script src="wakekit.js"></script><script src="cookiekit.js"></script>
 <script>
 const R=document.getElementById('R');const RE=window.REEL||{scenes:[],lines:[],dur:10};if(RE.theme)R.classList.add(RE.theme);
 const C=v=>Math.max(0,Math.min(1,v)),lerp=(a,b,k)=>a+(b-a)*k,eo=k=>1-Math.pow(1-C(k),3),eio=k=>{k=C(k);return k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2},
@@ -4119,6 +4119,50 @@ U.bedtop=(s,r,t)=>{BKU(s,r,t);GST(s,r);const W=s._w,Q=q=>W.querySelector(q),KS=(
   const tap=Q('.wutap');if(tap){const q=r-last;A0(tap,'cx',c.tx||540);A0(tap,'cy',c.ty||480);A0(tap,'r',20+C(q/.4)*50);A0(tap,'opacity',q>.15&&q<.55?(1-C((q-.15)/.4)):0)}}
  W.querySelectorAll('.wumt').forEach(n=>{const i=+n.dataset.i,q=(t*.05+WUr(i+9))%1;A0(n,'cx',300+WUr(i)*700+Math.sin(t*.6+i)*30);A0(n,'cy',500+q*1100);A0(n,'opacity',.6*Math.sin(q*Math.PI))});
  const lg=Q('.wulg');if(lg)A0(lg,'opacity',.9+.1*Math.sin(t*3))};
+// ---------- `santaplate` (2026-12-20 20:00 STORY 2 'Christmas morning. You forgot to eat Santa's cookies... and your kid's on the stairs.') ---------- drawings in cookiekit.js
+// santaplate = YOUR LIVING ROOM ON CHRISTMAS EVE / MORNING (rose star wallpaper, staircase on the left, snowy window, fireplace with stockings, mantel clock, garland, tree, rug)
+// with SANTA'S PLATE on a little table (`px`,`py`,`ps`; 3 cookies, milk, carrot, 'For Santa ♥ love, Mia' card). `md` 'dawn' | 'night' (fire lit) | 'warm'.
+// `eat` [t,t,t] = cookie i vanishes (YOU chew, crumbs pop), `empty`:1 = crumbs only, carrot bitten, milk gone; `milk` [from,to,at,dur] level 0..1; `biteAt` carrot bite.
+// `you` {x,y,s,pose 'eat'|'sleep'|'mug'|'stand'} (eat = cookie at the mouth + bulging cheeks + milk moustache), `sam` {x,y,s,pose 'sleep'|'carrot'|'stand'} partner,
+// `kid` {path [[t,x,feetY,s],...] (stairs: step i feet y = 1182-88*i, x ~ 330-45*i), pose 'stand'|'plate', hop [t0,t1]}, `sofa`:1 (teal sofa x 160..760 for sleepers), `zzz`:1,
+// `clock` [[t,'06:58'],...] mantel clock text, `left` 1 = 'COOKIES LEFT: n' chip (`leftY`), `mood` {y,k,p} PJFACE moods; shared stamp/leaves/stampOut/say/pings/tag/focus/ang.
+B.santaplate=(s,e)=>{const u=s._u='snc'+(++BKN),md=s.md||'dawn',jy=u+'qy',jk=u+'qk',js=u+'qs',L=BKB(s,e,'#e6a0a8');
+ L(`<defs>${PJPAT(jy,'#d8233a','#fff')}${PJPAT(jk,'#2f7a4a','#fff')}${PJPAT(js,'#1f3f8f','#fff')}</defs>`+SNCROOM(u,{md}),-200);
+ const Y=s.you,S=s.sam,K=s.kid;let ch='';
+ const per=(w,j,o,cls,extra='')=>`<g class="${cls}">${PJPER(w,j,o)}${extra}</g>`;
+ const pose=(p,w)=>{const hy=w=='kid'?-104:-118;if(p=='eat')return[{ra:'M100 44Q200 -30 40 -112',rh:[10,-120,0]},`<g transform="translate(14 ${hy+26}) scale(.8)">${SNCCOOK(30)}</g><g class="snchk" transform="translate(0 ${hy})">${SNCCHEEK('#eeb88f')}</g>`];
+  if(p=='mug')return[{ra:'M100 44Q150 120 40 130',rh:[20,106,0]},`<g transform="translate(40 150) scale(.9)">${SNCMUG()}</g>`];
+  if(p=='carrot')return[{ra:'M100 44Q200 -30 40 -112',rh:[10,-120,0]},`<g transform="translate(-10 ${hy+30}) rotate(-20) scale(.9)"><path d="M-70 -12Q-80 0 -70 12L60 4Q70 0 60 -4Z" fill="#ff8a1f"/><path d="M60 0Q90 -30 104 -20Q96 -4 66 2Q100 6 104 24Q88 28 60 4Z" fill="#2fa84f"/></g>`];
+  if(p=='plate')return[{la:'M-100 44Q-130 110 -74 110',lh:[-74,96,0],ra:'M100 44Q130 110 74 110',rh:[74,96,-0]},`<g transform="translate(0 140)"><ellipse rx="120" ry="30" fill="#fff"/><ellipse rx="96" ry="22" fill="#f3f0ea" stroke="#d8233a" stroke-width="4" stroke-dasharray="10 8"/>${[...Array(12)].map((_,i)=>`<circle cx="${-70+i*13}" cy="${(i%3)*8-8}" r="4" fill="#c98a4b"/>`).join('')}<g transform="translate(-10 -10) rotate(-8) scale(.7)"><path d="M-20 -12Q-30 0 -20 12L60 4Q70 0 60 -4Z" fill="#ff8a1f"/><path d="M60 0Q90 -30 104 -20Q96 -4 66 2Q100 6 104 24Q88 28 60 4Z" fill="#2fa84f"/></g></g>`];
+  if(p=='sleep')return[{la:'M-100 44Q-120 140 -60 200',lh:[-60,196,0],ra:'M100 44Q120 140 60 200',rh:[60,196,0]},''];return[{},'']};
+ const place=(c,w,j,cls)=>{const [o,x]=pose(c.pose||'stand',w);return per(w,j,o,cls,x)};
+ if(S)ch+=place(S,'part',js,'sncS');if(Y)ch+=place(Y,'you',jy,'sncY');
+ L(`<g class="sncP" transform="translate(${s.px||870} ${s.py||1110}) scale(${s.ps||.8})">${SNCPLATE(u)}</g>`,-60);
+ L(`<g class="sncch">${ch}</g>${s.sofa?`<g transform="translate(460 1250)">${SNCSOFA()}</g>`:''}${s.zzz?`<g class="snczz" transform="translate(${(Y&&Y.x||460)+60} ${(Y&&Y.y||1200)-520})">${SNCZ()}</g>`:''}`,-45);
+ if(K)L(`<g class="sncK">${place(K,'kid',jk,'sncKi')}</g>`,-40);
+ if(s.left){s._left=h('div','L','',`right:170px;top:${s.leftY||470}px;background:#d8233a;color:#fff;font:800 40px 'Inter Display',var(--emoji);letter-spacing:-.02em;padding:14px 28px;border-radius:40px;box-shadow:0 14px 34px rgba(0,0,0,.35);white-space:nowrap`);e.append(s._left)}
+ BKO(s,e,{c:md=='night'?'14,18,44':'70,24,40'})};
+U.santaplate=(s,r,t)=>{BKU(s,r,t);GST(s,r);if(s._stp)s._stp.style.opacity=s.stampOut!=null?1-C((r-s.stampOut)/.2):1;const W=s._w,M=s.mood||{},Q=q=>W.querySelector(q),md=s.md||'dawn';HBLINK(W,t);
+ const tr=(c,cls,w,bob)=>{const n=Q('.'+cls);if(!n||!c)return;let x=c.x,y=c.y,sc=c.s||.6;if(c.path){[x,y,sc]=KF(c.path.map(p=>[p[0],p[1],p[2],p[3]]),r)}
+  const mv=c.path&&c.path.length>1&&r>c.path[0][0]&&r<c.path[c.path.length-1][0];const hop=c.hop&&r>c.hop[0]&&r<c.hop[1]?Math.abs(Math.sin((r-c.hop[0])*7))*50:0;
+  n.setAttribute('transform',`translate(${x} ${y-452*sc-(mv?Math.abs(Math.sin(t*9))*14:0)-hop-(bob||0)}) rotate(${(c.pose=='sleep'?(w=='you'?-6:6):0)+(mv?Math.sin(t*9)*3:0)} 0 452) scale(${sc})`)};
+ const Y=s.you,S=s.sam,K=s.kid;
+ tr(Y,'sncY','you',Y&&Y.pose=='eat'?Math.abs(Math.sin(t*10))*5:0);tr(S,'sncS','part');tr(K,'sncKi','kid');
+ if(Y){HMOOD(W,'.sncY',M.y,r,Y.pose=='sleep'?'dead':'nerv');if(Y.pose=='sleep')A0(Q('.sncY .vhd'),'transform',`translate(0 -118) rotate(${-16+Math.sin(t*1.2)*2})`);const hk=Q('.snchk');if(hk)A0(hk,'transform',`translate(0 -118) scale(${1+.04*Math.sin(t*14)} ${1-.04*Math.sin(t*14)})`)}
+ if(S){HMOOD(W,'.sncS',M.p,r,S.pose=='sleep'?'dead':'cheese');if(S.pose=='sleep')A0(Q('.sncS .vhd'),'transform',`translate(0 -118) rotate(${18+Math.sin(t*1.1+1)*2})`)}
+ if(K)HMOOD(W,'.sncKi',M.k,r,'wow');
+ // plate
+ const eaten=(s.eat||[]).filter(a=>r>=a).length+(s.empty?3:0);W.querySelectorAll('.snck').forEach(n=>{const i=+n.dataset.i,a=s.empty?-9:(s.eat||[])[i];const q=a==null?0:C((r-a)/.25);n.style.opacity=1-q;n.style.transformBox='fill-box'});
+ A0(Q('.snccr'),'opacity',s.empty?1:C(eaten/2));const mk=s.milk||(s.empty?[0,0,0,1]:[1,1,0,1]),lv=lerp(mk[0],mk[1],eio(C((r-mk[2])/mk[3])));A0(Q('.sncm'),'y',-80+(1-lv)*136);
+ A0(Q('.sncb'),'opacity',(s.empty||(s.biteAt!=null&&r>=s.biteAt))?1:0);
+ if(s._left){const n=Math.max(0,3-eaten);s._left.textContent=n?`🍪 COOKIES LEFT: ${n}`:'🍪 COOKIES LEFT: 0 ✓';s._left.style.background=n?'#d8233a':'#1f8a4c'}
+ let ck=null;(s.clock||[]).forEach(q=>{if(r>=q[0])ck=q[1]});if(ck)Q('.snclk').textContent=ck;
+ W.querySelectorAll('.sncl').forEach(n=>{const i=+n.dataset.i;A0(n,'opacity',.35+.65*(Math.sin(t*3+i*1.7)>0?1:.2))});
+ W.querySelectorAll('.sncfl').forEach((n,i)=>A0(n,'transform',`scale(${1+.15*Math.sin(t*11+i)} 1)`));const f=Q('.sncf');if(f)f.style.transform=`scale(${1+.04*Math.sin(t*9)},${1+.07*Math.sin(t*13)})`;
+ W.querySelectorAll('.sncst').forEach(n=>{const i=+n.dataset.i;n.style.transformOrigin='0 0';n.style.transform=`rotate(${Math.sin(t*1.3+i)*3}deg)`});
+ W.querySelectorAll('.sncsn circle').forEach(n=>{const i=+n.dataset.i,q=(t*.1+(i*.137)%1)%1;A0(n,'cy',q*360);A0(n,'transform',`translate(${Math.sin(t+i)*6} 0)`)});
+ W.querySelectorAll('.sncs path').forEach((n,i)=>A0(n,'transform',`translate(${Math.sin(t*2+i)*4} ${-((t*20+i*10)%16)})`));
+ W.querySelectorAll('.sncz text').forEach(n=>{const i=+n.dataset.i,q=(t*.5+i/3)%1;A0(n,'opacity',Math.sin(q*Math.PI));A0(n,'transform',`translate(${q*30} ${-q*60})`)})};
 RE.scenes.forEach(s=>{const e=h('div','sc');R.append(e);s._e=e;B[s.kind](s,e)});
 const capE=h('div','cap');R.append(capE);R.append(h('div','grainL'));const leak=h('div','leak');R.append(leak);
 const hl=(txt)=>txt.replace(/\*([^*]+)\*/g,'<em>$1</em>');
