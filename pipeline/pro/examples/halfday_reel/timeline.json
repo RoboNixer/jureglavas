@@ -1,0 +1,47 @@
+{
+ "total": 28.77,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.434,
+   "text": "Last day of term. School finished at one. It's twenty to two... and your kid's the last one there.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.884,
+   "t1": 9.486,
+   "text": "The email said early finish. You read it. You thought: I'll remember.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.936,
+   "t1": 14.553,
+   "text": "So this time, tell Memopai. A reminder friend in your WhatsApp. One text, no app.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.953,
+   "t1": 18.188,
+   "text": "Tuesday, twelve thirty. Ping. You're at the gate at one.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 18.738,
+   "t1": 22.841,
+   "text": "Same Tuesday. Twenty to two. You're both at Gran's, eating soup.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 24.041,
+   "t1": 27.165,
+   "text": "Too much to remember this week? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
