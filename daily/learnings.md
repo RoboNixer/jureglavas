@@ -17,6 +17,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-20 19:05 (20:00 STORY 2 run)
+Buffer, posts created since Dec 17 18:00 UTC (python, 100 posts, 96 sent, 4 scheduled, 0 errors). IG at ~24 h: karaoke (last STORY 2) 270 / 10.7 s, chairs 267 / 9.4 s, films 228 / 10.3 s, frost 193 / 10.4 s, mince pies 181 / 8.6 s, phone storage 156 / 11.0 s, walnut 158 / 8.2 s, cake saw 133 / 8.4 s, half-day split 132 / 10.9 s, gift cards 124 / 9.1 s; ski/NASA/cat still 0 (lag). TikTok: tree stand 440, elf 372, hamster 325, potato 312; everything posted 12-20 = 0 (throttled again).
+Series vs series: STORY 2 (20:00) climbed to 270 with karaoke = now level with HALF-HALF (267) and above every 12-20 reel so far; CHAT STORY still owns the top (plants 647). Morning slots 12-20 sit 124-181.
+Experiment result (12-19 20:00 karaoke, no costume, guilt cross-cut you <-> loved one waiting): IG 270 / 10.7 s at 24 h = PASS on views (bar 200), hold just under 11 s. Evening STORY 2 keeps 'loved one + you, no costume'.
+Test now (20:00 STORY 2): the 'they're about to see it' RACE (the plants 647 pattern) at home on Christmas morning: 06:58, you on the rug stuffing Santa's untouched cookies, milk and carrot into your mouth while your kid is already halfway down the stairs; first REMIND-SOMEONE-ELSE in 5 days (one message reminds you AND your partner on Christmas Eve 23:30, partner taps Accept once). Bar: IG >= 250 views or avg watch >= 11 s at 24 h.
+
 ### Update 2026-12-20 18:00 (19:00 LIFE WITH vs WITHOUT run)
 Buffer, posts created since Dec 17 17:00 UTC (python, 100 posts, 95 sent, 5 scheduled, 0 errors). IG reels at ~24 h+: plants 647 / 10.8 s, elf 323 / 9.7 s, karaoke 270 / 10.7 s, chairs 267 / 9.4 s, films 228 / 10.3 s, frost (19:00 LIFE) 193 / 10.4 s, flowers 162 / 8.8 s, mince pies 181 / 8.6 s (7 h), phone storage 156 / 11.0 s, half-day split 132 / 10.9 s (5 h). Ski + NASA still 0 (Buffer lag).
 Series vs series: LIFE (19:00) in PRO = frost 193 / 10.4 s vs dish 131 / 7.0 s: the one with a single absurd stand-in object held 3.4 s longer than the one with a busy table. LIFE sits mid-table (STORY 2 121-270, CHAT STORY 131-647, FF2 51-107). Best avg watch of the 3 days = the shortest reels (flamingo 11.4 s, phone storage 11.0 s, half-day 10.9 s).
