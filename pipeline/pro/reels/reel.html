@@ -455,7 +455,7 @@ body{background:#000}
 .visitor .stamp{background:radial-gradient(ellipse 44px 9px at 50% 18px,#1b1a3a 98%,transparent) no-repeat,linear-gradient(#e8432c 78px,#fff 78px);color:#1b1a3a;text-shadow:none;padding:34px 36px 18px;border-radius:24px;top:286px;transform:rotate(-2deg);text-align:center;box-shadow:0 14px 34px rgba(10,15,70,.4)}.visitor .stamp .k{opacity:1;font-size:28px;letter-spacing:.04em;color:#fff;margin-bottom:14px}.visitor .stamp .tm{font-size:72px;margin-top:4px;white-space:nowrap}
 </style></head><body><div id="R"></div>
 <script src="carback.js"></script><script src="bathkit.js"></script>
-<script src="ridekit.js"></script><script src="frostkit.js"></script><script src="pantokit.js"></script><script src="wrapkit.js"></script><script src="trainkit.js"></script><script src="salonkit.js"></script><script src="beardkit.js"></script><script src="wedkit.js"></script><script src="callkit.js"></script><script src="santakit.js"></script><script src="vegkit.js"></script><script src="hotelkit.js"></script><script src="bosskit.js"></script><script src="pjkit.js"></script><script src="yulekit.js"></script><script src="calkit.js"></script><script src="dyekit.js"></script><script src="grottokit.js"></script><script src="foxkit.js"></script><script src="partykit.js"></script><script src="treekit.js"></script><script src="jobkit.js"></script><script src="lenskit.js"></script><script src="postkit.js"></script><script src="groomkit.js"></script><script src="elfkit.js"></script><script src="flowerkit.js"></script><script src="potkit.js"></script><script src="plantkit.js"></script><script src="cabkit.js"></script><script src="dishkit.js"></script><script src="crackkit.js"></script><script src="bedkit.js"></script><script src="standkit.js"></script><script src="roadkit.js"></script><script src="sskit.js"></script><script src="chairkit.js"></script><script src="classkit.js"></script><script src="labkit.js"></script><script src="karaokekit.js"></script><script src="cakekit.js"></script><script src="camkit.js"></script><script src="drawerkit.js"></script><script src="piekit.js"></script><script src="walnutkit.js"></script><script src="skikit.js"></script>
+<script src="ridekit.js"></script><script src="frostkit.js"></script><script src="pantokit.js"></script><script src="wrapkit.js"></script><script src="trainkit.js"></script><script src="salonkit.js"></script><script src="beardkit.js"></script><script src="wedkit.js"></script><script src="callkit.js"></script><script src="santakit.js"></script><script src="vegkit.js"></script><script src="hotelkit.js"></script><script src="bosskit.js"></script><script src="pjkit.js"></script><script src="yulekit.js"></script><script src="calkit.js"></script><script src="dyekit.js"></script><script src="grottokit.js"></script><script src="foxkit.js"></script><script src="partykit.js"></script><script src="treekit.js"></script><script src="jobkit.js"></script><script src="lenskit.js"></script><script src="postkit.js"></script><script src="groomkit.js"></script><script src="elfkit.js"></script><script src="flowerkit.js"></script><script src="potkit.js"></script><script src="plantkit.js"></script><script src="cabkit.js"></script><script src="dishkit.js"></script><script src="crackkit.js"></script><script src="bedkit.js"></script><script src="standkit.js"></script><script src="roadkit.js"></script><script src="sskit.js"></script><script src="chairkit.js"></script><script src="classkit.js"></script><script src="labkit.js"></script><script src="karaokekit.js"></script><script src="cakekit.js"></script><script src="camkit.js"></script><script src="drawerkit.js"></script><script src="piekit.js"></script><script src="walnutkit.js"></script><script src="skikit.js"></script><script src="wakekit.js"></script>
 <script>
 const R=document.getElementById('R');const RE=window.REEL||{scenes:[],lines:[],dur:10};if(RE.theme)R.classList.add(RE.theme);
 const C=v=>Math.max(0,Math.min(1,v)),lerp=(a,b,k)=>a+(b-a)*k,eo=k=>1-Math.pow(1-C(k),3),eio=k=>{k=C(k);return k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2},
@@ -4065,6 +4065,60 @@ U.orbit=(s,r,t)=>{BKU(s,r,t);GST(s,r);const Q=(n,q)=>n&&n.querySelector(q);
   [...cr.querySelectorAll('.obsp')].forEach(c=>{const a=+c.dataset.a/57.3,d=bk*170;c.setAttribute('cx',Math.cos(a)*d);c.setAttribute('cy',Math.sin(a)*d)})}
  if(s._ct){const c=s.count,k=C((r-c[2])/c[3]),v=Math.round(lerp(c[0],c[1],eo(k)));Q(s._ct,'.obn').textContent=(s.cPre||'$')+v.toLocaleString('en-US');s._ct.style.opacity=C((r-c[2]+.3)/.3);s._ct.style.transform=`translateY(${(1-eo(C((r-c[2]+.3)/.4)))*40}px) scale(${k>=1&&r<c[2]+c[3]+.25?1.06:1})`}
  if(s._un){const a=s.unitAt||.3,k1=C((r-a)/.35),k2=C((r-a-.45)/.35),k3=C((r-a-.95)/.3);Q(s._un,'.obu1').style.cssText=`opacity:${k1};transform:translateX(${(1-back(k1))*-200}px) rotate(-3deg)`;Q(s._un,'.obu2').style.cssText=`opacity:${k2};transform:translateX(${(1-back(k2))*200}px) rotate(3deg)`;Q(s._un,'.obne').style.cssText+=`;opacity:${k3};transform:scale(${.3+.7*back(k3)}) rotate(${Math.sin(t*6)*4}deg)`}};
+// ---------- `bedtop` (2026-12-20 19:00 LIFE 'your alarm clock was the cat') ---------- drawings in wakekit.js
+// bedtop = YOUR BED FROM STRAIGHT ABOVE (oak floor, teal wall + socket, sage rug, bunny slippers, bedside table on the left with lamp,
+// water, book and YOUR PHONE, walnut headboard, two pillows, mustard dotted duvet, YOU on your back, a ginger tabby cat).
+// `md` 'morn' (cool daylight + sunbeam with dust motes) | 'night' (dark blue, lamp glow `lamp`:1) | 'dawn' (peach sunrise beam).
+// `eyes` [[t,'closed'|'half'|'open'|'wide'],...], `mouth` [[t,'calm'|'o'|'smile'],...], `wakeAt` head jolt, `zzz`:1 snoring letters.
+// `ph` {where 'table'|'hand', scr [[t,'dead'|'low'|'chg'|'ring'|'full'],...], bat [[t,%],...] (low screen counts down), ring [t0,t1] shake + ripples}.
+// `cat` {path [[t,x,y,rot,scale],...] (top-down walk; head points to -y at rot 0), paw [t,...] taps (paw shoots forward), eyes [[t,'open'|'half'],...], curl:1 = asleep}.
+// `cable` 'floor' (unplugged, lies on the floor) | 'phone'; `plugAt` = your red-sleeve hand brings the plug up into the phone (cable switches, screen -> chg).
+// Shared stamp/leaves/say/pings/tag/focus/ang/cy. Re-use for any bedroom / night / morning / 'what's on your bedside table' story.
+B.bedtop=(s,e)=>{const u='wu'+(++BKN),md=s.md||'morn',L=BKB(s,e,'#3d6f6b');
+ L(WUFLOOR(u)+WUTABLE(u,s.lamp),-140);
+ s._cb=L(`<path class="wucb" d="" stroke="#f4f4f4" stroke-width="9" fill="none" stroke-linecap="round"/><path class="wucb2" d="" stroke="#cfcfcf" stroke-width="3" fill="none"/><g class="wupl">${WUPLUG()}</g>`,-120);
+ L(WUBED(u)+`<g class="wuyw" transform="translate(560 470) scale(.92)">${WUYOU()}</g>`,-60);
+ const p=s.ph||{};s._ph=L(`<g class="wuphw">${p.where=='hand'?`<g class="wuhn">${WUARM()}</g>`:''}<g class="wupg">${WUPHONE()}</g><circle class="wurg" r="80" fill="none" stroke="#ffb25a" stroke-width="8" opacity="0"/><circle class="wurg" r="80" fill="none" stroke="#ffb25a" stroke-width="8" opacity="0"/><circle class="wuglow" r="210" fill="#5a7cff" opacity="0"/></g>`,-20);
+ if(s.cat)s._ct=L(`<g class="wuct">${WUCAT()}</g><circle class="wutap" r="30" fill="none" stroke="#fff" stroke-width="7" opacity="0"/>`,10);
+ if(s.plugAt!=null)s._hd=L(`<g class="wuhd"><g transform="translate(0 -62)">${WUPLUG()}</g>${WUARM()}</g>`,40);
+ L(WULIGHT(u,md),20);
+ WKO(s,e)};
+U.bedtop=(s,r,t)=>{BKU(s,r,t);GST(s,r);const W=s._w,Q=q=>W.querySelector(q),KS=(F,d)=>{let v=d;(F||[]).forEach(q=>{if(r>=q[0])v=q[1]});return v};
+ // you
+ const ek=KS(s.eyes,'closed'),mk=KS(s.mouth,'calm');W.querySelectorAll('.wue').forEach(n=>A0(n,'opacity',n.dataset.k==ek?1:0));W.querySelectorAll('.wum').forEach(n=>A0(n,'opacity',n.dataset.k==mk?1:0));
+ const wk=s.wakeAt!=null?r-s.wakeAt:-9,jo=wk>0&&wk<.6?Math.sin(wk/.6*Math.PI)*(1-wk/.6):0,br=ek=='closed'?Math.sin(t*1.6)*.012:0;
+ A0(Q('.wuyw'),'transform',`translate(560 ${470-jo*40}) scale(${.92+jo*.08+br}) rotate(${Math.sin(t*.7)*2+jo*6})`);
+ A0(Q('.wubr'),'transform',`translate(0 ${ek=='wide'?-12:0})`);
+ const zz=Q('.wuzz');if(zz){const on=s.zzz&&ek=='closed';A0(zz,'opacity',on?.5+.5*Math.sin(t*3):0);A0(zz,'transform',`translate(${Math.sin(t*2)*6} ${-(t*14%20)})`)}
+ const bd=Q('.wubody');if(bd)A0(bd,'ry',420+Math.sin(t*1.6)*8);
+ // phone
+ const p=s.ph||{},pw=p.where||'table';let sk=KS(p.scr,'dead');
+ if(s.plugAt!=null&&r>s.plugAt+.95)sk='chg';
+ W.querySelectorAll('.wus').forEach(n=>A0(n,'opacity',n.dataset.k==sk?1:0));
+ if(p.bat){let v=p.bat[0][1];for(let i=0;i<p.bat.length-1;i++)if(r>=p.bat[i][0])v=Math.round(lerp(p.bat[i][1],p.bat[i+1][1],C((r-p.bat[i][0])/(p.bat[i+1][0]-p.bat[i][0]))));const pc=Q('.wupct');if(pc)pc.textContent=v+'%';A0(Q('.wubar'),'width',Math.max(2,46*v/100))}
+ const rg=p.ring&&r>p.ring[0]&&r<p.ring[1],sh=rg?Math.sin(t*60)*5:0;
+ let px=300,py=560,pr=6;if(pw=='hand'){px=470+Math.sin(t*.9)*6;py=760+Math.sin(t*1.2)*5;pr=-10}
+ const dr=p.drop!=null?eio(C((r-p.drop)/.7)):0;if(dr){px=lerp(px,520,dr);py=lerp(py,900,dr);pr=lerp(pr,40,dr)}
+ A0(Q('.wupg'),'transform',`translate(${px+sh} ${py}) rotate(${pr+sh*.6})`);const hn=Q('.wuhn');if(hn)A0(hn,'transform',`translate(${px+10} ${py+90}) rotate(${-8+dr*30})`);
+ W.querySelectorAll('.wurg').forEach((n,i)=>{const q=((t*1.4)+i*.5)%1;A0(n,'cx',px);A0(n,'cy',py);A0(n,'r',90+q*120);A0(n,'opacity',rg?(1-q)*.8:0)});
+ const gl=Q('.wuglow');if(gl){A0(gl,'cx',px+60);A0(gl,'cy',py-160);A0(gl,'opacity',sk=='low'?.22+.04*Math.sin(t*5):0)}
+ // cable + plug hand
+ const cb=s._cb.querySelector('.wucb'),cb2=s._cb.querySelector('.wucb2'),pl=s._cb.querySelector('.wupl');
+ const plugged=(s.cable=='phone')||(s.plugAt!=null&&r>s.plugAt+.95);
+ let d;if(plugged){const bx=px-Math.sin(pr*Math.PI/180)*-96,by=py+Math.cos(pr*Math.PI/180)*96;d=`M250 300C120 340 60 640 ${bx-20} ${by+120}S${bx} ${by+70} ${bx} ${by+4}`;A0(pl,'transform',`translate(${bx} ${by+36}) rotate(${pr})`)}
+ else{const hd=s.plugAt!=null?eio(C((r-s.plugAt)/.95)):0,ex=lerp(126,300,hd),ey=lerp(760,700,hd);d=`M250 300C120 340 60 560 ${ex-10} ${ey+60}S${ex} ${ey+40} ${ex} ${ey}`;A0(pl,'transform',`translate(${ex} ${ey+30}) rotate(${lerp(-30,6,hd)})`)}
+ A0(cb,'d',d);A0(cb2,'d',d);
+ const hdl=Q('.wuhd');if(hdl){const a=s.plugAt,q1=eo(C((r-a+.1)/.85)),q2=eio(C((r-a-1.2)/.8));A0(hdl,'transform',`translate(${lerp(126,300,q1)+q2*-80} ${lerp(1700,lerp(790,748,q1),Math.min(1,q1*1.4))+q2*900}) rotate(${lerp(-20,6,q1)})`);A0(hdl,'opacity',r>a-.1&&q2<1?1:0);if(!plugged)A0(pl,'opacity',q1>.05&&q1<1?0:1);else A0(pl,'opacity',1)}
+ // cat
+ const c=s.cat;if(c){const ct=Q('.wuct');const [x,y,ro,sc]=(()=>{const F=c.path||[[0,820,470,100,1]];let a=F[0],b=F[0];for(let i=0;i<F.length-1;i++)if(r>=F[i][0]){a=F[i];b=F[i+1]}const q=a===b?1:eio(C((r-a[0])/(b[0]-a[0])));return[1,2,3,4].map(i=>lerp(a[i],b[i]==null?a[i]:b[i],q))})();
+  const mv=c.path&&c.path.length>1&&r>c.path[0][0]&&r<c.path[c.path.length-1][0];
+  A0(ct,'transform',`translate(${x} ${y+(mv?Math.abs(Math.sin(t*8))*-6:0)}) rotate(${ro+(mv?Math.sin(t*8)*4:0)}) scale(${sc||1})`);
+  A0(Q('.wutl'),'transform',`rotate(${Math.sin(t*(c.curl?1.2:3))*(c.curl?8:18)} 0 70)`);
+  const ce=KS(c.eyes,c.curl?'half':'open');W.querySelectorAll('.wuce').forEach(n=>A0(n,'opacity',n.dataset.k==ce?1:0));
+  let pv=0,last=-9;(c.paw||[]).forEach(tp=>{const q=r-tp;if(q>0&&q<.45){pv=Math.sin(q/.45*Math.PI);last=tp}});A0(Q('.wupw'),'transform',`translate(${-pv*18} ${-pv*90})`);
+  const tap=Q('.wutap');if(tap){const q=r-last;A0(tap,'cx',c.tx||540);A0(tap,'cy',c.ty||480);A0(tap,'r',20+C(q/.4)*50);A0(tap,'opacity',q>.15&&q<.55?(1-C((q-.15)/.4)):0)}}
+ W.querySelectorAll('.wumt').forEach(n=>{const i=+n.dataset.i,q=(t*.05+WUr(i+9))%1;A0(n,'cx',300+WUr(i)*700+Math.sin(t*.6+i)*30);A0(n,'cy',500+q*1100);A0(n,'opacity',.6*Math.sin(q*Math.PI))});
+ const lg=Q('.wulg');if(lg)A0(lg,'opacity',.9+.1*Math.sin(t*3))};
 RE.scenes.forEach(s=>{const e=h('div','sc');R.append(e);s._e=e;B[s.kind](s,e)});
 const capE=h('div','cap');R.append(capE);R.append(h('div','grainL'));const leak=h('div','leak');R.append(leak);
 const hl=(txt)=>txt.replace(/\*([^*]+)\*/g,'<em>$1</em>');
