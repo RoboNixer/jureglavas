@@ -1,0 +1,47 @@
+{
+ "total": 29.11,
+ "lines": [
+  {
+   "t0": 0.25,
+   "t1": 5.352,
+   "text": "NASA once lost a hundred and twenty-five million dollar spacecraft over one tiny detail.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.752,
+   "t1": 9.676,
+   "text": "One team used pounds, the other newtons. Nobody converted. Gone.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.126,
+   "t1": 14.566,
+   "text": "Your tiny detail? Gran lands Christmas Eve at six. And you said: I'll remember.",
+   "tag": "h4",
+   "voice": "her"
+  },
+  {
+   "t0": 14.966,
+   "t1": 19.998,
+   "text": "So text Memopai in WhatsApp, like a friend: Thursday at five, remind me to pick up Gran.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 20.398,
+   "t1": 23.523,
+   "text": "Five o'clock, it pings. You're at arrivals before she lands.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 24.123,
+   "t1": 27.511,
+   "text": "Don't lose Gran at arrivals. Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
