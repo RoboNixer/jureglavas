@@ -17,6 +17,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-20 18:00 (19:00 LIFE WITH vs WITHOUT run)
+Buffer, posts created since Dec 17 17:00 UTC (python, 100 posts, 95 sent, 5 scheduled, 0 errors). IG reels at ~24 h+: plants 647 / 10.8 s, elf 323 / 9.7 s, karaoke 270 / 10.7 s, chairs 267 / 9.4 s, films 228 / 10.3 s, frost (19:00 LIFE) 193 / 10.4 s, flowers 162 / 8.8 s, mince pies 181 / 8.6 s (7 h), phone storage 156 / 11.0 s, half-day split 132 / 10.9 s (5 h). Ski + NASA still 0 (Buffer lag).
+Series vs series: LIFE (19:00) in PRO = frost 193 / 10.4 s vs dish 131 / 7.0 s: the one with a single absurd stand-in object held 3.4 s longer than the one with a busy table. LIFE sits mid-table (STORY 2 121-270, CHAT STORY 131-647, FF2 51-107). Best avg watch of the 3 days = the shortest reels (flamingo 11.4 s, phone storage 11.0 s, half-day 10.9 s).
+Experiment result (12-19 19:00 frost, first OUTDOOR PRO LIFE): IG 193 / 10.4 s at 24 h = PARTIAL (bar was 250 / 11 s): the absurd object (loyalty card) works; outdoor alone does not lift reach.
+Test now (19:00): SHORTEST PRO LIFE (target <= 22 s, 6 lines) + an ANIMAL GAG in frame 1 + a TOP-DOWN bed framing (camera straight above your bed: the cat is your alarm clock because your phone died overnight). Bar: IG avg watch >= 11 s or IG >= 250 at 24 h.
+
 ### Update 2026-12-20 17:10 (18:00 FUN FACT 2 run)
 Buffer, posts created since Dec 17 16:00 UTC (python, 100 posts, 98 sent, 2 scheduled, 0 errors). IG top 3 days: plants 647 / 10.8 s, elf 323 / 9.7 s, karaoke 270 / 10.7 s, chairs 267 / 9.4 s, films 228 / 10.3 s. TikTok: tree stand 440, elf 372, hamster 325, potato 312; every TikTok posted 12-20 still shows 0 (Buffer lag or TikTok holding them).
 Series vs series: FUN FACT 2 is now the weakest slot: taxi 51 / 8.8 s, saccharin 107 / 7.2 s (TikTok 0) vs LIFE 131-193, STORY 2 121-270, CHAT STORY 131-647. Short reels hold best (phone storage 26 s = 11.0 s, flamingo 11.4 s).
