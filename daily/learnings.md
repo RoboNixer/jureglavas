@@ -17,6 +17,13 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-20 15:05 (16:00 CHAT STORY run)
+Buffer, posts created since Dec 17 13:00 UTC (python, 100 posts, 96 sent, 4 scheduled, 0 errors). IG top (3 days): plants 647 / 10.8 s, elf 323 / 9.7 s, chairs 245 / 9.4 s, films 221 / 10.2 s, coat stand 212 / 10.7 s. Yesterday at ~24 h: karaoke 166 / 10.1 s, frost 161 / 10.3 s, tree stand 158 / 9.5 s, flamingo 145 / 11.4 s, Secret Santa 140 / 8.3 s, hamster 131 / 9.9 s (TikTok 325), cake saw 127 / 8.4 s, saccharin 106 / 7.3 s. Today: phone storage 141 / 11.3 s; 10:00-14:00 still 0 (Buffer lag). TikTok: tree stand 440, elf 372, hamster 325, potato 312, the rest 0-76. Shares 0 everywhere.
+Series vs series: CHAT STORY (16:00) PRO range 131-647 (plants 647, vase 391, surprise 343, hamster 131); the hamster reel (30.7 s, Memopai named at 12.2 s) was the weakest of the slot on IG but the third best TikTok of the week. Every ~30 s PRO reel stalls at 9.5-10.5 s; only the 26 s phone-storage reel held 11.3 s (43%).
+Experiment result (12-19 16:00 hamster, escalating photo bubbles from the frame-1 set): IG 131 / 9.9 s at 24 h = FAIL (bar 450 / 12 s); TikTok 325 = good. Photo bubbles stay an option, not the default.
+Test now (16:00): SHORTEST CHAT STORY (target <= 25 s, 6 voice lines) + FIRST OUTDOOR ACTION SET in PRO with characters moving the whole shot (a ski slope: the family carves down past you; you wobble down on two ironing boards holding the iron). Bar: IG avg watch >= 11 s or IG >= 300 at 24 h.
+Trend check: family group-chat screenshots with a deadpan reply are a steady format on Reels/TikTok ('the family group chat' POV); ski-hire booking ahead for holiday weeks is standard advice from rental shops. No creator script, audio or footage used.
+
 ### Update 2026-12-20 12:00 (14:00 HALF-HALF run)
 Buffer, posts created since Dec 17 12:00 UTC (python, 100 posts, 92 sent, 8 scheduled, 0 errors). IG top unchanged: plants 647 / 10.8 s, elf 323 / 9.7 s, chairs (14:00 split) 245 / 9.4 s, films 221 / 10.2 s, coat stand 212 / 10.7 s. Overnight: cake saw 127 / 8.4 s, phone storage (08:00, 26 s) 141 / 11.3 s at ~5 h = the shortest PRO reel already holds best. TikTok: tree stand 440, elf 372, hamster 325, potato 312; chairs 2 views (throttled).
 Series vs series: HALF-HALF PRO illustrated splits sit at 155-315 (pizza 1,124 the one outlier); the first PRO split (12-13 check-in, two LOCK SCREENS) is the format the owner specified on 12-12 and has not been used for a week.
