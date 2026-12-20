@@ -1,0 +1,261 @@
+{
+ "theme": "bakery",
+ "cover": {
+  "k": "MON 21 DEC · 18:10",
+  "h": "Every parent brought mince pies. <em>Except you.</em>",
+  "size": 80,
+  "y": 290,
+  "t": 3.0
+ },
+ "caps": {
+  "h1": "Everyone brought pies.\n*Except you.*",
+  "h2": "Yours? Still at the bakery.\n*It shut at six.*",
+  "s3": "Everyone wants your recipe.\n*Family secret.*"
+ },
+ "scenes": [
+  {
+   "at": "h1",
+   "dt": -0.2,
+   "kind": "pietable",
+   "cut": 0,
+   "capY": 1462,
+   "you": "empty",
+   "k": "IF YOU FORGET · CONCERT 18:30",
+   "time": "MON 18:10",
+   "focus": [
+    [
+     0,
+     735,
+     1160,
+     1.95
+    ],
+    [
+     2.6,
+     560,
+     1110,
+     1.3
+    ],
+    [
+     4.8,
+     690,
+     1150,
+     1.42
+    ]
+   ],
+   "ang": [
+    -6,
+    3,
+    4,
+    0
+   ],
+   "droopAt": 2.9,
+   "tag": "YOURS: 0",
+   "tagAt": 3.0,
+   "tagY": 560,
+   "tagX": 180
+  },
+  {
+   "at": "h2",
+   "dt": -0.12,
+   "kind": "shopdoor",
+   "capY": 1462,
+   "name": "CRUMB & CO. BAKERY",
+   "title": "Closed at 18:00",
+   "hours": [],
+   "hang": "CLOSED",
+   "box": {
+    "l1": "YOU",
+    "l2": "24 mince pies",
+    "l3": "ready Sat ✓"
+   },
+   "k": "MON 21 DEC",
+   "time": "18:10",
+   "ang": [
+    14,
+    3,
+    -6,
+    0
+   ],
+   "push": 180,
+   "boxS": 1.2,
+   "boxX": 500
+  },
+  {
+   "at": "s1",
+   "dt": -0.2,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "cracker": 1,
+   "clock": "21:30",
+   "ang": [
+    -26,
+    12,
+    -12,
+    8
+   ],
+   "head": {
+    "k": "TONIGHT · SUN 20 DEC",
+    "h": "Memopai",
+    "iri": 1,
+    "s": "a reminder friend in your WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 4, remind me: collect the mince pies 🥧",
+     "at": 2.2,
+     "tm": "21:30"
+    }
+   ]
+  },
+  {
+   "t0": 12.3,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "cracker": 1,
+   "clock": "21:30",
+   "ang": [
+    -12,
+    8,
+    -8,
+    6
+   ],
+   "roll": [
+    -3,
+    -1
+   ],
+   "zoom": [
+    1.12,
+    1.22
+   ],
+   "dx": -30,
+   "dy": 120,
+   "z": 0,
+   "head": {
+    "k": "TONIGHT · SUN 20 DEC",
+    "h": "One text.",
+    "s": "no app, no alarm to set",
+    "at": 0.05
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 4, remind me: collect the mince pies 🥧",
+     "at": -1,
+     "tm": "21:30"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Mon 21 Dec · 16:00 · 🥧 Collect the mince pies",
+     "at": 1.0,
+     "tm": "21:30"
+    }
+   ]
+  },
+  {
+   "at": "s2",
+   "dt": -0.1,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "cracker": 1,
+   "clock": "16:00",
+   "ang": [
+    -8,
+    6,
+    -4,
+    4
+   ],
+   "roll": [
+    -2,
+    0
+   ],
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "MONDAY 21 DEC",
+    "h": "16:00. Ping.",
+    "s": "you pick them up",
+    "at": 0.05
+   },
+   "notifAt": 0.45,
+   "notifY": 545,
+   "notif": [
+    "16:00",
+    "🥧 Collect the mince pies"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 4, remind me: collect the mince pies 🥧",
+     "at": -1,
+     "tm": "21:30"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Mon 21 Dec · 16:00 · 🥧 Collect the mince pies",
+     "at": -1,
+     "tm": "21:30"
+    }
+   ]
+  },
+  {
+   "at": "s3",
+   "dt": -0.15,
+   "kind": "pietable",
+   "capY": 1462,
+   "you": "full",
+   "warm": 1,
+   "note": "RECIPE??",
+   "note2": "pls!! 😍",
+   "noteAt": 1.3,
+   "popAt": 0.25,
+   "hand": {
+    "at": 2.0
+   },
+   "k": "MON 21 DEC",
+   "time": "18:10",
+   "focus": [
+    [
+     0,
+     735,
+     1170,
+     1.62
+    ],
+    [
+     3.2,
+     600,
+     1110,
+     1.28
+    ]
+   ],
+   "ang": [
+    4,
+    2,
+    -4,
+    0
+   ],
+   "tag": "YOURS: 24 ✓",
+   "tagCol": "#16a34a",
+   "tagAt": 0.6,
+   "tagY": 560,
+   "tagX": 180
+  },
+  {
+   "at": "cta",
+   "dt": -0.3,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The bakery says hi. 🥧",
+   "psAt": 1.3
+  }
+ ]
+}

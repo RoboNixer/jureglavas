@@ -1,0 +1,47 @@
+{
+ "total": 26.11,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.915,
+   "text": "The carol concert starts in twenty minutes. Every parent brought mince pies. Except you.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.075,
+   "t1": 8.542,
+   "text": "Yours are still at the bakery. With your name on. It shut at six.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.842,
+   "t1": 15.379,
+   "text": "So tonight, text Memopai, a reminder friend in WhatsApp: tomorrow at four, remind me to collect the mince pies.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.539,
+   "t1": 17.94,
+   "text": "Four o'clock. Ping. You pick them up.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 18.14,
+   "t1": 21.319,
+   "text": "Now everyone wants your recipe. Family secret.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 21.719,
+   "t1": 24.511,
+   "text": "Something to pick up? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
