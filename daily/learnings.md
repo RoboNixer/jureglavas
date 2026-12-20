@@ -17,6 +17,14 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-20 09:05 (10:00 FUN FACT run)
+Buffer, posts created since Dec 17 00:00 UTC (python, 100 posts, 94 sent, 6 scheduled, 0 errors). IG top (3 days): plants 647 / 10.8 s, surprise party 343 / 11.6 s, elf 323 / 9.7 s, Santa-is-Gran 315 / 11.7 s, coat stand 212 / 10.7 s, chairs 202 / 9.6 s. Yesterday at 24 h: chairs 202, July tree 184 (12-17), films 180 / 9.5 s, tree stand 151 / 9.7 s, flamingo 138 / 11.4 s, Secret Santa 126 / 8.3 s; hamster/saccharin/frost/karaoke/cake still 0 (Buffer lag, judge later). TikTok: tree stand 440 (best TT of the week), elf 372, hamster 325, potato 312; everything else 0-76.
+Series vs series: CHAT STORY (16:00) is still the only steady 300+ IG slot; every 30-35 s PRO reel holds 8-12 s no matter the series (retention 25-38%). Length is the lever nobody has pulled hard yet in FUN FACT.
+Experiment result (12-19 10:00 tree stand, 'you're the tree stand' opener in FUN FACT): IG 151 / 9.7 s = FAIL (bar 300 / 11 s); TikTok 440 = best TT of the week (the absurd costume picture travels on TikTok, not on IG).
+Test now (10:00 FUN FACT): NO PEOPLE IN FRAME 1, the forgotten thing itself is the picture: a kitchen junk drawer slides open, top-down, and it's full of Gran's unused gift cards from five Christmases (2021-2025, each with her handwritten tag), counter 'IN THIS DRAWER: €210'. Fact-first second beat (Bankrate: Americans sit on ~$23 billion in unused gift cards; 47% of adults have one, avg $187). SHORTER: target 24-26 s total (last FF was 34.4 s). Bar: IG avg watch >= 11 s (>= 42% retention) or IG >= 300 at 24 h.
+Trend check: 'unused gift cards after Christmas' is a seasonal news staple every December (Bankrate, CBS, Fortune); format = object-reveal + one big number. No creator script, audio or footage used.
+Fact check: Bankrate 2023 survey (via KUTV/Sinclair 'Americans have $23 billion worth of unspent gift cards' and ABQ Journal '47% ... average $187'); Bankrate 2024 update says 43% (CPA Practice Advisor). Reel says '$23 billion' and credits 'Bankrate survey · 2023'.
+
 ### Update 2026-12-20 07:05 (08:00 REMINDER OF THE DAY run)
 Buffer, posts created since Dec 17 05:00 UTC (python, 100 posts, 100 sent, 0 errors). IG top (3 days): dye 1,129 / 11.9 s, thumb 817 / 13.1 s, plants 647 / 10.8 s, surprise party 343 / 11.6 s, elf 323 / 9.7 s, Santa-is-Gran 315 / 11.7 s. Yesterday at ~24 h: chairs 202 / 9.6 s, films 180 / 9.5 s, tree stand 151 / 9.7 s, **flamingo (08:00) 138 / 11.4 s**, Secret Santa 126 / 8.3 s; hamster 0 and the evening five not counted yet. Shares/saves still ~0 everywhere.
 TikTok (3 days): tree stand 440 / 7.8 s (best TT of the week), elf 372, hamster 325, potato 312, yule cat 294; the 13:00/15:00 UTC slots flip between ~300 and ~0 (throttling is per post, not per day).
