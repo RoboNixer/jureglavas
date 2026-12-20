@@ -17,6 +17,13 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-20 17:10 (18:00 FUN FACT 2 run)
+Buffer, posts created since Dec 17 16:00 UTC (python, 100 posts, 98 sent, 2 scheduled, 0 errors). IG top 3 days: plants 647 / 10.8 s, elf 323 / 9.7 s, karaoke 270 / 10.7 s, chairs 267 / 9.4 s, films 228 / 10.3 s. TikTok: tree stand 440, elf 372, hamster 325, potato 312; every TikTok posted 12-20 still shows 0 (Buffer lag or TikTok holding them).
+Series vs series: FUN FACT 2 is now the weakest slot: taxi 51 / 8.8 s, saccharin 107 / 7.2 s (TikTok 0) vs LIFE 131-193, STORY 2 121-270, CHAT STORY 131-647. Short reels hold best (phone storage 26 s = 11.0 s, flamingo 11.4 s).
+Experiment result (12-19 18:00 saccharin, fact-first deadpan hook): IG 107 / 7.2 s at 24 h = FAIL (bar 300 / 12 s). History-first hooks lose people before the 'you' turn.
+Test now (18:00): SHORTEST FF2 (~24 s, 7 lines) with a SPACE INFOGRAPHIC hook that moves (orbiter flying in, live $ counter, path burns) and the 'you' turn by ~7 s; the fact is a loss with a number, not a lucky accident. Bar: IG avg watch >= 10 s or IG >= 200 at 24 h.
+Fact check: Mars Climate Orbiter, lost 23 Sep 1999, $125 million; Lockheed Martin's software gave thrust in pound-force seconds, NASA's navigation expected newton-seconds (Reuters 1 Oct 1999 via mste.illinois.edu, IEEE Spectrum, Guinness World Records, Physics Today). 0 Mars/orbiter hits in the log.
+
 ### Update 2026-12-20 15:05 (16:00 CHAT STORY run)
 Buffer, posts created since Dec 17 13:00 UTC (python, 100 posts, 96 sent, 4 scheduled, 0 errors). IG top (3 days): plants 647 / 10.8 s, elf 323 / 9.7 s, chairs 245 / 9.4 s, films 221 / 10.2 s, coat stand 212 / 10.7 s. Yesterday at ~24 h: karaoke 166 / 10.1 s, frost 161 / 10.3 s, tree stand 158 / 9.5 s, flamingo 145 / 11.4 s, Secret Santa 140 / 8.3 s, hamster 131 / 9.9 s (TikTok 325), cake saw 127 / 8.4 s, saccharin 106 / 7.3 s. Today: phone storage 141 / 11.3 s; 10:00-14:00 still 0 (Buffer lag). TikTok: tree stand 440, elf 372, hamster 325, potato 312, the rest 0-76. Shares 0 everywhere.
 Series vs series: CHAT STORY (16:00) PRO range 131-647 (plants 647, vase 391, surprise 343, hamster 131); the hamster reel (30.7 s, Memopai named at 12.2 s) was the weakest of the slot on IG but the third best TikTok of the week. Every ~30 s PRO reel stalls at 9.5-10.5 s; only the 26 s phone-storage reel held 11.3 s (43%).
