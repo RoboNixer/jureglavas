@@ -1,0 +1,47 @@
+{
+ "total": 29.35,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.468,
+   "text": "Christmas Eve. Gran's walnut cake needs walnuts. So you're up her walnut tree. In December.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.628,
+   "t1": 10.11,
+   "text": "She asked you last week. In Croatian. You sent a thumbs up... and forgot.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.41,
+   "t1": 17.375,
+   "text": "This time, text Memopai, a reminder friend in your WhatsApp. In your language: Croatian, English, Bosnian or Serbian.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.535,
+   "t1": 20.706,
+   "text": "Tuesday, five o'clock. Ping. You buy the walnuts.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.906,
+   "t1": 24.938,
+   "text": "Christmas Eve. A real walnut cake. And nobody's up the tree.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 25.338,
+   "t1": 27.748,
+   "text": "Text it your way. Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
