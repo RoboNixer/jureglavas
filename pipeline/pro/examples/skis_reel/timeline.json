@@ -1,0 +1,54 @@
+{
+ "total": 27.38,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.202,
+   "text": "Family ski trip. Everyone hired skis. You're on two ironing boards.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.552,
+   "t1": 8.53,
+   "text": "Dad said, book your skis by Friday. You said, tonight. Every night.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.83,
+   "t1": 11.435,
+   "text": "Then Gran posted the photo. To the whole family.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 11.935,
+   "t1": 16.506,
+   "text": "This time, the second Dad asks, text Memopai, a reminder friend in WhatsApp.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 16.906,
+   "t1": 19.816,
+   "text": "Eight o'clock, it pings. You book. Dad's in shock.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.216,
+   "t1": 22.179,
+   "text": "Same slope. Real skis.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.379,
+   "t1": 25.778,
+   "text": "Say it once. Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
