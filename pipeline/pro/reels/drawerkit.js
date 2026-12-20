@@ -1,0 +1,47 @@
+// DRAWERKIT (2026-12-20 10:00 FUN FACT): THE KITCHEN JUNK DRAWER, TOP-DOWN.
+// GDTOP(u) the kitchen seen from straight above: terracotta floor tiles, a speckled sage worktop along the top (kettle, fruit bowl,
+// steaming mug, plant, post pile), cupboard plinth. GDBOX(u,o) the drawer itself (open, seen from above) with junk (batteries, rubber
+// bands, takeaway menu, keys, tape measure, birthday candles, pen, string) and `cards` = gift cards [[colour,shop,amount,year,ink]]
+// each with Gran's handwritten tag. o.gone = index of a card that's been taken; o.rcpt = a bookshop receipt lies on top.
+// GDHAND() your hand + jumper sleeve reaching down from the bottom edge (holds things at 0,0). GDCARD(c) one gift card (310x190, centre 0,0).
+// Used by reel.html kind `giftdrawer`. Re-use for any 'it's in the junk drawer' story (spare keys, warranty, passport, vouchers, chargers).
+(function(){
+const ln=(d,c,w,x='')=>`<path d="${d}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round" ${x}/>`;
+window.GDCARD=(c)=>{const [col,shop,amt,yr,ink]=c;return `<g><rect x="-155" y="-95" width="310" height="190" rx="18" fill="${col}"/><rect x="-155" y="-95" width="310" height="190" rx="18" fill="url(#gdsh)"/>
+ <rect x="-130" y="-70" width="56" height="42" rx="7" fill="#f3d27a"/>${ln('M-130 -49H-74M-102 -70V-28','#c9a24a',3)}
+ <text x="135" y="-48" text-anchor="end" style="font:900 28px 'Inter Display'" fill="#fff" opacity=".95">${shop}</text>
+ <text x="-130" y="62" style="font:900 64px 'Anton','Inter Display'" fill="#fff">€${amt}</text><text x="-130" y="-4" style="font:800 19px Inter" fill="#fff" opacity=".85" letter-spacing="2">GIFT CARD</text>
+ <g transform="translate(70 70) rotate(${ink||8})"><path d="M-6 -26L60 -26L80 0L60 26L-6 26Z" fill="#fffaf0" stroke="#d8cdb2" stroke-width="2"/><circle cx="62" cy="0" r="5" fill="#d8cdb2"/>${ln('M66 0Q90 -10 104 6','#c0283c',3)}
+  <text x="2" y="-4" style="font:700 22px Caveat" fill="#2a3a8f">Xmas ${yr}</text><text x="2" y="18" style="font:700 20px Caveat" fill="#c0283c">love, Gran ❤</text></g></g>`};
+window.GDTOP=(u)=>`<defs><pattern id="${u}tl" width="180" height="180" patternUnits="userSpaceOnUse"><rect width="180" height="180" fill="#c8693f"/><rect x="4" y="4" width="82" height="82" rx="4" fill="#d47a4d"/><rect x="94" y="94" width="82" height="82" rx="4" fill="#d47a4d"/><rect x="94" y="4" width="82" height="82" rx="4" fill="#bf5f37"/><rect x="4" y="94" width="82" height="82" rx="4" fill="#bf5f37"/></pattern>
+ <pattern id="${u}wk" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#a9c3a4"/>${[[8,12],[40,30],[22,48],[50,6],[30,20]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2.2" fill="#6f8f6a" opacity=".55"/>`).join('')}</pattern>
+ <linearGradient id="gdsh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient></defs>
+ <rect x="-800" y="300" width="2700" height="2000" fill="url(#${u}tl)"/><rect x="-800" y="300" width="2700" height="2000" fill="#3a1408" opacity=".12"/>
+ <rect x="-800" y="-900" width="2700" height="1300" fill="url(#${u}wk)"/><rect x="-800" y="380" width="2700" height="26" fill="#8aa685"/><rect x="-800" y="406" width="2700" height="40" fill="#2a3d33"/><rect x="-800" y="446" width="2700" height="60" fill="#000" opacity=".16"/>
+ <g transform="translate(250 180)"><circle r="120" fill="#e9eef2"/><circle r="96" fill="#cfd8de"/><circle r="40" fill="#1d2b36"/><rect x="90" y="-26" width="90" height="52" rx="22" fill="#1d2b36"/><circle cx="-60" cy="-60" r="10" fill="#ff5a4f" class="gdled"/></g>
+ <g transform="translate(560 140)"><circle r="130" fill="#f6efe0"/><circle r="112" fill="#e9dcc2"/>${[[-40,-30,'#ff9f1a'],[30,-50,'#ff9f1a'],[0,20,'#f1d14a'],[50,30,'#e3342f'],[-50,40,'#e3342f'],[-10,-70,'#6db33f']].map(([x,y,c])=>`<circle cx="${x}" cy="${y}" r="42" fill="${c}"/><circle cx="${x-12}" cy="${y-12}" r="10" fill="#fff" opacity=".35"/>`).join('')}</g>
+ <g transform="translate(850 230)"><circle r="70" fill="#2f6fd6"/><circle r="54" fill="#5b3a22"/><ellipse cx="-14" cy="-14" rx="18" ry="10" fill="#fff" opacity=".18"/><path d="M70 -10Q110 -6 104 20Q98 40 66 30" stroke="#2f6fd6" stroke-width="16" fill="none"/><g class="gdst">${[0,1,2].map(i=>`<path data-i="${i}" d="M${-20+i*20} -10Q${-34+i*20} -60 ${-20+i*20} -110" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" opacity=".4"/>`).join('')}</g></g>
+ <g transform="translate(1000 90)"><circle r="110" fill="#e8b04a"/><circle r="92" fill="#5a3a22"/>${[...Array(9)].map((_,i)=>`<ellipse class="gdlf" data-i="${i}" cx="0" cy="-70" rx="26" ry="70" fill="${i%2?'#2f8a4f':'#3aa35e'}" transform="rotate(${i*40})"/>`).join('')}</g>
+ <g transform="translate(-30 250) rotate(-12)"><rect x="-90" y="-60" width="200" height="130" rx="6" fill="#fff"/><rect x="-70" y="-40" width="60" height="40" fill="#e3342f"/>${ln('M10 -20H90M10 4H80M-70 30H90','#9aa3ad',6)}</g>`;
+window.GDBOX=(u,o={})=>{const cards=o.cards||[],gone=o.gone==null?-1:o.gone;
+ const pos=[[330,860,-14],[720,790,10],[380,1120,8],[740,1080,-7],[560,1300,4]];
+ return `<rect x="110" y="420" width="860" height="1180" rx="20" fill="#e8dcc6"/><rect x="110" y="420" width="860" height="1180" rx="20" fill="none" stroke="#b79c76" stroke-width="22"/>
+ <rect x="132" y="442" width="816" height="1136" fill="#f3ead8"/>${[...Array(9)].map((_,i)=>`<path d="M132 ${470+i*130}H948" stroke="#d9c9ab" stroke-width="3"/>`).join('')}
+ <rect x="132" y="442" width="816" height="60" fill="#000" opacity=".12"/>
+ <g transform="translate(220 560) rotate(18)">${[0,1,2,3].map(i=>`<g transform="translate(${i*34} 0)"><rect x="-14" y="-60" width="28" height="120" rx="8" fill="${i%2?'#222':'#c8a227'}"/><rect x="-14" y="30" width="28" height="30" rx="6" fill="#111"/><rect x="-5" y="-70" width="10" height="12" rx="3" fill="#bbb"/></g>`).join('')}</g>
+ <g transform="translate(560 560) rotate(-6)"><rect x="-130" y="-70" width="260" height="150" rx="4" fill="#fff8e6"/><text x="-110" y="-24" style="font:900 34px 'Inter Display'" fill="#c0283c">PIZZA ROMA</text>${ln('M-110 6H110M-110 30H90M-110 54H100','#c9b89a',6)}</g>
+ <g transform="translate(860 560)"><circle r="54" fill="#ffd23f"/><circle r="20" fill="#3a2a10"/><rect x="40" y="-14" width="70" height="28" fill="#ffd23f"/></g>
+ ${[[440,700,'#e3342f'],[470,720,'#2f6fd6'],[455,690,'#3aa35e']].map(([x,y,c])=>`<ellipse cx="${x}" cy="${y}" rx="40" ry="28" fill="none" stroke="${c}" stroke-width="6"/>`).join('')}
+ <g transform="translate(190 1000) rotate(70)"><rect x="-90" y="-8" width="180" height="16" rx="8" fill="#2f6fd6"/><path d="M90 -8L110 0L90 8Z" fill="#f3d27a"/></g>
+ <g transform="translate(880 1360) rotate(-30)"><circle cx="0" cy="0" r="34" fill="none" stroke="#9aa3ad" stroke-width="10"/><rect x="20" y="-10" width="90" height="20" rx="6" fill="#c9a24a"/><path d="M60 10V24M80 10V20M100 10V26" stroke="#c9a24a" stroke-width="8"/></g>
+ <g transform="translate(230 1440) rotate(-20)">${[0,1,2,3,4].map(i=>`<g transform="translate(${i*20} ${i*6})"><rect x="-6" y="-50" width="12" height="80" rx="4" fill="${['#ff4f9a','#4fd1ff','#ffd23f','#7dff9a','#fff'][i]}"/><path d="M0 -50V-62" stroke="#333" stroke-width="3"/></g>`).join('')}</g>
+ ${ln('M700 1500Q760 1450 820 1500Q860 1540 920 1480','#d8b98a',6)}
+ ${cards.map((c,i)=>{if(i==gone)return '';const [x,y,r]=pos[i%pos.length];return `<g class="gdc" data-i="${i}" transform="translate(${x} ${y}) rotate(${r})"><rect x="-150" y="-84" width="310" height="190" rx="18" fill="#000" opacity=".22" transform="translate(8 12)"/>${GDCARD(c)}</g>`}).join('')}
+ ${o.rcpt?`<g class="gdrc" transform="translate(560 960) rotate(-4)"><path d="M-170 -260H170V250L150 270L130 250L110 270L90 250L70 270L50 250L30 270L10 250L-10 270L-30 250L-50 270L-70 250L-90 270L-110 250L-130 270L-150 250L-170 270Z" fill="#fff" stroke="#e1dccf" stroke-width="3"/>
+  <text x="0" y="-200" text-anchor="middle" style="font:900 40px 'Inter Display'" fill="#13222b">BOOK NOOK</text><text x="0" y="-160" text-anchor="middle" style="font:600 24px Inter" fill="#6b7280">Sat 26 Dec · 11:24</text>
+  ${[['Books + jigsaw','€49.50'],['Gift card ❤','−€50.00'],['','']].map(([a,b],i)=>`<text x="-140" y="${-90+i*56}" style="font:700 25px Inter" fill="#13222b">${a}</text><text x="140" y="${-90+i*56}" text-anchor="end" style="font:800 25px Inter" fill="${i==1?'#1f8a5b':'#13222b'}">${b}</text>`).join('')}
+  ${ln('M-140 40H140','#13222b',3,'stroke-dasharray="8 8"')}<text x="-140" y="100" style="font:900 28px Inter" fill="#13222b">BALANCE</text><text x="140" y="100" text-anchor="end" style="font:900 30px Inter" fill="#1f8a5b">€0.00 ✓</text>
+  <text x="0" y="190" text-anchor="middle" style="font:700 40px Caveat" fill="#c0283c">Merry Christmas!</text></g>`:''}`};
+window.GDHAND=()=>`<path d="M-70 40L-90 700H90L70 40Z" fill="#c0283c"/>${[0,1,2,3,4,5,6].map(i=>`<path d="M-80 ${90+i*90}H80" stroke="#9e1f30" stroke-width="10"/>`).join('')}<rect x="-80" y="0" width="160" height="70" rx="20" fill="#9e1f30"/>
+ <path d="M-62 10Q-70 -90 -40 -130Q0 -150 40 -130Q70 -90 62 10Z" fill="#e7b48f"/>${[-40,-14,12,38].map((x,i)=>`<rect x="${x-11}" y="${-200+Math.abs(i-1.5)*14}" width="24" height="90" rx="12" fill="#e7b48f"/>`).join('')}<rect x="52" y="-120" width="24" height="70" rx="12" fill="#e7b48f" transform="rotate(30 64 -85)"/>`;
+})();
