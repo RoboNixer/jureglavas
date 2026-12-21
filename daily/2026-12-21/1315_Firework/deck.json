@@ -1,0 +1,112 @@
+{
+ "slides": [
+  {
+   "type": "appcard",
+   "size": "feed",
+   "img": "file:///root/vid/fw_post/prev_3000.9.jpg",
+   "iy": -330,
+   "k": "NEW YEAR’S EVE · 23:59",
+   "h1": "No fireworks?<br><em>You’re the firework.</em>",
+   "hs": 86,
+   "mt": 56
+  },
+  {
+   "type": "appcard",
+   "size": "feed",
+   "k": "YOU DID WRITE IT DOWN",
+   "h1": "But a note <em>can’t text you.</em>",
+   "hs": 84,
+   "mt": 100,
+   "app": {
+    "emo": "📝",
+    "bg": "#ffd43b",
+    "web": 1,
+    "n": "Your notes app",
+    "by": "“Buy the fireworks!!!”",
+    "btn": "NOT OPENED",
+    "btnc": "#e8304a",
+    "stats": [
+     [
+      "21 Dec",
+      "last opened"
+     ],
+     [
+      "0",
+      "reminders sent"
+     ],
+     [
+      "1",
+      "spider moved in"
+     ]
+    ]
+   },
+   "chip": "Fix: text it to Memopai in WhatsApp 👉",
+   "rows": [
+    [
+     "mp",
+     "🕷️ “Nobody’s been in here since the 21st.”"
+    ],
+    [
+     "mp",
+     "31 Dec, 23:59. No fireworks. 😬"
+    ]
+   ]
+  },
+  {
+   "type": "appcard",
+   "size": "feed",
+   "k": "DO I NEED ANOTHER APP?",
+   "h1": "No. It’s <em>just a chat.</em>",
+   "hs": 92,
+   "mt": 60,
+   "app": {
+    "logo": 1,
+    "bg": "#e4dcff",
+    "n": "Memopai",
+    "by": "Your reminder friend in WhatsApp",
+    "btn": "JUST TEXT IT",
+    "btnc": "#1f8a4f",
+    "stats": [
+     [
+      "0",
+      "new apps",
+      "#1f8a4f"
+     ],
+     [
+      "1",
+      "text"
+     ],
+     [
+      "€3.99",
+      "a month"
+     ]
+    ]
+   },
+   "rows": [
+    [
+     "me",
+     "On 29 December at 5, remind me: buy the fireworks 🚀"
+    ],
+    [
+     "mp",
+     "Got it! ✅ Tue 29 Dec · 17:00"
+    ],
+    [
+     "mp",
+     "⏰ 29 Dec, 17:00: fireworks! 🚀"
+    ]
+   ]
+  },
+  {
+   "type": "appcard",
+   "size": "feed",
+   "img": "file:///root/vid/fw_post/prev_3010.4.jpg",
+   "iy": -330,
+   "k": "31 DEC · WITH MEMOPAI",
+   "h1": "Real fireworks.<br><em>One small rocket.</em>",
+   "hs": 86,
+   "mt": 56,
+   "cta1": 1
+  }
+ ]
+}
