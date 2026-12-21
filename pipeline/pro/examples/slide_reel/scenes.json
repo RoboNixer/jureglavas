@@ -1,0 +1,453 @@
+{
+ "theme": "pool",
+ "cover": {
+  "k": "YOU PACKED EVERYONE’S SWIM THINGS",
+  "h": "Except yours.<br><em>Nice suit.</em>",
+  "size": 104,
+  "y": 280,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "You packed for everyone.\n*Except yourself.*",
+  "h2": "Your trunks?\n*Still on the radiator.*",
+  "m2": "Tuesday, 07:00. *Ping.*\nTrunks: packed.",
+  "r1": "Proper trunks.\n*Nobody mentions the tie.*",
+  "cta": "Packing for everyone?\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "wslide",
+   "mode": "suit",
+   "capY": 1462,
+   "cy": 960,
+   "k": "FAMILY SWIM · STRAIGHT FROM WORK",
+   "time": "TUE 18:10",
+   "gy": 1300,
+   "gs": 1.02,
+   "v": 0.5,
+   "sway": 70,
+   "splashAt": 5.44,
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      3.0,
+      "dead"
+     ],
+     [
+      4.4,
+      "wow"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.45,
+      "sideR"
+     ],
+     [
+      4.2,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Dad. Your trunks? 🩳",
+     "at": 2.45,
+     "out": 5.28,
+     "x": 430,
+     "y": 500,
+     "tail": "l",
+     "fs": 50
+    }
+   ],
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     860,
+     1.5
+    ],
+    [
+     1.4,
+     540,
+     880,
+     1.36
+    ],
+    [
+     2.5,
+     540,
+     960,
+     1.0
+    ],
+    [
+     5.78,
+     540,
+     975,
+     1.06
+    ]
+   ],
+   "t1": 5.78
+  },
+  {
+   "t0": 5.78,
+   "kind": "wspack",
+   "capY": 1462,
+   "cy": 960,
+   "k": "THAT MORNING",
+   "time": "07:00",
+   "go": [
+    [
+     0.5,
+     0
+    ],
+    [
+     2.1,
+     1
+    ],
+    [
+     2.95,
+     2
+    ]
+   ],
+   "rows": [
+    [
+     "Her goggles",
+     1.15
+    ],
+    [
+     "Her armbands",
+     2.75
+    ],
+    [
+     "Her towel",
+     3.6
+    ],
+    [
+     "Your trunks",
+     null
+    ]
+   ],
+   "alarmAt": 3.75,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      4.6,
+      "sideR"
+     ]
+    ]
+   },
+   "ang": [
+    5,
+    1,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     470,
+     1010,
+     1.22
+    ],
+    [
+     1.0,
+     540,
+     960,
+     1.02
+    ],
+    [
+     3.5,
+     540,
+     960,
+     1.02
+    ],
+    [
+     4.3,
+     800,
+     960,
+     1.5
+    ],
+    [
+     5.79,
+     810,
+     950,
+     1.56
+    ]
+   ],
+   "t1": 11.57
+  },
+  {
+   "t0": 11.57,
+   "kind": "chat",
+   "cap": 0,
+   "pool": 1,
+   "clock": "21:14",
+   "day": "THIS TIME",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "TEXT IT LIKE A FRIEND",
+    "h": "One text. Done.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every Tuesday at 7, remind me: pack my swimming trunks 🩳",
+     "at": 0.4,
+     "tm": "21:14"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Every Tuesday · 07:00<br>🩳 Pack your swimming trunks",
+     "at": 1.9,
+     "tm": "21:14"
+    }
+   ],
+   "t1": 15.591
+  },
+  {
+   "t0": 15.591,
+   "kind": "wspack",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "time": null,
+   "pings": [
+    {
+     "time": "07:00",
+     "t": "🩳 Pack your trunks",
+     "at": 0.1,
+     "out": 1.9,
+     "y": 300
+    }
+   ],
+   "go": [
+    [
+     1.75,
+     4
+    ]
+   ],
+   "rows": [
+    [
+     "Her goggles",
+     -1
+    ],
+    [
+     "Her armbands",
+     -1
+    ],
+    [
+     "Her towel",
+     -1
+    ],
+    [
+     "Your trunks",
+     2.4
+    ]
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "sideR"
+     ],
+     [
+      1.7,
+      "cheese"
+     ]
+    ]
+   },
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     720,
+     960,
+     1.2
+    ],
+    [
+     1.2,
+     700,
+     960,
+     1.16
+    ],
+    [
+     2.1,
+     540,
+     985,
+     1.02
+    ],
+    [
+     3.455,
+     540,
+     985,
+     1.05
+    ]
+   ],
+   "t1": 19.046
+  },
+  {
+   "t0": 19.046,
+   "kind": "wslide",
+   "mode": "ok",
+   "capY": 1462,
+   "cy": 960,
+   "k": "NEXT TUESDAY",
+   "time": "18:10 ✓",
+   "stampOut": 1.7,
+   "gy": 1262,
+   "gs": 1.02,
+   "v": 0.56,
+   "sway": 78,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.75,
+      "sideL"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.3,
+      "dead"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Dad. The tie. 😐",
+     "at": 2.3,
+     "out": 4.114000000000002,
+     "x": 430,
+     "y": 500,
+     "tail": "l",
+     "fs": 56
+    }
+   ],
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     1.0
+    ],
+    [
+     1.5,
+     540,
+     950,
+     1.06
+    ],
+    [
+     2.3,
+     540,
+     960,
+     1.02
+    ],
+    [
+     4.1640000000000015,
+     560,
+     900,
+     1.2
+    ]
+   ],
+   "t1": 23.21
+  },
+  {
+   "t0": 23.21,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The suit's still drying. 👔",
+   "psAt": 1.4,
+   "t1": 27.98
+  },
+  {
+   "kind": "wslide",
+   "mode": "suit",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "time": null,
+   "gy": 1395,
+   "gs": 1.02,
+   "v": 0.5,
+   "sway": 20,
+   "splashAt": null,
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [],
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     1.06
+    ]
+   ],
+   "t0": 2000,
+   "t1": 2010
+  }
+ ]
+}
