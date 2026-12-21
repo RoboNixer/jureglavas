@@ -1,0 +1,47 @@
+{
+ "total": 25.74,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.962,
+   "text": "Every kid gets a skating penguin. You forgot to book one. So... you're the penguin.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.412,
+   "t1": 9.075,
+   "text": "Every night you said, I'll book it tomorrow. Friday... sold out.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.525,
+   "t1": 12.646,
+   "text": "This time, text Memopai, a reminder friend in WhatsApp.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.546,
+   "t1": 15.684,
+   "text": "Seven o'clock, it pings. You book it.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 16.134,
+   "t1": 20.513,
+   "text": "Same rink. Real penguin. Your kid's verdict? You were faster.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 21.413,
+   "t1": 24.137,
+   "text": "Something to book? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

@@ -1,0 +1,578 @@
+{
+ "theme": "rink",
+ "cover": {
+  "k": "EVERY KID GETS A SKATING PENGUIN",
+  "h": "You forgot to book one.<br><em>You’re the penguin.</em>",
+  "size": 74,
+  "y": 280,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "You forgot the penguin.\n*So you’re the penguin.*",
+  "h2": "“I’ll book it tomorrow.”\n*Friday: sold out.*",
+  "m2": "19:00. *Ping.*\nYou book it.",
+  "r1": "Same rink. *Real penguin.*\nYour kid’s verdict?",
+  "cta": "Something to book?\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "rink",
+   "mode": "peng",
+   "capY": 1462,
+   "cy": 960,
+   "k": "SATURDAY · THE ICE RINK",
+   "time": "15:10",
+   "gx": 590,
+   "gy": 1350,
+   "gs": 1.0,
+   "v": 430,
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      2.6,
+      "dead"
+     ],
+     [
+      4.1,
+      "nerv"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Go, penguin! 🐧",
+     "at": 2.5,
+     "out": 4.962,
+     "x": 170,
+     "y": 600,
+     "tail": "l",
+     "fs": 52
+    }
+   ],
+   "ang": [
+    -5,
+    1,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     640,
+     960,
+     1.55
+    ],
+    [
+     1.5,
+     600,
+     980,
+     1.3
+    ],
+    [
+     3.2,
+     540,
+     1000,
+     1.02
+    ],
+    [
+     5.112,
+     540,
+     990,
+     1.06
+    ]
+   ],
+   "pass": [
+    {
+     "c": "#3a7be0",
+     "h": "#ff8a3d",
+     "sk": "#a56a42",
+     "hr": "#20110c",
+     "p": "#5a2c82",
+     "scarf": "#ffd43b",
+     "y": 1205,
+     "s": 0.62,
+     "v": 170,
+     "ph": 0.28
+    },
+    {
+     "c": "#ff7da6",
+     "h": "#7d4be0",
+     "sk": "#f6d2b6",
+     "hr": "#c98a3a",
+     "p": "#12867c",
+     "scarf": "#3ddbc4",
+     "y": 1190,
+     "s": 0.58,
+     "v": -150,
+     "ph": 0.62
+    },
+    {
+     "c": "#2fae7a",
+     "h": "#fff",
+     "sk": "#7a4a2c",
+     "hr": "#20110c",
+     "p": "#22305e",
+     "scarf": "#ff8a3d",
+     "y": 1215,
+     "s": 0.64,
+     "v": 240,
+     "ph": 0.02
+    },
+    {
+     "c": "#ffb23f",
+     "h": "#2b7fd6",
+     "sk": "#e8b48f",
+     "hr": "#4a2416",
+     "p": "#7a1f5c",
+     "scarf": "#b46bff",
+     "y": 1440,
+     "s": 1.0,
+     "v": 1050,
+     "at": 1.25,
+     "front": 1
+    }
+   ],
+   "t1": 5.112
+  },
+  {
+   "t0": 5.112,
+   "kind": "penghut",
+   "capY": 1462,
+   "cy": 960,
+   "k": "PENGUINS LEFT: 5",
+   "time": "MON",
+   "leaves": [
+    [
+     0,
+     "MON",
+     "PENGUINS LEFT: 5"
+    ],
+    [
+     0.45,
+     "TUE",
+     "PENGUINS LEFT: 4"
+    ],
+    [
+     0.95,
+     "WED",
+     "PENGUINS LEFT: 3"
+    ],
+    [
+     1.45,
+     "THU",
+     "PENGUINS LEFT: 2"
+    ],
+    [
+     1.95,
+     "FRI",
+     "PENGUINS LEFT: 1"
+    ],
+    [
+     2.75,
+     "FRI",
+     "PENGUINS LEFT: 0"
+    ]
+   ],
+   "go": [
+    [
+     0.35,
+     4
+    ],
+    [
+     0.85,
+     1
+    ],
+    [
+     1.35,
+     3
+    ],
+    [
+     1.85,
+     0
+    ],
+    [
+     2.55,
+     2
+    ]
+   ],
+   "soldAt": 2.75,
+   "say": [
+    {
+     "t": "“Tomorrow!” 👍",
+     "at": 0.3,
+     "out": 2.7,
+     "x": 580,
+     "y": 330,
+     "tail": "r",
+     "fs": 46
+    }
+   ],
+   "mood": {
+    "g": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      1.4,
+      "sideL"
+     ],
+     [
+      2.7,
+      "dead"
+     ]
+    ]
+   },
+   "ang": [
+    5,
+    1,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     915,
+     1.2
+    ],
+    [
+     1.6,
+     540,
+     945,
+     1.04
+    ],
+    [
+     4.1129999999999995,
+     540,
+     930,
+     1.14
+    ]
+   ],
+   "t1": 9.225
+  },
+  {
+   "t0": 9.225,
+   "kind": "chat",
+   "cap": 0,
+   "rink": 1,
+   "clock": "10:02",
+   "day": "THIS TIME · MON 21 DEC",
+   "ang": [
+    18,
+    10,
+    6,
+    6
+   ],
+   "head": {
+    "k": "NO NEW APP",
+    "h": "Just text it.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tonight at 7, remind me: book Leo's skating penguin 🐧",
+     "at": 0.4,
+     "tm": "10:02"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Today · 19:00<br>🐧 Book Leo's skating penguin",
+     "at": 1.9,
+     "tm": "10:02"
+    }
+   ],
+   "t1": 13.246
+  },
+  {
+   "t0": 13.246,
+   "kind": "penghut",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "time": null,
+   "pings": [
+    {
+     "time": "19:00",
+     "t": "🐧 Book Leo's penguin",
+     "at": 0.1,
+     "out": 1.45,
+     "y": 300
+    }
+   ],
+   "resAt": 1.75,
+   "resT": "LEO ✓",
+   "mood": {
+    "g": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     930,
+     1.05
+    ],
+    [
+     1.3,
+     540,
+     945,
+     1.1
+    ],
+    [
+     2.587999999999999,
+     540,
+     1030,
+     1.4
+    ]
+   ],
+   "t1": 15.834
+  },
+  {
+   "t0": 15.834,
+   "kind": "rink",
+   "mode": "ok",
+   "capY": 1462,
+   "cy": 960,
+   "k": "NEXT SATURDAY",
+   "time": "15:10 ✓",
+   "stampOut": 1.3,
+   "gx": 500,
+   "gy": 1360,
+   "gs": 0.92,
+   "v": 460,
+   "overAt": 2.6,
+   "inAt": 0.95,
+   "pass": [
+    {
+     "c": "#3a7be0",
+     "h": "#ff8a3d",
+     "sk": "#a56a42",
+     "hr": "#20110c",
+     "p": "#5a2c82",
+     "scarf": "#ffd43b",
+     "y": 1205,
+     "s": 0.62,
+     "v": 150,
+     "ph": 0.7
+    },
+    {
+     "c": "#ff7da6",
+     "h": "#7d4be0",
+     "sk": "#f6d2b6",
+     "hr": "#c98a3a",
+     "p": "#12867c",
+     "scarf": "#3ddbc4",
+     "y": 1190,
+     "s": 0.58,
+     "v": -170,
+     "ph": 0.35
+    },
+    {
+     "c": "#ffb23f",
+     "h": "#2b7fd6",
+     "sk": "#e8b48f",
+     "hr": "#4a2416",
+     "p": "#7a1f5c",
+     "scarf": "#b46bff",
+     "y": 1210,
+     "s": 0.62,
+     "v": 210,
+     "ph": 0.1
+    }
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      3.6,
+      "dead"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.7,
+      "sideL"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "You were faster. 😌",
+     "at": 3.05,
+     "out": 5.229,
+     "x": 490,
+     "y": 590,
+     "tail": "l",
+     "fs": 54
+    }
+   ],
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     680,
+     1170,
+     1.6
+    ],
+    [
+     0.8,
+     670,
+     1165,
+     1.5
+    ],
+    [
+     2.0,
+     540,
+     1000,
+     1.04
+    ],
+    [
+     5.279,
+     560,
+     1010,
+     1.1
+    ]
+   ],
+   "t1": 21.113
+  },
+  {
+   "t0": 21.113,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. You kept the beak. 🐧",
+   "psAt": 1.4,
+   "t1": 25.74
+  },
+  {
+   "kind": "rink",
+   "mode": "peng",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "time": null,
+   "gx": 590,
+   "gy": 1350,
+   "gs": 1.0,
+   "v": 430,
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [],
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     900,
+     1.1
+    ]
+   ],
+   "pass": [
+    {
+     "c": "#3a7be0",
+     "h": "#ff8a3d",
+     "sk": "#a56a42",
+     "hr": "#20110c",
+     "p": "#5a2c82",
+     "scarf": "#ffd43b",
+     "y": 1205,
+     "s": 0.62,
+     "v": 170,
+     "ph": 0.28
+    },
+    {
+     "c": "#ff7da6",
+     "h": "#7d4be0",
+     "sk": "#f6d2b6",
+     "hr": "#c98a3a",
+     "p": "#12867c",
+     "scarf": "#3ddbc4",
+     "y": 1190,
+     "s": 0.58,
+     "v": -150,
+     "ph": 0.62
+    },
+    {
+     "c": "#2fae7a",
+     "h": "#fff",
+     "sk": "#7a4a2c",
+     "hr": "#20110c",
+     "p": "#22305e",
+     "scarf": "#ff8a3d",
+     "y": 1215,
+     "s": 0.64,
+     "v": 240,
+     "ph": 0.02
+    },
+    {
+     "c": "#ffb23f",
+     "h": "#2b7fd6",
+     "sk": "#e8b48f",
+     "hr": "#4a2416",
+     "p": "#7a1f5c",
+     "scarf": "#b46bff",
+     "y": 1440,
+     "s": 1.0,
+     "v": 1050,
+     "at": 1.25,
+     "front": 1
+    }
+   ],
+   "t0": 2000,
+   "t1": 2010
+  }
+ ]
+}
