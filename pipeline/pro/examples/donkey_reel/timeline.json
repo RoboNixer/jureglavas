@@ -1,0 +1,47 @@
+{
+ "total": 27.44,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.495,
+   "text": "You forgot to charge the electric car. So... you're going to Gran's by donkey.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 6.245,
+   "t1": 10.118,
+   "text": "Tomorrow night, it'll be on three percent. And you'll say: I'll plug it in later.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.568,
+   "t1": 13.687,
+   "text": "So tonight, text Memopai, a reminder friend in WhatsApp.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.687,
+   "t1": 17.136,
+   "text": "Tomorrow at eight, it pings. You plug it in.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.836,
+   "t1": 22.103,
+   "text": "Wednesday morning, a hundred percent. And the donkey... gets a lift.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.003,
+   "t1": 25.845,
+   "text": "Long drive this week? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

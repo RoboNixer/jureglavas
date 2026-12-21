@@ -1,0 +1,436 @@
+{
+ "theme": "evplate",
+ "cover": {
+  "k": "FORGOT TO CHARGE THE CAR",
+  "h": "Range: <em>4 carrots.</em>",
+  "size": 82,
+  "y": 292,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "Forgot to charge the car.\n*Going by donkey.*",
+  "h2": "“I’ll plug it in\n*later.*”",
+  "m2": "Tuesday, 20:00. *Ping.*\nPlugged in.",
+  "r1": "100%.\n*The donkey gets a lift.*",
+  "cta": "Long drive this week?\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "evroad",
+   "mode": "donkey",
+   "capY": 1462,
+   "cy": 960,
+   "k": "IF YOU FORGET TO PLUG IN",
+   "time": "WED 23 DEC",
+   "v": 0.4,
+   "eatAt": 4.38,
+   "hud": [
+    [
+     0,
+     "RANGE: 4 CARROTS 🥕",
+     "#0f5c6b"
+    ],
+    [
+     4.38,
+     "RANGE: 0 😐",
+     "#e0361f"
+    ]
+   ],
+   "stampOut": 3.9299999999999997,
+   "say": [
+    {
+     "t": "Mum. He’s empty. 😐",
+     "at": 4.78,
+     "out": 5.825,
+     "x": 160,
+     "y": 352,
+     "tail": "r",
+     "fs": 54
+    }
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      2.4,
+      "dead"
+     ],
+     [
+      4.38,
+      "wow"
+     ],
+     [
+      5.08,
+      "dead"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      4.38,
+      "wow"
+     ],
+     [
+      4.9799999999999995,
+      "dead"
+     ]
+    ]
+   },
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     470,
+     905,
+     1.34
+    ],
+    [
+     1.3,
+     475,
+     908,
+     1.28
+    ],
+    [
+     2.4,
+     540,
+     960,
+     1.0
+    ],
+    [
+     3.98,
+     540,
+     960,
+     1.02
+    ],
+    [
+     4.43,
+     490,
+     960,
+     1.14
+    ],
+    [
+     5.925,
+     500,
+     950,
+     1.18
+    ]
+   ],
+   "t1": 5.925
+  },
+  {
+   "t0": 5.925,
+   "kind": "evdrive",
+   "mode": "later",
+   "capY": 1462,
+   "cy": 960,
+   "k": "TOMORROW NIGHT",
+   "time": "TUE 22 DEC",
+   "offAt": 3.19,
+   "mood": {
+    "y": [
+     [
+      0,
+      "dead"
+     ],
+     [
+      1.6,
+      "sideR"
+     ],
+     [
+      2.59,
+      "dead"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Later. 🥱",
+     "at": 1.75,
+     "out": 3.14,
+     "x": 330,
+     "y": 640,
+     "tail": "l",
+     "fs": 60
+    }
+   ],
+   "ang": [
+    5,
+    1,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     640,
+     1250,
+     1.6
+    ],
+    [
+     0.6,
+     630,
+     1240,
+     1.52
+    ],
+    [
+     1.5,
+     520,
+     975,
+     1.02
+    ],
+    [
+     4.3229999999999995,
+     480,
+     1000,
+     1.1
+    ]
+   ],
+   "t1": 10.248
+  },
+  {
+   "t0": 10.248,
+   "kind": "chat",
+   "cap": 0,
+   "rug": 1,
+   "clock": "22:04",
+   "day": "TONIGHT",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "NO NEW APP, JUST A CHAT",
+    "h": "Text it tonight.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 8 in the evening, remind me: plug in the car 🔌",
+     "at": 0.4,
+     "tm": "22:04"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Tue 22 Dec · 20:00<br>🔌 Plug in the car",
+     "at": 1.9,
+     "tm": "22:04"
+    }
+   ],
+   "t1": 14.367
+  },
+  {
+   "t0": 14.367,
+   "kind": "evdrive",
+   "mode": "plug",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "time": null,
+   "pings": [
+    {
+     "time": "20:00",
+     "t": "🔌 Plug in the car",
+     "at": 0.1,
+     "out": 2.0,
+     "y": 300
+    }
+   ],
+   "takeAt": 0.5,
+   "inAt": 1.75,
+   "pct": [
+    3,
+    100,
+    1.85,
+    1.0489999999999973
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "sideR"
+     ],
+     [
+      1.75,
+      "cheese"
+     ]
+    ]
+   },
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     985,
+     1.04
+    ],
+    [
+     1.2,
+     540,
+     985,
+     1.04
+    ],
+    [
+     2.0,
+     420,
+     1130,
+     1.27
+    ],
+    [
+     3.1489999999999974,
+     430,
+     1130,
+     1.3
+    ]
+   ],
+   "t1": 17.516
+  },
+  {
+   "t0": 17.516,
+   "kind": "evroad",
+   "mode": "lift",
+   "capY": 1462,
+   "cy": 960,
+   "k": "SAME ROAD ✓",
+   "time": "WED 23 DEC",
+   "v": 0.62,
+   "d0": 3,
+   "stampOut": 1.7,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1090,
+     1.36
+    ],
+    [
+     1.0,
+     540,
+     1080,
+     1.3
+    ],
+    [
+     1.9,
+     540,
+     960,
+     1.0
+    ],
+    [
+     2.9,
+     540,
+     950,
+     1.03
+    ],
+    [
+     5.167000000000002,
+     518,
+     955,
+     1.1
+    ]
+   ],
+   "t1": 22.683
+  },
+  {
+   "t0": 22.683,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. He still wants paying. 🥕",
+   "psAt": 1.4,
+   "t1": 27.44
+  },
+  {
+   "kind": "evroad",
+   "mode": "donkey",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "time": null,
+   "v": 0.4,
+   "eatAt": null,
+   "hud": null,
+   "stampOut": 3.9299999999999997,
+   "say": [
+    {
+     "t": "Mum. He’s empty. 😐",
+     "at": 4.78,
+     "out": 5.825,
+     "x": 160,
+     "y": 352,
+     "tail": "r",
+     "fs": 54
+    }
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     520,
+     870,
+     1.06
+    ]
+   ],
+   "t0": 2000,
+   "t1": 2010
+  }
+ ]
+}
