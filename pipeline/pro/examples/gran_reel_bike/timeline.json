@@ -1,0 +1,47 @@
+{
+ "total": 27.13,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.376,
+   "text": "You forgot the electricity bill. So the Christmas turkey... is running on Gran.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.826,
+   "t1": 9.833,
+   "text": "The BBC really tried it. One house took eighty cyclists. You've got... one Gran.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.283,
+   "t1": 13.906,
+   "text": "So text Memopai once, in WhatsApp. It'll remind you every month.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.606,
+   "t1": 17.25,
+   "text": "Six tonight, it pings. You pay. Sorted.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.75,
+   "t1": 21.969,
+   "text": "Christmas Day. Lights on, turkey golden. And nobody's told Gran.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 22.819,
+   "t1": 25.533,
+   "text": "Got a bill to pay? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
