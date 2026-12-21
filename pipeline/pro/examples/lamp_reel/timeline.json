@@ -1,0 +1,47 @@
+{
+ "total": 26.07,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.368,
+   "text": "Shortest day of the year. You promised sledging, before dark. So tonight... you're the headlight.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.818,
+   "t1": 9.183,
+   "text": "'Five more minutes', you'll say. Three times. The sun won't wait.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.583,
+   "t1": 12.563,
+   "text": "So text Memopai now, a reminder chat in WhatsApp.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.313,
+   "t1": 16.534,
+   "text": "Half past two, it pings. Laptop shut. Boots on.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.034,
+   "t1": 20.676,
+   "text": "Same hill, actual daylight. And the lamp? New job.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 21.476,
+   "t1": 24.471,
+   "text": "Made a promise for today? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "slides": [
+  {
+   "type": "sunarc",
+   "size": "tall",
+   "k": "SHORTEST DAY · MON 21 DEC",
+   "h1": "The sun clocks off<br><em>before you do.</em>",
+   "hs": 104,
+   "dot": "14:30 ping! ⏰",
+   "sun": 0.62,
+   "nocta": 1,
+   "n0": [
+    "day_c.jpg",
+    "50% 50%",
+    "With a ping 🛷",
+    "#1f8a4c",
+    270
+   ],
+   "n1": [
+    "night_c.jpg",
+    "50% 50%",
+    "Without one 💡",
+    "#c3271b",
+    270
+   ],
+   "steps": [
+    [
+     "Text Memopai in WhatsApp 💬",
+     "“At 14:30, remind me: sledging with Mia 🛷”"
+    ],
+    [
+     "14:30: ping! ⏰",
+     "Laptop shut, boots on"
+    ],
+    [
+     "Sledging in daylight ✅",
+     "The snowman got the lampshade"
+    ]
+   ]
+  },
+  {
+   "type": "review",
+   "size": "tall",
+   "k": "Your lampshade’s review*",
+   "h1": "Used as a<br>headlight.",
+   "who": "Your lampshade",
+   "sub": "promised “before dark”",
+   "body": "Dark at 5. Me, on your head. <b>The fix: one WhatsApp to Memopai</b>, “At 14:30, remind me: sledging 🛷”. You go in daylight. I stay home. ✅",
+   "av": "💡",
+   "banner": "night_w.jpg",
+   "hs": 128,
+   "bh": 380,
+   "foot": "*Lampshades don’t write reviews. This one had to."
+  },
+  {
+   "type": "leaf",
+   "size": "tall",
+   "k": "YOUR REMINDER FRIEND IN WHATSAPP",
+   "h1": "What is <em>Memopai?</em>",
+   "hs": 104,
+   "rows": [
+    [
+     "You text it 💬",
+     [
+      "me",
+      "Every night at 22:30:<br>phone on charge 🔌"
+     ]
+    ],
+    [
+     "22:30: ping! ⏰",
+     [
+      "mp",
+      "🔌 Phone on charge"
+     ]
+    ],
+    [
+     "You plug it in ✅",
+     [
+      "mp",
+      "07:00 · 100% · alarm works"
+     ]
+    ]
+   ]
+  }
+ ]
+}
