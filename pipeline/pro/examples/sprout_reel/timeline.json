@@ -1,0 +1,47 @@
+{
+ "total": 26.34,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.533,
+   "text": "Costume day at work is Wednesday. It's Tuesday. And you... are a sprout.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.983,
+   "t1": 9.345,
+   "text": "She told you last week. I'll remember, you said. You remembered... the wrong day.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.795,
+   "t1": 13.234,
+   "text": "This time, just tell Memopai. Like you'd tell a friend, in WhatsApp.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.134,
+   "t1": 16.676,
+   "text": "Wednesday, seven o'clock, it pings. Sprout on.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.176,
+   "t1": 20.628,
+   "text": "Same sprout. Right day. And you... won.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 21.628,
+   "t1": 24.745,
+   "text": "Got a day you can't mix up? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
