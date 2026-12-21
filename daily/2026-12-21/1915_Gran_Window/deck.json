@@ -1,0 +1,99 @@
+{
+ "slides": [
+  {
+   "type": "doornote",
+   "size": "feed",
+   "img": "file:///root/vid/windowpost/prev_3000.5.jpg",
+   "isz": 940,
+   "ix": -10,
+   "iy": -458,
+   "k": "Door’s broken. Since March.",
+   "h1": "Gran uses<br><em>the window.</em>",
+   "hs": 96,
+   "by": 470,
+   "bh": 800
+  },
+  {
+   "type": "doornote",
+   "size": "feed",
+   "k": "Every week: “I’ll call someone tomorrow.”",
+   "h1": "Came in <em>by window</em>",
+   "hs": 78,
+   "log": [
+    [
+     "March",
+     "📬",
+     "The postman",
+     "head first"
+    ],
+    [
+     "July",
+     "🍕",
+     "The pizza guy",
+     "still hot"
+    ],
+    [
+     "October",
+     "🐕",
+     "The dog",
+     "loved it"
+    ],
+    [
+     "Dec",
+     "👵",
+     "Gran",
+     "lost a boot"
+    ]
+   ],
+   "note": "It’s one phone call. 🙃",
+   "chip": "Fix: one WhatsApp text to Memopai"
+  },
+  {
+   "type": "doornote",
+   "size": "feed",
+   "img": "file:///root/vid/windowpost/prev_3010.5.jpg",
+   "isz": 940,
+   "ix": -10,
+   "iy": -458,
+   "ok": 1,
+   "k": "Next Sunday. Door: fixed.",
+   "h1": "Gran?<br><em>Still the window.</em>",
+   "hs": 96,
+   "by": 470,
+   "bh": 800
+  },
+  {
+   "type": "doornote",
+   "size": "feed",
+   "ok": 1,
+   "k": "Memopai = reminders in WhatsApp",
+   "h1": "Text it <em>once.</em>",
+   "hs": 92,
+   "mt": 62,
+   "rows": [
+    [
+     "You text it like a friend",
+     [
+      "me",
+      "Tomorrow at 9, remind me:<br>call the locksmith 🚪"
+     ]
+    ],
+    [
+     "It writes back",
+     [
+      "mp",
+      "Got it! ✅ Tue 22 Dec · 09:00"
+     ]
+    ],
+    [
+     "09:00: ping! You call. Fixed.",
+     [
+      "mp",
+      "🚪 Call the locksmith"
+     ]
+    ]
+   ],
+   "cta1": 1
+  }
+ ]
+}

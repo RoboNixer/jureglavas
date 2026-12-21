@@ -1,0 +1,47 @@
+{
+ "total": 26.9,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.176,
+   "text": "Gran comes in through your window now. Because your front door broke... in March.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.476,
+   "t1": 9.602,
+   "text": "Every week you said, I'll call someone tomorrow. The postman. The pizza guy. Even the dog.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.952,
+   "t1": 12.858,
+   "text": "So text Memopai, a reminder friend in your WhatsApp.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.608,
+   "t1": 17.392,
+   "text": "Nine o'clock, it pings. You call. By lunch... a door handle!",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.742,
+   "t1": 21.532,
+   "text": "Next Sunday, the door opens. And Gran... takes the window.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 22.432,
+   "t1": 25.295,
+   "text": "Still saying tomorrow? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

@@ -1,0 +1,650 @@
+{
+ "theme": "doorplate",
+ "cover": {
+  "k": "FRONT DOOR: BROKEN SINCE MARCH",
+  "h": "Gran comes in<br><em>through the window.</em>",
+  "size": 82,
+  "y": 270,
+  "t": 2000.42
+ },
+ "caps": {
+  "h1": "Gran comes in *by window.*\nDoor broke in *March.*",
+  "h2": "*“I'll call someone tomorrow.”*\nEvery week.",
+  "m2": "It pings. *You call.*\nBy lunch: *a door handle!*",
+  "r1": "The door opens!\nGran... *takes the window.*",
+  "cta": "Still saying *tomorrow?*\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "windowhouse",
+   "cut": 0,
+   "capY": 1474,
+   "cy": 925,
+   "ang": [
+    -4,
+    2,
+    4,
+    0
+   ],
+   "k": "WITHOUT Memopai",
+   "time": "SUN · 20 DEC",
+   "vis": [
+    [
+     "gran",
+     -1,
+     null
+    ]
+   ],
+   "seasons": [
+    [
+     0,
+     3
+    ]
+   ],
+   "bootAt": 1.05,
+   "you": [
+    [
+     0,
+     572,
+     1020,
+     0.8
+    ]
+   ],
+   "pose": [
+    [
+     -1,
+     "push"
+    ],
+    [
+     2.75,
+     "shrug"
+    ]
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      2.75,
+      "dead"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Push, love! 😅",
+     "at": 0.35,
+     "out": 2.3,
+     "x": 160,
+     "y": 560,
+     "tail": "l",
+     "fs": 52
+    }
+   ],
+   "focus": [
+    [
+     0,
+     420,
+     1030,
+     1.62
+    ],
+    [
+     1.5,
+     430,
+     1020,
+     1.55
+    ],
+    [
+     2.6,
+     540,
+     985,
+     1.02
+    ],
+    [
+     4.276,
+     540,
+     985,
+     1.07
+    ]
+   ]
+  },
+  {
+   "t0": 4.276,
+   "kind": "windowhouse",
+   "capY": 1474,
+   "cy": 925,
+   "ang": [
+    4,
+    0,
+    -4,
+    1
+   ],
+   "k": "“I’ll call someone tomorrow.”",
+   "time": "MARCH",
+   "leaves": [
+    [
+     0,
+     "MARCH",
+     "“I’ll call someone tomorrow.”"
+    ],
+    [
+     3.3440000000000003,
+     "JULY"
+    ],
+    [
+     4.374,
+     "OCTOBER"
+    ]
+   ],
+   "seasons": [
+    [
+     0,
+     0
+    ],
+    [
+     3.3440000000000003,
+     1
+    ],
+    [
+     4.374,
+     2
+    ]
+   ],
+   "vis": [
+    [
+     "post",
+     2.2940000000000005,
+     3.0640000000000005
+    ],
+    [
+     "pizza",
+     3.3640000000000003,
+     4.093999999999999
+    ],
+    [
+     "dog",
+     4.394,
+     null
+    ]
+   ],
+   "you": [
+    [
+     0,
+     572,
+     1020,
+     0.8
+    ]
+   ],
+   "yankAt": 0.55,
+   "noteOn": 1.25,
+   "pose": [
+    [
+     -1,
+     "grab"
+    ],
+    [
+     0.62,
+     "shrug"
+    ],
+    [
+     1.35,
+     "phone"
+    ],
+    [
+     2.2940000000000005,
+     "shrug"
+    ],
+    [
+     3.4640000000000004,
+     "point"
+    ],
+    [
+     4.494,
+     "shrug"
+    ]
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "sideR"
+     ],
+     [
+      0.6,
+      "wow"
+     ],
+     [
+      1.35,
+      "cheese"
+     ],
+     [
+      2.394,
+      "sideL"
+     ],
+     [
+      3.4640000000000004,
+      "nerv"
+     ],
+     [
+      4.494,
+      "dead"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     640,
+     985,
+     1.22
+    ],
+    [
+     2.1940000000000004,
+     500,
+     1000,
+     1.12
+    ],
+    [
+     4.494,
+     470,
+     1010,
+     1.2
+    ],
+    [
+     5.426,
+     450,
+     1020,
+     1.32
+    ]
+   ]
+  },
+  {
+   "t0": 9.702,
+   "kind": "chat",
+   "cap": 0,
+   "cobalt": 1,
+   "clock": "18:55",
+   "day": "TODAY · MONDAY 21 DECEMBER",
+   "ang": [
+    14,
+    8,
+    5,
+    5
+   ],
+   "head": {
+    "k": "A NOTE WAITS. THIS TEXTS YOU.",
+    "h": "Text it like a friend.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 9, remind me: call the locksmith 🚪",
+     "at": 0.35,
+     "tm": "18:55"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Tue 22 Dec · 09:00<br>🚪 Call the locksmith",
+     "at": 1.6,
+     "tm": "18:55"
+    }
+   ]
+  },
+  {
+   "t0": 13.258000000000001,
+   "kind": "windowhouse",
+   "capY": 1474,
+   "cy": 925,
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "k": "TUESDAY 22 DEC",
+   "time": "09:00",
+   "leaves": [
+    [
+     0,
+     "09:00",
+     "TUESDAY 22 DEC"
+    ],
+    [
+     2.15,
+     "11:40"
+    ]
+   ],
+   "seasons": [
+    [
+     0,
+     3
+    ]
+   ],
+   "you": [
+    [
+     0,
+     470,
+     1020,
+     0.82
+    ],
+    [
+     1.9,
+     470,
+     1020,
+     0.82
+    ],
+    [
+     2.3,
+     330,
+     1020,
+     0.82
+    ]
+   ],
+   "pose": [
+    [
+     -1,
+     "hold"
+    ],
+    [
+     1.15,
+     "phone"
+    ],
+    [
+     2.3,
+     "tada"
+    ]
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "sideR"
+     ],
+     [
+      1.15,
+      "cheese"
+     ]
+    ],
+    "l": [
+     [
+      0,
+      "sideR"
+     ],
+     [
+      3.2,
+      "cheese"
+     ]
+    ]
+   },
+   "smith": [
+    [
+     0,
+     1500,
+     1020,
+     0.82
+    ],
+    [
+     1.75,
+     1500,
+     1020,
+     0.82
+    ],
+    [
+     2.2,
+     560,
+     1020,
+     0.82
+    ]
+   ],
+   "drill": [
+    2.2,
+    3.2
+   ],
+   "fixAt": 3.25,
+   "noteOff": 2.15,
+   "pings": [
+    {
+     "t": "Call the locksmith 🚪",
+     "time": "09:00",
+     "at": 0.1,
+     "y": 500,
+     "out": 1.9
+    }
+   ],
+   "tag": "DOOR: FIXED ✓",
+   "tagAt": 3.35,
+   "tagCol": "#1f8a5b",
+   "tagY": 505,
+   "tagX": 170,
+   "focus": [
+    [
+     0,
+     470,
+     1000,
+     1.24
+    ],
+    [
+     1.6,
+     480,
+     1000,
+     1.2
+    ],
+    [
+     2.3,
+     560,
+     1010,
+     1.08
+    ],
+    [
+     3.0,
+     570,
+     1020,
+     1.12
+    ],
+    [
+     4.234,
+     575,
+     1020,
+     1.18
+    ]
+   ]
+  },
+  {
+   "t0": 17.492,
+   "kind": "windowhouse",
+   "capY": 1474,
+   "cy": 925,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "k": "WITH Memopai",
+   "time": "SUN · 27 DEC ✓",
+   "seasons": [
+    [
+     0,
+     3
+    ]
+   ],
+   "fixed": 1,
+   "openAt": 0.45,
+   "vis": [
+    [
+     "gran",
+     2.15,
+     null
+    ]
+   ],
+   "vs": 1.0,
+   "you": [
+    [
+     0,
+     775,
+     1010,
+     0.7
+    ],
+    [
+     0.6,
+     775,
+     1010,
+     0.7
+    ],
+    [
+     1.2,
+     740,
+     1024,
+     0.8
+    ]
+   ],
+   "pose": [
+    [
+     -1,
+     "hip"
+    ],
+    [
+     1.0,
+     "tada"
+    ],
+    [
+     2.75,
+     "shrug"
+    ]
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.5,
+      "sideL"
+     ],
+     [
+      3.3,
+      "dead"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Ta-da!",
+     "at": 1.1,
+     "out": 2.1,
+     "x": 560,
+     "y": 545,
+     "tail": "r",
+     "fs": 56
+    },
+    {
+     "t": "I like the window! 😄",
+     "at": 2.75,
+     "x": 160,
+     "y": 560,
+     "tail": "l",
+     "fs": 50
+    }
+   ],
+   "focus": [
+    [
+     0,
+     740,
+     1000,
+     1.3
+    ],
+    [
+     1.0,
+     720,
+     1000,
+     1.2
+    ],
+    [
+     2.1,
+     540,
+     985,
+     1.02
+    ],
+    [
+     4.589999999999996,
+     500,
+     995,
+     1.12
+    ]
+   ]
+  },
+  {
+   "t0": 22.081999999999997,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. Gran wants a bigger window.",
+   "psAt": 1.4
+  },
+  {
+   "kind": "windowhouse",
+   "cut": 0,
+   "capY": 1474,
+   "cy": 925,
+   "ang": [
+    -4,
+    2,
+    4,
+    0
+   ],
+   "k": null,
+   "time": null,
+   "vis": [
+    [
+     "gran",
+     -1,
+     null
+    ]
+   ],
+   "seasons": [
+    [
+     0,
+     3
+    ]
+   ],
+   "bootAt": null,
+   "you": [
+    [
+     0,
+     572,
+     1020,
+     0.8
+    ]
+   ],
+   "pose": [
+    [
+     -1,
+     "push"
+    ]
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "say": [],
+   "focus": [
+    [
+     0,
+     560,
+     900,
+     1.04
+    ]
+   ],
+   "t0": 2000
+  }
+ ]
+}
