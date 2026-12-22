@@ -1,0 +1,394 @@
+{
+ "theme": "float",
+ "cover": {
+  "k": "YOU FORGOT TO CANCEL",
+  "h": "The goat yoga trial.<br><em>The goat stayed.</em>",
+  "size": 84,
+  "y": 250,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "You forgot to cancel.\n*The goat lives here now.*",
+  "m2": "Sunday 20:00. *Ping.*\nYou cancel. One minute.",
+  "r1": "Same lounge. Same tree.\n*Just you... and your mat.*",
+  "cta": "Got a trial running?\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "goatroom",
+   "mode": "goat",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    -5,
+    2,
+    4,
+    0
+   ],
+   "k": "THE TRIAL ENDED",
+   "time": "TUE 22 DEC · 07:30",
+   "bites": [
+    1.45,
+    3.1
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      1.45,
+      "wow"
+     ],
+     [
+      1.9,
+      "nerv"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Morning, Kevin. 😐",
+     "at": 2.55,
+     "x": 150,
+     "y": 930,
+     "tail": "l",
+     "fs": 50
+    }
+   ],
+   "focus": [
+    [
+     0,
+     500,
+     1110,
+     1.32
+    ],
+    [
+     1.2,
+     505,
+     1100,
+     1.26
+    ],
+    [
+     2.6,
+     560,
+     1040,
+     1.0
+    ],
+    [
+     4.386,
+     560,
+     1030,
+     1.04
+    ]
+   ]
+  },
+  {
+   "t0": 4.386,
+   "kind": "thread",
+   "cap": 0,
+   "atm": "sunday",
+   "group": {
+    "name": "Sam ❤️",
+    "sub": "online",
+    "av": "🧔"
+   },
+   "k": "YOUR PARTNER",
+   "time": "Day 1: <em>“Obviously.”</em>",
+   "ang": [
+    -8,
+    6,
+    3,
+    2
+   ],
+   "msgs": [
+    {
+     "date": "Monday 14 Dec",
+     "at": -1
+    },
+    {
+     "me": 1,
+     "text": "Booked a 7-day goat yoga trial 🐐🧘",
+     "at": -1,
+     "tm": "19:02"
+    },
+    {
+     "text": "Remember to cancel it 😅",
+     "at": 0.35,
+     "typ": 0,
+     "tm": "19:03"
+    },
+    {
+     "me": 1,
+     "text": "Obviously 🙄",
+     "at": 0.95,
+     "typ": 0,
+     "tm": "19:03"
+    },
+    {
+     "date": "Today",
+     "at": 1.6
+    },
+    {
+     "text": "Why is there a goat in the lounge?",
+     "at": 2.1,
+     "typ": 0,
+     "tm": "07:31"
+    }
+   ]
+  },
+  {
+   "t0": 7.944000000000001,
+   "kind": "thread",
+   "cut": 0,
+   "cap": 0,
+   "atm": "sunday",
+   "group": {
+    "name": "Sam ❤️",
+    "sub": "online",
+    "av": "🧔"
+   },
+   "k": "07:33",
+   "time": "The goat <em>has a name.</em>",
+   "ang": [
+    3,
+    2,
+    -4,
+    1
+   ],
+   "zoomAt": 1.9,
+   "zoomK": 0.03,
+   "msgs": [
+    {
+     "date": "Monday 14 Dec",
+     "at": -1
+    },
+    {
+     "me": 1,
+     "text": "Booked a 7-day goat yoga trial 🐐🧘",
+     "at": -1,
+     "tm": "19:02"
+    },
+    {
+     "text": "Remember to cancel it 😅",
+     "at": -1,
+     "typ": 0,
+     "tm": "19:03"
+    },
+    {
+     "me": 1,
+     "text": "Obviously 🙄",
+     "at": -1,
+     "typ": 0,
+     "tm": "19:03"
+    },
+    {
+     "date": "Today",
+     "at": -1
+    },
+    {
+     "text": "Why is there a goat in the lounge?",
+     "at": -1,
+     "typ": 0,
+     "tm": "07:31"
+    },
+    {
+     "me": 1,
+     "text": "...the trial ended 🙃",
+     "at": 0.2,
+     "typ": 0,
+     "tm": "07:32"
+    },
+    {
+     "img": {
+      "kind": "goat"
+     },
+     "text": "He's eating the tree.",
+     "at": 0.85,
+     "typ": 0,
+     "tm": "07:33"
+    },
+    {
+     "text": "And he has a name tag. KEVIN.",
+     "at": 1.9,
+     "typ": 0,
+     "tm": "07:33",
+     "rx": "😂 1",
+     "rxAt": 2.4
+    }
+   ]
+  },
+  {
+   "t0": 11.049,
+   "kind": "chat",
+   "cap": 0,
+   "hay": 1,
+   "clock": "19:05",
+   "day": "⏪ REWIND · DAY 1 · MON 14 DEC",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "NO NEW APP",
+    "h": "Text it like a friend.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Sunday at 8 pm, remind me: cancel the goat yoga trial 🐐",
+     "at": 0.6,
+     "tm": "19:05"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Sun 20 Dec · 20:00<br>🐐 Cancel the goat yoga trial",
+     "at": 2.7,
+     "tm": "19:05"
+    }
+   ]
+  },
+  {
+   "t0": 15.683,
+   "kind": "lock",
+   "date": "Sunday, 20 December",
+   "time": "20:00",
+   "gap": 1.5,
+   "capY": 1462,
+   "items": [
+    [
+     "🐐",
+     "#25d366",
+     "WhatsApp · Memopai",
+     "Cancel the goat yoga trial 🐐",
+     "20:00"
+    ],
+    [
+     "🧘",
+     "#7a3fd0",
+     "Goat Yoga Co.",
+     "You cancelled. No goat ✓",
+     "20:01"
+    ]
+   ],
+   "tag": "YOU CANCELLED ✓",
+   "tagAt": 2.0,
+   "tagCol": "#0f8f80",
+   "tagY": 1345,
+   "tagX": 230
+  },
+  {
+   "t0": 19.038,
+   "kind": "goatroom",
+   "mode": "ok",
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "k": "WITH Memopai",
+   "time": "TUE 22 DEC · 07:30 ✓",
+   "stampOut": 1.6,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      1.4,
+      "sideR"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Is that... Kevin? 👀",
+     "at": 1.7,
+     "x": 150,
+     "y": 930,
+     "tail": "l",
+     "fs": 50
+    }
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     1040,
+     1.18
+    ],
+    [
+     4.824999999999999,
+     560,
+     1020,
+     1.0
+    ]
+   ]
+  },
+  {
+   "t0": 23.863,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. Kevin still visits. 🐐",
+   "psAt": 1.6
+  },
+  {
+   "kind": "goatroom",
+   "mode": "goat",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    -5,
+    2,
+    4,
+    0
+   ],
+   "k": null,
+   "time": null,
+   "bites": [],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "say": [],
+   "focus": [
+    [
+     0,
+     540,
+     1050,
+     1.12
+    ]
+   ],
+   "t0": 2000,
+   "eat": 1
+  }
+ ]
+}
