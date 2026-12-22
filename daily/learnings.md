@@ -17,6 +17,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-22 17:15 (18:00 FUN FACT 2 run)
+Buffer, posts since 19 Dec 16:00 UTC (100, 98 sent, 0 errors). IG: skis 859 / 11.3 s, Santa's cookies 439, sprout 403, cat alarm 339, bike 08:00 today 231 / 9.1 s, NASA FF2 210 / 6.0 s, 10K FF2 158 / 8.5 s, window Gran 148, swim suit 118 / 5.8 s, donkey 111, roller-skate FF 114 / 5.9 s (8 h), lights 82 (6 h). TikTok: skis 877, penguin 334, biker 319, NASA 301 (but 3.0 s), sprout 289, 10K 259. Today's 13/14/16 posts still 0 (lag).
+FF2 vs FF2: NASA fact-first = more views (210) but low hold (6.0 s); 10K YOU-first = fewer views, better hold (8.5 s). Every winner this week (skis, cookies, sprout, bike) opens on YOU in an absurd picture at full size, fact/explanation later.
+Experiment result: 12-21 18:00 10K = IG 158 / 8.5 s, TikTok 259 at 24 h = FAIL on views (bar ~200), near pass on hold.
+Test now (18:00): the FACT IS YOUR EXCUSE. YOU-first absurd picture (birthday cake iced 'HAPPY BIRTHDAY MUM · 30 FEB' on a video call, Mum deadpan), then the true fact backs the excuse up (Sweden really had a 30 February in 1712), then 'Mum won't buy it' -> one-off dated reminder. Bar: IG >= 200 views or avg >= 9 s at 24 h; TikTok >= 300.
+
 ### Update 2026-12-22 15:10 (16:00 CHAT STORY run)
 Buffer, posts created since 19 Dec 14:00 UTC (python, 100 posts, 96 sent, 4 scheduled, 0 errors). IG: skis 859 / 11.3 s, Santa's cookies 439 / 9.7 s, sprout 403 / 10.1 s, cat alarm 339, karaoke 300 / 10.7 s, bike (08:00 today) 231 / 9.1 s, NASA 210, mince pies 201, Gran's oven 192, walnut 177, biker Grandad (last 16:00) 168 / 10.6 s, Grandad camera 159 / 11.0 s, 10K 158, window Gran 148, half-day split 142. TikTok: skis 877, penguin 334, biker 319, NASA 301, sprout 289, 10K 259; today's TikToks still 0 (lag).
 Series vs series: CHAT STORY swings hardest (skis 859 vs biker 168): both had YOU in wrong kit, but skis showed it in frame 1 at full size and the family photo was the punchline; biker opened on Grandad, not YOU. HALF-HALF sprout (403) keeps climbing. Today's 08:00 bike (231 at 8 h) is the best 08:00 in a week.
