@@ -1,0 +1,47 @@
+{
+ "total": 28.68,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.736,
+   "text": "Your Christmas jumper's two sizes too small. You forgot to swap it. So now... it's a crop top.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 6.036,
+   "t1": 10.211,
+   "text": "The receipt said: swap it by the ninth of January. Ages away, you thought.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.561,
+   "t1": 15.045,
+   "text": "Rewind to Christmas week. Text Memopai the date, like you'd tell a friend on WhatsApp.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.495,
+   "t1": 19.054,
+   "text": "Ninth of January, ten o'clock: ping. You swap it for a large.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.454,
+   "t1": 23.023,
+   "text": "Same snowball fight. Jumper fits. Belly stays in.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.823,
+   "t1": 27.081,
+   "text": "Weeks ahead, or tomorrow. Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
