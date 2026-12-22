@@ -1,0 +1,20 @@
+beat(0,DUR,turn=T('s1'),seed=2212,key=57)
+import json as _j
+SC=_j.load(open('scenes.json'))['scenes']
+def pop(t,g=.3): add(sfx,tone(990,.14,.05,(1,2))*.5,t,g);add(sfx,tone(1480,.1,.03)*.3,t,g)
+def tick(t,g=.14): add(sfx,tone(1800,.04,.01)*.5,t,g)
+def clank(t,g=.22): add(sfx,tone(2400,.12,.002,(1,3))*.6,t,g);add(sfx,tone(3150,.09,.002)*.4,t+.01,g)
+def ring(t,g=.2): add(sfx,tone(2100,.25,.01,(1,2))*.5,t,g);add(sfx,tone(2100,.25,.01,(1,2))*.5,t+.18,g)
+A,Bn,Cc,Db,E,EN=SC[:6]
+ring(.4,.18);add(sfx,whoosh(.5),.25,.12);pop(A['say'][0]['at'],.2)
+for i in range(6): tick(.2+i*.75,.1)
+b=Bn['t0'];add(sfx,whoosh(.35),b-.08,.16)
+for q in Bn['say']: pop(b+q['at'],.16)
+for q in Bn['leaves'][1:]: tick(b+q[0],.26)
+for i in range(4): clank(b+Bn['messAt']+.1+i*.17,.2)
+c=Cc['t0'];add(sfx,whoosh(.45),c-.1,.2);pop(c+.45,.22);chime(c+1.85)
+d=Db['t0'];add(sfx,whoosh(.35),d-.08,.14);buzz(d+.1,.4);chime(d+.15)
+for i in range(3): clank(d+.7+i*.25,.18)
+pop(d+Db['buildAt']+.1,.3)
+e=E['t0'];add(sfx,whoosh(.5),e-.1,.2);ring(e+.8,.16)
+chime(T('cta'));pop(EN['t0']+EN['psAt'],.2)

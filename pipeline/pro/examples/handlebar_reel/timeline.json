@@ -1,0 +1,47 @@
+{
+ "total": 24.4,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.162,
+   "text": "Christmas morning. You built the bike at 3 AM. So the pedals... are on the handlebars.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.612,
+   "t1": 8.223,
+   "text": "'I'll build it tomorrow,' you'll say. Every single night.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.623,
+   "t1": 11.362,
+   "text": "So tell Memopai in WhatsApp now: tonight at eight.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 11.962,
+   "t1": 15.0,
+   "text": "Eight o'clock, it pings. So you build it, with the instructions.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 15.5,
+   "t1": 19.249,
+   "text": "Christmas morning. Feet on the pedals. Spare bolts: none.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 19.949,
+   "t1": 22.8,
+   "text": "Got a present to build? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "slides": [
+  {
+   "type": "manual",
+   "size": "tall",
+   "k": "ASSEMBLY · CHRISTMAS EVE",
+   "kr": "p. 1/47",
+   "h1": "Step 1:<br><em>don’t wait for 3 AM.</em>",
+   "hs": 76,
+   "img": "file:///home/claude/jureglavas/daily/2026-12-22/Stories/wrong_c.jpg",
+   "iz": 100,
+   "ix": "50%",
+   "iy": "49%",
+   "fig": "Fig. 1: built at 3 AM",
+   "parts": "1 bike · 47 bolts · 1 reminder",
+   "tool": "TOOL: 1 WHATSAPP 💬",
+   "steps": [
+    [
+     "Text Memopai in WhatsApp",
+     "“Tonight at 8, remind me: build Leo’s bike 🚲”"
+    ],
+    [
+     "20:00: ping! ⏰",
+     "Tea, spanner, instructions"
+    ],
+    [
+     "Built by 21:00 ✅",
+     "Feet on the pedals"
+    ]
+   ],
+   "fh": 360
+  },
+  {
+   "type": "search",
+   "size": "tall",
+   "h1": "Christmas Eve, 3 AM.",
+   "h2": "Still building the bike.",
+   "q": "bike pedals",
+   "sugg": [
+    "on the handlebars is that ok",
+    "which way round",
+    "47 bolts where do they go",
+    "how long to build a kids bike",
+    "open at 3am near me"
+   ],
+   "ak": "The fix, tonight",
+   "a": "One WhatsApp to Memopai now.<br>20:00: ping. Built ✅"
+  },
+  {
+   "type": "chalk",
+   "size": "tall",
+   "k": "your reminder friend in WhatsApp",
+   "h1": "What is <em>Memopai?</em>",
+   "rows": [
+    [
+     "You text it 💬",
+     [
+      "me",
+      "Every Tuesday at 7:<br>pack MY trunks too 🩳"
+     ]
+    ],
+    [
+     "Tuesday 7:00: ping! ⏰",
+     [
+      "mp",
+      "🩳 Your trunks. Not just theirs."
+     ]
+    ],
+    [
+     "You pack them ✅",
+     [
+      "mp",
+      "Swimming in trunks, not a suit"
+     ]
+    ]
+   ],
+   "cta1": 1
+  }
+ ]
+}
