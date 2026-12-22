@@ -1,0 +1,47 @@
+{
+ "total": 26.26,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.281,
+   "text": "You forgot the Christmas pudding. So Grandad set fire to... a satsuma.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.731,
+   "t1": 8.314,
+   "text": "Gran's told you twice. And every time, you say: I'll grab one later.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.764,
+   "t1": 11.883,
+   "text": "So tonight, text Memopai, a reminder friend in WhatsApp.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 12.783,
+   "t1": 15.281,
+   "text": "Tomorrow at ten, it pings. You buy the pudding.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 15.881,
+   "t1": 20.926,
+   "text": "Christmas Day. Lights off. A real pudding... and Grandad still lit the satsuma.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 21.826,
+   "t1": 24.657,
+   "text": "Big shop tomorrow? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

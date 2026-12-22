@@ -1,0 +1,369 @@
+{
+ "theme": "evplate",
+ "cover": {
+  "k": "FORGOT THE CHRISTMAS PUDDING",
+  "h": "Dessert: <em>a flaming satsuma.</em>",
+  "size": 80,
+  "y": 292,
+  "t": 2000.9
+ },
+ "caps": {
+  "h1": "Forgot the pudding.\n*Grandad lit a satsuma.*",
+  "h2": "“I’ll grab one\n*later.*”",
+  "m2": "Wednesday, 10:00. *Ping.*\nPudding bought.",
+  "r1": "A real pudding.\n*The satsuma? Still lit.*",
+  "cta": "Big shop tomorrow?\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "pudding",
+   "mode": "sats",
+   "capY": 1462,
+   "cy": 960,
+   "k": "IF YOU FORGET THE PUDDING",
+   "time": "FRI 25 DEC",
+   "stampOut": 3.2109999999999994,
+   "walk": [
+    960,
+    540,
+    1.3
+   ],
+   "say": [
+    {
+     "t": "Is that... a satsuma? 🍊",
+     "at": 3.9800000000000004,
+     "out": 4.361,
+     "x": 150,
+     "y": 352,
+     "tail": "l",
+     "fs": 52
+    }
+   ],
+   "mood": {
+    "g": [
+     [
+      0,
+      "keen"
+     ],
+     [
+      2.2,
+      "dead"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "d": [
+     [
+      0,
+      "keen"
+     ],
+     [
+      1.3,
+      "proud"
+     ]
+    ]
+   },
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     600,
+     1000,
+     1.3
+    ],
+    [
+     1.4,
+     560,
+     990,
+     1.22
+    ],
+    [
+     2.8,
+     540,
+     960,
+     1.0
+    ],
+    [
+     4.411,
+     520,
+     950,
+     1.06
+    ]
+   ],
+   "t1": 4.411
+  },
+  {
+   "t0": 4.411,
+   "kind": "lock",
+   "capY": 1462,
+   "date": "Tuesday, 22 December",
+   "time": "21:58",
+   "gap": 0.7,
+   "items": [
+    [
+     "👵",
+     "#e8396f",
+     "Gran",
+     "Don't forget the pudding, love x 🎄",
+     "20:12"
+    ],
+    [
+     "📝",
+     "#ffc83a",
+     "Notes",
+     "buy pudding??",
+     "Sat"
+    ]
+   ],
+   "tag": "LATER",
+   "tagAt": 2.9,
+   "tagCol": "#e8304a",
+   "tagY": 330,
+   "tagX": 330,
+   "t1": 8.444
+  },
+  {
+   "t0": 8.444,
+   "kind": "chat",
+   "pud": 1,
+   "cap": 0,
+   "clock": "22:04",
+   "day": "TONIGHT · TUE 22 DEC",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "NO NEW APP, JUST A CHAT",
+    "h": "Text it tonight.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 10, remind me: buy the Christmas pudding 🍮",
+     "at": 0.4,
+     "tm": "22:04"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Wed 23 Dec · 10:00<br>🍮 Buy the Christmas pudding",
+     "at": 1.9,
+     "tm": "22:04"
+    }
+   ],
+   "t1": 12.463
+  },
+  {
+   "t0": 12.463,
+   "kind": "chat",
+   "pud": 1,
+   "cut": 0,
+   "cap": 0,
+   "clock": "10:00",
+   "day": "WED 23 DEC",
+   "ang": [
+    -9,
+    7,
+    5,
+    4
+   ],
+   "roll": [
+    -3,
+    1
+   ],
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "dx": -20,
+   "dy": 60,
+   "z": 0,
+   "head": {
+    "k": "WED 23 DEC · 10:00",
+    "h": "Ping. You buy it.",
+    "s": "the shops are still full",
+    "at": 0.1
+   },
+   "notif": [
+    "10:00",
+    "🍮 Buy the Christmas pudding"
+   ],
+   "notifAt": 0.25,
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 10, remind me: buy the Christmas pudding 🍮",
+     "at": -1,
+     "tm": "22:04"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Wed 23 Dec · 10:00<br>🍮 Buy the Christmas pudding",
+     "at": -1,
+     "tm": "22:04"
+    }
+   ],
+   "tag": "PUDDING ✓",
+   "tagAt": 1.9,
+   "tagCol": "#12894a",
+   "tagY": 690,
+   "tagX": 190,
+   "t1": 15.561
+  },
+  {
+   "t0": 15.561,
+   "kind": "pudding",
+   "mode": "pud",
+   "capY": 1462,
+   "cy": 960,
+   "k": "SAME TABLE ✓",
+   "time": "FRI 25 DEC",
+   "stampOut": 2.2,
+   "walk": [
+    1240,
+    540,
+    1.6
+   ],
+   "mood": {
+    "g": [
+     [
+      0,
+      "keen"
+     ],
+     [
+      1.7,
+      "glad"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "calm"
+     ],
+     [
+      1.7,
+      "glad"
+     ]
+    ],
+    "d": [
+     [
+      0,
+      "proud"
+     ],
+     [
+      2.6,
+      "glad"
+     ]
+    ]
+   },
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     1.0
+    ],
+    [
+     1.8,
+     540,
+     980,
+     1.08
+    ],
+    [
+     3.2,
+     700,
+     1080,
+     1.28
+    ],
+    [
+     5.945,
+     690,
+     1080,
+     1.32
+    ]
+   ],
+   "t1": 21.506
+  },
+  {
+   "t0": 21.506,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. He lit the satsuma anyway. 🍊",
+   "psAt": 1.3,
+   "t1": 26.26
+  },
+  {
+   "t0": 2000,
+   "cut": 0,
+   "kind": "pudding",
+   "mode": "sats",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "time": null,
+   "stampOut": 3.2109999999999994,
+   "walk": [
+    540,
+    540,
+    0.1
+   ],
+   "say": [],
+   "mood": {
+    "g": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "d": [
+     [
+      0,
+      "proud"
+     ]
+    ]
+   },
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     545,
+     1010,
+     1.12
+    ]
+   ],
+   "t1": 2010
+  }
+ ]
+}
