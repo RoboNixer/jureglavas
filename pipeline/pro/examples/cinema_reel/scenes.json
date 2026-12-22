@@ -1,0 +1,361 @@
+{
+ "theme": "hotel",
+ "cover": {
+  "k": "CHRISTMAS EVE · ROW A",
+  "h": "You forgot to book.<br><em>So: the front row.</em>",
+  "size": 84,
+  "y": 250,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "You forgot to *book the film.*\nSo: the *front row.*",
+  "h2": "Straight up...\na reindeer's *nostril.*",
+  "h3": "Every night in bed:\n'I'll book *tomorrow.*'",
+  "h4": "Grandad's neck:\n*stuck since the adverts.*",
+  "m2": "Sale day, 09:00. *Ping.*\nYou book *row F.*",
+  "r1": "Same film. Middle row.\n*The whole reindeer.*",
+  "cta": "Book it on time.\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "cinema",
+   "capY": 1462,
+   "cy": 960,
+   "k": "CHRISTMAS EVE",
+   "time": "ROW A · 18:00",
+   "ang": [
+    -3,
+    3,
+    3,
+    0
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "wow"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      2.2,
+      "nerv"
+     ]
+    ],
+    "g": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     1000,
+     1.75
+    ],
+    [
+     1.3,
+     540,
+     1030,
+     1.55
+    ],
+    [
+     3.872,
+     540,
+     1080,
+     1.0
+    ]
+   ]
+  },
+  {
+   "t0": 4.072,
+   "kind": "cinema",
+   "capY": 1462,
+   "cy": 960,
+   "mode": "scr",
+   "k": null,
+   "time": null,
+   "sniff": [
+    0.9,
+    1.9
+   ],
+   "ang": [
+    0,
+    -4,
+    0,
+    3
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     1400,
+     1.2
+    ],
+    [
+     1.2,
+     560,
+     1000,
+     1.15
+    ],
+    [
+     2.7379999999999995,
+     540,
+     780,
+     1.28
+    ]
+   ]
+  },
+  {
+   "t0": 6.81,
+   "kind": "lock",
+   "date": "Saturday, 19 December",
+   "time": "23:47",
+   "gap": 0.75,
+   "capY": 1462,
+   "items": [
+    [
+     "🎬",
+     "#c0392b",
+     "Plaza Cinema",
+     "Christmas Eve: row A left 😬",
+     "23:47"
+    ]
+   ],
+   "tag": "ROW A · SEATS 1-3",
+   "tagAt": 2.6,
+   "tagCol": "#c0392b",
+   "tagY": 1330,
+   "tagX": 240
+  },
+  {
+   "t0": 11.435,
+   "kind": "cinema",
+   "capY": 1462,
+   "cy": 960,
+   "k": "CHRISTMAS EVE",
+   "time": "18:40 · STILL UP",
+   "ang": [
+    4,
+    2,
+    -2,
+    0
+   ],
+   "mood": {
+    "g": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "wow"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     790,
+     1050,
+     1.62
+    ],
+    [
+     2.8249999999999993,
+     770,
+     1060,
+     1.4
+    ]
+   ]
+  },
+  {
+   "t0": 14.26,
+   "kind": "chat",
+   "cap": 0,
+   "cine": 1,
+   "clock": "21:12",
+   "day": "⏪ REWIND · MON 30 NOV",
+   "ang": [
+    -14,
+    8,
+    -5,
+    5
+   ],
+   "head": {
+    "k": "1 SAY IT · 2 IT PINGS · 3 YOU BOOK",
+    "h": "One voice note.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "1 December at 9, remind me: book the Christmas film 🎬",
+     "at": 0.6,
+     "tm": "21:12"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Tue 1 Dec · 09:00<br>🎬 Book the Christmas film",
+     "at": 2.6,
+     "tm": "21:12"
+    }
+   ]
+  },
+  {
+   "t0": 19.355999999999998,
+   "kind": "lock",
+   "date": "Tuesday, 1 December",
+   "time": "09:00",
+   "gap": 1.2,
+   "capY": 1462,
+   "items": [
+    [
+     "🎬",
+     "#25d366",
+     "WhatsApp · Memopai",
+     "Book the Christmas film 🎬",
+     "09:00"
+    ]
+   ],
+   "tag": "09:02 · ROW F ✓ YOU BOOKED",
+   "tagAt": 1.7,
+   "tagCol": "#0f8f80",
+   "tagY": 1330,
+   "tagX": 210
+  },
+  {
+   "t0": 23.364,
+   "kind": "cinema",
+   "capY": 1462,
+   "cy": 960,
+   "ok": 1,
+   "k": "CHRISTMAS EVE",
+   "time": "ROW F · 18:00 ✓",
+   "stampOut": 2.2,
+   "ang": [
+    3,
+    2,
+    -3,
+    0
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "s1": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "s2": [
+     [
+      0,
+      "wow"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     700,
+     1.85
+    ],
+    [
+     1.0,
+     540,
+     720,
+     1.6
+    ],
+    [
+     3.561,
+     540,
+     880,
+     1.08
+    ]
+   ]
+  },
+  {
+   "t0": 26.925,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. Grandad slept through it. 😴",
+   "psAt": 1.4
+  },
+  {
+   "kind": "cinema",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "time": null,
+   "ang": [
+    -3,
+    3,
+    3,
+    0
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "wow"
+     ]
+    ],
+    "k": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      2.2,
+      "nerv"
+     ]
+    ],
+    "g": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     1040,
+     1.22
+    ]
+   ],
+   "t0": 2000
+  }
+ ]
+}

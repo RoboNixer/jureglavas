@@ -1,0 +1,61 @@
+{
+ "total": 31.28,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.022,
+   "text": "You forgot to book the Christmas film. So your family's watching it from the front row.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.322,
+   "t1": 6.76,
+   "text": "Looking straight up... a reindeer's nostril.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.06,
+   "t1": 11.435,
+   "text": "Tickets went on sale on the first. Every night, in bed, you thought: I'll book them tomorrow.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 11.685,
+   "t1": 14.16,
+   "text": "Grandad's neck hasn't moved since the adverts.",
+   "tag": "h4",
+   "voice": "her"
+  },
+  {
+   "t0": 14.56,
+   "t1": 19.206,
+   "text": "So rewind. Tell Memopai, a reminder friend in your WhatsApp. One voice note.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 19.656,
+   "t1": 23.314,
+   "text": "Nine o'clock, the morning they go on sale, it pings. You book row F.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 23.664,
+   "t1": 26.625,
+   "text": "Same film. Middle row. The whole reindeer.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.225,
+   "t1": 29.685,
+   "text": "Book it on time. Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
