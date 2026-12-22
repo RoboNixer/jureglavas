@@ -17,6 +17,14 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-22 09:05 (10:00 FUN FACT run)
+Buffer, posts due 19-22 Dec (python, 0 errors, all sent). No new IG numbers since 07:15: every 21 Dec reel after 12:00 is still null on IG (lag). TikTok 21 Dec: penguin 334 / 5.7 s, biker Grandad 319 / 4.8 s, sprout 289 / 5.4 s, 10K 259 / 6.6 s, slide 30; Gran's oven (last 10:00) TikTok 0 views at 24 h (stuck, not an error), IG 166 / 8.7 s.
+Series vs series: 10:00 FUN FACT IG sits at 120-170 (gift cards 124, Gran's oven 166) while the in-public 'wrong kit' reels lead (skis 827, cookies 429, karaoke 300). Four of yesterday's reels and today's 08:00 all rush STRAIGHT AT THE LENS on a road (bike, donkey, biker, fun run, slide): the format is turning into a sameness risk.
+Experiment result (12-21 10:00 Gran's oven, 27 s, loved one in non-stop motion): 166 / 8.7 s at 24 h = FAIL on views (bar 200), PASS-ish on hold (8.7 s ~ 32%).
+Test now (10:00): the skis pattern (YOU in public, wrong kit: roller skates + a tower of presents) shot SIDE-ON with a TRACKING camera and sideways parallax instead of the road-at-the-lens look, and a joke line inside the fact beat ('their church isn't forty kilometres away'). Bar: IG >= 200 views or avg watch >= 9.5 s at 24 h; TikTok >= 350.
+Trend check: search 'Caracas roller skate Christmas mass' -> America Magazine (2021) + Latin Post (2013) + Atlas Obscura: roller-skating at Christmas (to dawn Mass, per AM + Latin Post) since the 1950s, now less common. The reel says only 'people really do skate to Christmas Mass' + on-screen 'SINCE THE 1950s'; no numbers claimed.
+Date check: 22 Dec 2026 = Tuesday, 24 = Thursday.
+
 ### Update 2026-12-22 07:15 (08:00 REMINDER OF THE DAY run)
 Buffer, 100 newest posts due 19-22 Dec (python, 0 errors). IG: ironing-board skis 827 / 11.3 s, Santa's cookies 429 / 9.6 s, karaoke 300 / 10.7 s, cat alarm 268 / 8.7 s, chairs 267 / 9.4 s, frost 209 / 10.3 s, mince pies 201 / 8.3 s, walnut 177 / 7.7 s, Gran's oven 166 / 8.7 s, phone storage (08:00) 159 / 11.0 s, NASA 156 / 7.6 s, hamster 145 / 9.6 s, half-day 142 / 10.4 s, Secret Santa 141 / 8.2 s, cake saw 137 / 8.6 s, headlight (last 08:00) 127 / 6.5 s, gift cards 124 / 9.1 s, juggling 121 / 5.1 s, penguin 119 / 7.8 s, firework (WHAT IS) 19 / 5.5 s at 19 h. Yesterday 14:00-22:00 IG reels still null (lag). TikTok 21 Dec: penguin 334, biker Grandad 319, sprout 289, 10K 259, slide 30.
 Series vs series: 08:00 is stuck at 120-160 views for five days whatever the premise (cards 147, flamingo, storage 159, headlight 127); the only 08:00-time reel near 200 was the mince pies post at 12:00. The account's top hold (skis 11.3 s) = YOU in public, moving at the lens, the wrong kit.
