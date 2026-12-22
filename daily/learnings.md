@@ -17,6 +17,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-22 11:15 (12:00 STORY run)
+Buffer, posts created since 19 Dec (python, 72 videos, 0 errors, 4 still scheduled). IG: skis 859 / 11.3 s (TikTok 877) still #1, Santa's cookies 439 / 9.7 s, sprout costume day (14:00 HALF-HALF) 377 / 10.2 s, cat alarm 339 / 8.9 s, karaoke 300 / 10.7 s, frost 209, NASA 209 / 6.0 s, mince pies 201, electricity bill 192, today's 08:00 bike 169 / 8.2 s at 4 h, Grandad biker 166 / 10.4 s, 10K 143, window Gran 140. TikTok: hamster 463, penguin 334, biker 319, sprout 289, 10K 259.
+Series vs series: HALF-HALF (sprout 377) and the 12:00/20:00 STORY slots (cookies 439, skis 859) lead; FUN FACT/FUN FACT 2 trail (NASA 209, 10K 143). Pattern of the top 4: a PUBLIC embarrassment everyone around you can see (slope, stairs, office, family). Sameness risk flagged 09:05 still holds: 5 of the last 7 reels move AT the lens or side-on.
+Experiment result (12-21 12:00 penguin, side-on tracking ice rink): TikTok 334 / 5.7 s, IG not in the top 20 at 24 h = FAIL on IG (bar 250).
+Test now (12:00): (1) the first PRO TOP-DOWN CRANE: the camera starts high over a whole lit street and descends onto the one dark house (no road-at-the-lens, no side-on); (2) the embarrassment is carried by the NEIGHBOURS (a crowd pointing torches at your house), YOU are not in a costume. Bar: IG >= 250 views or avg watch >= 9.5 s at 24 h; TikTok >= 350.
+
 ### Update 2026-12-22 09:05 (10:00 FUN FACT run)
 Buffer, posts due 19-22 Dec (python, 0 errors, all sent). No new IG numbers since 07:15: every 21 Dec reel after 12:00 is still null on IG (lag). TikTok 21 Dec: penguin 334 / 5.7 s, biker Grandad 319 / 4.8 s, sprout 289 / 5.4 s, 10K 259 / 6.6 s, slide 30; Gran's oven (last 10:00) TikTok 0 views at 24 h (stuck, not an error), IG 166 / 8.7 s.
 Series vs series: 10:00 FUN FACT IG sits at 120-170 (gift cards 124, Gran's oven 166) while the in-public 'wrong kit' reels lead (skis 827, cookies 429, karaoke 300). Four of yesterday's reels and today's 08:00 all rush STRAIGHT AT THE LENS on a road (bike, donkey, biker, fun run, slide): the format is turning into a sameness risk.
