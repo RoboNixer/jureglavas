@@ -1,0 +1,54 @@
+{
+ "total": 29.03,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.945,
+   "text": "You didn't book the train to Gran's. So now... you're roller-skating there.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.395,
+   "t1": 8.695,
+   "text": "In Venezuela, people skate to Christmas Mass. Just not forty kilometres.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.145,
+   "t1": 11.538,
+   "text": "And you keep saying 'tonight'. Three seats left.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 11.988,
+   "t1": 15.978,
+   "text": "So send Memopai a voice note in WhatsApp: tonight at seven, remind me.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 16.578,
+   "t1": 19.389,
+   "text": "Seven, it pings. You book. Seat forty-two.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.889,
+   "t1": 23.978,
+   "text": "Christmas Eve. Window seat... and the skates? For Gran.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 24.578,
+   "t1": 27.431,
+   "text": "Got something to book? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
