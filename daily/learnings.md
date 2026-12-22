@@ -17,6 +17,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-22 19:10 (20:00 STORY 2 run)
+Buffer, 100 posts since 19 Dec 18:00 UTC (python): 96 sent, 4 scheduled, 0 errors. IG: skis 859 / 11.3 s, Santa's cookies (last good 20:00) 439 / 9.7 s, sprout 403, cat alarm 339, bike 08:00 today 231 / 9.1 s, NASA 210, mince pies 201, Gran's oven 192, biker 168 / 10.6 s, 10K 158, window Gran 148, swim-suit slide (last 20:00) 118 / 5.8 s, roller-skate FF 114 / 5.9 s, lights 12:00 82 / 7.5 s (8 h). TikTok: skis 877, penguin 334, biker 319, NASA 301 (3.0 s), sprout 289, 10K 259; today's TikToks still 0 (lag). Facebook metrics null.
+Series vs series: STORY 2 at 20:00 swings 118 (slide) -> 439 (cookies): the cookies one put YOU in an absurd state at home with a deadline (kid on the stairs); the slide one opened on motion (water rush) and lost viewers in 2 s (5.8 s avg). Today's 12:00 STORY (lights) is soft at 8 h (82): a dark wide street in frame 1 reads small on a phone.
+Experiment result: 12-21 20:00 slide = IG 118 / 5.8 s, TikTok 30 = FAIL (bar 250).
+Test now (20:00, Tuesday = 'Memopai in 3 steps' story): the WHOLE FAMILY in the wrong seat in public, shot as the first SCREEN-POV reverse angle in PRO (the camera IS the cinema screen: row A's faces lit by flickering screen light, heads craned back, comfy rows behind), then a cut to the giant reindeer nostril filling the screen behind their heads; the chat headline shows the 3 steps as numbered chips (1 SAY IT · 2 IT PINGS · 3 YOU BOOK). Bar: IG >= 250 views or avg watch >= 9.5 s at 24 h; TikTok >= 300.
+
 ### Update 2026-12-22 17:15 (18:00 FUN FACT 2 run)
 Buffer, posts since 19 Dec 16:00 UTC (100, 98 sent, 0 errors). IG: skis 859 / 11.3 s, Santa's cookies 439, sprout 403, cat alarm 339, bike 08:00 today 231 / 9.1 s, NASA FF2 210 / 6.0 s, 10K FF2 158 / 8.5 s, window Gran 148, swim suit 118 / 5.8 s, donkey 111, roller-skate FF 114 / 5.9 s (8 h), lights 82 (6 h). TikTok: skis 877, penguin 334, biker 319, NASA 301 (but 3.0 s), sprout 289, 10K 259. Today's 13/14/16 posts still 0 (lag).
 FF2 vs FF2: NASA fact-first = more views (210) but low hold (6.0 s); 10K YOU-first = fewer views, better hold (8.5 s). Every winner this week (skis, cookies, sprout, bike) opens on YOU in an absurd picture at full size, fact/explanation later.
