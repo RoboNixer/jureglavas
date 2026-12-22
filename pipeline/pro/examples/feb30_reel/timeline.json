@@ -1,0 +1,61 @@
+{
+ "total": 28.12,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.041,
+   "text": "You missed Mum's birthday. So you told her... it's February thirtieth.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.391,
+   "t1": 8.606,
+   "text": "And honestly? February thirtieth happened once. Sweden, 1712.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.806,
+   "t1": 12.076,
+   "text": "They lost track of their leap years, so they added a day to catch up.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.376,
+   "t1": 13.565,
+   "text": "Mum isn't buying it.",
+   "tag": "h4",
+   "voice": "her"
+  },
+  {
+   "t0": 13.965,
+   "t1": 18.113,
+   "text": "So text Memopai, a reminder friend in your WhatsApp. Give it the real date.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.713,
+   "t1": 21.166,
+   "text": "February twenty-eighth, it pings. You call.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.516,
+   "t1": 23.25,
+   "text": "Same cake. Right day.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.85,
+   "t1": 26.524,
+   "text": "No more fake dates. Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
