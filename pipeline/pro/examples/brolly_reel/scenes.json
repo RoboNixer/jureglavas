@@ -1,0 +1,442 @@
+{
+ "theme": "led",
+ "cover": {
+  "k": "IT RAINS ALL WEEK",
+  "h": "Umbrella at home?<br><em>So: a pizza box.</em>",
+  "size": 88,
+  "y": 250,
+  "t": 2000.6,
+  "board": 1
+ },
+ "caps": {
+  "h1": "It rains *all week.*\nUmbrella? *At home.*",
+  "h2": "Monday:\na *pizza box.*",
+  "h3": "Tuesday: a *lampshade.*\nWednesday: a *colander.*",
+  "h4": "Thursday: the *dog's bed.*\nDog included.",
+  "m2": "07:30. *Ping.*\nYou grab it.",
+  "r1": "Same bus stop.\n*Dry socks.*",
+  "cta": "Stay dry.\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "busstop",
+   "capY": 1462,
+   "cy": 960,
+   "k": "IT RAINS ALL WEEK",
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "l": [
+     [
+      0,
+      "wow"
+     ]
+    ]
+   },
+   "hats": [
+    [
+     -1,
+     "pizza"
+    ]
+   ],
+   "time": "MON · 07:52",
+   "ang": [
+    -4,
+    2,
+    3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     470,
+     860,
+     1.42
+    ],
+    [
+     1.6,
+     460,
+     900,
+     1.2
+    ],
+    [
+     3.835,
+     500,
+     960,
+     1.04
+    ]
+   ]
+  },
+  {
+   "t0": 3.835,
+   "kind": "busstop",
+   "capY": 1462,
+   "cy": 960,
+   "k": "IT RAINS ALL WEEK",
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      0.6,
+      "dead"
+     ]
+    ],
+    "l": [
+     [
+      0,
+      "wow"
+     ]
+    ]
+   },
+   "hats": [
+    [
+     -1,
+     "pizza"
+    ]
+   ],
+   "time": "MON · 07:52",
+   "cars": [
+    0.35
+   ],
+   "ang": [
+    5,
+    1,
+    -3,
+    1
+   ],
+   "stampOut": 99,
+   "focus": [
+    [
+     0,
+     540,
+     980,
+     0.98
+    ],
+    [
+     3.021,
+     500,
+     920,
+     1.12
+    ]
+   ]
+  },
+  {
+   "t0": 6.856,
+   "kind": "busstop",
+   "capY": 1462,
+   "cy": 960,
+   "k": "IT RAINS ALL WEEK",
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "l": [
+     [
+      0,
+      "wow"
+     ]
+    ]
+   },
+   "hats": [
+    [
+     -1,
+     "lamp"
+    ]
+   ],
+   "time": "TUE · 07:52",
+   "ang": [
+    -5,
+    0,
+    -1,
+    2
+   ],
+   "focus": [
+    [
+     0,
+     420,
+     820,
+     1.38
+    ],
+    [
+     1.4499999999999993,
+     440,
+     860,
+     1.26
+    ]
+   ]
+  },
+  {
+   "t0": 8.306,
+   "kind": "busstop",
+   "capY": 1462,
+   "cy": 960,
+   "k": "IT RAINS ALL WEEK",
+   "mood": {
+    "y": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "l": [
+     [
+      0,
+      "wow"
+     ]
+    ]
+   },
+   "hats": [
+    [
+     -1,
+     "colander"
+    ]
+   ],
+   "time": "WED · 07:52",
+   "ang": [
+    3,
+    2,
+    6,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     450,
+     840,
+     1.55
+    ],
+    [
+     1.8180000000000014,
+     450,
+     860,
+     1.42
+    ]
+   ]
+  },
+  {
+   "t0": 10.124,
+   "kind": "busstop",
+   "capY": 1462,
+   "cy": 960,
+   "k": "IT RAINS ALL WEEK",
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "l": [
+     [
+      0,
+      "wow"
+     ]
+    ]
+   },
+   "hats": [
+    [
+     -1,
+     "dog"
+    ]
+   ],
+   "time": "THU · 07:52",
+   "ang": [
+    -3,
+    1,
+    3,
+    1
+   ],
+   "cars": [
+    1.6
+   ],
+   "focus": [
+    [
+     0,
+     470,
+     880,
+     1.3
+    ],
+    [
+     2.916999999999998,
+     520,
+     960,
+     1.0
+    ]
+   ]
+  },
+  {
+   "t0": 13.040999999999999,
+   "kind": "chat",
+   "cap": 0,
+   "suds": 1,
+   "clock": "21:40",
+   "day": "SUNDAY NIGHT · 21:40",
+   "ang": [
+    -14,
+    8,
+    -5,
+    5
+   ],
+   "head": {
+    "k": "ONE SENTENCE",
+    "h": "No alarm menus. Just say it.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every weekday at 7:30, remind me: take the umbrella ☔",
+     "at": 0.45,
+     "tm": "21:40"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Mon–Fri · 07:30<br>☔ Take the umbrella",
+     "at": 2.2,
+     "tm": "21:40"
+    }
+   ]
+  },
+  {
+   "t0": 18.168,
+   "kind": "lock",
+   "date": "Monday, 28 December",
+   "time": "07:30",
+   "gap": 1.3,
+   "capY": 1462,
+   "items": [
+    [
+     "☔",
+     "#25d366",
+     "WhatsApp · Memopai",
+     "Take the umbrella ☔",
+     "07:30"
+    ]
+   ],
+   "tag": "07:31 · UMBRELLA ✓",
+   "tagAt": 1.6,
+   "tagCol": "#0f8f80",
+   "tagY": 1345,
+   "tagX": 230
+  },
+  {
+   "t0": 21.043,
+   "kind": "busstop",
+   "capY": 1462,
+   "cy": 960,
+   "k": "NEXT MONDAY",
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "l": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      1.2,
+      "cheese"
+     ]
+    ]
+   },
+   "ok": 1,
+   "hats": [
+    [
+     -1,
+     "brolly"
+    ]
+   ],
+   "time": "07:52 · DRY ✓",
+   "cars": [
+    0.9
+   ],
+   "stampOut": 2.2,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     470,
+     900,
+     1.25
+    ],
+    [
+     2.809000000000001,
+     520,
+     960,
+     1.0
+    ]
+   ]
+  },
+  {
+   "t0": 23.852,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The dog's still sulking. 🐶",
+   "psAt": 1.4
+  },
+  {
+   "kind": "busstop",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "l": [
+     [
+      0,
+      "wow"
+     ]
+    ]
+   },
+   "hats": [
+    [
+     -1,
+     "pizza"
+    ]
+   ],
+   "time": null,
+   "ang": [
+    -4,
+    2,
+    3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     470,
+     900,
+     1.12
+    ]
+   ],
+   "t0": 2000
+  }
+ ]
+}
