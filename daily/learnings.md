@@ -17,6 +17,13 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-22 07:15 (08:00 REMINDER OF THE DAY run)
+Buffer, 100 newest posts due 19-22 Dec (python, 0 errors). IG: ironing-board skis 827 / 11.3 s, Santa's cookies 429 / 9.6 s, karaoke 300 / 10.7 s, cat alarm 268 / 8.7 s, chairs 267 / 9.4 s, frost 209 / 10.3 s, mince pies 201 / 8.3 s, walnut 177 / 7.7 s, Gran's oven 166 / 8.7 s, phone storage (08:00) 159 / 11.0 s, NASA 156 / 7.6 s, hamster 145 / 9.6 s, half-day 142 / 10.4 s, Secret Santa 141 / 8.2 s, cake saw 137 / 8.6 s, headlight (last 08:00) 127 / 6.5 s, gift cards 124 / 9.1 s, juggling 121 / 5.1 s, penguin 119 / 7.8 s, firework (WHAT IS) 19 / 5.5 s at 19 h. Yesterday 14:00-22:00 IG reels still null (lag). TikTok 21 Dec: penguin 334, biker Grandad 319, sprout 289, 10K 259, slide 30.
+Series vs series: 08:00 is stuck at 120-160 views for five days whatever the premise (cards 147, flamingo, storage 159, headlight 127); the only 08:00-time reel near 200 was the mince pies post at 12:00. The account's top hold (skis 11.3 s) = YOU in public, moving at the lens, the wrong kit.
+Experiment result (12-21 08:00 headlight, 26 s, night hill): 127 / 6.5 s at 24 h = FAIL on both bars (bar was 11 s / 300). A dark night first frame + a 26 s length lost people at 6 s.
+Test now (08:00): (1) the shortest PRO 08:00 so far, about 20 s with five lines (bar: avg watch >= 9 s = 45%+ retention); (2) daylight first frame in a bright candy palette (pink sky, cobalt doors) after five dark/teal openers; (3) the skis pattern with a KID as the moving hero: the bike comes AT the lens with the pedals on the handlebars. Bar: IG >= 200 views or avg watch >= 9 s at 24 h.
+Date check: 22 Dec 2026 = Tuesday, 24 = Thursday, 25 = Friday.
+
 ### Update 2026-12-21 21:05 (22:00 REMINDER FOR TOMORROW run)
 Buffer, newest 100 posts due since Dec 18 (python, 0 errors). IG: ironing-board skis 827 / 11.3 s, Santa's cookies 429 / 9.6 s, karaoke 300 / 10.7 s, cat alarm 268 / 8.7 s, chairs 267 / 9.4 s, films 228 / 10.3 s, frost 209 / 10.3 s, mince pies 201 / 8.3 s, walnut 177 / 7.7 s, Gran's oven 166 / 8.7 s (12 h), phone storage 159 / 11.0 s, half-day 142 / 10.4 s, cake saw (12-19 22:00) 137 / 8.6 s, headlight 127 / 6.5 s, juggling (last 22:00) 121 / 5.1 s, penguin 119 / 7.8 s. TikTok: hamster 463 / 7.0 s, skis 454 / 7.3 s, NASA 297 / 3.0 s; today's TikToks still 0.
 Series vs series: 22:00 stays the weakest evening slot (crackers 108, cake 137, juggling 121) against STORY 2 (300-429) and CHAT STORY (145-827). All three 22:00 reels were indoors around a table or in a hallway; the slot winners elsewhere have YOU outside, moving, in front of other people.
