@@ -17,6 +17,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-22 15:10 (16:00 CHAT STORY run)
+Buffer, posts created since 19 Dec 14:00 UTC (python, 100 posts, 96 sent, 4 scheduled, 0 errors). IG: skis 859 / 11.3 s, Santa's cookies 439 / 9.7 s, sprout 403 / 10.1 s, cat alarm 339, karaoke 300 / 10.7 s, bike (08:00 today) 231 / 9.1 s, NASA 210, mince pies 201, Gran's oven 192, walnut 177, biker Grandad (last 16:00) 168 / 10.6 s, Grandad camera 159 / 11.0 s, 10K 158, window Gran 148, half-day split 142. TikTok: skis 877, penguin 334, biker 319, NASA 301, sprout 289, 10K 259; today's TikToks still 0 (lag).
+Series vs series: CHAT STORY swings hardest (skis 859 vs biker 168): both had YOU in wrong kit, but skis showed it in frame 1 at full size and the family photo was the punchline; biker opened on Grandad, not YOU. HALF-HALF sprout (403) keeps climbing. Today's 08:00 bike (231 at 8 h) is the best 08:00 in a week.
+Experiment result: 12-21 16:00 biker Grandad = IG 168 / 10.6 s, TikTok 319 = FAIL on views (bar 250), PASS on hold.
+Test now (16:00): (1) a ONE-TO-ONE PARTNER thread (light WhatsApp, not the family group: first partner thread in PRO), (2) an ANIMAL sight gag on YOU in frame 1 (a goat standing on your back in downward dog while another bite goes out of the Christmas tree), (3) the most universal forget of all: a trial you didn't cancel. Bar: IG >= 250 views or avg watch >= 10.5 s at 24 h; TikTok >= 350.
+
 ### Update 2026-12-22 13:05 (14:00 HALF-HALF run)
 Buffer, posts created since 19 Dec 12:00 UTC (python, 100 posts, 92 sent, 8 scheduled, 0 errors). IG: skis 859 / 11.3 s, Santa's cookies 439 / 9.7 s, sprout one-figure split (last 14:00) 377 / 10.2 s, cat alarm 339, karaoke 300 / 10.7 s, NASA 209 / 6.0 s, frost 209, mince pies 201, Gran's oven 192, walnut 177, bike (08:00) 169 / 8.2 s, biker 166 / 10.4 s, 10K 143, half-day split 142 / 10.4 s, window Gran 140 / 9.9 s, headlight 128, penguin 123, firework 120, slide 118 / 5.8 s, donkey 111 / 6.5 s. TikTok: skis 877, penguin 334, biker 319, NASA 301, sprout 289, 10K 259; today's 09:00/11:00 TikToks still 0 (lag). Facebook metrics null for every reel in this window (not reported).
 Series vs series: HALF-HALF is now the #3 series of the window thanks to the sprout (377) and beats every FUN FACT / LIFE / 22:00 reel; the lock-screen split (142) stays the weakest split type. Evening 19-22 h reels of 21 Dec all landed 111-140 (posting-hour effect holds).
