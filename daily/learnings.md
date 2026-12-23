@@ -17,6 +17,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-23 13:05 (14:00 HALF-HALF run)
+Buffer, 100 posts created since 20 Dec 12:00 UTC (python): 0 errors, 92 sent, 8 scheduled. IG: Feb-30 FF2 1,194 / 13.1 s / 3 shares (#1), cookies 439, costume split (12-21 14:00) 411 / 10.2, cinema 346 / 11.0, cat alarm 339, bike 238, radish (today 10:00) 216 / 7.4 at ~4 h. TikTok: biker 372, penguin 372, swim 355, costume 305; every TikTok since 22 Dec 13:00 is still 1-31 views (Buffer lag or TikTok reach drop: 4 runs in a row now, flag to owner if it persists tomorrow).
+Series vs series: HALF-HALF swung from costume 411 (YOU in an absurd outfit, face big, one-figure split) to trolley 110 / 6.0 s (wide side-on hill, small figures). Same lesson as STORY: a big face + one absurd object in frame 1 wins; wide sets lose.
+Experiment result (12-22 14:00 trolley, same-hill U/D split + turkey slapstick): IG 110 / 6.0 s, TikTok 2 at ~23 h = FAIL (bar 300 / 10.5 s).
+Test now (14:00): the ABSURD-SUBSTITUTE GIFT (skis/radish/Feb-30 pattern) inside the series' official LOCK-SCREEN split (`split` + `art`): frame 1 = you hand Gran the SPARE TYRE with a bow at her front door, faces big, lock screens on top; first 'PRESENTS LEFT AT HOME' premise (0 hits) and it is actionable tonight (Christmas Eve drive tomorrow). Bar: IG >= 250 views or avg >= 10 s at 24 h; TikTok >= 300.
+
 ### Update 2026-12-23 12:05 (13:00 WHAT IS MEMOPAI run)
 Buffer, 100 posts created since 20 Dec 11:00 UTC (python): 0 errors, 94 sent, 2 sending, 4 scheduled. IG: Feb-30 FF2 1,192 / 13.1 s / 3 shares (still #1 at ~19 h), costume 411 / 10.2, cookies 439 / 9.7, cat alarm 339, cinema 311 / 10.9, bike 238 / 8.8, NASA 210, Grandad station 174 / 10.4, pudding 157, crop top (last 13:00) 140 / 9.9, goat 132, umbrella 127, lights 126, stockings 123 / 7.3, train 119, trolley 110 / 6.0. TikTok: skis 877, penguin 372, biker 372, swim 355, costume 305, NASA 301; every TikTok since 22 Dec 13:00 still 0-31 (lag or reach drop: watch it).
 Series vs series: WHAT IS (13:00) 177 / 120 / 140 the last 3 days, below FUN FACT 2 and STORY 2. The one reel with shares (Feb 30) = YOU tells an absurd excuse to a loved one's face.
