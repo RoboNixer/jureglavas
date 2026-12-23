@@ -1,0 +1,47 @@
+{
+ "total": 26.54,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.096,
+   "text": "Forget the stockings... and on Christmas morning, Santa uses your wellies.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.546,
+   "t1": 8.733,
+   "text": "It's the twenty-third. Shops close early tomorrow. And you keep saying: later.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.183,
+   "t1": 12.963,
+   "text": "So text Memopai, a reminder friend in WhatsApp: today at five.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 13.563,
+   "t1": 16.072,
+   "text": "Five o'clock, it pings. You go and buy them.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 16.672,
+   "t1": 21.11,
+   "text": "Christmas morning. Real stockings. Your wellies? The dog moved in.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 21.81,
+   "t1": 24.942,
+   "text": "Got a Christmas job left? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
