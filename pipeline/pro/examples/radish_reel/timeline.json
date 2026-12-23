@@ -1,0 +1,54 @@
+{
+ "total": 28.51,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 2.999,
+   "text": "Forget Gran's present... and she's getting a radish.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.449,
+   "t1": 7.967,
+   "text": "In Mexico, carving radishes is a real Christmas thing. Gran wanted slippers.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.417,
+   "t1": 11.218,
+   "text": "And you keep saying, tomorrow. Tomorrow's Christmas Eve.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 11.668,
+   "t1": 15.242,
+   "text": "So text Memopai in WhatsApp, right now: today at one, remind me.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.842,
+   "t1": 18.819,
+   "text": "One o'clock, it pings. You go. You buy the slippers.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.319,
+   "t1": 23.491,
+   "text": "Christmas morning. Warm feet... and the radish? It got a crown.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 24.091,
+   "t1": 26.914,
+   "text": "Got a present to buy? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
