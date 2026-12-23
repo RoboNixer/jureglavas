@@ -17,6 +17,11 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-23 18:15 (19:00 LIFE run)
+Buffer, 100 posts since 20 Dec 17:00 Zagreb (python): 0 errors, 98 sent, 2 scheduled. IG top: Feb-30 FF2 1,194 / 13.1 s / 3 shares, costume-sprout 411 / 10.2, cinema 346 / 11.0, bike 238, radish 216 / 7.4. LIFE vs LIFE: umbrella 127 / 7.6 s, window door 156 / 9.5 s = the LIFE series sits at the bottom of the board (~130-160), well under STORY 2 / FF2 / HALF-HALF. Facebook reels all report 0 views in Buffer (metric not synced). TikTok still near 0 since 22 Dec (no TikTok on this slot).
+What it says: the two LIFE reels ran 27-28 s with a slow 4-day montage; the 411 winner (costume) = the absurd consequence lands ON YOU, in public, said as 'And you... are a sprout.' in line 1.
+Test now (19:00): SHORT LIFE + the 'And you... are X' line-1 pattern: the whole reel <= 21 s (vs 27-28 s), public embarrassment on YOU in frame 1 (spinning in your work suit in a neon spin class while the instructor stares). Bar: IG >= 250 views or avg >= 9 s at 24 h.
+
 ### Update 2026-12-23 17:15 (18:00 FUN FACT 2 run)
 Buffer, 100 posts since 20 Dec 17:00 Zagreb (python): 0 errors, 98 sent, 2 scheduled. IG: Feb-30 FF2 1,194 / 13.1 s / 3 shares (#1, still the only reel with shares), cookies 439 / 9.7, costume 411 / 10.2, cinema 346 / 11.0, bike 238, radish 216 / 7.4, electricity 192, Grandad station 174 / 10.4, 10K 167, pudding 163. Today's 08-16 reels still 0-low in Buffer (lag). TikTok: top 4 all from 21 Dec (biker 372, penguin 372, swim 355, costume 305); every TikTok since 22 Dec 13:00 is 0-31 views = 6th run in a row: TikTok reach/sync problem, flag to the owner.
 FF2 vs FF2 and vs other series: the 'absurd excuse said to a loved one's face + a true fact that backs the excuse' (Feb 30) beat every other series this week by ~3x on IG views and on hold (13.1 s). Fact-first (NASA 210 / 6.0 s) and fact-detour (radish 216 / 7.4 s) both lag.
