@@ -1,0 +1,72 @@
+{
+"cta": "Start on WhatsApp · €3.99/mo",
+"slides": [
+{
+"type": "viewfinder",
+"size": "feed",
+"tm": "19:52",
+"img": "file:///root/vid/dog_reel/prev_2000.9.jpg",
+"iy": -250,
+"k": "NEXT DOOR · WED 23 DEC",
+"h1": "Let the dog out for 10 minutes?<br><em>He’s in their photo now.</em>",
+"hs": 56,
+"mt": 120,
+"fx": 650,
+"fy": 610,
+"fw": 230,
+"fh": 270,
+"fl": "Not their dog 🐶"
+},
+{
+"type": "viewfinder",
+"size": "feed",
+"tm": "17:42",
+"img": "file:///root/vid/dog_reel/prev_2000.9.jpg",
+"iy": -250,
+"k": "CAN IT DO “IN 10 MINUTES”?",
+"h1": "Yes. <em>Just say it.</em>",
+"hs": 70,
+"mt": 120,
+"rows": [
+[
+"You text Memopai 💬",
+[
+"me",
+"In 10 minutes, remind me: let Biscuit in 🐶"
+]
+],
+[
+"It answers",
+[
+"mp",
+"Got it! ✅ Today · 17:52"
+]
+],
+[
+"17:52: ping. You open the door.",
+[
+"mp",
+"🔔 Let Biscuit in"
+]
+]
+]
+},
+{
+"type": "viewfinder",
+"size": "feed",
+"tm": "19:52",
+"img": "file:///root/vid/dog_reel/prev_3001.3.jpg",
+"iy": -250,
+"k": "SAME NIGHT · 19:52",
+"h1": "Their photo.<br><em>Your dog.</em>",
+"hs": 80,
+"mt": 120,
+"fx": 70,
+"fy": 630,
+"fw": 330,
+"fh": 420,
+"fl": "Dog: yours ✓",
+"cta1": 1
+}
+]
+}
