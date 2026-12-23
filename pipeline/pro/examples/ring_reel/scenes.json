@@ -1,0 +1,346 @@
+{
+ "theme": "party",
+ "cover": {
+  "k": "FORGOT THE RING",
+  "h": "So you proposed with<br><em>an onion ring.</em>",
+  "size": 92,
+  "y": 250,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "You propose...\nwith *an onion ring.*",
+  "h2": "The jeweller texted *Monday.*\n“I'll pick it up *tomorrow.*”",
+  "h3": "She hasn't *blinked.*",
+  "m2": "9 o'clock. *Ping.*\nYou pick up the ring.",
+  "r1": "Same knee.\n*Real ring.*",
+  "cta": "Don't propose with a snack.\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "ringmkt",
+   "mode": "onion",
+   "cut": 0,
+   "capY": 1470,
+   "cy": 960,
+   "ang": [
+    -5,
+    2,
+    4,
+    0
+   ],
+   "k": "IF YOU FORGET THE RING",
+   "time": "THU 24 DEC · 20:00",
+   "stampOut": 1.4,
+   "extAt": 0.1,
+   "mood": {
+    "p": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      3.0,
+      "dead"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      3.6,
+      "sideL"
+     ],
+     [
+      4.4,
+      "nerv"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Is that... an onion ring? 🧅",
+     "at": 2.6,
+     "x": 150,
+     "y": 430,
+     "tail": "l",
+     "fs": 46
+    }
+   ],
+   "focus": [
+    [
+     0,
+     470,
+     880,
+     1.55
+    ],
+    [
+     1.5,
+     500,
+     900,
+     1.3
+    ],
+    [
+     3.2,
+     560,
+     960,
+     1.04
+    ],
+    [
+     5.836,
+     560,
+     980,
+     1.08
+    ]
+   ]
+  },
+  {
+   "t0": 5.836,
+   "kind": "lock",
+   "date": "Monday, 21 December",
+   "time": "11:20",
+   "gap": 1.2,
+   "capY": 1462,
+   "items": [
+    [
+     "💍",
+     "#c9a24a",
+     "Jeweller",
+     "Your ring is ready to collect 💍",
+     "11:20"
+    ],
+    [
+     "📝",
+     "#f2c14e",
+     "Notes",
+     "pick up ring tmrw",
+     "11:21"
+    ]
+   ],
+   "tag": "STILL AT THE JEWELLER'S",
+   "tagAt": 2.2,
+   "tagCol": "#c81d38",
+   "tagY": 1345,
+   "tagX": 200
+  },
+  {
+   "t0": 10.141,
+   "kind": "ringmkt",
+   "mode": "onion",
+   "capY": 1470,
+   "cy": 960,
+   "ang": [
+    4,
+    0,
+    -3,
+    0
+   ],
+   "extAt": -5,
+   "mood": {
+    "p": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     340,
+     880,
+     1.7
+    ],
+    [
+     1.8919999999999995,
+     360,
+     900,
+     1.55
+    ]
+   ]
+  },
+  {
+   "t0": 12.033,
+   "kind": "chat",
+   "cap": 0,
+   "clock": "21:40",
+   "day": "⏪ REWIND · TONIGHT · WED 23 DEC",
+   "ang": [
+    -14,
+    8,
+    -5,
+    5
+   ],
+   "head": {
+    "k": "NO ALARM MENUS",
+    "h": "Just say it.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "“Tomorrow at 9, remind me: pick up the ring 💍”",
+     "at": 0.5,
+     "tm": "21:40"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Thu 24 Dec · 09:00<br>💍 Pick up the ring",
+     "at": 2.6,
+     "tm": "21:40"
+    }
+   ]
+  },
+  {
+   "t0": 17.41,
+   "kind": "lock",
+   "date": "Thursday, 24 December",
+   "time": "09:00",
+   "gap": 1.2,
+   "capY": 1462,
+   "items": [
+    [
+     "💍",
+     "#25d366",
+     "WhatsApp · Memopai",
+     "Pick up the ring 💍",
+     "09:00"
+    ]
+   ],
+   "tag": "YOU PICKED IT UP ✓",
+   "tagAt": 1.5,
+   "tagCol": "#1f6b43",
+   "tagY": 1345,
+   "tagX": 230
+  },
+  {
+   "t0": 20.075,
+   "kind": "ringmkt",
+   "mode": "ok",
+   "capY": 1470,
+   "cy": 960,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "extAt": 0.1,
+   "k": "WITH Memopai",
+   "time": "THU 24 DEC ✓",
+   "stampOut": 1.4,
+   "mood": {
+    "p": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      0.9,
+      "cheese"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "YES! 😭",
+     "at": 1.0,
+     "x": 170,
+     "y": 470,
+     "tail": "l",
+     "fs": 56
+    }
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     860,
+     1.35
+    ],
+    [
+     3.3550000000000004,
+     540,
+     960,
+     1.02
+    ]
+   ]
+  },
+  {
+   "t0": 23.43,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. She still ate the onion ring. 🧅",
+   "psAt": 1.3
+  },
+  {
+   "kind": "ringmkt",
+   "mode": "onion",
+   "cut": 0,
+   "capY": 1470,
+   "cy": 960,
+   "ang": [
+    -5,
+    2,
+    4,
+    0
+   ],
+   "k": null,
+   "time": null,
+   "stampOut": 1.4,
+   "extAt": -5,
+   "mood": {
+    "p": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      3.0,
+      "dead"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      3.6,
+      "sideL"
+     ],
+     [
+      4.4,
+      "nerv"
+     ]
+    ]
+   },
+   "say": [],
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     1.08
+    ]
+   ],
+   "t0": 2000
+  }
+ ]
+}
