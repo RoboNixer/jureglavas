@@ -1,0 +1,54 @@
+{
+ "total": 25.64,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.347,
+   "text": "Monday is spin class. You forgot your gym bag... so you're spinning in your suit.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.647,
+   "t1": 7.656,
+   "text": "Everyone else? Shorts. You? A tie.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.906,
+   "t1": 11.743,
+   "text": "Next Monday: your Christmas jumper. Then... a dinosaur onesie.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.093,
+   "t1": 16.884,
+   "text": "So text Memopai, a reminder friend in WhatsApp: every Monday at seven, gym bag.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.284,
+   "t1": 19.671,
+   "text": "Seven o'clock, it pings. You grab the bag.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.971,
+   "t1": 22.046,
+   "text": "Same class. Actual shorts.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 22.546,
+   "t1": 24.039,
+   "text": "Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "theme": "neon",
+ "cover": {
+  "k": "MONDAY · SPIN CLASS",
+  "h": "Gym bag at home?<br><em>So: spin in your suit.</em>",
+  "size": 88,
+  "y": 250,
+  "t": 2000.6,
+  "board": 1
+ },
+ "caps": {
+  "h1": "Forgot your *gym bag?*\nSpin in your *suit.*",
+  "h2": "Everyone: *shorts.*\nYou: *a tie.*",
+  "h3": "Next Monday: *the jumper.*\nThen: *a dinosaur.*",
+  "m2": "07:00. *Ping.*\nYou grab the bag.",
+  "r1": "Same class.\n*Actual shorts.*",
+  "cta": "Text *Memopai*\non WhatsApp."
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "spin",
+   "capY": 1462,
+   "cy": 960,
+   "k": "MONDAY · SPIN CLASS",
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "i": [
+     [
+      0,
+      "sideL"
+     ]
+    ]
+   },
+   "fits": [
+    [
+     -1,
+     "suit"
+    ]
+   ],
+   "time": "08:05",
+   "ang": [
+    -5,
+    2,
+    3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     520,
+     800,
+     1.5
+    ],
+    [
+     1.5,
+     500,
+     900,
+     1.22
+    ],
+    [
+     4.397,
+     540,
+     960,
+     1.04
+    ]
+   ],
+   "say": [
+    {
+     "t": "Nice tie. 🙃",
+     "at": 1.7,
+     "x": 430,
+     "y": 560,
+     "tail": "r",
+     "fs": 54
+    }
+   ]
+  },
+  {
+   "t0": 4.397,
+   "kind": "spin",
+   "capY": 1462,
+   "cy": 960,
+   "k": "MONDAY · SPIN CLASS",
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      0.9,
+      "dead"
+     ]
+    ],
+    "i": [
+     [
+      0,
+      "sideL"
+     ]
+    ]
+   },
+   "fits": [
+    [
+     -1,
+     "suit"
+    ]
+   ],
+   "time": "08:05",
+   "ang": [
+    6,
+    1,
+    -3,
+    1
+   ],
+   "stampOut": 99,
+   "focus": [
+    [
+     0,
+     820,
+     560,
+     1.35
+    ],
+    [
+     1.0,
+     700,
+     760,
+     1.1
+    ],
+    [
+     3.3089999999999993,
+     520,
+     900,
+     1.15
+    ]
+   ],
+   "tag": "DRESS CODE ✗",
+   "tagAt": 0.6,
+   "tagY": 600,
+   "tagX": 150
+  },
+  {
+   "t0": 7.7059999999999995,
+   "kind": "spin",
+   "capY": 1462,
+   "cy": 960,
+   "k": "NEXT MONDAY",
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "i": [
+     [
+      0,
+      "wow"
+     ]
+    ]
+   },
+   "fits": [
+    [
+     -1,
+     "xmas"
+    ]
+   ],
+   "time": "08:05",
+   "ang": [
+    -4,
+    0,
+    -1,
+    2
+   ],
+   "focus": [
+    [
+     0,
+     500,
+     820,
+     1.42
+    ],
+    [
+     1.9000000000000004,
+     500,
+     860,
+     1.28
+    ]
+   ]
+  },
+  {
+   "t0": 9.606,
+   "kind": "spin",
+   "capY": 1462,
+   "cy": 960,
+   "k": "THE MONDAY AFTER",
+   "mood": {
+    "y": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "i": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      0.8,
+      "dead"
+     ]
+    ]
+   },
+   "fits": [
+    [
+     -1,
+     "dino"
+    ]
+   ],
+   "time": "08:05",
+   "ang": [
+    3,
+    2,
+    6,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     470,
+     780,
+     1.55
+    ],
+    [
+     2.1869999999999994,
+     520,
+     920,
+     1.1
+    ]
+   ]
+  },
+  {
+   "t0": 11.793,
+   "kind": "chat",
+   "cap": 0,
+   "clock": "21:40",
+   "day": "SUNDAY NIGHT · 21:40",
+   "ang": [
+    -14,
+    8,
+    -5,
+    5
+   ],
+   "head": {
+    "k": "SAY IT ONCE · EVERY MONDAY",
+    "h": "Just text it.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every Monday at 7, remind me: gym bag in the car 🎒",
+     "at": 0.45,
+     "tm": "21:40"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Every Monday · 07:00<br>🎒 Gym bag in the car",
+     "at": 2.2,
+     "tm": "21:40"
+    }
+   ]
+  },
+  {
+   "t0": 16.983999999999998,
+   "kind": "lock",
+   "date": "Monday, 4 January",
+   "time": "07:00",
+   "gap": 1.3,
+   "capY": 1462,
+   "items": [
+    [
+     "🎒",
+     "#25d366",
+     "WhatsApp · Memopai",
+     "Gym bag in the car 🎒",
+     "07:00"
+    ]
+   ],
+   "tag": "07:01 · BAG IN THE CAR ✓",
+   "tagAt": 1.6,
+   "tagCol": "#0f8f80",
+   "tagY": 1345,
+   "tagX": 200
+  },
+  {
+   "t0": 19.671,
+   "kind": "spin",
+   "capY": 1462,
+   "cy": 960,
+   "k": "NEXT MONDAY",
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "i": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "ok": 1,
+   "fits": [
+    [
+     -1,
+     "kit"
+    ]
+   ],
+   "time": "08:05 · RIGHT KIT ✓",
+   "stampOut": 2.0,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     500,
+     840,
+     1.3
+    ],
+    [
+     2.5749999999999993,
+     540,
+     960,
+     1.02
+    ]
+   ]
+  },
+  {
+   "t0": 22.246,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The suit's retired. 👔",
+   "psAt": 1.2
+  },
+  {
+   "kind": "spin",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "i": [
+     [
+      0,
+      "sideL"
+     ]
+    ]
+   },
+   "fits": [
+    [
+     -1,
+     "suit"
+    ]
+   ],
+   "time": null,
+   "ang": [
+    -5,
+    2,
+    3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     900,
+     1.12
+    ]
+   ],
+   "say": [],
+   "t0": 2000
+  },
+  {
+   "kind": "spin",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "i": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "t0": 3000,
+   "ok": 1,
+   "fits": [
+    [
+     -1,
+     "kit"
+    ]
+   ],
+   "time": null,
+   "focus": [
+    [
+     0,
+     540,
+     900,
+     1.12
+    ]
+   ]
+  }
+ ]
+}
