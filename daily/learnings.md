@@ -17,6 +17,13 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-23 07:10 (08:00 REMINDER OF THE DAY run)
+Buffer, 100 posts created since 20 Dec 06:00 UTC (python): 0 errors. IG: skis 859 / 11.3 s, Santa's cookies 439 / 9.7 s, costume day 403 / 10.1 s, cat alarm 339 / 8.9 s, bike 08:00 231 / 9.05 s, NASA 210, mince pies 201, Gran's oven 192, biker 168 / 10.6 s, 10K 158, window Gran 148, half-day 142 / 10.4 s, shortest-day 128, gift cards 124, penguin 123, firework 120, slide 118, roller-skate 114, donkey 111, lights 82 (24 h). TikTok: skis 877, penguin 372, biker 372, slide 355, costume 305, NASA 301, 10K 283, lights 281, skate 271. Yesterday 12:00-22:00 IG still null/0 (lag), FB null.
+Series vs series: 08:00 broke its 120-160 ceiling with the bike (231 / 9.05 s): daylight first frame + a kid moving AT the lens + 24 s. TikTok rewards motion openers (slide 355 on TT vs 118 on IG); IG rewards YOU in an absurd costume/kit with a clear deadline (skis, costume day, cookies).
+Experiment result (12-22 08:00 bike, 24.4 s, daylight, kid at the lens): IG 231 / 9.05 s = PASS (bar 200 or 9 s). Keep daylight + body at the lens + ~24 s for 08:00.
+Test now (08:00): the SUBSTITUTE pattern (skis: wrong object stands in for the forgotten one) WORN by the moving body: the kid clomps AT the lens in YOUR giant green wellies stuffed with presents (stockings forgotten), warm saffron morning room, 22-24 s. Bar: IG >= 250 views or avg watch >= 9.5 s at 24 h.
+Date check: 23 Dec 2026 = Wednesday, 24 = Thursday (Christmas Eve, shops close early), 25 = Friday.
+
 ### Update 2026-12-22 21:10 (22:00 REMINDER FOR TOMORROW run)
 Buffer, 100 posts created since 19 Dec 20:00 UTC (python): 0 errors. IG top: skis 859 / 11.3 s, Santa's cookies 439 / 9.7 s, sprout 403 / 10.1 s, cat alarm 339 / 8.9 s, bike 08:00 today 231 / 9.1 s, NASA 210 / 6.0 s. TikTok top: skis 877, penguin 334, biker 319, NASA 301, sprout 289. Today's 18:00-20:00 posts still show 0 (metrics lag). 22:00 slot vs the rest: donkey 111 / 6.5 s, set-up-your-week 121 / 5.1 s = the weakest slot again (Facebook 0 at 22:00 both nights); every 21:00 UTC reel sits at 110-200.
 Experiment result: 12-21 22:00 donkey = IG 111 / 6.5 s = FAIL (bar ~200); the substitute ('by donkey') was the car's tow, YOU were inside the car, not in the picture's centre.
