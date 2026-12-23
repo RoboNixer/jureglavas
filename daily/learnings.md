@@ -17,6 +17,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-23 21:10 (22:00 REMINDER FOR TOMORROW run)
+Buffer, 100 posts since 20 Dec 20:00 UTC (python): 0 errors, 100 sent. IG top unchanged: Feb-30 FF2 1,194 / 13.1 s / 3 shares, costume 411 / 10.2, cinema 346 / 11.0, bike 238 / 8.8, radish 216 / 7.4. Today's later reels still 0 in Buffer (lag). TikTok best still the 21 Dec batch (biker/penguin 372).
+Experiment result: 12-22 22:00 pudding (Grandad-led substitute, lights off) = IG 163 / 7.2 s = FAIL (bar 200 / 8 s), but best 22:00 reel this week (donkey 111 / 6.5, week setup 121 / 5.1). Confirms the risk noted: a loved one doing the absurd act < YOU doing it.
+22:00 slot vs others: still the weakest slot (110-165). The only 1,000+ reel (Feb-30) = YOU say an absurd EXCUSE to a loved one's face.
+Test now (22:00): the Feb-30 excuse skeleton in the 22:00 slot, YOU-led: 'You forgot to book Christmas Eve dinner. So you told her... it's a pop-up restaurant.' (petrol station forecourt, candle in a sausage roll, YOU in a bow tie as the waiter). First PETROL-STATION set, first restaurant-booking premise. Partner, not Gran (5 of today's reels starred Gran). Bar: IG >= 200 views or avg >= 9 s at 24 h.
+
 ### Update 2026-12-23 19:20 (20:00 STORY 2 run)
 Buffer, 100 posts since 20 Dec 18:00 UTC (python): 0 errors, 96 sent, 4 scheduled. IG top unchanged: Feb-30 FF2 1,194 / 13.1 s / 3 shares, costume 411 / 10.2, cinema STORY 2 346 / 11.0, bike 238, radish 216 / 7.4. Every reel posted today still shows 0 in Buffer (metric lag). TikTok: every post since 22 Dec 13:00 still 2-31 views (7th run in a row; reach/sync problem stays flagged).
 Series vs series: STORY 2 (cinema 346 / 11.0 s) is the 2nd-best series this week after FF2; both winners = an absurd substitute shown to a loved one's face. Today 5 of 9 reels starred Gran: switch the loved one.
