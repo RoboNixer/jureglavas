@@ -1,0 +1,61 @@
+{
+ "total": 30.02,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.131,
+   "text": "You forgot Gran's family photo. So on Christmas morning, she unwraps... an empty frame.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.481,
+   "t1": 10.907,
+   "text": "Your excuse? In 1911, the Mona Lisa went missing, and nobody noticed for a whole day.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 11.107,
+   "t1": 13.738,
+   "text": "Then people queued, just to stare at the empty wall.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 14.038,
+   "t1": 15.537,
+   "text": "Gran noticed in one second.",
+   "tag": "h4",
+   "voice": "her"
+  },
+  {
+   "t0": 15.937,
+   "t1": 20.012,
+   "text": "So rewind to today. Text Memopai in WhatsApp, like texting a friend.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 20.612,
+   "t1": 22.931,
+   "text": "Three o'clock, it pings. You print the photo.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 23.281,
+   "t1": 25.331,
+   "text": "Same frame. Everyone's in it.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 25.931,
+   "t1": 28.422,
+   "text": "Fill the frame. Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
