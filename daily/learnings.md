@@ -17,6 +17,11 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-23 19:20 (20:00 STORY 2 run)
+Buffer, 100 posts since 20 Dec 18:00 UTC (python): 0 errors, 96 sent, 4 scheduled. IG top unchanged: Feb-30 FF2 1,194 / 13.1 s / 3 shares, costume 411 / 10.2, cinema STORY 2 346 / 11.0, bike 238, radish 216 / 7.4. Every reel posted today still shows 0 in Buffer (metric lag). TikTok: every post since 22 Dec 13:00 still 2-31 views (7th run in a row; reach/sync problem stays flagged).
+Series vs series: STORY 2 (cinema 346 / 11.0 s) is the 2nd-best series this week after FF2; both winners = an absurd substitute shown to a loved one's face. Today 5 of 9 reels starred Gran: switch the loved one.
+Test now (20:00): the Feb-30 skeleton with a PARTNER instead of Gran + a sweet twist line ('...Yes. Obviously yes.'): Christmas Eve proposal, the ring is still at the jeweller's, so you kneel with an ONION RING. First voice-note feature today (every other reel today was typed). Bar: IG >= 300 views or avg >= 10 s at 24 h.
+
 ### Update 2026-12-23 18:15 (19:00 LIFE run)
 Buffer, 100 posts since 20 Dec 17:00 Zagreb (python): 0 errors, 98 sent, 2 scheduled. IG top: Feb-30 FF2 1,194 / 13.1 s / 3 shares, costume-sprout 411 / 10.2, cinema 346 / 11.0, bike 238, radish 216 / 7.4. LIFE vs LIFE: umbrella 127 / 7.6 s, window door 156 / 9.5 s = the LIFE series sits at the bottom of the board (~130-160), well under STORY 2 / FF2 / HALF-HALF. Facebook reels all report 0 views in Buffer (metric not synced). TikTok still near 0 since 22 Dec (no TikTok on this slot).
 What it says: the two LIFE reels ran 27-28 s with a slow 4-day montage; the 411 winner (costume) = the absurd consequence lands ON YOU, in public, said as 'And you... are a sprout.' in line 1.
