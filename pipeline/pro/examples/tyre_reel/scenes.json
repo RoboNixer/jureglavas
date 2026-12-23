@@ -1,0 +1,368 @@
+{
+ "theme": "motorway",
+ "cover": {
+  "k": "CHRISTMAS EVE · 16:10",
+  "h": "The presents are at home.<br><em>Gran gets the spare tyre.</em>",
+  "size": 72,
+  "y": 780,
+  "t": 0.3
+ },
+ "caps": {
+  "h1": "Presents? Still at home.\n*Gran gets the spare tyre.*",
+  "h2": "“I’ll put them in the car\n*in the morning.*”",
+  "m2": "07:00. *Ping.*\nYou load the boot. 🎁",
+  "r1": "Same door. Same Gran.\n*Boot: full.* 🎁",
+  "cta": ""
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "split",
+   "capY": 900,
+   "cut": 0,
+   "top": {
+    "time": "16:10",
+    "date": "Thursday 24 December",
+    "art": "GRPORCH(u,{x:470,gift:'tyre',full:0,my:'nerv',gm:'wow',km:'dead',car:'r'})",
+    "artF": [
+     520,
+     1000
+    ],
+    "artS": 0.9,
+    "af": "brightness(.78) saturate(.6)",
+    "tint": "rgba(70,100,170,.4)",
+    "labY": 272,
+    "dx": 200,
+    "sc": 0.6,
+    "items": [
+     [
+      "🎁",
+      "#e11d48",
+      "Sis",
+      "Presents at 6! Don't be late 🎁",
+      "16:08",
+      1.4
+     ],
+     [
+      "🗺️",
+      "#2563eb",
+      "Maps",
+      "Arrived at Gran's · 3 h 05 min",
+      "16:10",
+      0.5
+     ]
+    ]
+   },
+   "bot": {
+    "time": "16:10",
+    "date": "Thursday 24 December",
+    "art": "GRPORCH(u,{x:470,gift:'presents',full:1,my:'cheese',gm:'cheese',km:'cheese',car:'r'})",
+    "artF": [
+     520,
+     1000
+    ],
+    "artS": 0.9,
+    "dim": 0.9,
+    "labY": 360,
+    "py": 140,
+    "dx": 200,
+    "sc": 0.6,
+    "items": [
+     [
+      "🗺️",
+      "#2563eb",
+      "Maps",
+      "Arrived at Gran's · 3 h 05 min",
+      "16:10",
+      0.8
+     ],
+     [
+      "⏰",
+      "#16a34a",
+      "Memopai",
+      "🎁 Presents in the boot",
+      "07:00",
+      -1
+     ]
+    ]
+   },
+   "t1": 5.884
+  },
+  {
+   "t0": 5.884,
+   "kind": "split",
+   "capY": 1150,
+   "div0": 960,
+   "div1": 1260,
+   "divAt": 0.1,
+   "top": {
+    "time": "16:10",
+    "date": "Thursday 24 December",
+    "art": "GRPORCH(u,{x:470,gift:'tyre',full:0,my:'nerv',gm:'wow',km:'dead',car:'r'})",
+    "artF": [
+     520,
+     1000
+    ],
+    "artS": 0.9,
+    "af": "brightness(.78) saturate(.6)",
+    "tint": "rgba(70,100,170,.4)",
+    "labY": 272,
+    "dx": 200,
+    "sc": 0.6,
+    "ang": [
+     -8,
+     6,
+     4,
+     2
+    ],
+    "push": 200,
+    "py": 330,
+    "tag": "STILL IN THE HALLWAY 🏠",
+    "tagAt": 1.6,
+    "tagY": 760,
+    "tagX": 210,
+    "items": [
+     [
+      "🎁",
+      "#e11d48",
+      "Sis",
+      "Presents at 6! Don't be late 🎁",
+      "16:08",
+      -1
+     ],
+     [
+      "🗺️",
+      "#2563eb",
+      "Maps",
+      "Arrived at Gran's · 3 h 05 min",
+      "16:10",
+      -1
+     ]
+    ]
+   },
+   "bot": {
+    "time": "16:10",
+    "date": "Thursday 24 December",
+    "art": "GRPORCH(u,{x:470,gift:'presents',full:1,my:'cheese',gm:'cheese',km:'cheese',car:'r'})",
+    "artF": [
+     520,
+     1000
+    ],
+    "artS": 0.9,
+    "dim": 0.9,
+    "labY": 360,
+    "py": 140,
+    "dx": 200,
+    "sc": 0.6,
+    "items": [
+     [
+      "🗺️",
+      "#2563eb",
+      "Maps",
+      "Arrived at Gran's · 3 h 05 min",
+      "16:10",
+      -1
+     ],
+     [
+      "⏰",
+      "#16a34a",
+      "Memopai",
+      "🎁 Presents in the boot",
+      "07:00",
+      -1
+     ]
+    ],
+    "labAt": 99
+   },
+   "t1": 10.299
+  },
+  {
+   "t0": 10.299,
+   "kind": "chat",
+   "cap": 0,
+   "leak": 1,
+   "clock": "21:40",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "THIS TIME · WED 23 DEC, 21:40",
+    "h": "Just text it.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 7, remind me: presents in the boot 🎁",
+     "at": 1.2,
+     "tm": "21:40"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Thu 24 Dec · 07:00<br>🎁 Presents in the boot",
+     "at": 2.9,
+     "tm": "21:40"
+    }
+   ],
+   "t1": 15.367
+  },
+  {
+   "t0": 15.367,
+   "kind": "chat",
+   "cap": 0,
+   "cut": 0,
+   "clock": "07:00",
+   "ang": [
+    -10,
+    8,
+    -5,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.18,
+    1.26
+   ],
+   "dx": -40,
+   "dy": 120,
+   "z": 0,
+   "head": {
+    "k": "THU 24 DEC · 07:00",
+    "h": "Ping. You load it.",
+    "s": "the boot first, then the kids",
+    "at": 0.05
+   },
+   "notifAt": 0.5,
+   "notifY": 545,
+   "notif": [
+    "07:00",
+    "🎁 Presents in the boot"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 7, remind me: presents in the boot 🎁",
+     "at": -1,
+     "tm": "21:40"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Thu 24 Dec · 07:00<br>🎁 Presents in the boot",
+     "at": -1,
+     "tm": "21:40"
+    }
+   ],
+   "tag": "IN THE BOOT ✓",
+   "tagAt": 2.4,
+   "tagCol": "#12894a",
+   "tagY": 1180,
+   "tagX": 420,
+   "t1": 19.801
+  },
+  {
+   "t0": 19.801,
+   "kind": "split",
+   "capY": 1370,
+   "greyAt": 0.1,
+   "div0": 960,
+   "div1": 0,
+   "divAt": 0.7,
+   "divDur": 0.9,
+   "top": {
+    "time": "16:10",
+    "date": "Thursday 24 December",
+    "art": "GRPORCH(u,{x:470,gift:'tyre',full:0,my:'nerv',gm:'wow',km:'dead',car:'r'})",
+    "artF": [
+     520,
+     1000
+    ],
+    "artS": 0.9,
+    "af": "brightness(.78) saturate(.6)",
+    "tint": "rgba(70,100,170,.4)",
+    "labY": 272,
+    "dx": 200,
+    "sc": 0.6,
+    "items": [
+     [
+      "🎁",
+      "#e11d48",
+      "Sis",
+      "Presents at 6! Don't be late 🎁",
+      "16:08",
+      -1
+     ],
+     [
+      "🗺️",
+      "#2563eb",
+      "Maps",
+      "Arrived at Gran's · 3 h 05 min",
+      "16:10",
+      -1
+     ]
+    ]
+   },
+   "bot": {
+    "time": "16:10",
+    "date": "Thursday 24 December",
+    "art": "GRPORCH(u,{x:470,gift:'presents',full:1,my:'cheese',gm:'cheese',km:'cheese',car:'r'})",
+    "artF": [
+     520,
+     1000
+    ],
+    "artS": 0.9,
+    "dim": 0.9,
+    "labY": 360,
+    "py": 140,
+    "dx": 200,
+    "sc": 0.6,
+    "tag": "BOOT: FULL ✓",
+    "tagCol": "#16a34a",
+    "tagAt": 2.0,
+    "tagY": 420,
+    "tagX": 230,
+    "items": [
+     [
+      "💬",
+      "#22c55e",
+      "Gran ❤️",
+      "Come in, you're freezing! ☕",
+      "now",
+      0.6
+     ],
+     [
+      "🗺️",
+      "#2563eb",
+      "Maps",
+      "Arrived at Gran's · 3 h 05 min",
+      "16:10",
+      -1
+     ],
+     [
+      "⏰",
+      "#16a34a",
+      "Memopai",
+      "🎁 Presents in the boot",
+      "07:00",
+      -1
+     ]
+    ]
+   },
+   "t1": 24.591
+  },
+  {
+   "t0": 24.591,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The tyre stayed in the car. 🛞",
+   "psAt": 1.8,
+   "t1": 30.11
+  }
+ ]
+}

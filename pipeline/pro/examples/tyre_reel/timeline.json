@@ -1,0 +1,47 @@
+{
+ "total": 30.11,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.734,
+   "text": "You drove three hours to Gran's. The presents are still in your hallway. So Gran's getting... the spare tyre.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 6.184,
+   "t1": 10.149,
+   "text": "Last night you said: I'll put them in the car in the morning. Then the morning happened.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.599,
+   "t1": 15.267,
+   "text": "This time, text Memopai in WhatsApp, the way you'd text a friend. No alarm to set.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.667,
+   "t1": 19.551,
+   "text": "Christmas Eve, seven a.m. Ping. You load the boot, then the kids.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.101,
+   "t1": 23.891,
+   "text": "Same door. Same Gran. This time... the boot's full.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 24.891,
+   "t1": 28.508,
+   "text": "Driving to family tomorrow? Text Memopai tonight, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
