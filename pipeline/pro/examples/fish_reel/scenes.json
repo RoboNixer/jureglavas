@@ -1,0 +1,373 @@
+{
+ "theme": "placecard",
+ "cover": {
+  "k": "ONE JOB: THE FISH",
+  "h": "Mum got<br><em>fish fingers.</em>",
+  "size": 104,
+  "y": 430,
+  "t": 2000.55
+ },
+ "caps": {
+  "h1": "One job: the fish.\n*So... it’s fish fingers.*",
+  "h2": "You even made them\n*look like a fish.*",
+  "h3": "“I’ll get it *tomorrow.*”\nThe market shut at 2.",
+  "s3": "A real fish tonight.\n*And Mum’s smiling.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "fisheve",
+   "mode": "fing",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 960,
+   "k": "CHRISTMAS EVE · THE FISH",
+   "time": "19:30",
+   "stampOut": 2.4,
+   "pop": 0.25,
+   "mood": {
+    "m": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "That’s fish fingers, love. 🐟",
+     "at": 2.0,
+     "out": 5.104,
+     "x": 150,
+     "y": 650,
+     "tail": "l",
+     "fs": 46
+    }
+   ],
+   "ang": [
+    -4,
+    2,
+    3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1230,
+     1.6
+    ],
+    [
+     1.4,
+     530,
+     1100,
+     1.12
+    ],
+    [
+     2.6,
+     540,
+     1010,
+     0.97
+    ],
+    [
+     5.224,
+     540,
+     1015,
+     0.99
+    ]
+   ],
+   "t1": 5.224
+  },
+  {
+   "t0": 5.224,
+   "kind": "fisheve",
+   "mode": "fing",
+   "capY": 1462,
+   "cy": 900,
+   "ang": [
+    4,
+    1,
+    -3,
+    0
+   ],
+   "mood": {
+    "m": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     560,
+     1230,
+     2.0
+    ],
+    [
+     0.9,
+     540,
+     1200,
+     1.9
+    ],
+    [
+     1.947,
+     330,
+     1000,
+     2.05
+    ]
+   ],
+   "t1": 7.171
+  },
+  {
+   "t0": 7.171,
+   "kind": "lock",
+   "date": "Thursday, 24 December",
+   "time": "14:05",
+   "gap": 0.5,
+   "capY": 1462,
+   "items": [
+    [
+     "🐟",
+     "#1f6fb8",
+     "Fish market",
+     "Christmas Eve: closed from 2pm",
+     "now"
+    ],
+    [
+     "📝",
+     "#f0b429",
+     "Notes",
+     "get the fish tmrw!!",
+     "Mon"
+    ]
+   ],
+   "tag": "STILL NO FISH",
+   "tagAt": 1.6,
+   "tagCol": "#e8304a",
+   "tagY": 330,
+   "tagX": 300,
+   "t1": 11.055
+  },
+  {
+   "t0": 11.055,
+   "kind": "chat",
+   "ice": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "12:00",
+   "day": "TODAY",
+   "ang": [
+    14,
+    8,
+    4,
+    4
+   ],
+   "head": {
+    "k": "⏪ REWIND · TODAY 12:00",
+    "h": "<em>Just say it.</em>",
+    "s": "Memopai = your reminder chat in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "At 1, remind me: pick up the fish for Mum 🐟",
+     "at": 0.5,
+     "tm": "12:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Today · 13:00 🐟",
+     "at": 2.6,
+     "tm": "12:00"
+    }
+   ],
+   "t1": 17.257
+  },
+  {
+   "t0": 17.257,
+   "kind": "thread",
+   "cap": 0,
+   "dk": 1,
+   "atm": "frost",
+   "group": {
+    "name": "Memopai",
+    "sub": "reminder friend",
+    "av": "🔔"
+   },
+   "k": "TODAY · 13:00",
+   "time": "One word: <em>snooze.</em>",
+   "ang": [
+    7,
+    6,
+    -2,
+    2
+   ],
+   "roll": [
+    1.5,
+    0
+   ],
+   "msgs": [
+    {
+     "date": "Today",
+     "at": -1
+    },
+    {
+     "text": "🐟 Pick up the fish for Mum",
+     "at": 0.15,
+     "tm": "13:00",
+     "typ": 0
+    },
+    {
+     "me": 1,
+     "text": "snooze",
+     "at": 1.35,
+     "tm": "13:00"
+    },
+    {
+     "text": "⏰ Snoozed. Back at 13:10.",
+     "at": 2.1,
+     "tm": "13:00",
+     "typ": 0
+    },
+    {
+     "text": "🐟 Pick up the fish for Mum",
+     "at": 3.5,
+     "tm": "13:10",
+     "typ": 0
+    }
+   ],
+   "tag": "13:40 · FISH BOUGHT ✓",
+   "tagAt": 4.6,
+   "tagCol": "#1f8f5b",
+   "tagY": 1240,
+   "tagX": 190,
+   "t1": 23.399
+  },
+  {
+   "t0": 23.399,
+   "kind": "fisheve",
+   "mode": "ok",
+   "capY": 1462,
+   "cy": 960,
+   "k": "CHRISTMAS EVE · FISH ✓",
+   "time": "19:30",
+   "stampOut": 2.4,
+   "mood": {
+    "m": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Now THAT’S a fish! 🐟",
+     "at": 2.3,
+     "out": 4.193,
+     "x": 150,
+     "y": 650,
+     "tail": "l",
+     "fs": 46
+    }
+   ],
+   "ang": [
+    5,
+    1,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1240,
+     1.7
+    ],
+    [
+     1.4,
+     530,
+     1100,
+     1.12
+    ],
+    [
+     2.6,
+     540,
+     1010,
+     0.97
+    ],
+    [
+     4.292999999999999,
+     540,
+     1015,
+     0.99
+    ]
+   ],
+   "t1": 27.692
+  },
+  {
+   "t0": 27.692,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. You’re on fish duty again next year. 🐟",
+   "psAt": 1.5,
+   "t1": 33.04
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "fisheve",
+   "mode": "fing",
+   "cy": 960,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1060,
+     1.04
+    ]
+   ],
+   "mood": {
+    "m": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   }
+  }
+ ]
+}
