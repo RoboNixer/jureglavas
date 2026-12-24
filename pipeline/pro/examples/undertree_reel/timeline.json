@@ -1,0 +1,47 @@
+{
+ "total": 23.91,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.529,
+   "text": "If you forget the presents tonight... the only thing under the tree is you.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 3.929,
+   "t1": 7.687,
+   "text": "They're hidden in the wardrobe. You say: after the film. The film wins.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.087,
+   "t1": 11.618,
+   "text": "So text Memopai, your reminder in WhatsApp: tonight at eleven.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 12.118,
+   "t1": 14.129,
+   "text": "Eleven, it pings. You put them out.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 14.629,
+   "t1": 19.06,
+   "text": "Christmas morning. Presents under the tree. And you? Awake, with coffee.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 19.56,
+   "t1": 22.31,
+   "text": "Job for tonight? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
