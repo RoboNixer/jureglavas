@@ -1,0 +1,61 @@
+{
+ "total": 32.15,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.47,
+   "text": "Forget the reindeer carrots tonight... and you'll tell your kid: reindeer love cucumber.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.92,
+   "t1": 9.389,
+   "text": "Your excuse? Reindeer change in winter. Their eyes go gold... to blue.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.789,
+   "t1": 11.875,
+   "text": "Their eyes change. Their dinner doesn't.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.325,
+   "t1": 13.924,
+   "text": "And all day, you said: later.",
+   "tag": "h4",
+   "voice": "her"
+  },
+  {
+   "t0": 14.373,
+   "t1": 17.977,
+   "text": "So text Memopai: remind Lena at two. She's passing the shop.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.477,
+   "t1": 22.498,
+   "text": "Lena taps Accept, once. At two, her phone pings. She buys the carrots.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.998,
+   "t1": 26.919,
+   "text": "Tonight. Real carrots... and the cucumber? Your snack.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.519,
+   "t1": 30.549,
+   "text": "Someone passing the shop? Text Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
