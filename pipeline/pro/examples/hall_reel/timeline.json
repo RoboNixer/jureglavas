@@ -1,0 +1,68 @@
+{
+ "total": 28.06,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.648,
+   "text": "Your hall light died in October. So every night, you come home... by phone torch.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.948,
+   "t1": 6.602,
+   "text": "Tuesday? The fridge door.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 6.852,
+   "t1": 8.688,
+   "text": "Wednesday? Birthday candles.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 8.938,
+   "t1": 10.885,
+   "text": "Thursday, Dev's wearing the tree lights.",
+   "tag": "h4",
+   "voice": "her"
+  },
+  {
+   "t0": 11.235,
+   "t1": 14.478,
+   "text": "And you only remember the bulb here, in the dark, when the shop's shut.",
+   "tag": "p1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.778,
+   "t1": 19.628,
+   "text": "So tell Memopai, a reminder friend in WhatsApp: tomorrow at five thirty, buy a bulb.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 19.978,
+   "t1": 22.275,
+   "text": "Five thirty, it pings. You buy the bulb.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.625,
+   "t1": 24.468,
+   "text": "Click. It's a hallway again.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 24.968,
+   "t1": 26.461,
+   "text": "Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

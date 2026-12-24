@@ -1,0 +1,539 @@
+{
+ "theme": "switch",
+ "cover": {
+  "k": "MONDAY · 18:40",
+  "h": "Hall light dead<br>since October?<br><em>Phone torch it is.</em>",
+  "size": 84,
+  "y": 250,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "Dead since *October.*\nSo: *phone torch.*",
+  "h2": "Tuesday: *the fridge.*",
+  "h3": "Wednesday: *candles.*",
+  "h4": "Thursday: *Dev.*",
+  "p1": "You remember *here.*\nThe shop? *Shut.*",
+  "m2": "17:30. *Ping.*\nYou buy the bulb.",
+  "r1": "*Click.*\nA hallway again.",
+  "cta": "Text *Memopai*\non WhatsApp."
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "hallway",
+   "capY": 1462,
+   "cy": 960,
+   "light": "torch",
+   "k": "MONDAY · 18:40",
+   "time": "NO HALL LIGHT",
+   "walk": [
+    0.2,
+    3.6,
+    540,
+    1250,
+    0.6,
+    470,
+    1640,
+    1.05
+   ],
+   "ang": [
+    -5,
+    2,
+    3,
+    0
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      3.0,
+      "sideR"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     560,
+     1050,
+     1.3
+    ],
+    [
+     4.698,
+     520,
+     1040,
+     1.0
+    ]
+   ]
+  },
+  {
+   "t0": 4.698,
+   "kind": "hallway",
+   "capY": 1462,
+   "cy": 960,
+   "light": "fridge",
+   "k": "TUESDAY · 18:40",
+   "time": "FRIDGE LIGHT",
+   "walk": [
+    0,
+    1.9,
+    660,
+    1470,
+    0.8,
+    450,
+    1470,
+    0.8
+   ],
+   "ang": [
+    6,
+    1,
+    -3,
+    1
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     560,
+     960,
+     1.12
+    ],
+    [
+     1.9539999999999997,
+     480,
+     1000,
+     1.2
+    ]
+   ]
+  },
+  {
+   "t0": 6.652,
+   "kind": "hallway",
+   "capY": 1462,
+   "cy": 960,
+   "light": "cake",
+   "k": "WEDNESDAY · 18:40",
+   "time": "CANDLE LIGHT",
+   "walk": [
+    0,
+    2.2,
+    540,
+    1260,
+    0.62,
+    540,
+    1580,
+    0.96
+   ],
+   "ang": [
+    -3,
+    0,
+    2,
+    2
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      1.4,
+      "nerv"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     860,
+     1.35
+    ],
+    [
+     2.086000000000001,
+     540,
+     1000,
+     1.05
+    ]
+   ]
+  },
+  {
+   "t0": 8.738000000000001,
+   "kind": "hallway",
+   "capY": 1462,
+   "cy": 960,
+   "light": "tree",
+   "you": 0,
+   "dev": [
+    560,
+    1620,
+    1.0
+   ],
+   "k": "THURSDAY · 18:41",
+   "time": "DEV LIGHT",
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "mood": {
+    "d": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     560,
+     880,
+     1.42
+    ],
+    [
+     2.1969999999999974,
+     560,
+     1000,
+     1.1
+    ]
+   ],
+   "say": [
+    {
+     "t": "We live in a cave now. 😐",
+     "at": 0.9,
+     "x": 200,
+     "y": 560,
+     "tail": "r",
+     "fs": 50
+    }
+   ]
+  },
+  {
+   "t0": 10.934999999999999,
+   "kind": "hallway",
+   "capY": 1462,
+   "cy": 960,
+   "light": "torch",
+   "walk": [
+    -1,
+    1,
+    330,
+    1660,
+    1.05,
+    330,
+    1660,
+    1.05
+   ],
+   "flick": [
+    0.5,
+    1.1,
+    1.7,
+    2.3
+   ],
+   "k": "THURSDAY · 18:41",
+   "time": "SHOP: SHUT",
+   "ang": [
+    3,
+    1,
+    -2,
+    0
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "sideL"
+     ],
+     [
+      1.4,
+      "dead"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     470,
+     1000,
+     1.2
+    ],
+    [
+     3.543000000000001,
+     520,
+     1040,
+     1.05
+    ]
+   ],
+   "tag": "CLICK. NOTHING. 🔦",
+   "tagAt": 0.6,
+   "tagY": 520,
+   "tagX": 200
+  },
+  {
+   "t0": 14.478,
+   "kind": "chat",
+   "cap": 0,
+   "doormat": 1,
+   "clock": "18:41",
+   "day": "THURSDAY · 18:41",
+   "ang": [
+    -14,
+    8,
+    -5,
+    5
+   ],
+   "head": {
+    "k": "SAY IT ONCE · RIGHT THERE",
+    "h": "Just say it.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "Remind me tomorrow at 17:30: buy a light bulb 💡",
+     "at": 0.45,
+     "tm": "18:41"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Tomorrow · 17:30<br>💡 Buy a light bulb",
+     "at": 2.7,
+     "tm": "18:41"
+    }
+   ]
+  },
+  {
+   "t0": 19.678,
+   "kind": "lock",
+   "date": "Friday, 15 January",
+   "time": "17:30",
+   "gap": 1.3,
+   "capY": 1462,
+   "items": [
+    [
+     "💡",
+     "#25d366",
+     "WhatsApp · Memopai",
+     "Buy a light bulb 💡",
+     "17:30"
+    ]
+   ],
+   "tag": "17:42 · BULB BOUGHT ✓",
+   "tagAt": 1.4,
+   "tagCol": "#0f8f80",
+   "tagY": 1345,
+   "tagX": 200
+  },
+  {
+   "t0": 22.275,
+   "kind": "hallway",
+   "capY": 1462,
+   "cy": 960,
+   "light": "on",
+   "clickAt": 0.45,
+   "walk": [
+    -1,
+    1,
+    360,
+    1660,
+    1.0,
+    360,
+    1660,
+    1.0
+   ],
+   "dev": [
+    720,
+    1630,
+    0.95
+   ],
+   "k": "FRIDAY · 18:05",
+   "time": "LIGHT ✓",
+   "stampOut": 1.8,
+   "ang": [
+    4,
+    1,
+    -3,
+    0
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      0.5,
+      "cheese"
+     ]
+    ],
+    "d": [
+     [
+      0,
+      "dead"
+     ],
+     [
+      0.6,
+      "cheese"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     400,
+     1000,
+     1.3
+    ],
+    [
+     0.6,
+     520,
+     980,
+     1.1
+    ],
+    [
+     2.3930000000000007,
+     540,
+     960,
+     1.0
+    ]
+   ]
+  },
+  {
+   "t0": 24.668,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. Dev's keeping the lights. 🎄",
+   "psAt": 1.2
+  },
+  {
+   "kind": "hallway",
+   "capY": 1462,
+   "cy": 960,
+   "light": "torch",
+   "k": null,
+   "time": null,
+   "walk": [
+    -1,
+    1,
+    470,
+    1640,
+    1.05,
+    470,
+    1640,
+    1.05
+   ],
+   "ang": [
+    -5,
+    2,
+    3,
+    0
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "sideR"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     1000,
+     1.08
+    ]
+   ],
+   "t0": 2000
+  },
+  {
+   "kind": "hallway",
+   "capY": 1462,
+   "cy": 960,
+   "t0": 3000,
+   "light": "on",
+   "clickAt": -1,
+   "walk": [
+    -1,
+    1,
+    380,
+    1660,
+    1.0,
+    380,
+    1660,
+    1.0
+   ],
+   "dev": [
+    720,
+    1630,
+    0.95
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "d": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     1.05
+    ]
+   ]
+  },
+  {
+   "kind": "hallway",
+   "capY": 1462,
+   "cy": 960,
+   "t0": 4000,
+   "light": "tree",
+   "you": 0,
+   "dev": [
+    560,
+    1620,
+    1.0
+   ],
+   "mood": {
+    "d": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     560,
+     960,
+     1.15
+    ]
+   ]
+  }
+ ]
+}
