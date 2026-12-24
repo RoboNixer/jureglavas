@@ -1,0 +1,69 @@
+{
+ "cta": "Start on WhatsApp · €3.99/mo",
+ "slides": [
+  {
+   "type": "toybox",
+   "size": "feed",
+   "k": "CHRISTMAS MORNING · 08:10",
+   "h1": "Forgot the batteries?<br><em>You're the drone.</em>",
+   "hs": 64,
+   "img": "file:///root/vid/drone_reel/prev_2000.9.jpg",
+   "iy": -570,
+   "wt": 330,
+   "ih": 720,
+   "burst": "NOW WITH<br>REAL<br>JUMPING!",
+   "bt": 250,
+   "banner": "BATTERIES NOT INCLUDED"
+  },
+  {
+   "type": "toybox",
+   "size": "feed",
+   "k": "DO I NEED SPECIAL WORDS?",
+   "h1": "No. <em>Just say it.</em>",
+   "hs": 70,
+   "wt": 260,
+   "ih": 660,
+   "banner": "MEMOPAI · REMINDERS IN WHATSAPP",
+   "bcol": "#12894a",
+   "rows": [
+    [
+     "You send a voice note 🎙️",
+     [
+      "me",
+      "“Ugh, remind me at three: batteries for Mila's drone 🔋”"
+     ]
+    ],
+    [
+     "It answers",
+     [
+      "mp",
+      "Got it! ✅ Today · 15:00"
+     ]
+    ],
+    [
+     "15:00: ping. You buy them.",
+     [
+      "mp",
+      "🔔 Batteries for Mila's drone"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "toybox",
+   "size": "feed",
+   "k": "SAME GARDEN · FRI 25 DEC",
+   "h1": "The drone flies.<br><em>You don't.</em>",
+   "hs": 70,
+   "img": "file:///root/vid/drone_reel/prev_3000.6.jpg",
+   "iy": -470,
+   "wt": 330,
+   "ih": 640,
+   "burst": "RETIRED<br>DRONE:<br>YOU",
+   "bt": 250,
+   "banner": "BATTERIES INCLUDED ✓",
+   "bcol": "#12894a",
+   "cta1": 1
+  }
+ ]
+}
