@@ -1,0 +1,61 @@
+{
+ "total": 31.94,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.639,
+   "text": "Over a hundred million pounds in Premium Bond prizes is sitting unclaimed. Some since the fifties.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.989,
+   "t1": 9.146,
+   "text": "Two and a half million prizes. Won... and forgotten.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.446,
+   "t1": 12.875,
+   "text": "Tomorrow, you'll do the same. Gran's card has a fifty-pound cheque in it.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 13.075,
+   "t1": 16.089,
+   "text": "It goes on the fridge. By summer, the bank can refuse it.",
+   "tag": "h4",
+   "voice": "her"
+  },
+  {
+   "t0": 16.489,
+   "t1": 21.905,
+   "text": "So tomorrow, mid wrapping paper, send Memopai a voice note. Ten seconds, like texting a friend.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 22.405,
+   "t1": 24.775,
+   "text": "Tuesday at ten, it pings. You pay it in.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 25.125,
+   "t1": 27.356,
+   "text": "Gran's fifty. Actually paid in.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.956,
+   "t1": 30.344,
+   "text": "Got a cheque? Tell Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
