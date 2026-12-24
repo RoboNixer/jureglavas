@@ -1,0 +1,417 @@
+{
+ "theme": "inbox",
+ "cover": {
+  "k": "CHRISTMAS DAY · 09:00",
+  "h": "Lunch moved to 2.<br>You forgot to <em>tell Gran.</em>",
+  "size": 84,
+  "y": 250,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "Lunch moved to 2.\n*Gran's here at 9.*",
+  "m2": "They tap Accept *once.*\nChristmas Eve 18:00: *ping.*",
+  "r1": "Same door. Same Gran.\n*Trousers on.*",
+  "cta": "Got a message to pass on?\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "early",
+   "mode": "mask",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    -5,
+    2,
+    4,
+    0
+   ],
+   "k": "CHRISTMAS DAY",
+   "time": "FRI 25 DEC · 09:00",
+   "gIn": [
+    0.25,
+    0.9
+   ],
+   "mood": {
+    "g": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      1.9,
+      "dead"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "wow"
+     ],
+     [
+      1.6,
+      "nerv"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "I'm not early, am I? 🙂",
+     "at": 2.2,
+     "x": 330,
+     "y": 560,
+     "tail": "r",
+     "fs": 50
+    }
+   ],
+   "focus": [
+    [
+     0,
+     470,
+     930,
+     1.5
+    ],
+    [
+     1.3,
+     560,
+     1000,
+     1.15
+    ],
+    [
+     2.6,
+     580,
+     1080,
+     0.98
+    ],
+    [
+     4.2780000000000005,
+     580,
+     1080,
+     1.02
+    ]
+   ]
+  },
+  {
+   "t0": 4.2780000000000005,
+   "kind": "thread",
+   "cap": 0,
+   "atm": "snowdawn",
+   "snow": 1,
+   "group": {
+    "name": "Family 🎄",
+    "sub": "Mum, Dad, you",
+    "av": "🎄"
+   },
+   "k": "FAMILY CHAT",
+   "time": "Monday: <em>“On it.”</em>",
+   "ang": [
+    -8,
+    6,
+    3,
+    2
+   ],
+   "msgs": [
+    {
+     "date": "Monday 21 Dec",
+     "at": -1
+    },
+    {
+     "text": "Mum: Lunch moved to 2pm! 🎄 Gran's not in here. Can you tell her and Uncle Ivo? 🙏",
+     "at": -1,
+     "tm": "18:02"
+    },
+    {
+     "me": 1,
+     "text": "On it 👍",
+     "at": 0.4,
+     "typ": 0,
+     "tm": "18:03"
+    },
+    {
+     "text": "Mum: Thank you love ❤️",
+     "at": 1.0,
+     "typ": 0,
+     "tm": "18:03"
+    }
+   ]
+  },
+  {
+   "t0": 7.444,
+   "kind": "thread",
+   "cut": 0,
+   "cap": 0,
+   "atm": "snowdawn",
+   "snow": 1,
+   "group": {
+    "name": "Family 🎄",
+    "sub": "Mum, Dad, you",
+    "av": "🎄"
+   },
+   "k": "09:01",
+   "time": "Gran is <em>early.</em>",
+   "ang": [
+    3,
+    2,
+    -4,
+    1
+   ],
+   "zoomAt": 2.0,
+   "zoomK": 0.03,
+   "msgs": [
+    {
+     "date": "Monday 21 Dec",
+     "at": -1
+    },
+    {
+     "text": "Mum: Lunch moved to 2pm! 🎄 Gran's not in here. Can you tell her and Uncle Ivo? 🙏",
+     "at": -1,
+     "tm": "18:02"
+    },
+    {
+     "me": 1,
+     "text": "On it 👍",
+     "at": -1,
+     "typ": 0,
+     "tm": "18:03"
+    },
+    {
+     "text": "Mum: Thank you love ❤️",
+     "at": -1,
+     "typ": 0,
+     "tm": "18:03"
+    },
+    {
+     "date": "Christmas Day",
+     "at": 0.1
+    },
+    {
+     "me": 1,
+     "img": {
+      "kind": "early"
+     },
+     "text": "Gran's here 😬",
+     "at": 0.3,
+     "typ": 0,
+     "tm": "09:01"
+    },
+    {
+     "text": "Mum: It's 9 AM. 😐",
+     "at": 1.3,
+     "typ": 0,
+     "tm": "09:01"
+    },
+    {
+     "text": "Dad: I'll put the kettle on ☕",
+     "at": 2.1,
+     "typ": 0,
+     "tm": "09:02",
+     "rx": "😂 3",
+     "rxAt": 2.6
+    }
+   ]
+  },
+  {
+   "t0": 11.722,
+   "kind": "chat",
+   "cap": 0,
+   "clock": "18:03",
+   "day": "⏪ REWIND · MON 21 DEC",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "REMIND OTHER PEOPLE",
+    "h": "Pass it on once.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Christmas Eve at 6pm, remind Gran and Uncle Ivo: lunch is at 2 tomorrow, at ours 🎄",
+     "at": 0.5,
+     "tm": "18:03"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Thu 24 Dec · 18:00<br>👵 Gran + Uncle Ivo",
+     "at": 2.8,
+     "tm": "18:03"
+    }
+   ]
+  },
+  {
+   "t0": 17.785,
+   "kind": "thread",
+   "cap": 0,
+   "dk": 1,
+   "atm": "snowdawn",
+   "group": {
+    "name": "Memopai",
+    "sub": "Gran's phone",
+    "av": "🤖"
+   },
+   "k": "GRAN'S PHONE",
+   "time": "One tap. <em>No app.</em>",
+   "ang": [
+    6,
+    4,
+    -3,
+    2
+   ],
+   "msgs": [
+    {
+     "at": -1,
+     "acc": {
+      "title": "Memopai",
+      "sub": "reminder request from you",
+      "text": "You'll get a reminder on Christmas Eve at 18:00:",
+      "rem": "Lunch is at 2 tomorrow, at ours 🎄",
+      "btn": "Accept",
+      "done": "✓ Accepted",
+      "tapAt": 1.0
+     },
+     "tm": "18:05"
+    }
+   ]
+  },
+  {
+   "t0": 19.985,
+   "kind": "lock",
+   "date": "Thursday, 24 December",
+   "time": "18:00",
+   "gap": 1.5,
+   "capY": 1462,
+   "items": [
+    [
+     "🎄",
+     "#25d366",
+     "WhatsApp · Memopai",
+     "Lunch is at 2 tomorrow 🎄",
+     "18:00"
+    ]
+   ],
+   "tag": "GRAN + IVO ✓",
+   "tagAt": 1.0,
+   "tagCol": "#0f8f80",
+   "tagY": 1345,
+   "tagX": 230
+  },
+  {
+   "t0": 21.703,
+   "kind": "early",
+   "mode": "ok",
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "k": "WITH Memopai",
+   "time": "FRI 25 DEC · 14:00 ✓",
+   "stampOut": 1.8,
+   "gIn": [
+    0.1,
+    0.8
+   ],
+   "mood": {
+    "g": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      1.6,
+      "sideR"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Right on time, love. 😌",
+     "at": 1.4,
+     "x": 330,
+     "y": 560,
+     "tail": "r",
+     "fs": 50
+    }
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     1040,
+     1.18
+    ],
+    [
+     4.670999999999999,
+     580,
+     1080,
+     1.0
+    ]
+   ]
+  },
+  {
+   "t0": 26.374,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. Uncle Ivo still came at one. 🙃",
+   "psAt": 1.6
+  },
+  {
+   "kind": "early",
+   "mode": "mask",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    -5,
+    2,
+    4,
+    0
+   ],
+   "k": null,
+   "time": null,
+   "gIn": [
+    -9,
+    0.1
+   ],
+   "mood": {
+    "g": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "say": [],
+   "focus": [
+    [
+     0,
+     580,
+     1080,
+     1.05
+    ]
+   ],
+   "t0": 2000
+  }
+ ]
+}

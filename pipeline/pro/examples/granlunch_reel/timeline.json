@@ -1,0 +1,54 @@
+{
+ "total": 31.34,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.228,
+   "text": "You were meant to tell Gran lunch moved to two. So at nine... she's at your door.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.578,
+   "t1": 7.394,
+   "text": "Monday, Mum asked you to tell her. You said: on it.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.694,
+   "t1": 11.522,
+   "text": "Then Christmas got busy. Face mask on. Gran's here with the trifle.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.072,
+   "t1": 17.585,
+   "text": "Rewind. The second Mum asks, text Memopai: remind Gran and Uncle Ivo the night before.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.085,
+   "t1": 21.603,
+   "text": "They tap Accept once. Christmas Eve at six, it pings their phones.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.003,
+   "t1": 25.774,
+   "text": "Two o'clock. Same door. Same Gran. Trousers on.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.674,
+   "t1": 29.738,
+   "text": "Got a message to pass on? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
