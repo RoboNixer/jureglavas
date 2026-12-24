@@ -17,6 +17,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
 
+### Update 2026-12-24 07:10 (08:00 REMINDER OF THE DAY run)
+Buffer, 100 posts created since 21 Dec 06:00 UTC (python): 100 sent, 0 errors. IG top: Feb-30 FF2 1,194 / 13.1 s / 3 shares, costume 411 / 10.2, cinema 346 / 11.0, bike 08:00 238 / 8.8, radish 216 / 7.4, bill 192, Grandad station 174 / 10.4. Every reel after 23 Dec 11:00 still null/0 (lag). TikTok best still the 21 Dec batch (biker/penguin 372, slide 355).
+Experiment result (12-23 08:00 wellies, kid clomps at the lens in Dad's wellies, 26.6 s): IG 124 / 7.4 s = FAIL (bar 250 / 9.5). The kid-led absurd act again lost to the YOU-led ones (bike 238 had YOU's build gone wrong; Feb-30 / costume / cinema all = YOU in the absurd spot).
+Series vs series: FF2 (Feb-30) and STORY 2 (cinema) lead; 08:00 sits at 124-238; 22:00 the weakest. Winners share: YOU are the absurd picture, a loved one's deadpan line, a dated deadline.
+Test now (08:00): YOU ARE THE SUBSTITUTE + SHORTER. 'Forget the presents tonight... and the only thing under the tree is you.' (you fell asleep on the sofa, presents still in the wardrobe; kid at dawn: 'Santa brought... Mum? 😐'), 5 lines, target <= 22 s (vs 26.6). Bar: IG >= 230 views or avg >= 9 s at 24 h.
+
 ### Update 2026-12-23 21:10 (22:00 REMINDER FOR TOMORROW run)
 Buffer, 100 posts since 20 Dec 20:00 UTC (python): 0 errors, 100 sent. IG top unchanged: Feb-30 FF2 1,194 / 13.1 s / 3 shares, costume 411 / 10.2, cinema 346 / 11.0, bike 238 / 8.8, radish 216 / 7.4. Today's later reels still 0 in Buffer (lag). TikTok best still the 21 Dec batch (biker/penguin 372).
 Experiment result: 12-22 22:00 pudding (Grandad-led substitute, lights off) = IG 163 / 7.2 s = FAIL (bar 200 / 8 s), but best 22:00 reel this week (donkey 111 / 6.5, week setup 121 / 5.1). Confirms the risk noted: a loved one doing the absurd act < YOU doing it.
