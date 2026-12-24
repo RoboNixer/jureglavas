@@ -1,0 +1,54 @@
+{
+ "total": 34.4,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.491,
+   "text": "Christmas lunch. Nobody put the dishwasher on... so it's served on the toy tea set.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.941,
+   "t1": 8.439,
+   "text": "Grandad's having his gravy... from a teacup the size of a thimble.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.889,
+   "t1": 12.654,
+   "text": "Every night this week, you've said: I'll put it on before bed. Then bed won.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 13.104,
+   "t1": 19.907,
+   "text": "So rewind to tonight. Text Memopai, the reminder chat in WhatsApp: every night at half ten, remind me: dishwasher on.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 20.407,
+   "t1": 24.086,
+   "text": "Half ten, it pings. You press start on the dishwasher... and go to bed.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 24.586,
+   "t1": 28.99,
+   "text": "Christmas Day: real plates... and Grandad gets a proper gravy boat.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 29.59,
+   "t1": 32.797,
+   "text": "Same job every night? Just text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
