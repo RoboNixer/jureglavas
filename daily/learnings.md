@@ -16,6 +16,11 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 - **PRODUCTIVITY**: an everyday pain everyone knows (free trial renews, bins day, birthdays, parking, kids' pickup, bills, follow-ups, nagging a flatmate), solved on screen by texting Memopai.
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
+### Update 2026-12-25 07:12 (08:00 REMINDER OF THE DAY run)
+Buffer, 100 posts since 22 Dec 07:00 Zagreb (python): 2 ERRORS, both FACEBOOK reels 'unable to process the media' (12-24 18:00 FF2, already re-posted + sent; 12-24 22:00 midnight lunch: re-post shareNow by this run failed again instantly, same error) = FB is now rejecting ~1 in 5 of our reels; 98 sent. IG top unchanged: Feb-30 1,198 / 13.1 s / 3 shares, cinema 474 / 10.7, radish 235 / 7.5, pudding 168, onion ring 142 / 8.6, reindeer cucumber 140 / 9.0, crop top 140 / 9.9. 08:00 series: wellies 129 / 7.4 s, presents-under-tree 125 / 6.9 s (both miss the 200 / 10 s bar). TikTok best: street lights 301, presents-in-hall 293, fish fingers 282 (lowercase first-person captions win there).
+Series vs series: unchanged; 08:00 REMINDER sits at the bottom of the hold table (6.9-7.4 s) with 23-24 s reels: the reminder reel is too long for its job.
+Test now (08:00): SHORT (target ~17 s incl. end card, the series spec says 10-15 s) + a REAL, VERIFIED STAKE in line 1 (food-safety rule: leftovers in the fridge within 2 hours, USDA + Penn State Extension + FSA) instead of a made-up consequence, shown as one social sight gag (the dog asleep on the counter beside the bare turkey). Bar: IG avg watch >= 9 s (= >50% of length) or >= 200 views at 24 h.
+
 - 2026-12-24 12:20 (13:00 run, Buffer 72 h): IG top = 30 Feb excuse 1,198 / 13.1 s (17:00 UTC 12-22), Christmas film row A 474 / 10.7 s, bike 'look no feet' 238 / 8.8 s, radish 235 / 7.5 s; everything else from 12-22 13:00 on sits at 106-168 IG / 5-10 s. WHAT IS: crop top 140 / 9.9 s, dog photo 119 / 7.2 s. TikTok has collapsed since 12-22 13:00 (0-72 per reel vs 270-370 before), whatever the series; FB/TT carousels and Stories ~0-6. Series vs series this week: CHAT STORY/excuse beats (Feb 30, gravy) and FF2 hold best (8.6-13 s); WHAT IS and HALF-HALF hold worst (5-7 s).
 
 ### Update 2026-12-24 21:15 (22:00 REMINDER FOR TOMORROW run)
