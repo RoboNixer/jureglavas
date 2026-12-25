@@ -1,0 +1,47 @@
+{
+ "total": 27.96,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.448,
+   "text": "Christmas Day. You invited the neighbours for four. It's four... and you're still in the VR headset.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.898,
+   "t1": 9.217,
+   "text": "On Monday you said: come round at four! Then Christmas happened.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.667,
+   "t1": 14.428,
+   "text": "This time, text Memopai in WhatsApp the second you invite them. No app to download.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.828,
+   "t1": 17.741,
+   "text": "Three o'clock. Ping. Headset off, kettle on.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 18.291,
+   "t1": 22.251,
+   "text": "Same room. Same neighbours. This time... they're inside.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.251,
+   "t1": 26.364,
+   "text": "Guests coming later? Text Memopai now, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
