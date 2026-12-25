@@ -1,0 +1,262 @@
+{
+ "theme": "eartag",
+ "cover": {
+  "k": "A SHEEP: 50 FACES · 2 YEARS",
+  "h": "You: one birthday.<br><em>Two days.</em>",
+  "size": 104,
+  "y": 290,
+  "t": 2000.55
+ },
+ "caps": {
+  "h1": "A sheep: 50 faces, 2 years.\n*You: 1 birthday, 2 days.*",
+  "h2": "Your best friend’s birthday?\n*Gone by Sunday.*",
+  "h3": "The 27th.\n*Lost in the Christmas gap.*",
+  "h4": "Monday: “Happy belated!”\n*“haha it’s fine 🙂”*",
+  "s1": "Text it now,\n*like you’d text a friend.*",
+  "s2": "Sunday, 9:00. It pings.\n*You call her first.*",
+  "s3": "50 faces for the sheep.\n*1 birthday for you. On time.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "tagwall",
+   "capY": 1462,
+   "cy": 960,
+   "k": "SHEEP · FACE MEMORY",
+   "time": "50 FACES",
+   "src": "Nature · 2001 · Cambridge",
+   "srcAt": 1.8,
+   "srcY": 684,
+   "by": 1090,
+   "count": [
+    0,
+    50,
+    ""
+   ],
+   "k2": "FACES REMEMBERED",
+   "cY": 452,
+   "markAt": 0.15,
+   "gap": 0.042,
+   "seal": {
+    "t": "2 YEARS ✓",
+    "at": 2.45,
+    "y": 1235,
+    "fs": 104
+   },
+   "ang": [
+    -6,
+    8,
+    4,
+    2
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1060,
+     1.12
+    ],
+    [
+     1.6,
+     540,
+     1050,
+     1.04
+    ],
+    [
+     3.139,
+     540,
+     1040,
+     1.0
+    ]
+   ],
+   "t1": 3.139
+  },
+  {
+   "t0": 3.139,
+   "kind": "stamp",
+   "atm": "violet",
+   "obj": "calendar",
+   "dayname": "SUNDAY",
+   "daynum": "27",
+   "month": "DECEMBER",
+   "k": "IN TWO DAYS",
+   "time": "Maja’s birthday 🎂",
+   "tag": "FORGOTTEN",
+   "tagAt": 1.4,
+   "tagY": 1120,
+   "tagX": 330,
+   "capY": 1462,
+   "t1": 5.773
+  },
+  {
+   "t0": 5.773,
+   "kind": "stamp",
+   "atm": "dark",
+   "obj": "calendar",
+   "dayname": "XMAS → NEW YEAR",
+   "daynum": "27",
+   "month": "THE LOST DAY",
+   "k": "25 · 26 · 27 · 31",
+   "time": "It gets lost.",
+   "capY": 1462,
+   "t1": 9.259
+  },
+  {
+   "t0": 9.259,
+   "kind": "lock",
+   "date": "Monday, 28 December",
+   "time": "10:14",
+   "gap": 1.0,
+   "capY": 1462,
+   "items": [
+    [
+     "💬",
+     "#25d366",
+     "You → Maja",
+     "HAPPY BELATED!! 🙈🎂",
+     "10:02"
+    ],
+    [
+     "💬",
+     "#d81b72",
+     "Maja",
+     "haha it's fine 🙂",
+     "10:14"
+    ]
+   ],
+   "tag": "ONE DAY LATE",
+   "tagAt": 2.3,
+   "tagCol": "#e8304a",
+   "tagY": 330,
+   "tagX": 300,
+   "t1": 13.659
+  },
+  {
+   "t0": 13.659,
+   "kind": "chat",
+   "party": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "10:05",
+   "day": "TODAY · FRI 25 DEC",
+   "ang": [
+    -14,
+    8,
+    -4,
+    4
+   ],
+   "head": {
+    "k": "⏪ BACK TO TODAY · FRI 25 DEC",
+    "h": "Text it <em>now.</em>",
+    "s": "Memopai = your reminder chat in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Sunday at 9, remind me: Maja's birthday, call her 🎂",
+     "at": 0.4,
+     "tm": "10:05"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Sun 27 Dec · 09:00<br>Call Maja 🎂",
+     "at": 1.75,
+     "tm": "10:05"
+    }
+   ],
+   "t1": 16.62
+  },
+  {
+   "t0": 16.62,
+   "kind": "lock",
+   "date": "Sunday, 27 December",
+   "time": "09:00",
+   "gap": 1.0,
+   "capY": 1462,
+   "items": [
+    [
+     "🎂",
+     "#25d366",
+     "Memopai",
+     "Maja's birthday: call her 🎂",
+     "now"
+    ]
+   ],
+   "tag": "09:02 · YOU CALLED FIRST ✓",
+   "tagAt": 1.5,
+   "tagCol": "#1f8f5b",
+   "tagY": 1240,
+   "tagX": 170,
+   "t1": 19.663
+  },
+  {
+   "t0": 19.663,
+   "kind": "tagwall",
+   "md": "day",
+   "lit": 1,
+   "capY": 1462,
+   "cy": 960,
+   "k": "THE SHEEP: 50",
+   "time": "YOU: 1 ✓",
+   "by": 1090,
+   "hero": {
+    "t": "ON TIME",
+    "sub": "MAJA · 27 DEC",
+    "col": "#2fd67b",
+    "at": 0.6
+   },
+   "ang": [
+    5,
+    6,
+    -4,
+    2
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1060,
+     1.1
+    ],
+    [
+     4.306999999999999,
+     540,
+     1050,
+     1.0
+    ]
+   ],
+   "t1": 23.97
+  },
+  {
+   "t0": 23.97,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The sheep sent a card. 🐑",
+   "psAt": 1.5,
+   "t1": 29.09
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "tagwall",
+   "lit": 1,
+   "by": 1150,
+   "cy": 1000,
+   "ang": [
+    0,
+    4,
+    0,
+    4
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1040,
+     1.0
+    ]
+   ]
+  }
+ ]
+}
