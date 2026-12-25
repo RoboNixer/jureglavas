@@ -1,0 +1,353 @@
+{
+ "theme": "paper",
+ "cover": {
+  "k": "CHRISTMAS PUPPY · DAY ONE",
+  "h": "He's been at the door <em>since lunch.</em>",
+  "size": 96,
+  "y": 300,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "Christmas puppy. Day one.\n*Holding his own lead.*",
+  "h2": "“After the film.”\n*It finished at six.*",
+  "m2": "Every day?\n*Yes. Until you say stop.*",
+  "m3": "Four o'clock. *Ping.*\nYou grab the lead.",
+  "r1": "Same door.\n*Lead on the hook.*",
+  "cta": "Walk him every day.\n*Just tell Memopai.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "pupdoor",
+   "mode": "wrong",
+   "capY": 1462,
+   "cy": 1000,
+   "k": "CHRISTMAS DAY",
+   "time": "FRI 25 DEC · 19:40",
+   "stampOut": 4.4430000000000005,
+   "px": 540,
+   "py": 1660,
+   "ps": 1.05,
+   "fam": [
+    {
+     "who": "Mum",
+     "av": "🎅",
+     "bg": "#ffe3e8",
+     "t": "Has anyone walked Pip? 🐶",
+     "time": "19:38",
+     "at": 1.3,
+     "y": 560
+    },
+    {
+     "who": "Maya",
+     "av": "🦄",
+     "bg": "#e7e2ff",
+     "t": "He's still at the door 😐",
+     "time": "19:40",
+     "at": 2.9,
+     "y": 740
+    }
+   ],
+   "ang": [
+    -4,
+    2,
+    3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1340,
+     1.55
+    ],
+    [
+     1.2,
+     540,
+     1320,
+     1.5
+    ],
+    [
+     3.0,
+     540,
+     1200,
+     1.08
+    ],
+    [
+     5.043,
+     540,
+     1180,
+     1.04
+    ]
+   ],
+   "t1": 5.043
+  },
+  {
+   "t0": 5.043,
+   "kind": "pupdoor",
+   "mode": "wrong",
+   "capY": 1462,
+   "cy": 900,
+   "px": 540,
+   "py": 1660,
+   "ps": 1.05,
+   "fam": [
+    {
+     "who": "Gran",
+     "av": "👵",
+     "bg": "#fff1c9",
+     "t": "The film finished at six, love 🙂",
+     "time": "19:41",
+     "at": 1.0,
+     "y": 470
+    }
+   ],
+   "tag": "STILL WAITING",
+   "tagAt": 1.9,
+   "tagCol": "#e8304a",
+   "tagY": 330,
+   "tagX": 220,
+   "ang": [
+    5,
+    1,
+    -3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     255,
+     650,
+     1.7
+    ],
+    [
+     0.7,
+     255,
+     650,
+     1.66
+    ],
+    [
+     1.6,
+     540,
+     1320,
+     1.12
+    ],
+    [
+     3.1580000000000004,
+     540,
+     1320,
+     1.1
+    ]
+   ],
+   "t1": 8.201
+  },
+  {
+   "t0": 8.201,
+   "kind": "chat",
+   "pupbed": 1,
+   "cap": 0,
+   "clock": "19:42",
+   "day": "TODAY",
+   "ang": [
+    -16,
+    9,
+    -5,
+    5
+   ],
+   "head": {
+    "k": "CAN IT REMIND ME EVERY DAY?",
+    "h": "Yes. Until you say stop.",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "“Every day at 4pm, remind me: walk Pip 🐶”",
+     "at": 1.2,
+     "tm": "19:42"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Every day · 16:00<br>🐶 Walk Pip<br>until you say stop",
+     "at": 3.4,
+     "tm": "19:42"
+    }
+   ],
+   "t1": 16.272
+  },
+  {
+   "t0": 16.272,
+   "kind": "chat",
+   "pupbed": 1,
+   "cut": 0,
+   "cap": 0,
+   "clock": "16:00",
+   "day": "SAT 26 DEC",
+   "ang": [
+    -8,
+    7,
+    5,
+    4
+   ],
+   "roll": [
+    -3,
+    1
+   ],
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "dx": -20,
+   "dy": 60,
+   "z": 0,
+   "head": {
+    "k": "BOXING DAY · 16:00",
+    "h": "Ping. You grab the lead.",
+    "at": 0.1
+   },
+   "notif": [
+    "16:00",
+    "🐶 Walk Pip"
+   ],
+   "notifAt": 0.25,
+   "msgs": [
+    {
+     "me": 1,
+     "text": "“Every day at 4pm, remind me: walk Pip 🐶”",
+     "at": -1,
+     "tm": "19:42"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Every day · 16:00<br>🐶 Walk Pip<br>until you say stop",
+     "at": -1,
+     "tm": "19:42"
+    }
+   ],
+   "t1": 19.502
+  },
+  {
+   "t0": 19.502,
+   "kind": "pupdoor",
+   "mode": "ok",
+   "capY": 1462,
+   "cy": 1080,
+   "px": 640,
+   "py": 1650,
+   "ps": 0.95,
+   "k": "SAME DOOR ✓",
+   "time": "SAT 26 DEC · 17:10",
+   "stampOut": 1.3,
+   "tag": "WALKED ✓",
+   "tagAt": 1.7,
+   "tagCol": "#1f9d55",
+   "tagY": 330,
+   "tagX": 220,
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     255,
+     700,
+     1.55
+    ],
+    [
+     1.0,
+     255,
+     700,
+     1.5
+    ],
+    [
+     2.4,
+     580,
+     1420,
+     1.14
+    ],
+    [
+     4.897000000000002,
+     580,
+     1410,
+     1.1
+    ]
+   ],
+   "t1": 24.399
+  },
+  {
+   "t0": 24.399,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. He still eats paper crowns. 👑",
+   "psAt": 1.2,
+   "t1": 29.1
+  },
+  {
+   "t0": 2000,
+   "cut": 0,
+   "kind": "pupdoor",
+   "mode": "wrong",
+   "capY": 1462,
+   "cy": 1120,
+   "k": null,
+   "time": null,
+   "stampOut": 4.4430000000000005,
+   "px": 540,
+   "py": 1660,
+   "ps": 1.05,
+   "fam": [],
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     610,
+     1330,
+     1.34
+    ]
+   ],
+   "t1": 2010
+  },
+  {
+   "t0": 3000,
+   "kind": "pupdoor",
+   "mode": "ok",
+   "capY": 1462,
+   "cy": 1000,
+   "px": 640,
+   "py": 1650,
+   "ps": 0.95,
+   "k": null,
+   "time": null,
+   "stampOut": 1.3,
+   "tag": null,
+   "tagAt": 1.7,
+   "tagCol": "#1f9d55",
+   "tagY": 330,
+   "tagX": 220,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     1250,
+     1.05
+    ]
+   ],
+   "t1": 3010
+  }
+ ]
+}
