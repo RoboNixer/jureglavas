@@ -1,0 +1,54 @@
+{
+ "total": 32.6,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.907,
+   "text": "Leave the roasting tin to soak tonight... and by New Year's Eve, it's a pond.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.357,
+   "t1": 8.205,
+   "text": "It's Mum's tin. And every morning, you'll say the same thing: it's still soaking.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.655,
+   "t1": 11.551,
+   "text": "Now Mum wants it back. The frog... does not.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.001,
+   "t1": 17.965,
+   "text": "So tonight, text Memopai, the reminder chat in WhatsApp: tomorrow at ten, remind me to scrub Mum's tin.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.415,
+   "t1": 22.121,
+   "text": "Saturday, ten o'clock. Ping. Ten minutes of scrubbing. Done.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.621,
+   "t1": 27.071,
+   "text": "Same sink. Shiny tin... and the frog? Promoted to the windowsill.",
+   "tag": "s3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.671,
+   "t1": 30.995,
+   "text": "Left something to soak? Text Memopai tonight, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
