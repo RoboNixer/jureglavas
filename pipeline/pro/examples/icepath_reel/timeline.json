@@ -1,0 +1,54 @@
+{
+ "total": 30.3,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.84,
+   "text": "Christmas Day. Nobody salted the front path... so Gran's arriving like a curling stone.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.19,
+   "t1": 7.878,
+   "text": "Uncle Tom sweeps. The neighbours hold up scores.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.228,
+   "t1": 12.286,
+   "text": "Last night Tom said: I'll do it in the morning. And you didn't want to nag. Again.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.686,
+   "t1": 16.96,
+   "text": "So, rewind. Text Memopai: at eight tonight, remind Tom to salt the path.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.36,
+   "t1": 21.25,
+   "text": "He taps Accept once. Eight o'clock, his phone pings. He grabs the salt.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.75,
+   "t1": 25.619,
+   "text": "Christmas Day? Gran just walks in. The neighbours give it a zero.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.069,
+   "t1": 28.697,
+   "text": "Tired of nagging? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
