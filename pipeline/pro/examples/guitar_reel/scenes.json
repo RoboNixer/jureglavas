@@ -1,0 +1,285 @@
+{
+ "theme": "fret",
+ "cover": {
+  "k": "YOUR CHRISTMAS GUITAR",
+  "h": "By February:<br><em>a coat rack.</em>",
+  "size": 108,
+  "y": 290,
+  "t": 2000.55
+ },
+ "caps": {
+  "h1": "A guitar for Christmas.\n*By February: a coat rack.*",
+  "h2": "A new habit: *66 days.*\nNot 21.",
+  "h3": "Until then, you have to remember.\n*Day 9: you didn’t.*",
+  "s1": "Text it tonight,\n*like you’d text a friend.*",
+  "s2": "Every day, 19:00: ping.\n*You play 10 minutes.*",
+  "s3": "Day 66.\n*A guitar again.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "guitar",
+   "capY": 1462,
+   "cy": 960,
+   "k": "YOUR CHRISTMAS GUITAR",
+   "time": "February: coat rack 🧥",
+   "ang": [
+    -8,
+    6,
+    6,
+    2
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     820,
+     1.25
+    ],
+    [
+     1.8,
+     540,
+     900,
+     1.08
+    ],
+    [
+     4.059,
+     540,
+     960,
+     1.0
+    ]
+   ],
+   "seal": {
+    "t": "DAY 9 · GAVE UP",
+    "at": 2.6,
+    "y": 1240,
+    "fs": 86,
+    "col": "#ff4a5e"
+   },
+   "t1": 4.059
+  },
+  {
+   "t0": 4.059,
+   "kind": "habit66",
+   "capY": 1462,
+   "cy": 960,
+   "by": 1070,
+   "src": "UCL · Lally et al. · 2010",
+   "srcAt": 0.4,
+   "srcY": 572,
+   "count": [
+    0,
+    66,
+    " DAYS"
+   ],
+   "k2": "TO A NEW HABIT · ON AVERAGE",
+   "cY": 318,
+   "markAt": 1.1,
+   "gap": 0.045,
+   "myth": 20,
+   "mythAt": 3.7,
+   "mythY": 652,
+   "mythT": "21 DAYS? MYTH. ✗",
+   "ang": [
+    6,
+    6,
+    -4,
+    2
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1000,
+     1.12
+    ],
+    [
+     5.896,
+     540,
+     1000,
+     1.0
+    ]
+   ],
+   "t1": 9.955
+  },
+  {
+   "t0": 9.955,
+   "kind": "lock",
+   "date": "Saturday, 9 January",
+   "time": "21:40",
+   "gap": 1.0,
+   "capY": 1462,
+   "items": [
+    [
+     "🎸",
+     "#e94e3c",
+     "Mum",
+     "How's the guitar going? 🎸🙂",
+     "21:38"
+    ],
+    [
+     "📝",
+     "#f2c14e",
+     "Notes",
+     "practise guitar!! (day 9?)",
+     "Sat"
+    ]
+   ],
+   "tag": "DAY 9 · FORGOTTEN",
+   "tagAt": 2.4,
+   "tagCol": "#e8304a",
+   "tagY": 330,
+   "tagX": 300,
+   "t1": 14.68
+  },
+  {
+   "t0": 14.68,
+   "kind": "chat",
+   "party": 1,
+   "cap": 0,
+   "leak": 1,
+   "knit": 1,
+   "clock": "18:02",
+   "day": "TONIGHT · FRI 25 DEC",
+   "ang": [
+    -14,
+    8,
+    -4,
+    4
+   ],
+   "head": {
+    "k": "TONIGHT · CHRISTMAS DAY",
+    "h": "Say it <em>once.</em>",
+    "s": "Memopai = your reminder chat in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "From 1 Jan, every day at 7pm, remind me: 10 minutes of guitar 🎸",
+     "at": 0.4,
+     "tm": "18:02"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Every day · 19:00<br>From Fri 1 Jan · until you say stop",
+     "at": 1.6,
+     "tm": "18:02"
+    }
+   ],
+   "t1": 17.758
+  },
+  {
+   "t0": 17.758,
+   "kind": "habit66",
+   "capY": 1462,
+   "cy": 960,
+   "by": 1070,
+   "count": [
+    0,
+    40,
+    " DAYS"
+   ],
+   "k2": "EVERY DAY · 19:00 · YOU PLAY",
+   "cY": 318,
+   "markAt": 1.6,
+   "gap": 0.04,
+   "upto": 40,
+   "pings": [
+    {
+     "t": "🎸 10 minutes of guitar",
+     "time": "19:00",
+     "at": 0.15,
+     "y": 330,
+     "out": 1.4
+    }
+   ],
+   "ang": [
+    -6,
+    4,
+    4,
+    2
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1060,
+     1.1
+    ],
+    [
+     3.5420000000000016,
+     540,
+     1040,
+     1.0
+    ]
+   ],
+   "t1": 21.3
+  },
+  {
+   "t0": 21.3,
+   "kind": "guitar",
+   "mode": "ok",
+   "capY": 1462,
+   "cy": 960,
+   "k": "SUNDAY 7 MARCH",
+   "time": "Day 66 ✓",
+   "ang": [
+    6,
+    6,
+    -6,
+    2
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     900,
+     1.18
+    ],
+    [
+     3.5839999999999996,
+     540,
+     960,
+     1.0
+    ]
+   ],
+   "seal": {
+    "t": "HABIT ✓",
+    "at": 1.0,
+    "y": 1250,
+    "fs": 110,
+    "col": "#2fd67b"
+   },
+   "t1": 24.884
+  },
+  {
+   "t0": 24.884,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The coat found a hook. 🧥",
+   "psAt": 1.5,
+   "t1": 29.68
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "guitar",
+   "cy": 960,
+   "ang": [
+    0,
+    4,
+    0,
+    4
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     960,
+     1.0
+    ]
+   ]
+  }
+ ]
+}
