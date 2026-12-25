@@ -1,0 +1,54 @@
+{
+ "total": 28.24,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.116,
+   "text": "Forget to wash the team kit, and tomorrow's Boxing Day match... is in Christmas jumpers.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.466,
+   "t1": 8.489,
+   "text": "Last Sunday, in the team chat, you said: washing it tonight!",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.789,
+   "t1": 11.851,
+   "text": "Tomorrow morning, it's still in your boot. With Sunday's mud.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.401,
+   "t1": 16.269,
+   "text": "So today, text Memopai in WhatsApp, like a friend. Just say when.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 16.769,
+   "t1": 19.677,
+   "text": "Every Friday at seven, it pings. You wash the kit.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.077,
+   "t1": 22.811,
+   "text": "Tomorrow. Same pitch. Clean shirts.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.711,
+   "t1": 26.64,
+   "text": "Kit duty every week? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

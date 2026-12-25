@@ -1,0 +1,424 @@
+{
+ "theme": "ref",
+ "cover": {
+  "k": "IF YOU FORGET THE TEAM KIT",
+  "h": "Tomorrow's match:<br><em>Christmas jumpers.</em>",
+  "size": 88,
+  "y": 250,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "Forget the team kit...\n*Christmas jumpers.*",
+  "m2": "Every Friday 19:00. *Ping.*\nYou wash the kit.",
+  "r1": "Tomorrow. Same pitch.\n*Clean shirts.*",
+  "cta": "Kit duty every week?\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "kitpitch",
+   "mode": "jump",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    -6,
+    2,
+    5,
+    0
+   ],
+   "k": "IF YOU FORGET",
+   "time": "TOMORROW · 10:45",
+   "cardAt": 2.4,
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "c": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "a": [
+     [
+      0,
+      "sideL"
+     ],
+     [
+      2.6,
+      "sideR"
+     ]
+    ],
+    "r": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Smile for the team photo. 😐",
+     "at": 1.2,
+     "x": 250,
+     "y": 560,
+     "tail": "r",
+     "fs": 42
+    }
+   ],
+   "focus": [
+    [
+     0,
+     430,
+     1000,
+     1.42
+    ],
+    [
+     1.5,
+     450,
+     1000,
+     1.3
+    ],
+    [
+     2.6,
+     330,
+     980,
+     1.25
+    ],
+    [
+     3.6,
+     540,
+     980,
+     1.02
+    ],
+    [
+     5.166,
+     540,
+     980,
+     1.04
+    ]
+   ]
+  },
+  {
+   "t0": 5.166,
+   "kind": "thread",
+   "cap": 0,
+   "atm": "frost",
+   "group": {
+    "name": "Sunday FC ⚽",
+    "sub": "Coach, Ana, Jamie, you",
+    "av": "⚽"
+   },
+   "k": "TEAM CHAT",
+   "time": "Sunday: <em>“tonight.”</em>",
+   "ang": [
+    -8,
+    6,
+    3,
+    2
+   ],
+   "msgs": [
+    {
+     "date": "Sunday 20 Dec",
+     "at": -1
+    },
+    {
+     "text": "Coach: Kit's yours this week 🧺",
+     "at": -1,
+     "tm": "12:40"
+    },
+    {
+     "me": 1,
+     "text": "Washing it tonight 👍",
+     "at": 0.5,
+     "typ": 0,
+     "tm": "12:41"
+    },
+    {
+     "text": "Ana: Legend 🙌",
+     "at": 1.1,
+     "typ": 0,
+     "tm": "12:41"
+    },
+    {
+     "date": "Tomorrow · Sat 26 Dec",
+     "at": 1.8
+    },
+    {
+     "text": "Coach: Where's the kit? 👀",
+     "at": 2.3,
+     "typ": 0,
+     "tm": "10:41"
+    }
+   ]
+  },
+  {
+   "t0": 8.539,
+   "kind": "thread",
+   "cut": 0,
+   "cap": 0,
+   "atm": "frost",
+   "group": {
+    "name": "Sunday FC ⚽",
+    "sub": "Coach, Ana, Jamie, you",
+    "av": "⚽"
+   },
+   "k": "10:44",
+   "time": "Still <em>in the boot.</em>",
+   "ang": [
+    3,
+    2,
+    -4,
+    1
+   ],
+   "zoomAt": 1.9,
+   "zoomK": 0.03,
+   "msgs": [
+    {
+     "date": "Sunday 20 Dec",
+     "at": -1
+    },
+    {
+     "text": "Coach: Kit's yours this week 🧺",
+     "at": -1,
+     "tm": "12:40"
+    },
+    {
+     "me": 1,
+     "text": "Washing it tonight 👍",
+     "at": -1,
+     "typ": 0,
+     "tm": "12:41"
+    },
+    {
+     "text": "Ana: Legend 🙌",
+     "at": -1,
+     "typ": 0,
+     "tm": "12:41"
+    },
+    {
+     "date": "Tomorrow · Sat 26 Dec",
+     "at": -1
+    },
+    {
+     "text": "Coach: Where's the kit? 👀",
+     "at": -1,
+     "typ": 0,
+     "tm": "10:41"
+    },
+    {
+     "me": 1,
+     "text": "Small problem 🙃",
+     "at": 0.2,
+     "typ": 0,
+     "tm": "10:42"
+    },
+    {
+     "img": {
+      "kind": "boot"
+     },
+     "text": "Ana: Is that SUNDAY'S MUD? 🤢",
+     "at": 0.8,
+     "typ": 0,
+     "tm": "10:43"
+    },
+    {
+     "text": "Coach: Jumpers on. 🎄",
+     "at": 2.0,
+     "typ": 0,
+     "tm": "10:44",
+     "rx": "😂 4",
+     "rxAt": 2.5
+    }
+   ]
+  },
+  {
+   "t0": 12.051,
+   "kind": "chat",
+   "cap": 0,
+   "clock": "16:05",
+   "day": "⏪ BACK TO TODAY · FRI 25 DEC",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "NO NEW APP",
+    "h": "Text it like a friend.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every Friday at 7pm, remind me: wash the team kit ⚽",
+     "at": 0.6,
+     "tm": "16:05"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Every Friday · 19:00<br>⚽ Wash the team kit<br>First one: tonight",
+     "at": 2.6,
+     "tm": "16:05"
+    }
+   ]
+  },
+  {
+   "t0": 16.468999999999998,
+   "kind": "lock",
+   "date": "Friday, 25 December",
+   "time": "19:00",
+   "gap": 1.5,
+   "capY": 1462,
+   "items": [
+    [
+     "⚽",
+     "#25d366",
+     "WhatsApp · Memopai",
+     "Wash the team kit ⚽",
+     "19:00"
+    ]
+   ],
+   "tag": "19:05 · YOU WASH IT ✓",
+   "tagAt": 2.0,
+   "tagCol": "#0f8f80",
+   "tagY": 1345,
+   "tagX": 200
+  },
+  {
+   "t0": 19.777,
+   "kind": "kitpitch",
+   "mode": "kit",
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "k": "WITH Memopai",
+   "time": "SAT 26 DEC · 10:45 ✓",
+   "stampOut": 1.8,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "c": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "a": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "r": [
+     [
+      0,
+      "sideL"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Now THAT'S a team. 😌",
+     "at": 1.4,
+     "x": 250,
+     "y": 560,
+     "tail": "r",
+     "fs": 42
+    }
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     1000,
+     1.25
+    ],
+    [
+     3.633999999999997,
+     540,
+     980,
+     1.02
+    ]
+   ]
+  },
+  {
+   "t0": 23.410999999999998,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The ref still brought a Christmas card. 🎄",
+   "psAt": 1.6
+  },
+  {
+   "kind": "kitpitch",
+   "mode": "jump",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    -6,
+    2,
+    5,
+    0
+   ],
+   "k": null,
+   "time": null,
+   "cardAt": -5,
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "c": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "a": [
+     [
+      0,
+      "sideL"
+     ],
+     [
+      2.6,
+      "sideR"
+     ]
+    ],
+    "r": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   },
+   "say": [],
+   "focus": [
+    [
+     0,
+     520,
+     1010,
+     1.12
+    ]
+   ],
+   "t0": 2000
+  }
+ ]
+}
