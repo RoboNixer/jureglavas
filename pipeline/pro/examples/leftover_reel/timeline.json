@@ -1,0 +1,47 @@
+{
+ "total": 25.36,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.457,
+   "text": "Christmas Day. Leave the turkey out after lunch... and the dog eats Boxing Day.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.857,
+   "t1": 8.59,
+   "text": "Leftovers go in the fridge within two hours. But first... the film.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.99,
+   "t1": 14.013,
+   "text": "So, rewind to lunch. Text Memopai on WhatsApp: at three thirty, leftovers in the fridge.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 14.463,
+   "t1": 16.654,
+   "text": "Three thirty, it pings. You put them away.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.154,
+   "t1": 20.589,
+   "text": "Boxing Day? Sandwiches. Waffles gets the crust.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 21.039,
+   "t1": 23.756,
+   "text": "Job for today? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
