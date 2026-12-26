@@ -1,0 +1,389 @@
+{
+ "theme": "led",
+ "cover": {
+  "k": "MONDAY 4 JAN · 07:50",
+  "h": "The car won't start.<br><em>So you're on her scooter.</em>",
+  "size": 84,
+  "y": 560,
+  "t": 1.2,
+  "shade": 1
+ },
+ "caps": {
+  "h1": "Car won't start.\nSo... *her scooter.* 🛴",
+  "h2": "Two weeks in the cold.\nYou said: *I'll drive it tomorrow.*",
+  "s3": "Same Monday. 07:50.\n*It starts.* 🚗"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "split",
+   "capY": 900,
+   "cut": 0,
+   "top": {
+    "time": "07:50",
+    "date": "Monday 4 January",
+    "art": "SCSTREET(u,{})+SCCAR(u,{dead:1})+`<g transform='translate(905 1420) scale(.9)'>${SCKID({crossed:1})}</g><g transform='translate(690 1284) scale(.8)'><g data-an='drift,6,.7,0'>${SCRIDER({})}</g></g>`+SCBUB(545,1000,420,\"Dad… that's MY scooter. 😐\",28)",
+    "artF": [
+     640,
+     1090
+    ],
+    "artS": 1.0,
+    "af": "blur(.6px) brightness(.78) saturate(.6)",
+    "tint": "rgba(80,105,160,.35)",
+    "vig": 0.3,
+    "labY": 262,
+    "dx": -330,
+    "sc": 0.56,
+    "py": 360,
+    "items": [
+     [
+      "😂",
+      "#22c55e",
+      "Dave next door",
+      "Need a jump start? 😂",
+      "now",
+      2.4
+     ],
+     [
+      "💼",
+      "#2563eb",
+      "Boss",
+      "Meeting at 8:30 sharp 🙂",
+      "07:41",
+      1.1
+     ]
+    ],
+    "tag": "FLAT BATTERY",
+    "tagAt": 1.7,
+    "tagY": 610,
+    "tagX": 560
+   },
+   "bot": {
+    "time": "07:50",
+    "date": "Monday 4 January",
+    "art": "SCSTREET(u,{ok:1})+SCCAR(u,{ok:1,driver:1})+`<g transform='translate(1165 1420) scale(.9)'><g data-an='bob,6,1.2,0'>${SCKID({})}</g></g>`",
+    "artF": [
+     791,
+     1150
+    ],
+    "artS": 0.82,
+    "blur": 0.4,
+    "dim": 0.95,
+    "vig": 0.25,
+    "labY": 360,
+    "py": 160,
+    "dx": 40,
+    "sc": 0.5,
+    "items": [
+     [
+      "💼",
+      "#2563eb",
+      "Boss",
+      "See you at 8:30 👍",
+      "07:41",
+      1.4
+     ],
+     [
+      "⏰",
+      "#16a34a",
+      "Memopai",
+      "🚗 Sun: drive the car 20 min",
+      "Sun",
+      -1
+     ]
+    ]
+   },
+   "t1": 4.7
+  },
+  {
+   "t0": 4.7,
+   "kind": "split",
+   "capY": 1150,
+   "div0": 960,
+   "div1": 1260,
+   "divAt": 0.1,
+   "top": {
+    "time": "07:50",
+    "date": "Monday 4 January",
+    "art": "SCSTREET(u,{})+SCCAR(u,{dead:1})+`<g transform='translate(905 1420) scale(.9)'>${SCKID({crossed:1})}</g><g transform='translate(690 1284) scale(.8)'><g data-an='drift,6,.7,0'>${SCRIDER({})}</g></g>`+SCBUB(545,1000,420,\"Dad… that's MY scooter. 😐\",28)",
+    "artF": [
+     600,
+     1120
+    ],
+    "artS": 1.12,
+    "af": "blur(.6px) brightness(.78) saturate(.6)",
+    "tint": "rgba(80,105,160,.35)",
+    "vig": 0.3,
+    "labY": 262,
+    "dx": -330,
+    "sc": 0.56,
+    "py": 360,
+    "ang": [
+     -8,
+     6,
+     4,
+     2
+    ],
+    "push": 200,
+    "items": [
+     [
+      "📝",
+      "#f59e0b",
+      "Notes · 27 Dec",
+      "drive the car over the hols!!",
+      "",
+      1.4
+     ],
+     [
+      "😂",
+      "#22c55e",
+      "Dave next door",
+      "Need a jump start? 😂",
+      "now",
+      -1
+     ],
+     [
+      "💼",
+      "#2563eb",
+      "Boss",
+      "Meeting at 8:30 sharp 🙂",
+      "07:41",
+      -1
+     ]
+    ],
+    "tag": "14 DAYS PARKED",
+    "tagAt": 2.4,
+    "tagY": 700,
+    "tagX": 560
+   },
+   "bot": {
+    "time": "07:50",
+    "date": "Monday 4 January",
+    "art": "SCSTREET(u,{ok:1})+SCCAR(u,{ok:1,driver:1})+`<g transform='translate(1165 1420) scale(.9)'><g data-an='bob,6,1.2,0'>${SCKID({})}</g></g>`",
+    "artF": [
+     791,
+     1150
+    ],
+    "artS": 0.82,
+    "blur": 0.4,
+    "dim": 0.95,
+    "vig": 0.25,
+    "labY": 360,
+    "py": 160,
+    "dx": 40,
+    "sc": 0.5,
+    "items": [
+     [
+      "💼",
+      "#2563eb",
+      "Boss",
+      "See you at 8:30 👍",
+      "07:41",
+      -1
+     ],
+     [
+      "⏰",
+      "#16a34a",
+      "Memopai",
+      "🚗 Sun: drive the car 20 min",
+      "Sun",
+      -1
+     ]
+    ],
+    "labAt": 99
+   },
+   "t1": 9.511
+  },
+  {
+   "t0": 9.511,
+   "kind": "chat",
+   "snowbat": 1,
+   "cap": 0,
+   "leak": 1,
+   "clock": "18:20",
+   "day": "SUN",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "THIS TIME · SUN 27 DEC",
+    "h": "Tell Memopai.",
+    "s": "type it like you'd text a mate",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every Sunday at 11, remind me: drive the car 20 min 🚗",
+     "at": 1.6,
+     "tm": "18:20"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Every Sunday · 11:00 🔁",
+     "at": 3.6,
+     "tm": "18:20"
+    }
+   ],
+   "t1": 15.012
+  },
+  {
+   "t0": 15.012,
+   "kind": "chat",
+   "snowbat": 1,
+   "cap": 0,
+   "cut": 0,
+   "clock": "11:00",
+   "ang": [
+    -10,
+    8,
+    -5,
+    5
+   ],
+   "roll": [
+    -4,
+    -2
+   ],
+   "zoom": [
+    1.22,
+    1.3
+   ],
+   "dx": -40,
+   "dy": 150,
+   "z": 0,
+   "head": {
+    "k": "SUNDAY 3 JAN",
+    "h": "11:00. Ping.",
+    "s": "you go for a drive",
+    "at": 0.05
+   },
+   "notifAt": 0.7,
+   "notifY": 545,
+   "notif": [
+    "11:00",
+    "🚗 Drive the car 20 min"
+   ],
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every Sunday at 11, remind me: drive the car 20 min 🚗",
+     "at": -1,
+     "tm": "18:20"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Every Sunday · 11:00 🔁",
+     "at": -1,
+     "tm": "18:20"
+    }
+   ],
+   "t1": 19.023
+  },
+  {
+   "t0": 19.023,
+   "kind": "split",
+   "capY": 1450,
+   "greyAt": 0.1,
+   "div0": 960,
+   "div1": 0,
+   "divAt": 0.9,
+   "divDur": 0.9,
+   "top": {
+    "time": "07:50",
+    "date": "Monday 4 January",
+    "art": "SCSTREET(u,{})+SCCAR(u,{dead:1})+`<g transform='translate(905 1420) scale(.9)'>${SCKID({crossed:1})}</g><g transform='translate(690 1284) scale(.8)'><g data-an='drift,6,.7,0'>${SCRIDER({})}</g></g>`+SCBUB(545,1000,420,\"Dad… that's MY scooter. 😐\",28)",
+    "artF": [
+     640,
+     1090
+    ],
+    "artS": 1.0,
+    "af": "blur(.6px) brightness(.78) saturate(.6)",
+    "tint": "rgba(80,105,160,.35)",
+    "vig": 0.3,
+    "labY": 262,
+    "dx": -330,
+    "sc": 0.56,
+    "py": 360,
+    "items": [
+     [
+      "😂",
+      "#22c55e",
+      "Dave next door",
+      "Need a jump start? 😂",
+      "now",
+      -1
+     ],
+     [
+      "💼",
+      "#2563eb",
+      "Boss",
+      "Meeting at 8:30 sharp 🙂",
+      "07:41",
+      -1
+     ]
+    ]
+   },
+   "bot": {
+    "time": "07:50",
+    "date": "Monday 4 January",
+    "art": "SCSTREET(u,{ok:1})+SCCAR(u,{ok:1,driver:1})+`<g transform='translate(1165 1420) scale(.9)'><g data-an='bob,6,1.2,0'>${SCKID({})}</g></g>`",
+    "artF": [
+     560,
+     1180
+    ],
+    "artS": 0.95,
+    "blur": 0.4,
+    "dim": 0.95,
+    "vig": 0.25,
+    "labY": 360,
+    "py": 160,
+    "dx": 215,
+    "sc": 0.46,
+    "labAt": 99,
+    "tag": "STARTS ✓",
+    "tagCol": "#16a34a",
+    "tagAt": 2.0,
+    "tagY": 470,
+    "tagX": 540,
+    "items": [
+     [
+      "💬",
+      "#22c55e",
+      "Mia",
+      "Bye Dad! 🛴",
+      "now",
+      0.6
+     ],
+     [
+      "💼",
+      "#2563eb",
+      "Boss",
+      "See you at 8:30 👍",
+      "07:41",
+      -1
+     ],
+     [
+      "⏰",
+      "#16a34a",
+      "Memopai",
+      "🚗 Sun: drive the car 20 min",
+      "Sun",
+      -1
+     ]
+    ]
+   },
+   "t1": 25.152
+  },
+  {
+   "t0": 25.152,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. Mia's helmet is back on Mia. 🦄",
+   "psAt": 2.0,
+   "t1": 30.36
+  }
+ ]
+}
