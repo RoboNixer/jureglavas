@@ -1,0 +1,368 @@
+{
+ "theme": "call",
+ "cover": {
+  "k": "IF YOU FORGET THE RENT",
+  "h": "By the 2nd, your landlord<br><em>lives here.</em>",
+  "size": 88,
+  "y": 250,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "Forget the rent on the 1st...\n*He moves in.*",
+  "m2": "The 1st, 09:00. *Ping.*\nYou pay the rent.",
+  "r1": "Saturday. Same kitchen.\n*Just you.*",
+  "cta": "Rent day every month?\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "landlord",
+   "mode": "in",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    -6,
+    2,
+    5,
+    0
+   ],
+   "k": "IF YOU FORGET",
+   "time": "SAT 2 JAN · 08:15",
+   "mood": {
+    "l": [
+     [
+      0,
+      "dead"
+     ],
+     [
+      2.2,
+      "sideL"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Morning, flatmate. 🙂",
+     "at": 1.0,
+     "x": 470,
+     "y": 560,
+     "tail": "r",
+     "fs": 42
+    }
+   ],
+   "focus": [
+    [
+     0,
+     640,
+     980,
+     1.45
+    ],
+    [
+     1.6,
+     600,
+     1000,
+     1.3
+    ],
+    [
+     2.8,
+     420,
+     1020,
+     1.15
+    ],
+    [
+     3.8,
+     540,
+     980,
+     1.02
+    ],
+    [
+     4.138,
+     540,
+     980,
+     1.04
+    ]
+   ]
+  },
+  {
+   "t0": 4.138,
+   "kind": "thread",
+   "cap": 0,
+   "atm": "frost",
+   "group": {
+    "name": "Mr Novak (landlord) 🏠",
+    "sub": "online",
+    "av": "🏠"
+   },
+   "k": "BOXING DAY",
+   "time": "You: <em>“on the day.”</em>",
+   "ang": [
+    -8,
+    6,
+    3,
+    2
+   ],
+   "msgs": [
+    {
+     "date": "Today · Sat 26 Dec",
+     "at": -1
+    },
+    {
+     "text": "Merry Christmas! Rent's due on the 1st, as always 🙂",
+     "at": -1,
+     "tm": "10:12"
+    },
+    {
+     "me": 1,
+     "text": "Of course! Sending it on the day 👍",
+     "at": 0.5,
+     "typ": 0,
+     "tm": "10:15"
+    },
+    {
+     "date": "Sat 2 Jan",
+     "at": 2.0
+    },
+    {
+     "text": "Rent? 🙂",
+     "at": 2.6,
+     "typ": 0,
+     "tm": "08:02"
+    }
+   ]
+  },
+  {
+   "t0": 8.576,
+   "kind": "thread",
+   "cut": 0,
+   "cap": 0,
+   "atm": "frost",
+   "group": {
+    "name": "Mr Novak (landlord) 🏠",
+    "sub": "online",
+    "av": "🏠"
+   },
+   "k": "SAT 2 JAN",
+   "time": "He’s <em>at your door.</em>",
+   "ang": [
+    3,
+    2,
+    -4,
+    1
+   ],
+   "zoomAt": 2.2,
+   "zoomK": 0.03,
+   "msgs": [
+    {
+     "date": "Today · Sat 26 Dec",
+     "at": -1
+    },
+    {
+     "text": "Merry Christmas! Rent's due on the 1st, as always 🙂",
+     "at": -1,
+     "tm": "10:12"
+    },
+    {
+     "me": 1,
+     "text": "Of course! Sending it on the day 👍",
+     "at": -1,
+     "typ": 0,
+     "tm": "10:15"
+    },
+    {
+     "date": "Sat 2 Jan",
+     "at": -1
+    },
+    {
+     "text": "Rent? 🙂",
+     "at": -1,
+     "typ": 0,
+     "tm": "08:02"
+    },
+    {
+     "text": "I'm downstairs.",
+     "at": 0.3,
+     "typ": 0,
+     "tm": "08:10"
+    },
+    {
+     "img": {
+      "kind": "lksuit"
+     },
+     "text": "Let me in 🙂",
+     "at": 1.2,
+     "typ": 0,
+     "tm": "08:11"
+    },
+    {
+     "text": "I'll stay till it's paid 🙂",
+     "at": 2.6,
+     "typ": 0,
+     "tm": "08:14",
+     "rx": "😳 1",
+     "rxAt": 3.1
+    }
+   ]
+  },
+  {
+   "t0": 13.525,
+   "kind": "chat",
+   "cap": 0,
+   "clock": "16:05",
+   "day": "⏪ BACK TO TODAY · SAT 26 DEC",
+   "ang": [
+    -18,
+    10,
+    -6,
+    6
+   ],
+   "head": {
+    "k": "⏪ BACK TO TODAY",
+    "h": "Say it like a friend.",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "Every month on the 1st at 9am, remind me: pay the rent 🏠",
+     "at": 0.6,
+     "tm": "16:05"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Every month · 1st · 09:00 🔁<br>🏠 Pay the rent<br>First one: Fri 1 Jan",
+     "at": 3.0,
+     "tm": "16:05"
+    }
+   ]
+  },
+  {
+   "t0": 19.093999999999998,
+   "kind": "lock",
+   "date": "Friday, 1 January",
+   "time": "09:00",
+   "gap": 1.5,
+   "capY": 1462,
+   "items": [
+    [
+     "🏠",
+     "#25d366",
+     "WhatsApp · Memopai",
+     "Pay the rent 🏠",
+     "09:00"
+    ]
+   ],
+   "tag": "09:02 · YOU PAY IT ✓",
+   "tagAt": 1.9,
+   "tagCol": "#0f8f80",
+   "tagY": 1345,
+   "tagX": 200
+  },
+  {
+   "t0": 22.236,
+   "kind": "landlord",
+   "mode": "ok",
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "k": "WITH Memopai",
+   "time": "SAT 2 JAN · 08:15 ✓",
+   "stampOut": 1.8,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Mr Novak: Got it, thanks! Happy New Year 🙂",
+     "at": 1.2,
+     "x": 300,
+     "y": 600,
+     "tail": "l",
+     "fs": 36
+    }
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     1000,
+     1.25
+    ],
+    [
+     3.565999999999999,
+     540,
+     980,
+     1.02
+    ]
+   ]
+  },
+  {
+   "t0": 25.802,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. He kept your bunny slippers. 🐰",
+   "psAt": 1.6
+  },
+  {
+   "kind": "landlord",
+   "mode": "in",
+   "cut": 0,
+   "capY": 1462,
+   "cy": 960,
+   "ang": [
+    -6,
+    2,
+    5,
+    0
+   ],
+   "k": null,
+   "time": null,
+   "mood": {
+    "l": [
+     [
+      0,
+      "dead"
+     ],
+     [
+      2.2,
+      "sideL"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ]
+   },
+   "say": [],
+   "focus": [
+    [
+     0,
+     560,
+     1010,
+     1.12
+    ]
+   ],
+   "t0": 2000
+  }
+ ]
+}
