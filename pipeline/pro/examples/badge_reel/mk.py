@@ -21,6 +21,8 @@ X(t0=r,**dict(H,ok=1,stick=[[0,0]],k="MONDAY 11 JAN · 08:58",time="STAFF ✓",s
  say=[dict(t="Oh. Morning. 😐",at=.9,x=520,y=600,tail="r",fs=48)],focus=[[0,330,1150,1.4],[.9,480,1100,1.15],[z-r,540,1050,1.0]]))
 X(t0=z,kind="end",leak=1,ps="P.S. She kept the photo. 🖼️",psAt=1.2)
 X(**dict(H,t0=2000,stick=[[0,5]],frame=1,mood=dict(y=[[0,'nerv']],r=[[0,'cheese']]),arms=dict(r=[[0,'rest']],y=[[0,'pat']]),focus=[[0,560,1080,1.06]]))
+X(**dict(H,t0=3000,ok=1,stick=[[0,0]],mood=dict(y=[[0,'cheese']],r=[[0,'dead']]),arms=dict(r=[[0,'rest']],y=[[0,'up']]),focus=[[0,540,1060,1.04]]))
+X(**dict(H,t0=4000,stick=[[0,3]],mood=dict(y=[[0,'wow']],r=[[0,'cheese']]),arms=dict(r=[[0,'mug']],y=[[0,'pat']]),focus=[[0,560,1020,1.12]]))
 json.dump(dict(theme="lanyard",cover=dict(k="FIRST WEEK BACK AT WORK",h="Forgot your badge<br>every day?<br><em>Visitor of the Week.</em>",size=84,y=250,t=2000.6,shade=1,shadeCol='60,18,10'),
  caps={'h1':"First week back.\nYou forget *your badge.*",'h2':"Tuesday: *sticker #2.*",'h3':"Wednesday: *no name needed.*",'h4':"Friday: *Visitor of the Week.*",'m2':"07:30. *Ping.*\nBadge in your bag.",'r1':"*Beep.*\nStaff again.",'cta':"Text *Memopai*\non WhatsApp."},
  scenes=sc),open('scenes.json','w'),ensure_ascii=False,indent=1)
