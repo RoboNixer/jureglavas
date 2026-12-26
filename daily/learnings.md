@@ -16,6 +16,11 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 - **PRODUCTIVITY**: an everyday pain everyone knows (free trial renews, bins day, birthdays, parking, kids' pickup, bills, follow-ups, nagging a flatmate), solved on screen by texting Memopai.
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
+### Update 2026-12-26 19:05 (20:00 STORY 2 run)
+Buffer, 100 posts since 23 Dec 18:00 UTC (python): nothing new since 18:05: 15 ERRORS all Facebook REELS ('unable to process the media'); today's FB feed VIDEO POSTS (type:post) all sent = keep FB as `type:post`. IG/TT of 26 Dec still read 0 (lag) except teeth 129 / 6.8.
+IG (72 h) unchanged: curling Gran 314 / 7.8, Gran early 260 / 10.8, fish fingers 250 / 11.1, guitar 237 / 8.1 ... bath rain (12-25 STORY 2) 122 / 18.7 (best hold). TikTok: £106m 798 / 2.2, fish fingers 685 / 6.4, sheep 419 / 4.1.
+STORY 2 vs STORY 2: bath (one loved one + absurd effect in a cosy night room, bubble from frame 1) 18.7 s hold >> dishwasher (bubble at 2.2 s) 5.8 s. Rule holds: deadpan loved-one line ON SCREEN FROM FRAME 1.
+Test now (20:00): the whole FAMILY at the table as the frame-1 'group pays for your forget' picture (top-3 recipe) + ONE wrong object as the birthday cake (one candle in a cold leftover roast potato, a 'MERRY CHRISTMAS' banner with BIRTHDAY taped over CHRISTMAS); first CHRISTMAS-WEEK BIRTHDAY premise and first ONE MESSAGE REMINDS 3 PEOPLE (you + Mum + Dad, they tap Accept) in a STORY = the answer to the 'an alarm does this' objection. Bar: IG >= 180 or avg >= 9 s at 24 h; TikTok avg >= 4 s.
 ### Update 2026-12-26 18:05 (19:00 LIFE run)
 Buffer, 100 posts since 23 Dec 17:00 UTC (python): 15 ERRORS, all Facebook REELS 'unable to process the media' (latest 26 Dec 11:00 UTC); FB feed video posts (`type:post`) keep going out = keep FB as `type:post`. IG + TikTok all sent; 18:00 FF2 (war) scheduled on all 3.
 IG (72 h): curling Gran 314 / 7.8 s, Gran early 260 / 10.8, fish fingers 250 / 11.1, guitar 237 / 8.1, carrots 165 / 9.8, puppy 153 / 7.9, pond 141 / 7.4, sheep 135 / 8.0, Santa Feb (yesterday's LIFE) 133 / 9.7, dishwasher 133 / 5.7, teeth 129 / 6.8, fire 128 / 11.6, team kit 127 / 8.6, bath rain 122 / 18.7, hall light (12-24 LIFE) 115 / 7.4. TikTok: £106m 798 / 2.2, fish fingers 685 / 6.4, sheep 419 / 4.1, curling Gran 281 / 3.7, VR 266 / 5.3.
