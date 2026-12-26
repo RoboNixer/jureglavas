@@ -1,0 +1,54 @@
+{
+ "total": 32.52,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.786,
+   "text": "Gran's eightieth. You were in charge of booking... so she's at the kids' table in soft play.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.186,
+   "t1": 9.365,
+   "text": "Rewind. Boxing Day, midnight... that's when you remember. They're closed.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.815,
+   "t1": 14.867,
+   "text": "So text Memopai, a WhatsApp contact that reminds you: Monday at ten, book Luigi's.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.217,
+   "t1": 18.213,
+   "text": "At midnight? Yes. It's on 24/7.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 18.613,
+   "t1": 22.507,
+   "text": "Monday, ten o'clock. It pings. You call. Table for eight.",
+   "tag": "m3",
+   "voice": "her"
+  },
+  {
+   "t0": 23.057,
+   "t1": 27.761,
+   "text": "Gran's eightieth. Proper table, real cake... and nobody's knees are on it.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 28.361,
+   "t1": 30.921,
+   "text": "Book it on time. Just tell Memopai, on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

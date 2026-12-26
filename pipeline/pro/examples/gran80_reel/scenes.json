@@ -1,0 +1,335 @@
+{
+ "theme": "party",
+ "cover": {
+  "k": "GRAN'S 80TH · YOU BOOKED IT",
+  "h": "She's at the <em>kids' table.</em>",
+  "size": 104,
+  "y": 300,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "Gran's 80th.\n*At the kids' table.*",
+  "h2": "Rewind. Midnight.\n*They're closed.*",
+  "m2": "At midnight?\n*Yes. It's on 24/7.*",
+  "m3": "Monday, 10:00. *Ping.*\nYou call.",
+  "r1": "Proper table.\n*Nobody's knees on it.*",
+  "cta": "Book it on time.\n*Just tell Memopai.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "softplay",
+   "capY": 1500,
+   "cy": 1000,
+   "k": "GRAN'S 80TH",
+   "time": "SUN 10 JAN · 13:00",
+   "stampOut": 4.386,
+   "say": [
+    {
+     "t": "Lovely… ball pit, dear 🙂",
+     "x": 250,
+     "y": 560,
+     "fs": 50,
+     "at": 0.05
+    }
+   ],
+   "mood": {
+    "0": "nerv",
+    "1": "dead",
+    "2": "nerv"
+   },
+   "ang": [
+    -4,
+    2,
+    3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1230,
+     1.45
+    ],
+    [
+     1.4,
+     540,
+     1200,
+     1.35
+    ],
+    [
+     3.2,
+     540,
+     1080,
+     1.02
+    ],
+    [
+     4.886,
+     540,
+     1060,
+     0.98
+    ]
+   ],
+   "t1": 4.886
+  },
+  {
+   "t0": 4.886,
+   "kind": "luigis",
+   "mode": "closed",
+   "capY": 1500,
+   "cy": 960,
+   "k": "⏪ REWIND · BOXING DAY",
+   "time": "SAT 26 DEC · 23:40",
+   "stampOut": 4.229,
+   "tag": "CLOSED",
+   "tagAt": 1.6,
+   "tagCol": "#e8304a",
+   "tagY": 520,
+   "tagX": 200,
+   "ang": [
+    5,
+    1,
+    -3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     760,
+     1.5
+    ],
+    [
+     1.4,
+     540,
+     780,
+     1.4
+    ],
+    [
+     2.6,
+     620,
+     1080,
+     1.05
+    ],
+    [
+     4.6290000000000004,
+     620,
+     1100,
+     1.0
+    ]
+   ],
+   "t1": 9.515
+  },
+  {
+   "t0": 9.515,
+   "kind": "chat",
+   "cap": 0,
+   "clock": "23:41",
+   "day": "SAT 26 DEC",
+   "ang": [
+    -16,
+    9,
+    -5,
+    5
+   ],
+   "head": {
+    "k": "DOES IT WORK AT MIDNIGHT?",
+    "h": "Yes. It's on 24/7.",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "“Monday at 10, remind me: call Luigi's, book Gran's 80th, table for 8 🎂”",
+     "at": 1.2,
+     "tm": "23:41"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Mon 28 Dec · 10:00<br>📞 Call Luigi's: Gran's 80th",
+     "at": 3.6,
+     "tm": "23:41"
+    }
+   ],
+   "t1": 18.313
+  },
+  {
+   "t0": 18.313,
+   "kind": "chat",
+   "cut": 0,
+   "cap": 0,
+   "clock": "10:00",
+   "day": "MON 28 DEC",
+   "ang": [
+    -8,
+    7,
+    5,
+    4
+   ],
+   "roll": [
+    -3,
+    1
+   ],
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "dx": -20,
+   "dy": 60,
+   "z": 0,
+   "head": {
+    "k": "MONDAY · 10:00",
+    "h": "Ping. You call. Table for 8.",
+    "at": 0.1
+   },
+   "notif": [
+    "10:00",
+    "📞 Call Luigi's: Gran's 80th"
+   ],
+   "notifAt": 0.25,
+   "msgs": [
+    {
+     "me": 1,
+     "text": "“Monday at 10, remind me: call Luigi's, book Gran's 80th, table for 8 🎂”",
+     "at": -1,
+     "tm": "23:41"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Mon 28 Dec · 10:00<br>📞 Call Luigi's: Gran's 80th",
+     "at": -1,
+     "tm": "23:41"
+    }
+   ],
+   "t1": 22.757
+  },
+  {
+   "t0": 22.757,
+   "kind": "luigis",
+   "mode": "ok",
+   "capY": 1500,
+   "cy": 1060,
+   "k": "SAME FAMILY ✓",
+   "time": "SUN 10 JAN · 13:00",
+   "stampOut": 1.4,
+   "tag": "BOOKED ✓",
+   "tagAt": 1.8,
+   "tagCol": "#1f9d55",
+   "tagY": 330,
+   "tagX": 200,
+   "mood": {
+    "0": "cheese",
+    "1": "cheese",
+    "2": "cheese"
+   },
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1180,
+     1.5
+    ],
+    [
+     1.2,
+     540,
+     1180,
+     1.42
+    ],
+    [
+     2.6,
+     540,
+     1060,
+     1.04
+    ],
+    [
+     5.3039999999999985,
+     540,
+     1050,
+     1.0
+    ]
+   ],
+   "t1": 28.061
+  },
+  {
+   "t0": 28.061,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The ball pit misses her. 🙂",
+   "psAt": 1.2,
+   "t1": 32.52
+  },
+  {
+   "t0": 2000,
+   "cut": 0,
+   "kind": "softplay",
+   "capY": 1500,
+   "cy": 1250,
+   "k": null,
+   "time": null,
+   "stampOut": 4.386,
+   "say": [],
+   "mood": {
+    "0": "nerv",
+    "1": "dead",
+    "2": "nerv"
+   },
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1140,
+     1.2
+    ]
+   ],
+   "t1": 2010
+  },
+  {
+   "t0": 3000,
+   "kind": "luigis",
+   "mode": "ok",
+   "capY": 1500,
+   "cy": 1000,
+   "k": null,
+   "time": null,
+   "stampOut": 1.4,
+   "tag": null,
+   "tagAt": 1.8,
+   "tagCol": "#1f9d55",
+   "tagY": 330,
+   "tagX": 200,
+   "mood": {
+    "0": "cheese",
+    "1": "cheese",
+    "2": "cheese"
+   },
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1080,
+     1.05
+    ]
+   ],
+   "t1": 3010
+  }
+ ]
+}
