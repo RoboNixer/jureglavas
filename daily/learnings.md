@@ -16,6 +16,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 - **PRODUCTIVITY**: an everyday pain everyone knows (free trial renews, bins day, birthdays, parking, kids' pickup, bills, follow-ups, nagging a flatmate), solved on screen by texting Memopai.
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
+### Update 2026-12-26 07:00 (08:00 REMINDER OF THE DAY run)
+Buffer, 100 posts since 23 Dec 06:00 UTC (python): 12 ERRORS, ALL Facebook reels 'Facebook was unable to process the media' (12-24 18:00 + 22:00, 12-25 08/10/14/16/18/19/20 + 2 re-posts of 12-24 22:00); only 12-25 12:00, 13:00 and 22:00 FB reels sent; every FB image post/Story sent; IG + TikTok all sent. Not file size (9.8-23.9 MB both ways) or length: FB-side, intermittent. Not re-posted this run (earlier re-posts failed the same way; a flood of 8 late reels would bury today's).
+IG (72 h, 25 Dec still mostly 0 = lag): fish fingers 233 / 11.0 s, Gran early 211 / 10.1, carrots 165 / 9.8, onion ring 143 / 8.6, presents under tree 139 / 7.1, logs 126 / 11.5, dishwasher 126 / 5.8; 08:00 leftovers dog 9 / 4.7 s at ~24 h (lag or flop). TikTok: £106m 798 / 2.2 s, fish fingers 685 / 6.4, sheep 419 / 4.1, drove 3 h 293 / 2.7, curling Gran 281 / 3.7, VR 266 / 5.3.
+Series vs series: 08:00 REMINDER is still the weakest hold (4.7-7.4 s); winners open on a loved one's deadpan line + one wrong object. Open point from yesterday's gate: 'a phone alarm does this too'.
+Test now (08:00): REMIND SOMEONE ELSE + Accept (what an alarm can't do) inside the reminder reel, SHORTER (~18 s incl. end card), frame 1 = one wrong object with a face (Gran's teeth left in a glass, chattering) + Gran's notification 'Have you seen my teeth? 🦷' on screen from 0.3 s. Bar: IG >= 200 or avg >= 9 s at 24 h.
+
 ### Update 2026-12-25 19:05 (20:00 STORY 2 run)
 Buffer, 100 posts since 22 Dec 18:00 UTC (python): nothing new since 18:10. FB reels still fail ('unable to process the media') on 12-25 08/10/13/14/16/18 (12:00 + 13:00 FB reels and every FB post/story sent); IG + TikTok fine; today's IG/TT read 0 (lag).
 STORY 2 vs STORY 2 (IG): dishwasher/toy tea set (12-24, daylight pastel, Grandad's bubble at 2.2 s) 126 / 5.8 s; onion ring (12-23) 143 / 8.6 s. Winners across series still open on a loved one's deadpan quoted line + a wrong object in frame 1 (fish fingers 233 / 11.0 s, Gran early 211 / 10.1 s, radish 235 / 7.5 s).
