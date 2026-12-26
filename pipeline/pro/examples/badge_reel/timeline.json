@@ -1,0 +1,61 @@
+{
+ "total": 26.14,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.148,
+   "text": "First week back at work. And every single morning... you forget your badge.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.448,
+   "t1": 6.457,
+   "text": "Tuesday? Another visitor sticker.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 6.707,
+   "t1": 8.599,
+   "text": "Wednesday, she doesn't even ask your name.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 8.899,
+   "t1": 10.889,
+   "text": "Friday? You're Visitor of the Week.",
+   "tag": "h4",
+   "voice": "her"
+  },
+  {
+   "t0": 11.338,
+   "t1": 17.291,
+   "text": "So on Sunday night, tell Memopai, a reminder friend in WhatsApp: every weekday at seven thirty, badge.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 17.641,
+   "t1": 20.3,
+   "text": "Monday, seven thirty, it pings. Badge in your bag.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 20.7,
+   "t1": 22.444,
+   "text": "Beep. You're staff again.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.044,
+   "t1": 24.536,
+   "text": "Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
