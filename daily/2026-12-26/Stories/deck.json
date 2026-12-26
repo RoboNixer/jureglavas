@@ -1,0 +1,83 @@
+{
+"slides": [
+{
+"type": "packlist",
+"size": "tall",
+"k": "Boxing Day · Gran goes home",
+"h1": "Gran's list.<br><em>One thing missing.</em>",
+"hs": 80,
+"title": "Gran's bag",
+"tag": [
+"GRAN",
+"home ♥"
+],
+"items": [
+[
+"Slippers",
+1,
+0
+],
+[
+"Mince pies",
+1,
+0
+],
+[
+"Glasses",
+0,
+0
+],
+[
+"Her teeth!",
+0,
+1
+]
+],
+"steps": [
+[
+"Text Memopai 💬",
+"<q>Remind Gran at 10:30: pack her teeth 😁</q>"
+],
+[
+"Gran taps Accept → 10:30: ping! ⏰",
+""
+],
+[
+"She packs. Teeth go home ✅",
+""
+]
+]
+},
+{
+"type": "accept",
+"size": "tall",
+"k": "Someone leaving today?",
+"h1": "Remind <em>them</em>,<br>not just you.",
+"m1": "Remind Gran at 10:30: pack your teeth, glasses + tablets 😁",
+"m2": "Got it! ✅ I’ve asked Gran to accept.",
+"k2": "GRAN’S WHATSAPP",
+"txt": "Hi Gran 👋 Your grandchild asked me to remind you:",
+"rem": "😁 Pack teeth, glasses + tablets · today 10:30",
+"btn": "✓ Accepted"
+},
+{
+"type": "mantel",
+"size": "tall",
+"sub": "Your reminder friend in WhatsApp",
+"socks": [
+[
+"You text it 💬",
+"“Remind Gran at 10:30: pack her teeth 😁”"
+],
+[
+"10:30: ping! ⏰",
+"In Gran’s WhatsApp"
+],
+[
+"Done 🎉",
+"Gran smiles all the way home"
+]
+]
+}
+]
+}

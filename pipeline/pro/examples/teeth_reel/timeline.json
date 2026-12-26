@@ -1,0 +1,40 @@
+{
+ "total": 22.36,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.287,
+   "text": "Boxing Day. Gran goes home today... and her teeth are staying for New Year.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.687,
+   "t1": 10.424,
+   "text": "Rewind. You're at the sales by ten, so text Memopai: remind Gran at ten thirty to pack her teeth.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 10.824,
+   "t1": 14.605,
+   "text": "She taps Accept, once. Ten thirty, her phone pings. She packs.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 15.055,
+   "t1": 17.421,
+   "text": "And Gran smiles... all the way home.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 17.871,
+   "t1": 20.756,
+   "text": "Someone leaving today? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

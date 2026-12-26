@@ -1,0 +1,243 @@
+{
+ "theme": "game",
+ "cover": {
+  "k": "BOXING DAY",
+  "h": "Gran went home.<br>Her <em>teeth</em> didn't.",
+  "size": 96,
+  "y": 300,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "Gran goes home today...\n*her teeth stay for New Year.*",
+  "m2": "10:30. *Ping.*\nShe packs.",
+  "r1": "And Gran smiles...\n*all the way home.*",
+  "cta": "Someone leaving today?\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "teeth",
+   "mode": "left",
+   "capY": 1462,
+   "cy": 960,
+   "k": "BOXING DAY",
+   "time": "SAT 26 DEC · 11:10",
+   "stampOut": 3.3869999999999996,
+   "goAt": 1.4,
+   "say": [
+    {
+     "t": "Bye, Gran! 👋",
+     "at": 1.0,
+     "out": 4.287,
+     "x": 560,
+     "y": 520,
+     "tail": "l",
+     "fs": 50
+    }
+   ],
+   "ang": [
+    -4,
+    2,
+    3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     820,
+     1.55
+    ],
+    [
+     1.2,
+     540,
+     780,
+     1.35
+    ],
+    [
+     2.6,
+     540,
+     700,
+     1.05
+    ],
+    [
+     4.387,
+     540,
+     690,
+     1.0
+    ]
+   ],
+   "t1": 4.387
+  },
+  {
+   "t0": 4.387,
+   "kind": "chat",
+   "cap": 0,
+   "knit": 1,
+   "clock": "08:15",
+   "day": "TODAY · SAT 26 DEC",
+   "ang": [
+    -16,
+    9,
+    -5,
+    5
+   ],
+   "head": {
+    "k": "⏪ REWIND · 08:15",
+    "h": "Remind Gran.",
+    "s": "you're at the sales by ten",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Remind Gran at 10:30: pack your teeth, glasses + tablets 🦷👓💊",
+     "at": 0.5,
+     "tm": "08:15"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ I'll ask Gran to accept.<br>Today · 10:30 🦷",
+     "at": 2.6,
+     "tm": "08:15"
+    }
+   ],
+   "t1": 10.574
+  },
+  {
+   "t0": 10.574,
+   "kind": "thread",
+   "cap": 0,
+   "dk": 1,
+   "atm": "sunday",
+   "group": {
+    "name": "Memopai",
+    "sub": "reminder friend",
+    "av": "🔔"
+   },
+   "k": "GRAN'S PHONE · 08:16",
+   "time": "She taps <em>Accept.</em> Once.",
+   "ang": [
+    7,
+    6,
+    -2,
+    2
+   ],
+   "roll": [
+    1.5,
+    0
+   ],
+   "msgs": [
+    {
+     "date": "Today",
+     "at": -1
+    },
+    {
+     "acc": {
+      "title": "Memopai",
+      "sub": "Reminder request",
+      "text": "Hi Gran 👋 Your grandchild asked me to remind you:",
+      "rem": "🦷 Pack teeth, glasses + tablets · today 10:30",
+      "tapAt": 0.9
+     },
+     "at": 0.2,
+     "tm": "08:16",
+     "typ": 0
+    }
+   ],
+   "t1": 12.574
+  },
+  {
+   "t0": 12.574,
+   "kind": "teeth",
+   "mode": "packed",
+   "capY": 1462,
+   "cy": 960,
+   "goAt": 3.697000000000002,
+   "pings": [
+    {
+     "time": "10:30",
+     "t": "🦷 Pack your teeth, glasses + tablets",
+     "at": 0.15,
+     "y": 320,
+     "out": 2.3
+    }
+   ],
+   "tag": "PACKED ✓",
+   "tagAt": 1.3,
+   "tagCol": "#12894a",
+   "tagY": 1150,
+   "tagX": 560,
+   "ang": [
+    3,
+    1,
+    -3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     820,
+     1.3
+    ],
+    [
+     1.8,
+     540,
+     800,
+     1.2
+    ],
+    [
+     3.0,
+     535,
+     750,
+     1.6
+    ],
+    [
+     4.997000000000002,
+     555,
+     745,
+     1.78
+    ]
+   ],
+   "t1": 17.571
+  },
+  {
+   "t0": 17.571,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The teeth went home too. 🦷👋",
+   "psAt": 1.2,
+   "t1": 22.36
+  },
+  {
+   "t0": 2000,
+   "cut": 0,
+   "kind": "teeth",
+   "mode": "left",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "time": null,
+   "stampOut": 3.3869999999999996,
+   "goAt": null,
+   "say": [],
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     800,
+     1.3
+    ]
+   ],
+   "t1": 2010
+  }
+ ]
+}
