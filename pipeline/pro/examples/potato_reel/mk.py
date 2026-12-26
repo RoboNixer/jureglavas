@@ -1,26 +1,42 @@
 import json
 TL=json.load(open('timeline.json'));L={l['tag']:l for l in TL['lines']}
-st={k:L[k]['t0']-.3 for k in ['h2','h3','s1','s2','s3','cta']}
 sc=[];X=lambda **k:sc.append(k)
-TOP=dict(cy=600,ang=[-4,1,4,0],mood=dict(y=[[0,'nerv']],k=[[0,'dead'],[2.2,'sideL']]))
-BOT=dict(cy=1215,ang=[4,1,-4,0],hopAt=0,mood=dict(y=[[0,'cheese']],k=[[0,'cheese']]))
-X(t0=0,kind="potsplit",cut=0,capY=1458,div0=930,labAt=-1,top=dict(TOP,focus=[[0,520,1000,.8],[4.8,540,1010,.87]]),bot=dict(BOT,focus=[[0,540,1010,.72],[4.8,520,1010,.77]]))
-X(t0=st['h2'],kind="potroom",ok=0,capY=1458,k="CHRISTMAS MORNING",time="08:10",cy=1000,ang=[-6,2,5,0],mood=dict(y=[[0,'nerv'],[1.4,'cheese']],k=[[0,'sideL'],[2.3,'dead']]),
- focus=[[0,500,1290,1.9],[1.2,490,1230,1.55],[2.4,560,1060,1.05],[3.9,560,1040,1.1]],say=[dict(t="Does he do<br>tricks? 🥺",at=2.5,x=520,y=520,tail="l",fs=48)])
-X(t0=st['h3'],kind="sellout",capY=1458,k="“I’LL ORDER IT ON PAYDAY 👍”",time="28 NOV",cy=960,ang=[-6,3,6,0],leaves=[[0,"28 NOV"],[1.1,"5 DEC"],[1.8,"12 DEC"],[2.5,"18 DEC"]],
- shops=[[.9,'Kiddo Shop'],[1.6,'Toy Box Co'],[2.3,'Jolly Toys'],[2.9,'Wonder Shop']],focus=[[0,540,900,.96],[3.6,540,930,1.05]])
-MS=dict(me=1,vn=1,at=1.5,tm="19:42")
-X(t0=st['s1'],kind="chat",spud=1,cap=0,leak=1,clock="19:42",day="THU",ang=[-18,10,-6,6],head=dict(k="THE NIGHT SHE ASKS · 12 NOV",h="Just say it.",s="Memopai = a reminder friend in WhatsApp",at=.1),
- msgs=[MS,dict(me=0,text="Got it! ✅<br>Sat 28 Nov · 09:00<br>🐶 Order the robot dog",at=3.0,tm="19:42")])
-ta=round(L['s2']['t1']-L['s2']['t0']-.6,2)
-X(t0=st['s2'],kind="sellout",buy=1,capY=1458,k="SATURDAY 28 NOV",time="09:00",cy=980,ang=[5,2,-5,0],shops=[[0,'Kiddo Shop']],tapAt=ta,eta="Arrives Thu 3 Dec",
- pings=[dict(time="09:00",t="🐶 Order the robot dog",at=.2,out=1.4,y=330)],focus=[[0,540,920,1.0],[ta,540,980,1.06],[ta+.8,540,960,1.0]])
-X(t0=st['s3'],kind="potsplit",capY=1458,leak=1,div0=930,div1=0,divAt=.6,divDur=.7,top=dict(TOP,focus=[[0,540,1010,.87]]),
- bot=dict(BOT,cy1=960,bed=1,bedAt=2.5,sniff=1,mood=dict(y=[[0,'cheese'],[3.2,'sideL']],k=[[0,'cheese']]),focus=[[0,540,1010,.77],[1.3,540,1020,.86],[2.4,430,1100,1.0],[4.5,400,1120,1.08]]))
-X(t0=st['cta'],kind="end",leak=1,ps="P.S. He’s still great at stay. 🥔",psAt=2.0)
+D=lambda t,d:L[t]['t0']-d
+MISS={0:[[0,'nerv']],1:[[0,'dead']],2:[[0,'nerv']]}
+b=D('h2',.2)
+X(t0=0,kind="bday",mode="miss",cut=0,capY=1462,cy=960,k="TOMORROW · IF YOU FORGET",time="19:30",stampOut=2.4,mood=MISS,
+ say=[dict(t="A roast potato. Lovely. 🙂",at=0.02,out=b-.12,x=170,y=520,tail="l",fs=46)],
+ ang=[-4,2,3,0],focus=[[0,540,1230,1.5],[1.6,540,1120,1.15],[3.0,540,1000,.97],[b,540,1000,.98]])
+c=D('h3',.25)
+X(t0=b,kind="bday",mode="miss",capY=1462,cy=900,mood={0:[[0,'nerv'],[1.4,'sideR']],1:[[0,'dead']],2:[[0,'sideL']]},ang=[4,1,-3,0],
+ focus=[[0,540,1330,2.3],[1.4,540,1300,2.0],[2.2,290,1090,1.75],[c-b,790,1090,1.75]])
+d=D('s1',.3)
+X(t0=c,kind="lock",date="Sunday, 27 December",time="19:31",gap=.5,capY=1462,
+ items=[["📝","#ffb020","Notes","Ella bday 27th!! (after Xmas)","2 Dec"],["💬","#e8245e","Ella","Thanks for the... potato 🥔🙂","now"]],
+ tag="EVERY YEAR.",tagAt=1.6,tagCol="#e8245e",tagY=330,tagX=220)
+e=D('s2',.3)
+X(t0=d,kind="chat",cap=0,leak=1,party=1,clock="20:00",day="TONIGHT · SAT 26 DEC",ang=[14,8,4,4],
+ head=dict(k="TONIGHT · FIX IT",h="<em>One text. Three phones.</em>",s="Memopai = reminders in WhatsApp",at=.1),
+ msgs=[dict(me=1,text="Remind me, Mum and Dad tomorrow at 10: it's Ella's birthday 🎂 get the cake!",at=.5,tm="20:00"),
+       dict(me=0,text="Got it! ✅ I'll ask Mum and Dad to accept.<br>Sun 27 Dec · 10:00 🎂",at=3.0,tm="20:00")])
+e2=e+1.9
+X(t0=e,kind="thread",cap=0,dk=1,atm="hearth",group=dict(name="Memopai",sub="reminder friend",av="🔔"),k="MUM'S PHONE · 20:01",time="She taps <em>Accept.</em>",
+ ang=[7,6,-2,2],roll=[1.5,0],msgs=[dict(date="Today",at=-1),
+  dict(acc=dict(title="Memopai",sub="Reminder request",text="Hi 👋 Your child asked me to remind you:",rem="🎂 Ella's birthday · tomorrow 10:00",tapAt=.8),at=.1,tm="20:01",typ=0)])
+g=D('s3',.3)
+X(t0=e2,kind="chat",cut=0,cap=0,party=1,clock="10:00",day="SUN 27 DEC",ang=[-8,7,5,4],roll=[-3,1],zoom=[1.1,1.18],dx=-20,dy=60,z=0,
+ head=dict(k="SUNDAY · 10:00",h="Ping. <em>All three.</em>",at=.1),notif=["10:00","🎂 It's Ella's birthday! Get the cake"],notifAt=.25,
+ msgs=[dict(me=1,text="Remind me, Mum and Dad tomorrow at 10: it's Ella's birthday 🎂 get the cake!",at=-1,tm="20:00"),
+       dict(me=0,text="Got it! ✅ I'll ask Mum and Dad to accept.<br>Sun 27 Dec · 10:00 🎂",at=-1,tm="20:00"),
+       dict(me=1,text="on it 🏃🎂",at=1.3,tm="10:01")])
+hh=D('cta',.35)
+X(t0=g,kind="bday",mode="ok",capY=1462,cy=960,k="SUNDAY · 19:30 · SORTED ✓",time="19:30",stampOut=2.4,
+ say=[dict(t="A real cake?! 🎂",at=1.6,out=hh-g-.1,x=200,y=520,tail="l",fs=48)],
+ ang=[5,1,-4,0],focus=[[0,540,1260,1.8],[1.4,540,1100,1.2],[2.6,540,1000,.97],[hh-g,540,1000,.99]])
+X(t0=hh,kind="end",leak=1,ps="P.S. The potato says happy birthday too. 🥔",psAt=1.5)
 for s in sc: s['t0']=round(max(0,s['t0']),3)
-for i,s in enumerate(sc): s['t1']=sc[i+1]['t0'] if i+1<len(sc) else TL['total']
-X(t0=2000,t1=2010,kind="potsplit",labAt=99,div0=930,top=dict(TOP,cy=470,focus=[[0,520,1000,.7]]),bot=dict(BOT,cy=1400,focus=[[0,540,1010,.7]]))
-json.dump(dict(theme="spud",cover=dict(k="CHRISTMAS MORNING",h="She asked for a robot dog.<br><em>Santa brought a potato.</em>",size=88,y=740,t=2000.9),
- caps=dict(h1="Your daughter asked for a robot dog.\n*Santa brought… a potato.*",h2="Sit. Stay.\nHe’s *amazing* at stay.",h3="“I’ll order it on payday.”\nThen it *sold out.*",s2="Saturday 9:00, *it pings.*\nYou order it. Done.",s3="Same kid. *Real robot dog.*\nAnd the potato? He stayed."),scenes=sc),open("scenes.json","w"),indent=1,ensure_ascii=False)
+for i,s in enumerate(sc): s['t1']=round(sc[i+1]['t0'],3) if i+1<len(sc) else TL['total']
+X(t0=2000,t1=2010,kind="bday",mode="miss",cy=1040,ang=[0,0,0,0],focus=[[0,540,1080,.92]],mood=MISS)
+json.dump(dict(theme="crown",cover=dict(k="TOMORROW · 19:30",h="Her birthday cake:<br><em>a roast potato.</em>",size=96,y=340,t=2000.6),
+ caps=dict(h1="Her birthday's *tomorrow.*\nEvery year: remembered at dinner.",h2="One candle...\nin a *cold roast potato.*",h3="“After Christmas,\nI'll sort a *cake.*”",s3="Same table.\n*Real cake.*"),scenes=sc),open("scenes.json","w"),indent=1,ensure_ascii=False)
 print([(s['kind'],s['t0'],round(s['t1']-s['t0'],2)) for s in sc])
