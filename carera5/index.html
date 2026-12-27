@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Carera 5 Rovinj</title>
+<meta name="claude:search" content="Demo one-page website for the Carera 5 café and cocktail bar in Rovinj. An illustrated old-town harbour switches between morning and evening, with sections on coffee, cocktails, live music and directions, in English and Croatian. A bar landing page concept.">
 <meta name="description" content="Carera 5 is a café and cocktail bar near the harbour in Rovinj, Croatia. Coffee from the morning, cocktails and live music in the evening.">
 <meta property="og:title" content="Carera 5 Rovinj">
 <meta property="og:description" content="Coffee by day, cocktails by night, near the harbour in Rovinj.">
@@ -11,7 +12,6 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234b1d52'/%3E%3Cpath d='M6 9h20q-1 9-9 10v5h4v2H11v-2h4v-5Q7 18 6 9z' fill='%23ffc56b'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BarOrPub","name":"Carera 5","telephone":"+385958336724","address":{"@type":"PostalAddress","streetAddress":"Carera 5","postalCode":"52210","addressLocality":"Rovinj","addressCountry":"HR"},"sameAs":["https://www.facebook.com/carera5rovinj/"]}</script>
 <style>
 :root{color-scheme:light;--plum:#4b1d52;--deep:#32113a;--coral:#ff7a5c;--sun:#ffc56b;--foam:#fff3e6;--sea:#0f6f7c}
 *{box-sizing:border-box;min-width:0}
@@ -103,13 +103,13 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betwee
 <div class="act"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Carera+5+Rovinj" target="_blank" rel="noopener" data-i="b1">Get directions</a><a class="btn" href="tel:+385958336724" data-i="b2">Call the bar</a><a class="btn" href="https://www.facebook.com/carera5rovinj/" target="_blank" rel="noopener">Facebook</a></div></div>
 <dl><div><dt data-i="d1">Address</dt><dd>Carera 5, 52210 Rovinj</dd></div><div><dt data-i="d2">Phone</dt><dd>+385 95 833 6724</dd></div><div><dt data-i="d3">Open</dt><dd data-i="d4">From 7:30 until late</dd></div></dl></div></section>
 </main>
-<footer><div class="in"><span>Carera 5, Rovinj</span><span data-i="f">Hours can change with the season, so call before a special trip.</span></div></footer>
+<footer><div class="in"><span data-i="demo">Carera 5, Rovinj. Website demo, not the bar's official site.</span><span data-i="f">Hours can change with the season, so call before a special trip.</span></div></footer>
 <script>
 {
 const $=s=>document.getElementById(s),root=document.documentElement,els=[...document.querySelectorAll('[data-i]')];
 const en={am0:'Good coffee, a few steps from Rovinj harbour.',pm0:$('line').textContent};
 els.forEach(e=>en[e.dataset.i]=e.textContent);
-const hr={am0:'Dobra kava, nekoliko koraka od rovinjske luke.',pm0:'Kokteli i živa glazba, nekoliko koraka od rovinjske luke.',n1:'Kava',n2:'Kokteli',n3:'Gdje smo',am:'Jutro',pm:'Večer',
+const hr={demo:'Carera 5, Rovinj. Demo web stranice, nije službena stranica bara.',am0:'Dobra kava, nekoliko koraka od rovinjske luke.',pm0:'Kokteli i živa glazba, nekoliko koraka od rovinjske luke.',n1:'Kava',n2:'Kokteli',n3:'Gdje smo',am:'Jutro',pm:'Večer',
 c1:'Jutro počinje kavom',c2:'Sjednite za stol u glavnoj trgovačkoj ulici starog grada i gledajte kako se Rovinj budi. Ostanite na jednom espressu ili cijelo jutro.',
 k1:'Navečer je vrijeme za koktele',k2:'Naručite klasik ili pitajte za zaboravljene koktele iz pedesetih godina. Tu su i craft pivo i domaće vino.',
 m1:'Živa glazba navečer',m2:'Neke večeri u baru sviraju glazbenici. Nazovite i pitajte tko svira večeras.',
