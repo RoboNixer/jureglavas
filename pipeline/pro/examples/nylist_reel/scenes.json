@@ -1,0 +1,414 @@
+{
+ "theme": "game",
+ "cover": {
+  "k": "EVERY 1 JANUARY · SINCE 2019",
+  "h": "Same list. <em>Every year.</em>",
+  "size": 110,
+  "y": 300,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "Your New Year's list.\n*Same as last year.*",
+  "h2": "Call Gran. Dentist.\nBut a list *can't ping you.*",
+  "r1": "Same fridge.\n*One list. It pings.*",
+  "cta": "Start your year at\n*memopai.com*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "resfridge",
+   "capY": 1500,
+   "cy": 960,
+   "k": "EVERY 1 JANUARY",
+   "time": "SINCE 2019",
+   "stampOut": 5.644,
+   "slapAt": 1.0,
+   "newYear": 2027,
+   "say": [
+    {
+     "t": "Ooh, a new one. 🙂",
+     "x": 380,
+     "y": 930,
+     "fs": 50,
+     "at": 0.05,
+     "tail": "r",
+     "out": 5.2
+    }
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      1.3,
+      "cheese"
+     ],
+     [
+      3.2,
+      "nerv"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   },
+   "tag": "A LIST CAN'T PING",
+   "tagAt": 6.044,
+   "tagY": 330,
+   "tagX": 170,
+   "ang": [
+    -4,
+    2,
+    3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1000,
+     1.12
+    ],
+    [
+     2.6,
+     540,
+     1040,
+     1.0
+    ],
+    [
+     5.6,
+     540,
+     900,
+     1.16
+    ],
+    [
+     9.736,
+     530,
+     860,
+     1.22
+    ]
+   ],
+   "t1": 9.736
+  },
+  {
+   "t0": 9.736,
+   "kind": "signup",
+   "cap": 0,
+   "clock": "11:02",
+   "steps": [
+    8.197000000000001,
+    10.297,
+    11.697000000000001
+   ],
+   "doneAt": 12.447000000000001,
+   "num": "7700 900123",
+   "heads": [
+    [
+     0,
+     "NO NEW APP · IT'S IN WHATSAPP",
+     "How do I start?"
+    ],
+    [
+     6.297000000000001,
+     "STEP 1",
+     "memopai.com"
+    ],
+    [
+     8.197000000000001,
+     "STEP 2",
+     "Pick a plan"
+    ],
+    [
+     10.297,
+     "STEP 3",
+     "Your number"
+    ],
+    [
+     11.697000000000001,
+     "STEP 4",
+     "Pay. Cancel anytime."
+    ]
+   ],
+   "ang": [
+    18,
+    10,
+    -6,
+    4
+   ],
+   "roll": [
+    3,
+    -1
+   ],
+   "t1": 22.517
+  },
+  {
+   "t0": 22.517,
+   "kind": "chat",
+   "cap": 0,
+   "clock": "11:04",
+   "day": "FRI 1 JAN",
+   "ang": [
+    -16,
+    9,
+    -5,
+    5
+   ],
+   "head": {
+    "k": "STEP 5 · SAY HI",
+    "h": "Then just say it.",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Hi 👋",
+     "at": 0.5,
+     "tm": "11:04"
+    },
+    {
+     "me": 1,
+     "text": "“Every Sunday at 6pm, remind me: call Gran 📞”",
+     "at": 1.9,
+     "tm": "11:04"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Every Sunday · 18:00 🔁<br>📞 Call Gran",
+     "at": 3.9,
+     "tm": "11:04"
+    }
+   ],
+   "t1": 27.786
+  },
+  {
+   "t0": 27.786,
+   "kind": "chat",
+   "cut": 0,
+   "cap": 0,
+   "clock": "18:00",
+   "day": "SUN 3 JAN",
+   "ang": [
+    -8,
+    7,
+    5,
+    4
+   ],
+   "roll": [
+    -3,
+    1
+   ],
+   "zoom": [
+    1.1,
+    1.18
+   ],
+   "dx": -20,
+   "dy": 60,
+   "z": 0,
+   "head": {
+    "k": "SUNDAY · 18:00",
+    "h": "Ping. You call.",
+    "at": 0.1
+   },
+   "notif": [
+    "18:00",
+    "📞 Call Gran"
+   ],
+   "notifAt": 0.25,
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Hi 👋",
+     "at": -1,
+     "tm": "11:04"
+    },
+    {
+     "me": 1,
+     "text": "“Every Sunday at 6pm, remind me: call Gran 📞”",
+     "at": -1,
+     "tm": "11:04"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Every Sunday · 18:00 🔁<br>📞 Call Gran",
+     "at": -1,
+     "tm": "11:04"
+    }
+   ],
+   "t1": 30.912
+  },
+  {
+   "t0": 30.912,
+   "kind": "resfridge",
+   "mode": "ok",
+   "capY": 1500,
+   "cy": 960,
+   "k": "SAME FRIDGE ✓",
+   "time": "2027",
+   "stampOut": 1.6,
+   "tag": "ONE LIST ✓",
+   "tagAt": 1.5,
+   "tagCol": "#1f9d55",
+   "tagY": 330,
+   "tagX": 170,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     900,
+     1.45
+    ],
+    [
+     1.3,
+     560,
+     920,
+     1.35
+    ],
+    [
+     2.6,
+     540,
+     1040,
+     1.02
+    ],
+    [
+     3.762999999999998,
+     540,
+     1040,
+     1.0
+    ]
+   ],
+   "t1": 34.675
+  },
+  {
+   "t0": 34.675,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The old lists? Recycled. ♻️",
+   "psAt": 1.2,
+   "t1": 38.32
+  },
+  {
+   "t0": 2000,
+   "cut": 0,
+   "kind": "resfridge",
+   "capY": 1500,
+   "cy": 1060,
+   "k": null,
+   "time": null,
+   "stampOut": 5.644,
+   "slapAt": -5,
+   "newYear": 2027,
+   "say": [],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ],
+     [
+      1.3,
+      "cheese"
+     ],
+     [
+      3.2,
+      "nerv"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   },
+   "tag": null,
+   "tagAt": 6.044,
+   "tagY": 330,
+   "tagX": 170,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1060,
+     1.05
+    ]
+   ],
+   "t1": 2010
+  },
+  {
+   "t0": 3000,
+   "kind": "resfridge",
+   "mode": "ok",
+   "capY": 1500,
+   "cy": 960,
+   "k": null,
+   "time": null,
+   "stampOut": 1.6,
+   "tag": null,
+   "tagAt": 1.5,
+   "tagCol": "#1f9d55",
+   "tagY": 330,
+   "tagX": 170,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "cheese"
+     ]
+    ]
+   },
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1000,
+     1.05
+    ]
+   ],
+   "t1": 3010
+  }
+ ]
+}

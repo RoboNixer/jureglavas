@@ -1,0 +1,61 @@
+{
+ "total": 38.32,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.644,
+   "text": "Your New Year's list. Same as last year... and the year before.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.044,
+   "t1": 9.586,
+   "text": "Call Gran more. Book the dentist. But a list can't ping you... so by February, it's wallpaper.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.036,
+   "t1": 15.733,
+   "text": "This year, try Memopai. No new app: you just text it in WhatsApp, and it reminds you. How do you start?",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 16.033,
+   "t1": 22.467,
+   "text": "Go to memopai.com. Pick a plan, from \u20ac3.99 a month. Type your WhatsApp number, and pay. Cancel any time.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.817,
+   "t1": 27.736,
+   "text": "Then say hi, and tell it like a friend: every Sunday at six, remind me to call Gran.",
+   "tag": "m3",
+   "voice": "her"
+  },
+  {
+   "t0": 28.086,
+   "t1": 30.712,
+   "text": "Sunday, six o'clock. Ping. You call.",
+   "tag": "m4",
+   "voice": "her"
+  },
+  {
+   "t0": 31.212,
+   "t1": 34.425,
+   "text": "Same fridge. One list... and this one pings.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 34.975,
+   "t1": 36.718,
+   "text": "Start your year at memopai.com.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
