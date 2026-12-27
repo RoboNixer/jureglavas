@@ -1,0 +1,373 @@
+{
+ "theme": "scorecard",
+ "cover": {
+  "k": "A HORSE REMEMBERS FOR 10 YEARS",
+  "h": "You forgot to book one... <em>so you're the horse.</em>",
+  "size": 92,
+  "y": 290,
+  "t": 2000.55,
+  "shade": 1,
+  "shadeCol": "20,50,38"
+ },
+ "caps": {
+  "h1": "Horses: 10-year memory.\n*You forgot to book one.*",
+  "h2": "Her Christmas present.\n*“After the holidays.”*",
+  "f1": "10 years, no practice:\n*they still knew it.*",
+  "f2": "Ten years.\n*You: not past Boxing Day.*",
+  "s1": "Say it once in WhatsApp:\n*Monday 9:00, book lessons.*",
+  "s2": "Monday, 9:00: ping.\n*You call. Booked.*",
+  "s3": "Saturday: a real pony.\n*Your knees get a break.*",
+  "cta": "Said “after the holidays”?\n*Text Memopai.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "kind": "ponyroom",
+   "mode": "ride",
+   "capY": 1462,
+   "cy": 960,
+   "dx": 560,
+   "ds": 0.86,
+   "k": "SUNDAY · 27 DEC",
+   "time": "LIVING ROOM · 19:40",
+   "stampOut": 5.647,
+   "say": [
+    {
+     "t": "Trot on, Dad. 😐",
+     "at": 0.05,
+     "out": 6.497000000000001,
+     "x": 300,
+     "y": 470,
+     "tail": "r",
+     "fs": 52
+    }
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "a": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   },
+   "ang": [
+    -6,
+    3,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     520,
+     1060,
+     1.08
+    ],
+    [
+     2.2,
+     520,
+     1100,
+     1.12
+    ],
+    [
+     6.547000000000001,
+     500,
+     1120,
+     1.24
+    ]
+   ],
+   "t1": 6.547
+  },
+  {
+   "t0": 6.547,
+   "kind": "lock",
+   "capY": 1462,
+   "date": "Sunday, 27 December",
+   "time": "19:42",
+   "gap": 0.8,
+   "items": [
+    [
+     "📝",
+     "#ffc83a",
+     "Notes",
+     "book Ava's riding lessons!! (after hols)",
+     "24 Dec"
+    ],
+    [
+     "🐴",
+     "#e8304a",
+     "Ava",
+     "Is it Saturday yet? 🐴",
+     "19:41"
+    ]
+   ],
+   "tag": "STILL NOT BOOKED",
+   "tagAt": 1.84,
+   "tagCol": "#e8304a",
+   "tagY": 330,
+   "tagX": 220,
+   "t1": 9.485
+  },
+  {
+   "t0": 9.485,
+   "kind": "paddock",
+   "mode": "fact",
+   "capY": 1462,
+   "cy": 960,
+   "k": "FUN FACT · HORSES",
+   "time": "ONE STUDY",
+   "src": "Hanggi & Ingersoll 2009 · Animal Cognition",
+   "srcAt": 1.0,
+   "count": [
+    0,
+    10,
+    0.4,
+    2.6
+   ],
+   "k2": "YEARS LATER · NO PRACTICE",
+   "cY": 560,
+   "task": {
+    "at": 1.2,
+    "pickAt": 2.9,
+    "y": 840,
+    "lab": "Pick the BIGGER one",
+    "ok": "✓ Still knew it"
+   },
+   "hx": 700,
+   "hy": 1700,
+   "hs": 0.78,
+   "ang": [
+    -6,
+    5,
+    4,
+    1
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1020,
+     1.0
+    ],
+    [
+     4.668000000000001,
+     560,
+     1080,
+     1.06
+    ]
+   ],
+   "t1": 14.153
+  },
+  {
+   "t0": 14.153,
+   "kind": "ponyroom",
+   "mode": "ride",
+   "capY": 1462,
+   "cy": 960,
+   "dx": 560,
+   "ds": 0.86,
+   "k": "YOU",
+   "time": "DAY 3 · STILL TROTTING",
+   "mood": {
+    "y": [
+     [
+      0,
+      "dead"
+     ]
+    ],
+    "a": [
+     [
+      0,
+      "sideL"
+     ]
+    ]
+   },
+   "trot": 2.6,
+   "ang": [
+    4,
+    4,
+    -3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     370,
+     1060,
+     1.75
+    ],
+    [
+     2.7269999999999985,
+     380,
+     1060,
+     1.55
+    ]
+   ],
+   "t1": 16.88
+  },
+  {
+   "t0": 16.88,
+   "kind": "chat",
+   "cap": 0,
+   "clock": "19:44",
+   "day": "TODAY · SUN 27 DEC",
+   "ang": [
+    -16,
+    9,
+    -5,
+    5
+   ],
+   "knit": 1,
+   "head": {
+    "k": "TODAY · 19:44",
+    "h": "Say it <em>once.</em>",
+    "s": "Memopai = your reminder in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "Monday at 9, remind me: book Ava's riding lessons 🐴",
+     "at": 0.45,
+     "tm": "19:44"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Mon 28 Dec · 09:00 🐴",
+     "at": 2.6,
+     "tm": "19:44"
+    }
+   ],
+   "t1": 21.929
+  },
+  {
+   "t0": 21.929,
+   "kind": "lock",
+   "capY": 1462,
+   "date": "Monday, 28 December",
+   "time": "09:00",
+   "gap": 0.8,
+   "items": [
+    [
+     "🐴",
+     "#25d366",
+     "Memopai",
+     "Book Ava's riding lessons 🐴",
+     "now"
+    ]
+   ],
+   "tag": "09:04 · BOOKED ✓",
+   "tagAt": 1.3,
+   "tagCol": "#1f8f5b",
+   "tagY": 1240,
+   "tagX": 230,
+   "t1": 25.482
+  },
+  {
+   "t0": 25.482,
+   "kind": "paddock",
+   "mode": "ok",
+   "capY": 1462,
+   "cy": 960,
+   "k": "SATURDAY ✓",
+   "time": "FIRST LESSON · 10:00",
+   "stampOut": 2.4,
+   "ride": [
+    720,
+    470
+   ],
+   "you": 820,
+   "hy": 1640,
+   "hs": 0.92,
+   "say": [
+    {
+     "t": "A real one! 🐴",
+     "at": 0.6,
+     "out": 4.694000000000001,
+     "x": 200,
+     "y": 560,
+     "tail": "r",
+     "fs": 52
+    }
+   ],
+   "ang": [
+    5,
+    3,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     1150,
+     1.12
+    ],
+    [
+     4.7940000000000005,
+     540,
+     1080,
+     1.0
+    ]
+   ],
+   "t1": 30.276
+  },
+  {
+   "t0": 30.276,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The cushion's back on the sofa. 🛋️",
+   "psAt": 1.2,
+   "t1": 35.24
+  },
+  {
+   "t0": 2000,
+   "kind": "ponyroom",
+   "mode": "ride",
+   "capY": 1462,
+   "cy": 960,
+   "dx": 560,
+   "ds": 0.86,
+   "k": null,
+   "time": null,
+   "stampOut": null,
+   "say": [],
+   "mood": {
+    "y": [
+     [
+      0,
+      "nerv"
+     ]
+    ],
+    "a": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   },
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     520,
+     1120,
+     1.06
+    ]
+   ],
+   "t1": 2010
+  }
+ ]
+}
