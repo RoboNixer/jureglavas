@@ -1,0 +1,54 @@
+{
+ "total": 30.9,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.052,
+   "text": "Say 'next weekend' to fixing Gran's Wi-Fi... and she's on the neighbour's. Up a ladder.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.402,
+   "t1": 8.681,
+   "text": "Today, Mum asks who can fix it. You say: me, next weekend!",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 8.981,
+   "t1": 11.833,
+   "text": "Saturday comes and goes. So Gran sorts it herself.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 12.383,
+   "t1": 18.337,
+   "text": "So today, text Memopai in WhatsApp. No app, just like a friend: Saturday at ten, fix Gran's Wi-Fi.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 18.837,
+   "t1": 21.761,
+   "text": "Saturday, ten o'clock, it pings. You go round and fix it.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 22.161,
+   "t1": 25.288,
+   "text": "Same garden. Ladder's away. Gran's online.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.188,
+   "t1": 29.302,
+   "text": "Promised someone next weekend? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
