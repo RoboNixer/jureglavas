@@ -1,0 +1,59 @@
+{
+ "slides": [
+  {
+   "type": "polaroid",
+   "size": "tall",
+   "k": "Sunday lunch, next door",
+   "hs": 84,
+   "h1": "Borrowed their chairs?<br>They're on a bucket.",
+   "img": "file:///home/claude/jureglavas/daily/2026-12-27/Stories/st_wrong.jpg",
+   "iz": 120,
+   "ix": "50%",
+   "iy": "55%",
+   "cap": "Sunday lunch 🪣",
+   "steps": [
+    [
+     "Text Memopai 💬",
+     "“Remind Leo at 11: carry Sandra's 6 chairs back 🪑”"
+    ],
+    [
+     "Leo taps Accept → 11:00: ping! ⏰",
+     "In his WhatsApp, not yours"
+    ],
+    [
+     "The chairs go home ✅",
+     "Lunch on chairs again"
+    ]
+   ]
+  },
+  {
+   "type": "search",
+   "size": "tall",
+   "h1": "Christmas is over.",
+   "h2": "Chairs? Still here.",
+   "q": "how long can i keep",
+   "sugg": [
+    "their chairs",
+    "the folding table",
+    "a roasting tin",
+    "before it's awkward",
+    "nobody's asked yet"
+   ],
+   "ak": "The fix, this morning",
+   "a": "One WhatsApp:<br>“Remind me at 11: take Sandra's chairs back.”"
+  },
+  {
+   "type": "trio",
+   "size": "tall",
+   "h1": "What is Memopai?",
+   "sub": "Your reminder friend in WhatsApp",
+   "s1": "You text it 💬",
+   "m1": "Remind Leo at 11: carry Sandra's 6 chairs back 🪑",
+   "s2": "11:00: ping! ⏰",
+   "nt": "Memopai",
+   "nm": "🪑 Leo: carry Sandra's chairs back",
+   "s3": "Done 🎉",
+   "r3": "Next door: Sunday lunch on proper chairs, and a plate of mince pies saying thanks."
+  }
+ ]
+}
