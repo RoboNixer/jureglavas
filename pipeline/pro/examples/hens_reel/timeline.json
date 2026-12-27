@@ -1,0 +1,61 @@
+{
+ "total": 30.45,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 5.189,
+   "text": "Every evening this week, you forgot to shut the hens in. So by Friday... they've moved in.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.489,
+   "t1": 7.125,
+   "text": "Monday? One on the rug.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 7.375,
+   "t1": 8.89,
+   "text": "Wednesday, they took the sofa.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 9.19,
+   "t1": 12.891,
+   "text": "Because you only remember at ten at night. In your slippers. In the snow.",
+   "tag": "h4",
+   "voice": "her"
+  },
+  {
+   "t0": 13.341,
+   "t1": 21.461,
+   "text": "So on Sunday, hands full, just say it to Memopai, a reminder friend in WhatsApp: every day at half past four, remind me to shut the hens in.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 21.811,
+   "t1": 24.21,
+   "text": "Half past four, it pings. You shut the coop.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 24.61,
+   "t1": 26.753,
+   "text": "Same sofa. Just the two of you.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 27.353,
+   "t1": 28.846,
+   "text": "Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
