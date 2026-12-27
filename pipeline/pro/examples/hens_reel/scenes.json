@@ -1,8 +1,8 @@
 {
  "theme": "coop",
  "cover": {
-  "k": "FORGOT THE HENS ALL WEEK",
-  "h": "You left the coop open.<br><em>They moved in.</em>",
+  "k": "YOUR HENS · ALL WEEK",
+  "h": "Coop open all week?<br><em>They moved in.</em>",
   "size": 88,
   "y": 250,
   "t": 2000.6,
@@ -13,7 +13,7 @@
   "h1": "You forgot the hens all week.\nBy Friday? *They moved in.*",
   "h2": "Monday: *one on the rug.*",
   "h3": "Wednesday: *sofa taken.*",
-  "h4": "You remember at *ten at night.*\nIn the snow.",
+  "h4": "*Ten at night.*\nIn the snow.",
   "m2": "16:30. *Ping.*\nYou shut the coop.",
   "r1": "*Same sofa.*\nJust the two of you.",
   "cta": "Text *Memopai*\non WhatsApp."
@@ -216,9 +216,9 @@
     ],
     [
      4.100999999999999,
-     380,
-     760,
-     1.7
+     345,
+     740,
+     1.95
     ]
    ]
   },
