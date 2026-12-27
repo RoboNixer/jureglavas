@@ -16,6 +16,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 - **PRODUCTIVITY**: an everyday pain everyone knows (free trial renews, bins day, birthdays, parking, kids' pickup, bills, follow-ups, nagging a flatmate), solved on screen by texting Memopai.
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
+### Update 2026-12-27 19:05 (20:00 STORY 2 run)
+Buffer, 100 posts since 24 Dec 18:00 UTC (python): errors = only the old FB REELS 'unable to process the media' (latest 26 Dec 11:00 UTC) -> FB stays `type:post`. IG all sent; today's reels from 11:00 UTC on still null in Buffer (lag), horse FF 0/0 so far.
+IG (72 h): curling Gran 325 / 7.9 s, guitar 261 / 8.9, potato birthday (yesterday's STORY 2) 217 / 9.2, hot tub 171 / 10.1, chairs/bucket 163 / 8.2, puppy 159, badge 157 / 9.5, roasting tin 145, Santa Feb 135 / 9.8, sheep 135, teeth 133, team kit 130, soft play 129, bath rain 125 / 18.2 (best watch), landlord 120, VR 117, castle 115, scooter split 108 / 6.0, reindeer slippers 63, war 9.
+Series compare: STORY/STORY 2 (Gran 325, potato 217) still top the table; both = loved one in a whole-body absurd picture + deadpan bubble at 0.5 s. LIFE wins watch time, FF2 history-only loses.
+Test now (20:00): first STORY 2 OUTDOORS AT NIGHT IN MOTION (neon rainy street, both riders coming at the lens) with a NON-family loved one (flatmate) and the first SNOOZE beat in a PRO story (ping -> 'snooze' -> back 10 min later). Bar: IG >= 200 or avg >= 9 s at 24 h.
+
 ### Update 2026-12-27 18:10 (19:00 LIFE run)
 Buffer, 100 posts since 24 Dec 17:00 UTC (python): errors = only the old FB REELS 'unable to process the media' (latest 26 Dec 09:00 UTC); FB `type:post` videos all sent -> FB stays `type:post`. IG all sent; today's reels (horse 0, pool/resolutions/ice/Wi-Fi/midnight still null = Buffer lag). Grid carousels + Stories read 0-6 views in Buffer (not comparable).
 IG (72 h): curling Gran 325 / 7.9 s, guitar 261 / 8.9, potato birthday 217 / 9.2, hot tub 171 / 10.1, chairs/bucket 163 / 8.2, puppy 159 / 7.9, VISITOR BADGE (yesterday's LIFE) 157 / 9.5, roasting tin 145 / 7.3, Santa Feb (12-25 LIFE) 135 / 9.8, sheep 135, teeth 133, team kit 130, Gran soft play 129, bath rain (12-25 19:00) 125 / 18.2, landlord 120, VR 117, cardboard castle 115, scooter split 108 / 6.0, reindeer slippers 63, war 9.
