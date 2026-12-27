@@ -1,0 +1,47 @@
+{
+ "total": 30.02,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.712,
+   "text": "You left the heating off for New Year away. Now you're home... and the kitchen's an ice rink.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.162,
+   "t1": 9.28,
+   "text": "A pipe froze and burst while you were skiing. You said you'd set it to low before you left.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.73,
+   "t1": 14.645,
+   "text": "This time, just tell Memopai, a reminder friend in your WhatsApp. Say it like you'd tell a mate.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.045,
+   "t1": 19.262,
+   "text": "Wednesday, seven a.m. Ping. Heating on low... then you leave.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 19.812,
+   "t1": 24.555,
+   "text": "Same kitchen. Same suitcase. And the cat's... on a warm radiator.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 25.555,
+   "t1": 28.423,
+   "text": "Going away this winter? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
