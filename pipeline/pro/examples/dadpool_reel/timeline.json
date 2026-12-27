@@ -1,0 +1,40 @@
+{
+ "total": 24.94,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.784,
+   "text": "You forgot to pick Dad up from the pool... so he's walking home in his trunks.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.184,
+   "t1": 11.878,
+   "text": "He swims every Sunday. So send Memopai a voice note, like you'd tell a friend: every Sunday at quarter to twelve, remind me to get Dad.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 12.278,
+   "t1": 17.246,
+   "text": "Next Sunday, eleven forty-five. Ping. And you're outside the pool before he's even dry.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 17.696,
+   "t1": 19.573,
+   "text": "He still wears the goggles home, though.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 20.023,
+   "t1": 23.344,
+   "text": "Someone counting on you every week? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

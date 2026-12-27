@@ -1,0 +1,276 @@
+{
+ "theme": "pool",
+ "cover": {
+  "k": "SUNDAY · 12:40",
+  "h": "You forgot Dad.<br>He's walking home <em>in his trunks.</em>",
+  "size": 72,
+  "y": 300,
+  "t": 2000.6,
+  "board": 1
+ },
+ "caps": {
+  "h1": "You forgot Dad at the pool...\n*so he's walking home.*",
+  "m2": "11:45. *Ping.*\nYou're already outside.",
+  "r1": "He still wears\n*the goggles home.*",
+  "cta": "Someone counting on you?\n*Text Memopai on WhatsApp.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "poolwalk",
+   "mode": "walk",
+   "capY": 1462,
+   "cy": 960,
+   "k": "SUNDAY · 12:40",
+   "time": "NO LIFT HOME.",
+   "stampOut": 2.884,
+   "walk": [
+    0,
+    3.884,
+    300,
+    560
+   ],
+   "px": 830,
+   "say": [
+    {
+     "t": "It's only 3 km, son. 🙂",
+     "at": 0.5,
+     "out": 3.784,
+     "x": 250,
+     "y": 470,
+     "tail": "l",
+     "fs": 50
+    }
+   ],
+   "mood": [
+    [
+     0,
+     "dead"
+    ],
+    [
+     2.4,
+     "sideR"
+    ],
+    [
+     3.4,
+     "dead"
+    ]
+   ],
+   "pmood": [
+    [
+     0,
+     "wow"
+    ]
+   ],
+   "ang": [
+    -4,
+    2,
+    3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     330,
+     800,
+     1.55
+    ],
+    [
+     1.6,
+     400,
+     880,
+     1.3
+    ],
+    [
+     3.0,
+     480,
+     960,
+     1.05
+    ],
+    [
+     3.884,
+     540,
+     960,
+     1.0
+    ]
+   ],
+   "t1": 3.884
+  },
+  {
+   "t0": 3.884,
+   "kind": "chat",
+   "cap": 0,
+   "tile": 1,
+   "clock": "21:10",
+   "day": "SATURDAY",
+   "ang": [
+    -16,
+    9,
+    -5,
+    5
+   ],
+   "head": {
+    "k": "⏪ REWIND · SATURDAY",
+    "h": "Just say it.",
+    "s": "your reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "vn": 1,
+     "text": "Every Sunday at quarter to twelve, remind me to get Dad from the pool 🏊",
+     "at": 0.5,
+     "tm": "21:10"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Every Sunday · 11:45<br>Get Dad from the pool 🏊",
+     "at": 5.79,
+     "tm": "21:10"
+    }
+   ],
+   "t1": 11.978
+  },
+  {
+   "t0": 11.978,
+   "kind": "poolwalk",
+   "mode": "ok",
+   "capY": 1462,
+   "cy": 960,
+   "k": "NEXT SUNDAY · 11:58",
+   "time": "ON TIME.",
+   "stampOut": 2.4,
+   "cx": 790,
+   "walk": [
+    2.4,
+    2.6,
+    450,
+    330
+   ],
+   "waveAt": 5.4,
+   "mood": [
+    [
+     0,
+     "cheese"
+    ]
+   ],
+   "pings": [
+    {
+     "time": "11:45",
+     "t": "🏊 Get Dad from the pool",
+     "at": 0.15,
+     "y": 320,
+     "out": 2.2
+    }
+   ],
+   "tag": "PICKED UP ✓",
+   "tagAt": 5.3,
+   "tagCol": "#12894a",
+   "tagY": 560,
+   "tagX": 200,
+   "ang": [
+    3,
+    1,
+    -3,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     560,
+     1050,
+     1.25
+    ],
+    [
+     2.2,
+     540,
+     1020,
+     1.05
+    ],
+    [
+     4.6,
+     520,
+     980,
+     1.0
+    ],
+    [
+     6.145,
+     420,
+     880,
+     1.3
+    ],
+    [
+     7.744999999999999,
+     400,
+     850,
+     1.42
+    ]
+   ],
+   "t1": 19.723
+  },
+  {
+   "t0": 19.723,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The goggles stay on. That's just Dad. 🥽",
+   "psAt": 1.2,
+   "t1": 24.94
+  },
+  {
+   "t0": 2000,
+   "cut": 0,
+   "kind": "poolwalk",
+   "mode": "walk",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "time": null,
+   "stampOut": null,
+   "walk": [
+    0,
+    1,
+    430,
+    430
+   ],
+   "px": 830,
+   "say": [],
+   "mood": [
+    [
+     0,
+     "dead"
+    ],
+    [
+     2.4,
+     "sideR"
+    ],
+    [
+     3.4,
+     "dead"
+    ]
+   ],
+   "pmood": [
+    [
+     0,
+     "wow"
+    ]
+   ],
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     500,
+     700,
+     1.1
+    ]
+   ],
+   "t1": 2010
+  }
+ ]
+}
