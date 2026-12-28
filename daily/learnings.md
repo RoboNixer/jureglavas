@@ -16,6 +16,15 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 - **PRODUCTIVITY**: an everyday pain everyone knows (free trial renews, bins day, birthdays, parking, kids' pickup, bills, follow-ups, nagging a flatmate), solved on screen by texting Memopai.
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
+### Update 2026-12-28 21:05 (22:00 REMINDER FOR TOMORROW run)
+Buffer, latest 100 sent posts since 25 Dec 18:00 UTC (python): 0 errors in the window. Today's IG reels still without numbers (lag).
+IG: POTATO BIRTHDAY 604 / 10.7 s (still #1), chairs 237 / 8.9, hot tub 172 / 10.2, badge 169 / 9.2, midnight 133 / 11.2, Dad pool 131 / 8.0, Wi-Fi 124 / 9.6, cardboard castle (22:00, 26 Dec) 117 / 7.2, lamp 110 / 7.9.
+22:00 vs 22:00: TREE ON THE KERB (27 Dec, week list) 49 / 4.7 s = worst 22:00 so far and a clear MISS (bar 150 or 8.5 s). Five written tags = a list to read, outdoors, one worried person far from the lens. LISTS LOSE at 22:00; faces close to the lens and one wrong object win everywhere else.
+TikTok: horse 532 / 7.6, Dad pool 425 / 5.8, Wi-Fi 387 / 3.8, war 282, sofa shop 278, curtains 269 / 7.3. FB (post type): 5 reels at 189-204, the rest under 140.
+Still 0 shares and 0 comments on every post in the window.
+EXPERIMENT 22:00: RIDE A REAL RITUAL PEOPLE ARE SEARCHING FOR THIS WEEK. The 'twelve grapes under the table at midnight, for love' trend (CBS News, Deseret, Tribune; shops ran out of grapes in past years), three days before the night, with the wrong object (pickled onions), faces close to the lens and an on-screen bell counter 1 -> 12 as the retention device. Bar at 48 h: IG >= 150 or avg >= 8.5 s, and at least 1 share.
+Trend scan (New Engen, updated 25 Dec, page read): baby-photo pairs, honest out-of-office replies, 'things I'm leaving behind in 2026', vision board vs reality, 'a study I just made up'. The grape ritual isn't on that list; it comes from the news and TikTok explainers above.
+
 ### Update 2026-12-28 19:15 (20:00 STORY 2 run)
 Buffer, latest 100 posts (python): 3 errors, all old FB REELS 'unable to process the media' (26 Dec) -> FB stays `type:post`. IG + TikTok all sent; today's IG reels still without numbers (lag).
 IG: POTATO BIRTHDAY (STORY 2, 26 Dec) 604 / 10.7 s (still #1), chairs 237 / 8.9, hot tub 172 / 10.2, badge 169 / 9.2, midnight 133 / 11.2, Dad pool 131 / 8.0, Wi-Fi 124 / 9.6, hens 115 / 5.1, LAMP (STORY 2, 27 Dec) 110 / 7.9.
