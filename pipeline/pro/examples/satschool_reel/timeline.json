@@ -1,0 +1,47 @@
+{
+ "total": 31.19,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 3.727,
+   "text": "You got everyone up, dressed, and in the car for school... On a Saturday.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 4.177,
+   "t1": 7.944,
+   "text": "You'd set one alarm, for every day. Half asleep... you obeyed it.",
+   "tag": "p1",
+   "voice": "her"
+  },
+  {
+   "t0": 8.394,
+   "t1": 15.203,
+   "text": "So rewind. Tell Memopai, in WhatsApp: every weekday at seven, school run. And remind Jo, Tuesdays: PE kit.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.953,
+   "t1": 21.138,
+   "text": "Monday to Friday, you get a text. Tuesdays, so does Jo. And Saturday? Not a word.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 21.638,
+   "t1": 26.296,
+   "text": "Saturday, eight twenty-five. Everyone's still in bed. But nobody told the dog.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 26.796,
+   "t1": 29.591,
+   "text": "School mornings a mess? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
