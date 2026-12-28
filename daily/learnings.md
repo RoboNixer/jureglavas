@@ -16,6 +16,19 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 - **PRODUCTIVITY**: an everyday pain everyone knows (free trial renews, bins day, birthdays, parking, kids' pickup, bills, follow-ups, nagging a flatmate), solved on screen by texting Memopai.
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
+### Update 2026-12-28 09:10 (10:00 FUN FACT run)
+Buffer, 100 posts since 25 Dec 14:10 (python): 8 errors, all old FB REELS 'unable to process the media' (latest 26 Dec 12:00) -> FB stays `type:post`. IG + TikTok all sent.
+IG: POTATO BIRTHDAY jumped to 602 / 10.7 s (STORY 2, 48 h; was 217 = Buffer/IG keep serving a good reel on day 2), guitar 261 / 8.9, chairs 235 / 8.8 (was 163), hot tub 172 / 10.2, badge 169 / 9.2, roasting tin 145, midnight (FF2) 133 / 11.2 (best watch of yesterday), Dad pool 130 / 8.0, Gran Wi-Fi 124 / 9.6, hens 115 / 5.1, resolutions 113 / 6.4, ice kitchen 111 / 7.0, lamp 109 / 7.8, horse (yesterday's 10:00) 108 / 9.2, tree on the kerb 37 (12 h), war 14.
+TikTok: bath 312, Dad pool 300 / 6.3 (20 likes), horse 295 / 8.0, war 282, Wi-Fi 274 / 3.9; ice kitchen, midnight, lamp 0-1.
+FF vs FF: sheep 135 IG / 419 TT, horse 108 / 295 (9.2 s + 8.0 s = good watch, plain views), slippers 63. Horse experiment = PARTIAL (watch yes, views no).
+What the data says: (1) seated, faces-forward family pictures with ONE deadpan person (potato 602, chairs 235) beat busy montage or outdoor motion (hens 115, lamp 109); (2) the fact holds people when it is a small STORY with its own ending (pitch drop 11.2 s) more than a number; (3) judge a reel at 48 h, not 24 h.
+EXPERIMENT 10:00: person first, then the fact as a mini-mystery with its own twist ('In 1846, the British Museum glued a snail to a card. Four years later... it woke up.') introduced as 'that's not even the record', plus one still, faces-forward chair picture in frame 1. Bar: IG >= 150 or avg >= 10 s at 48 h; TikTok >= 300.
+Facts: Eremina desertorum, British Museum, glued March 1846, found alive March 1850, lived about two more years: Wikipedia 'Eremina desertorum', Guinness World Records 'Longest suspended animation - molluscs', Mental Floss.
+Trend scan (search headlines only: New Engen New Year's trends, mean.ceo + startups.co.uk Dec 2026): New Year content and year recaps dominate; ours is the 'guest who never left' holiday joke.
+New kit: `reels/snoozekit.js` + kinds `snooze`, `museum`, chat `plaid`, theme `exhibit` (README).
+Checks: hook scan picture/tension/one thing/that's me ('I'll take him after the film')/fit/fresh/speaker (Grandad's bubble 0.5 s) = 8/10. Script audit HOOK -> PROBLEM -> FACT -> MEMOPAI 3 steps -> RESULT -> CTA ok, 36 s (over 29). Memopai first on screen at 20 s = late, the price of the fact story. Voice-check ok, no 'free', YOU drive.
+Gate (fresh Sonnet, script only): hook 8 / reel 6; 'an alarm does this', 'snail hijacks the story', 'four days ago' miscounts, reminder four days away is odd. Fixes: 'This is day four', reminder is TODAY at 4, bridge line 'But Grandad's not a snail. He just needs a lift.' with the snail on his crown, source chip on the fact. The alarm objection is not answered in the voice-over. Not re-gated.
+
 ### Update 2026-12-28 07:05 (08:00 REMINDER OF THE DAY run)
 Buffer, 100 posts since 25 Dec 11:00 UTC (python): 9 errors = only the old FB REELS 'unable to process the media' (latest 26 Dec 11:00 UTC) -> FB stays `type:post`. All IG + TikTok sent.
 TIKTOK IS BACK: 27 Dec horse 295 / 8.0 s, Dad pool 300 / 6.3, Gran Wi-Fi 274 / 3.9 (26 Dec: war 282, most others 0-87); the 14:00 ice kitchen, 18:00 midnight and 20:00 lamp still read 0-1. FB feed video woke up too: horse 177, war 201, soft play 200, landlord 189.
