@@ -1,0 +1,1 @@
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:660,height:1420}});for(const s of['f','r']){await p.goto('file:///root/vid/rose/ui.html?s='+s);await p.waitForTimeout(400);await p.screenshot({path:`ui_${s}.png`})}await b.close()})()
