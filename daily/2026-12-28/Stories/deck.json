@@ -1,0 +1,94 @@
+{
+ "slides": [
+  {
+   "type": "gigposter",
+   "size": "tall",
+   "k": "NEW YEAR'S EVE · LIVE AT YOURS",
+   "h1": "DJ POPPY",
+   "sub": "Aged 5. You forgot the music.",
+   "img": "file:///home/claude/jureglavas/daily/2026-12-28/Stories/st_duck.jpg",
+   "iy": "35%",
+   "ih": 300,
+   "mt": 255,
+   "steps": [
+    [
+     "Text Memopai 💬",
+     "“Tonight at 8, remind me: make the party playlist”"
+    ],
+    [
+     "20:00: ping! ⏰",
+     "In your own WhatsApp"
+    ],
+    [
+     "Playlist made. DJ in bed ✅",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "forecast",
+   "size": "tall",
+   "k": "THU 31 DEC",
+   "k2": "🦆 100%",
+   "h1": "New Year's Eve: heavy <em>duck song</em>",
+   "hs": 84,
+   "img": "file:///home/claude/jureglavas/daily/2026-12-28/Stories/st_duck.jpg",
+   "iy": -420,
+   "ih": 325,
+   "rows": [
+    [
+     "Today",
+     "💬",
+     "Text",
+     "Memopai: “Tonight at 8, remind me: party playlist”",
+     0
+    ],
+    [
+     "20:00",
+     "⏰",
+     "Ping!",
+     "You make it",
+     1
+    ],
+    [
+     "Thu",
+     "🎧",
+     "Clear",
+     "Proper music",
+     1
+    ]
+   ],
+   "cta1": 1
+  },
+  {
+   "type": "leaf",
+   "size": "tall",
+   "k": "Your reminder friend in WhatsApp",
+   "h1": "What is <em>Memopai?</em>",
+   "rows": [
+    [
+     "You text it 💬",
+     [
+      "me",
+      "Tonight at 8, remind me: make the party playlist 🎧"
+     ]
+    ],
+    [
+     "20:00: ping! ⏰",
+     [
+      "mp",
+      "🎧 Make the party playlist"
+     ]
+    ],
+    [
+     "Done. Everyone dances 🎉",
+     [
+      "mp",
+      "Playlist ready, 3 days early"
+     ]
+    ]
+   ],
+   "cta1": 1
+  }
+ ]
+}

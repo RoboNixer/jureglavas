@@ -1,0 +1,47 @@
+{
+ "total": 28.46,
+ "lines": [
+  {
+   "t0": 0.15,
+   "t1": 5.838,
+   "text": "You were in charge of the music for New Year's Eve. You forgot. So now... your five-year-old's the DJ.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 6.188,
+   "t1": 8.353,
+   "text": "It's been the duck song... for two hours.",
+   "tag": "j1",
+   "voice": "her"
+  },
+  {
+   "t0": 8.803,
+   "t1": 14.865,
+   "text": "But it's only Monday. So text Memopai, right in WhatsApp: tonight at eight, remind me to make the party playlist.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 15.265,
+   "t1": 18.49,
+   "text": "Eight o'clock, it pings. Playlist done... three days early.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 18.94,
+   "t1": 23.224,
+   "text": "Thursday. Proper music. And the DJ? Asleep on the job.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 23.674,
+   "t1": 26.855,
+   "text": "Got a job for New Year's Eve? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
