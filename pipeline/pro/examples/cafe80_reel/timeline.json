@@ -1,0 +1,61 @@
+{
+ "total": 35.6,
+ "lines": [
+  {
+   "t0": 0.15,
+   "t1": 5.536,
+   "text": "You and your best friend keep saying: coffee soon! So here you are, finally having it... at eighty.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.936,
+   "t1": 9.129,
+   "text": "Forty-five years, and not one coffee. Where do you even start?",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 11.029,
+   "t1": 14.048,
+   "text": "You both meant it, every time. You just never picked a day.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 14.498,
+   "t1": 20.282,
+   "text": "So tonight, text Memopai in WhatsApp: every first of the month, remind me and Jess to pick a coffee day.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 20.732,
+   "t1": 24.135,
+   "text": "Jess taps Accept, once. And on the first, you both get the ping.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 24.535,
+   "t1": 26.998,
+   "text": "You pick a day. Then another. And another.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 27.698,
+   "t1": 29.979,
+   "text": "And at eighty? You can't get a word in.",
+   "tag": "s4",
+   "voice": "her_w"
+  },
+  {
+   "t0": 30.879,
+   "t1": 34.003,
+   "text": "Someone you keep saying soon to? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
