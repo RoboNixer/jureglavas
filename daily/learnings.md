@@ -16,6 +16,19 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 - **PRODUCTIVITY**: an everyday pain everyone knows (free trial renews, bins day, birthdays, parking, kids' pickup, bills, follow-ups, nagging a flatmate), solved on screen by texting Memopai.
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
+### Update 2026-12-28 19:15 (20:00 STORY 2 run)
+Buffer, latest 100 posts (python): 3 errors, all old FB REELS 'unable to process the media' (26 Dec) -> FB stays `type:post`. IG + TikTok all sent; today's IG reels still without numbers (lag).
+IG: POTATO BIRTHDAY (STORY 2, 26 Dec) 604 / 10.7 s (still #1), chairs 237 / 8.9, hot tub 172 / 10.2, badge 169 / 9.2, midnight 133 / 11.2, Dad pool 131 / 8.0, Wi-Fi 124 / 9.6, hens 115 / 5.1, LAMP (STORY 2, 27 Dec) 110 / 7.9.
+TikTok: horse 532 / 7.6 s (17 likes), Dad pool 425 / 5.8 (22 likes), Wi-Fi 387 / 3.8, sofa shop (today) 278 / 4.9, curtains (today) 269 / 7.3.
+STORY 2 vs STORY 2: potato 604 / 10.7 s (family, still, faces to camera, ONE wrong object) >> lamp 110 / 7.9 s (flatmate, moving, outdoors at night). Yesterday's 20:00 experiment (non-family loved one in motion + snooze beat; bar 200 or 9 s) = MISS on both.
+Still 0 shares and 0 comments on every post in the window.
+EXPERIMENT 20:00: YOU ARE THE WRONG OBJECT. Potato framing (family of three behind one table, faces to camera), but the absurd thing at the table is a cardboard cut-out of the VIEWER: the family copes fine without you (joke), then one quiet beat where they don't (bedtime story, 'Dad? Your turn.', ~1.6 s with no voice). Bar at 48 h: IG >= 250 or avg >= 10 s; TikTok >= 300; at least 1 share or comment.
+Trend scan: New Engen (updated 25 Dec, page read): age-by-year photo pairs, honest out-of-office replies, 'things I'm leaving behind in 2026', vision board vs reality, couple question with a flipped punchline. Ours is the out-of-office mood told as a story; 'vision board vs reality' is unused -> idea for HALF-HALF. New-year holiday planning is the timely peg (search headlines only on leave booking, no claim made in the reel).
+New kit: `reels/cutkit.js` + kind `cutout` (sets beach / bed / office), chat `postcards`, theme `parasol` (README). Reusable cast: cardboard you, moustache Dad, Mum in the sun hat, the girl with the buns, the boss with the BOSS mug, a seagull that lands on heads.
+Checks: hook scan picture (cardboard Dad with a cocktail) / tension (you're at work, they're on holiday) / one thing (book the time off) / that's me ('You kept saying you'd book the time off') / fit (one-off dated reminder) / fresh (0 cardboard-you, 0 time-off hits; one 'Christmas leave' reminder in November) / speaker (Mum's bubble 0.5 s) = 8/10. Script audit HOOK -> PROBLEM -> MEMOPAI 3 steps (text / ping / you ask your boss) -> RESULT -> office joke -> CTA ok; 8 lines, 35.9 s (over the 26 aim), Memopai at 14 s = late. Voice-check ok: second person, contractions, no 'free', Memopai reminds / you ask the boss.
+Gate (fresh Sonnet, script only): hook 8 / reel 8, 'that's me' = line 1, would send it to a partner or the mate who 'can't get the time off'. Fix: the flat CTA -> 'Don't let them pack the cardboard. Text Memopai on WhatsApp.' Not re-gated. Open objection again: 'my phone's reminder app could do the same'.
+Build note: raw mix peaked at +0.9 dBTP; fixed after render with volume -1.4 dB + alimiter 0.84 (-13.9 LUFS, -0.8 dBTP). Check the peak every run.
+
 ### Update 2026-12-28 18:05 (19:00 LIFE WITH vs WITHOUT run)
 Buffer, 100 posts due since 25 Dec 21:00 UTC (python): 3 errors, all old FB REELS 'unable to process the media' (26 Dec) -> FB stays `type:post`. IG + TikTok all sent; today's IG reels still without numbers (lag).
 IG: POTATO BIRTHDAY 604 / 10.7 s (still #1), chairs 237 / 8.9, hot tub 172 / 10.2, BADGE (LIFE 26 Dec) 169 / 9.2, midnight 133 / 11.2, Dad pool 131, Wi-Fi 124 / 9.6, HENS (LIFE 27 Dec) 115 / 5.1.

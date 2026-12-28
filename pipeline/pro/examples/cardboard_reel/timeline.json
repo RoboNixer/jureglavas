@@ -1,0 +1,61 @@
+{
+ "total": 35.86,
+ "lines": [
+  {
+   "t0": 0.15,
+   "t1": 5.488,
+   "text": "You kept saying you'd book the time off. You forgot. So your family's at the beach... with the cardboard you.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.888,
+   "t1": 9.183,
+   "text": "He's had two cocktails. And he hasn't checked his emails once.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.733,
+   "t1": 12.433,
+   "text": "But at bedtime... she asks him for a story.",
+   "tag": "h3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 14.333,
+   "t1": 19.801,
+   "text": "So tonight, text Memopai in WhatsApp: Monday at nine, remind me to book two weeks off in July.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 20.251,
+   "t1": 23.418,
+   "text": "Monday at nine, it pings. You ask your boss, right there and then.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 23.868,
+   "t1": 26.713,
+   "text": "Same beach. And this time... it's really you.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 27.413,
+   "t1": 30.299,
+   "text": "And the cardboard you? He's covering for you at work.",
+   "tag": "s4",
+   "voice": "her_w"
+  },
+  {
+   "t0": 31.099,
+   "t1": 34.258,
+   "text": "Don't let them pack the cardboard. Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
