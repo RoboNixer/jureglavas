@@ -16,6 +16,15 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 - **PRODUCTIVITY**: an everyday pain everyone knows (free trial renews, bins day, birthdays, parking, kids' pickup, bills, follow-ups, nagging a flatmate), solved on screen by texting Memopai.
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
+### Update 2026-12-28 07:05 (08:00 REMINDER OF THE DAY run)
+Buffer, 100 posts since 25 Dec 11:00 UTC (python): 9 errors = only the old FB REELS 'unable to process the media' (latest 26 Dec 11:00 UTC) -> FB stays `type:post`. All IG + TikTok sent.
+TIKTOK IS BACK: 27 Dec horse 295 / 8.0 s, Dad pool 300 / 6.3, Gran Wi-Fi 274 / 3.9 (26 Dec: war 282, most others 0-87); the 14:00 ice kitchen, 18:00 midnight and 20:00 lamp still read 0-1. FB feed video woke up too: horse 177, war 201, soft play 200, landlord 189.
+IG (72 h): guitar 261 / 8.9 s, potato birthday 217 / 9.2, hot tub 171 / 10.1, CHAIRS/BUCKET (yesterday's 08:00) 163 / 8.2, puppy 159, badge 157 / 9.5, roasting tin 145, Santa Feb 135, teeth (08:00 26 Dec) 133 / 6.7, landlord 120, castle 115, scooter 108, slippers 63, war 9. Every IG reel after 27 Dec 08:00 still null/0 in Buffer (lag).
+Experiment 12-27 08:00 (neighbours pay for your forget, whole-body picture + deadpan) = 163 / 8.2 s: just under the bar, but the best 08:00 since the turkey-dog week (42 -> 133 -> 163). Rule for 08:00: keep the crowd scene + one deadpan loved one; drop solo objects.
+Series compare: 08:00 (163) now sits level with STORY (171) and WHAT IS (159), above 22:00 (115-145) and HALF-HALF (108).
+Test now (08:00): a KID in charge as the consequence: frame 1 = your five-year-old in duck pyjamas and giant headphones DJ-ing your New Year's Eve party (a rubber duck rides the turntable), the grown-ups stuck in the duck dance, her deadpan bubble 'Any requests? No? Ducks again. 🦆' from 0.5 s. First PARTY-MUSIC / PLAYLIST premise (0 hits in the log), first DJ set, first crowd-dancing frame 1 in the 08:00 series. Bar: IG >= 170 or avg >= 8.5 s at 24 h.
+Trend scan (mean.ceo Dec 2026, Later, New Engen New Year's trends): year recaps and NYE party prep dominate; ours is the party-prep angle told as a consequence joke.
+
 ### Update 2026-12-27 21:00 (22:00 REMINDER FOR TOMORROW run, Sunday = Set up your week)
 Buffer, 100 posts since 24 Dec 20:00 UTC (python): 11 errors = all the old FB REELS 'unable to process the media' (latest 26 Dec 11:00 UTC) -> FB stays `type:post`. Every IG post sent.
 IG (72 h): curling Gran 325 / 7.9 s, guitar 261 / 8.9, potato 217 / 9.2, hot tub 171 / 10.1, chairs/bucket (08:00 today) 163 / 8.2, puppy 159, badge 157 / 9.5, roasting tin (22:00) 145 / 7.3, Santa Feb 135 / 9.8, sheep 135, teeth 133, team kit 130, soft play 129, bath rain 125 / 18.2, landlord 120, VR 117, cardboard castle (last night 22:00) 115 / 7.3, scooter 108 / 6.0, reindeer slippers 63, war 9. Today's reels after 08:00 still null in Buffer (lag).
