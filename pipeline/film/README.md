@@ -11,3 +11,9 @@ pup.py = puppets (face, lids, brows, mouth, arms), room.py = living room + light
 6. The product is the thing the story turns on, shown once, on a phone.
 7. Last line answers or rhymes with the first. One call to action, over the last shot.
 8. 1-4 word captions, one short label at the top for the first seconds.
+
+## Owner feedback 2026-12-28
+Rose and Frank (puppets + dialogue, test_rose_and_frank.mp4): REJECTED, "very bad". No dolls, no TTS dialogue. He wants it like his reference videos, with that sound and music that builds up.
+Test 2 = `phone/` ("This phone hasn't rung in 61 Sundays"), waiting for approval: realistic objects, almost wordless, one place changing through time.
+Sound recipe (score.py, real instruments from GeneralUser-GS.sf2 with tinysoundfont): lonely piano -> theme -> 8-beat climb (strings, horn, choir, timpani, faster ticking) -> hard stop, 1 s of silence -> phone buzz -> ring -> full orchestra on the payoff.
+Render: Cycles 600x1068, 5 samples, 24 fps, ~6.5 s a frame, ~65 min for 25 s.
