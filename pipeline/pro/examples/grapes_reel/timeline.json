@@ -1,0 +1,54 @@
+{
+ "total": 36.1,
+ "lines": [
+  {
+   "t0": 0.15,
+   "t1": 6.579,
+   "text": "Twelve grapes under the table at midnight... for love. But you forgot the grapes. So it's twelve... pickled onions.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 6.979,
+   "t1": 9.35,
+   "text": "And right then... he lifts the tablecloth.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 12.05,
+   "t1": 15.942,
+   "text": "All week you said: I'll get them tomorrow. And now... they're sold out.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 16.542,
+   "t1": 21.363,
+   "text": "So tonight, text Memopai in WhatsApp: tomorrow at ten, remind me to buy the grapes.",
+   "tag": "s1",
+   "voice": "her"
+  },
+  {
+   "t0": 21.863,
+   "t1": 25.589,
+   "text": "Ten o'clock, ping. You buy the grapes. The onions stay in the cupboard.",
+   "tag": "s2",
+   "voice": "her"
+  },
+  {
+   "t0": 26.089,
+   "t1": 29.786,
+   "text": "Same table. Real grapes. And this time... he stays.",
+   "tag": "s3",
+   "voice": "her"
+  },
+  {
+   "t0": 30.986,
+   "t1": 34.498,
+   "text": "Don't fall in love on pickled onions. Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

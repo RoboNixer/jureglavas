@@ -1,0 +1,483 @@
+{
+ "theme": "vineyard",
+ "cover": {
+  "k": "12 GRAPES AT MIDNIGHT",
+  "h": "You forgot the grapes.<br><em>So it's onions.</em>",
+  "size": 78,
+  "y": 290,
+  "t": 2001.6
+ },
+ "caps": {
+  "h1": "12 grapes at midnight.\nYou've got *pickled onions.*",
+  "h2": "And right then...\n*he lifts the tablecloth.*",
+  "h3": "“I'll get them tomorrow.”\n*Sold out.*",
+  "s2": "Ping. You *buy the grapes.*\nThe onions stay home.",
+  "s3": "Same table. Real grapes.\nThis time... *he stays.*"
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "grapes",
+   "mode": "onion",
+   "capY": 1462,
+   "cy": 960,
+   "k": "NEW YEAR'S EVE · 00:00",
+   "time": "If you forget 🍇",
+   "stampOut": 3.0,
+   "bells": [
+    0.25,
+    0.5
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "full"
+     ],
+     [
+      4.4,
+      "nerv"
+     ],
+     [
+      4.9,
+      "full"
+     ]
+    ],
+    "g": [
+     [
+      0,
+      "dead"
+     ],
+     [
+      3.6,
+      "sideL"
+     ],
+     [
+      4.8,
+      "dead"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Romantic, this. 🙂",
+     "at": 0.5,
+     "out": 6.629,
+     "x": 470,
+     "y": 640,
+     "tail": "r",
+     "fs": 54
+    }
+   ],
+   "ang": [
+    -6,
+    3,
+    5,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1010,
+     1.18
+    ],
+    [
+     1.6,
+     540,
+     980,
+     1.04
+    ],
+    [
+     4.6,
+     520,
+     980,
+     1.08
+    ],
+    [
+     6.779,
+     510,
+     980,
+     1.13
+    ]
+   ],
+   "t1": 6.779
+  },
+  {
+   "t0": 6.779,
+   "kind": "grapes",
+   "mode": "lift",
+   "capY": 1462,
+   "cy": 960,
+   "liftAt": 1.55,
+   "sniffAt": 2.75,
+   "dropAt": 3.75,
+   "mood": {
+    "y": [
+     [
+      0,
+      "sideR"
+     ],
+     [
+      1.75,
+      "love"
+     ],
+     [
+      3.05,
+      "nerv"
+     ],
+     [
+      3.95,
+      "sad"
+     ]
+    ],
+    "g": [
+     [
+      0,
+      "sideL"
+     ],
+     [
+      1.75,
+      "wow"
+     ],
+     [
+      3.85,
+      "dead"
+     ]
+    ],
+    "h": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.75,
+      "wow"
+     ],
+     [
+      3.2,
+      "nerv"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Was it the onions? 🙂",
+     "at": 4.1,
+     "x": 420,
+     "y": 640,
+     "tail": "r",
+     "fs": 54
+    }
+   ],
+   "ang": [
+    5,
+    1,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     980,
+     1.0
+    ],
+    [
+     1.55,
+     540,
+     980,
+     1.02
+    ],
+    [
+     2.75,
+     540,
+     960,
+     1.15
+    ],
+    [
+     3.75,
+     540,
+     960,
+     1.17
+    ],
+    [
+     4.25,
+     540,
+     980,
+     1.02
+    ],
+    [
+     4.971,
+     540,
+     980,
+     1.05
+    ]
+   ],
+   "t1": 11.75
+  },
+  {
+   "t0": 11.75,
+   "kind": "grapes",
+   "mode": "shelf",
+   "capY": 1462,
+   "cy": 960,
+   "k": "NEW YEAR'S EVE · 17:40",
+   "time": "Too late 😬",
+   "stampOut": 1.9,
+   "dropAt": 2.55,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      1.3,
+      "sideL"
+     ],
+     [
+      2.55,
+      "wow"
+     ],
+     [
+      3.2,
+      "sad"
+     ]
+    ]
+   },
+   "ang": [
+    -6,
+    2,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     980,
+     1.0
+    ],
+    [
+     2.3,
+     540,
+     1020,
+     1.05
+    ],
+    [
+     2.9,
+     540,
+     1080,
+     1.2
+    ],
+    [
+     4.492000000000001,
+     540,
+     1080,
+     1.24
+    ]
+   ],
+   "t1": 16.242
+  },
+  {
+   "t0": 16.242,
+   "kind": "chat",
+   "cap": 0,
+   "vine": 1,
+   "clock": "22:00",
+   "day": "TODAY · MON 28 DEC",
+   "ang": [
+    14,
+    8,
+    -4,
+    4
+   ],
+   "z": 60,
+   "head": {
+    "k": "⏪ REWIND · TONIGHT",
+    "h": "Text it <em>tonight.</em>",
+    "s": "Memopai: reminders in your WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Tomorrow at 10, remind me: buy the grapes 🍇",
+     "at": 0.7,
+     "tm": "22:00"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Tue 29 Dec · 10:00 🍇",
+     "at": 2.4,
+     "tm": "22:00"
+    }
+   ],
+   "t1": 21.613
+  },
+  {
+   "t0": 21.613,
+   "kind": "lock",
+   "date": "Tuesday, 29 December",
+   "time": "10:00",
+   "gap": 1.5,
+   "capY": 1462,
+   "items": [
+    [
+     "🍇",
+     "#25d366",
+     "WhatsApp · Memopai",
+     "Buy the grapes",
+     "now"
+    ]
+   ],
+   "tag": "YOU BOUGHT THEM ✓",
+   "tagAt": 1.75,
+   "tagCol": "#7a24b8",
+   "tagY": 330,
+   "tagX": 220,
+   "t1": 25.839
+  },
+  {
+   "t0": 25.839,
+   "kind": "grapes",
+   "mode": "ok",
+   "hearts": 1,
+   "liftAt": 1.5,
+   "capY": 1462,
+   "cy": 960,
+   "k": "NEW YEAR'S EVE · 00:00",
+   "time": "With grapes 🍇",
+   "stampOut": 1.6,
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.4,
+      "love"
+     ]
+    ],
+    "h": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      2.7,
+      "love"
+     ]
+    ],
+    "g": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "p": [
+     [
+      0,
+      "love"
+     ]
+    ]
+   },
+   "say": [
+    {
+     "t": "Got one! 💃",
+     "at": 2.2,
+     "x": 300,
+     "y": 510,
+     "tail": "r",
+     "fs": 62
+    }
+   ],
+   "ang": [
+    6,
+    2,
+    -5,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1000,
+     1.2
+    ],
+    [
+     1.4,
+     540,
+     980,
+     1.02
+    ],
+    [
+     2.6,
+     540,
+     960,
+     1.1
+    ],
+    [
+     4.847000000000001,
+     540,
+     940,
+     1.2
+    ]
+   ],
+   "t1": 30.686
+  },
+  {
+   "t0": 30.686,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. Gran's got a date on Saturday. 💜",
+   "psAt": 1.3,
+   "t1": 36.1
+  },
+  {
+   "t0": 2000,
+   "cut": 0,
+   "kind": "grapes",
+   "mode": "onion",
+   "capY": 1462,
+   "cy": 960,
+   "k": null,
+   "time": null,
+   "stampOut": 3.0,
+   "bells": null,
+   "mood": {
+    "y": [
+     [
+      0,
+      "full"
+     ]
+    ],
+    "g": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   },
+   "say": [],
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     860,
+     1.04
+    ]
+   ],
+   "t1": 2010
+  }
+ ]
+}
