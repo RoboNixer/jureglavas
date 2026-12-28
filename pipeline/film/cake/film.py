@@ -62,7 +62,7 @@ def pose(t):
     elif s==6:
         hour(24);lamp(max(0,1-r/.05) if r<.05 else 0);FL.data.energy=1.5;bg.inputs[1].default_value=.08;WL.data.energy=17;candles('n70',.28,0,t);u=r/2.8;look((0,-1.32+.10*u,1.36),(0,.16,.95),40,f=1.35-.1*u,fs=4.5)
     elif s==7:
-        DKS[0].data.energy=1.8;on2=r>=2.15;vis(SA,False);SA[1 if on2 else 0].hide_render=False;j=math.sin(t*140)*.0006*(1 if 2.15<r<2.35 else 0);MA.location=OA+V((j,0,.004));MA.rotation_euler=(0,0,.03);u=r/3.9;look(OA+V((.022-.02*u,-.085+.02*u,.205-.015*u)),OA+V((0,.026,0)),50,fs=6)
+        DKS[0].data.energy=1.1;on2=r>=2.15;vis(SA,False);SA[1 if on2 else 0].hide_render=False;j=math.sin(t*140)*.0006*(1 if 2.15<r<2.35 else 0);MA.location=OA+V((j,0,.004));MA.rotation_euler=(0,0,.0);u=r/3.9;look(OA+V((.006-.004*u,-.075+.015*u,.262-.016*u)),OA+V((.0015,.016,0)),50,fs=8)
     elif s==8:
         k=min(2,int(r/.767));q=r-k*.767;O=(OB,OA,OC)[k];M=(MO,MA,MI)[k];j=math.sin(t*140)*.0013*(1 if q<.45 else 0);M.location=O+V((j,0,.004));M.rotation_euler=(0,0,(.10,-.06,.05)[k]+j*2);DKS[(1,0,2)[k]].data.energy=1.8
         vis(SA,False);SA[2].hide_render=False;look(O+V(((.05,-.05,.03)[k],-.12+.03*q,.235-.02*q)),O+V((0,.026,0)),50,fs=5)

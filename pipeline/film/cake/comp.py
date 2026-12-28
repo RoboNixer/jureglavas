@@ -3,7 +3,7 @@ from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageChops
 T=json.load(open('vt.json'));W,H=1080,1920;FPS=24;END=35.0;CUT=[0,2.7,5.2,6.7,10.9,14.6,16.9,19.7,23.6,25.9,28.1,31.6]
 fl=glob.glob('/usr/share/fonts/**/Inter*',recursive=True)
 def F(s,w='Bold'):return ImageFont.truetype([p for p in fl if w in p and 'Italic' not in p and 'Display' not in p][0],s)
-CAP=[('1',[('My mum baked',0,.42),('her own birthday cake.',.42,1.12)]),('2',[('And she set a place...',0,.52),('for each of us.',.52,1.10)]),('3',[('This one was mine.',0,1.18)]),('4',[('She waited all day.',0,1.6)]),('5',[('We all forgot.',0,.27),('Each of us thought...',.27,.56),('someone else had called.',.56,1.03)]),('6',[('At midnight,',0,.40),('she turned off the light.',.40,1.15)]),('7',[('She never said a word.',0,1.30)]),('8',[('So this year,',0,.42),('I texted Memopai.',.42,1.35)]),('9',[('And it reminded',0,.50),('all of us.',.50,1.22)]),('10',[('Never forget the people...',0,.50),('who never forget you.',.50,1.07)])]
+CAP=[('1',[('My mum baked',0,.42),('her own birthday cake.',.42,1.12)]),('2',[('And she set a place...',0,.52),('for each of us.',.52,1.10)]),('3',[('This one was mine.',0,1.18)]),('4',[('She waited all day.',0,1.6)]),('5',[('We all forgot.',0,.27),('Each of us thought...',.27,.56),('someone else had called.',.56,1.03)]),('6',[('At midnight,',0,.40),('she turned off the light.',.40,1.15)]),('7',[('She never said a word.',0,1.30)]),('8',[('So this year,',0,.42),('I texted Memopai.',.42,.895)]),('9',[('And it reminded',0,.50),('all of us.',.50,1.22)]),('10',[('Never forget the people...',0,.50),('who never forget you.',.50,1.07)])]
 import cv2
 _c={}
 def rd(i):
@@ -41,7 +41,7 @@ def frame(k):
             t0=A+(B-A)*u;t1=A+(B-A)*v
             if t0<=t+1e-6<t1:
                 sz=76
-                while F(sz).getlength(tx)>850:sz-=2
+                while F(sz).getlength(tx)>730:sz-=2
                 shadowtext(im,tx,1350,F(sz),a=ease((t-t0)/.12))
     def chip(tx,a_,y=318):
         f=F(58,'ExtraBold');w=f.getlength(tx);l=Image.new('RGBA',im.size);d=ImageDraw.Draw(l);d.rounded_rectangle(((W-w)/2-38,y,(W+w)/2+38,y+96),48,fill=(255,255,255,int(238*a_)));d.text(((W-w)/2,y+13),tx,font=f,fill=(40,20,14,int(255*a_)));im.paste(l,(0,0),l)
@@ -60,6 +60,6 @@ FR=sorted(glob.glob('fr/*.jpg'))
 if len(sys.argv)>1:
     for q in sys.argv[1].split(','):frame(int(float(q)*FPS)).resize((360,640)).save(f'c_{float(q):05.2f}.jpg')
     sys.exit()
-p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','24','-i','-','-i','mix.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=14','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-b:a','224k','-ar','48000','-movflags','+faststart','-shortest','final.mp4'],stdin=subprocess.PIPE)
+p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','24','-i','-','-i','mix.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=14','-c:v','libx264','-preset','medium','-crf','21','-maxrate','10M','-bufsize','20M','-pix_fmt','yuv420p','-c:a','aac','-b:a','224k','-ar','48000','-movflags','+faststart','-shortest','final.mp4'],stdin=subprocess.PIPE)
 for k in range(int(END*FPS)):p.stdin.write(frame(k).tobytes())
 p.stdin.close();print(p.wait())
