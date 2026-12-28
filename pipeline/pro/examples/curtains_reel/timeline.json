@@ -1,0 +1,54 @@
+{
+ "total": 34.31,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.884,
+   "text": "Nobody put the wash on. So on Monday morning... the whole family's wearing the curtains.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.284,
+   "t1": 9.19,
+   "text": "Now look below. Same family, same Monday... actual clothes.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 9.59,
+   "t1": 13.617,
+   "text": "On Saturday, you said: after this episode. That was four episodes ago.",
+   "tag": "h3",
+   "voice": "her"
+  },
+  {
+   "t0": 14.017,
+   "t1": 19.984,
+   "text": "This time, you texted Memopai, a reminder friend in WhatsApp. One for you... and one for your teenager.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 20.384,
+   "t1": 25.078,
+   "text": "At five, you get the ping: wash on. At seven, she gets hers. And you didn't nag once.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 25.528,
+   "t1": 29.505,
+   "text": "So on Monday, the only thing wearing the curtains... is the window.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 30.305,
+   "t1": 32.708,
+   "text": "Wash day? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}

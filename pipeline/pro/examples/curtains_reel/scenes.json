@@ -1,0 +1,551 @@
+{
+ "theme": "poppy",
+ "cover": {
+  "k": "MONDAY MORNING · 07:50",
+  "h": "Nobody put the wash on.<br><em>We’re wearing the curtains.</em>",
+  "size": 66,
+  "y": 300,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "Nobody put the wash on.\nWe're wearing *the curtains.*",
+  "h2": "Same family. Same Monday.\n*Actual clothes.*",
+  "h3": "“After this episode.”\n*Four episodes ago.*",
+  "m2": "5pm: you. 7pm: Nina.\n*Zero nagging.*",
+  "r1": "Now only the window's\n*wearing the curtains.*",
+  "cta": ""
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "curtsplit",
+   "capY": 1462,
+   "div": [
+    [
+     0,
+     1965
+    ],
+    [
+     5.034,
+     1965
+    ],
+    [
+     5.784,
+     880
+    ]
+   ],
+   "labs": [
+    "WITHOUT 😩",
+    "WITH Memopai 😌"
+   ],
+   "top": {
+    "k": "MONDAY 4 JAN",
+    "time": "07:50",
+    "stampOut": 4.934,
+    "cyk": [
+     [
+      0,
+      1110
+     ],
+     [
+      5.034,
+      1110
+     ],
+     [
+      5.784,
+      603
+     ]
+    ],
+    "ang": [
+     -3,
+     1,
+     3,
+     0
+    ],
+    "focus": [
+     [
+      0,
+      540,
+      1110,
+      1.2
+     ],
+     [
+      1.5,
+      540,
+      1050,
+      1.06
+     ],
+     [
+      5.034,
+      540,
+      1040,
+      1.0
+     ],
+     [
+      5.784,
+      540,
+      990,
+      0.92
+     ],
+     [
+      9.34,
+      540,
+      990,
+      0.95
+     ]
+    ],
+    "say": [
+     {
+      "t": "Lovely curtains. 🙂",
+      "at": 0.5,
+      "out": 4.934,
+      "x": 300,
+      "y": 440,
+      "tail": "r",
+      "fs": 50
+     }
+    ],
+    "mood": {
+     "y": [
+      [
+       0,
+       "nerv"
+      ],
+      [
+       2.6,
+       "sideR"
+      ],
+      [
+       3.6,
+       "nerv"
+      ]
+     ],
+     "d": [
+      [
+       0,
+       "nerv"
+      ],
+      [
+       2.6,
+       "sideL"
+      ],
+      [
+       3.6,
+       "nerv"
+      ]
+     ],
+     "c": [
+      [
+       0,
+       "dead"
+      ]
+     ],
+     "l": [
+      [
+       0,
+       "cheese"
+      ]
+     ]
+    }
+   },
+   "bot": {
+    "cy": 1228,
+    "ang": [
+     3,
+     1,
+     -3,
+     0
+    ],
+    "focus": [
+     [
+      0,
+      540,
+      1000,
+      0.86
+     ],
+     [
+      5.034,
+      540,
+      1000,
+      0.86
+     ],
+     [
+      9.34,
+      540,
+      1000,
+      0.9
+     ]
+    ],
+    "mood": {
+     "c": [
+      [
+       0,
+       "sideL"
+      ]
+     ]
+    }
+   },
+   "t1": 9.34
+  },
+  {
+   "t0": 9.34,
+   "kind": "washday",
+   "mode": "pile",
+   "capY": 1490,
+   "cy": 1090,
+   "k": "⏪ SATURDAY",
+   "time": "“After this one.”",
+   "stampOut": 4.377,
+   "pre": 8,
+   "dropGap": 0.075,
+   "eps": [
+    0,
+    0.95,
+    1.75,
+    2.5
+   ],
+   "still": 3.0,
+   "ang": [
+    -4,
+    2,
+    4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     520,
+     1080,
+     1.22
+    ],
+    [
+     1.6,
+     540,
+     1000,
+     1.02
+    ],
+    [
+     4.427,
+     545,
+     960,
+     1.08
+    ]
+   ],
+   "t1": 13.767
+  },
+  {
+   "t0": 13.767,
+   "kind": "chat",
+   "cap": 0,
+   "poppyb": 1,
+   "clock": "16:20",
+   "day": "SATURDAY",
+   "ang": [
+    -14,
+    9,
+    -5,
+    5
+   ],
+   "head": {
+    "k": "⏪ THIS TIME · ONE TEXT EACH",
+    "h": "Wash on. <em>Hung up.</em>",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every Saturday at 5pm, remind me: wash on 🧺",
+     "at": 0.6,
+     "tm": "16:20"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ Sat · 17:00 🔁",
+     "at": 1.9,
+     "tm": "16:20"
+    },
+    {
+     "me": 1,
+     "text": "Remind Nina Saturdays at 7pm: hang it up 👕",
+     "at": 3.95,
+     "tm": "16:21"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅ I'll ask Nina to accept.",
+     "at": 5.25,
+     "tm": "16:21"
+    }
+   ],
+   "t1": 20.084
+  },
+  {
+   "t0": 20.084,
+   "kind": "washday",
+   "mode": "ok",
+   "capY": 1490,
+   "cy": 1080,
+   "inAt": 2.17,
+   "hangAt": 3.17,
+   "hgap": 0.2,
+   "pings": [
+    {
+     "time": "17:00",
+     "t": "🧺 Wash on",
+     "at": 0.35,
+     "out": 2.17,
+     "y": 330
+    },
+    {
+     "time": "19:00 · to Nina",
+     "t": "👕 Hang it up",
+     "at": 2.42,
+     "y": 330
+    }
+   ],
+   "mood": {
+    "y": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "n": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   },
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     470,
+     1090,
+     1.16
+    ],
+    [
+     2.17,
+     500,
+     1070,
+     1.1
+    ],
+    [
+     2.9699999999999998,
+     560,
+     1060,
+     1.0
+    ],
+    [
+     5.144000000000002,
+     575,
+     1050,
+     1.04
+    ]
+   ],
+   "t1": 25.228
+  },
+  {
+   "t0": 25.228,
+   "kind": "curtsplit",
+   "capY": 1462,
+   "div": [
+    [
+     0,
+     880
+    ],
+    [
+     1.0,
+     880
+    ],
+    [
+     1.75,
+     -60
+    ]
+   ],
+   "labs": [
+    "WITHOUT 😩",
+    "WITH Memopai 😌"
+   ],
+   "labOut": 0.95,
+   "top": {
+    "cy": 603,
+    "ang": [
+     -3,
+     1,
+     3,
+     0
+    ],
+    "focus": [
+     [
+      0,
+      540,
+      990,
+      0.94
+     ],
+     [
+      2,
+      540,
+      990,
+      0.97
+     ]
+    ]
+   },
+   "bot": {
+    "k": "MONDAY 4 JAN · 07:50",
+    "time": "CLOTHES ✓",
+    "cyk": [
+     [
+      0,
+      1228
+     ],
+     [
+      1.0,
+      1228
+     ],
+     [
+      1.75,
+      1100
+     ]
+    ],
+    "ang": [
+     3,
+     1,
+     -3,
+     0
+    ],
+    "focus": [
+     [
+      0,
+      540,
+      1000,
+      0.88
+     ],
+     [
+      1.0,
+      540,
+      1000,
+      0.9
+     ],
+     [
+      1.75,
+      540,
+      1060,
+      1.02
+     ],
+     [
+      2.6,
+      540,
+      1050,
+      1.05
+     ],
+     [
+      4.7769999999999975,
+      540,
+      1030,
+      1.08
+     ]
+    ],
+    "say": [
+     {
+      "t": "Shame. They suited you. 🙂",
+      "at": 2.35,
+      "out": 4.726999999999998,
+      "x": 215,
+      "y": 452,
+      "tail": "r",
+      "fs": 46
+     }
+    ],
+    "mood": {
+     "c": [
+      [
+       0,
+       "dead"
+      ]
+     ],
+     "n": [
+      [
+       0,
+       "dead"
+      ]
+     ],
+     "y": [
+      [
+       0,
+       "cheese"
+      ],
+      [
+       2.6,
+       "sideR"
+      ],
+      [
+       3.6,
+       "cheese"
+      ]
+     ],
+     "d": [
+      [
+       0,
+       "cheese"
+      ],
+      [
+       2.6,
+       "sideL"
+      ],
+      [
+       3.6,
+       "cheese"
+      ]
+     ]
+    }
+   },
+   "t1": 30.005
+  },
+  {
+   "t0": 30.005,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. The sofa cover was next. 🛋️",
+   "psAt": 1.4,
+   "t1": 34.31
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "curtroom",
+   "ok": 0,
+   "cy": 1265,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     540,
+     1140,
+     1.12
+    ]
+   ],
+   "mood": {
+    "c": [
+     [
+      0,
+      "dead"
+     ]
+    ]
+   }
+  }
+ ]
+}
