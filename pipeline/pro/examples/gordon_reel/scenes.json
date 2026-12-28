@@ -1,0 +1,415 @@
+{
+ "theme": "retro",
+ "cover": {
+  "k": "SUNDAY LUNCH AT DAD’S",
+  "h": "He sets a plate for me.<br><em>The dog eats it.</em>",
+  "size": 76,
+  "y": 300,
+  "t": 2000.6
+ },
+ "caps": {
+  "h1": "My dad sets a plate for me.\n*The dog eats it.*",
+  "m2": "Sunday, 11:00. *Ping.*\nCoat, keys... go.",
+  "r1": "Same table. Same plate.\n*Gordon is furious.*",
+  "cta": ""
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "cut": 0,
+   "kind": "roast",
+   "mode": "dog",
+   "capY": 1462,
+   "cy": 958,
+   "k": "SUNDAY LUNCH · 13:00",
+   "time": "Dad’s house",
+   "stampOut": 4.905,
+   "ang": [
+    -4,
+    1,
+    4,
+    0
+   ],
+   "bites": [
+    0.9,
+    2.0,
+    3.64
+   ],
+   "say": [
+    {
+     "t": "He’s had seconds. 🙂",
+     "at": 0.55,
+     "out": 2.99,
+     "x": 150,
+     "y": 505,
+     "tail": "l",
+     "fs": 46
+    }
+   ],
+   "mood": {
+    "d": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      1.7,
+      "sideR"
+     ],
+     [
+      2.5,
+      "cheese"
+     ]
+    ],
+    "g": [
+     [
+      0,
+      "smug"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     560,
+     1000,
+     1.2
+    ],
+    [
+     1.6,
+     540,
+     985,
+     1.03
+    ],
+    [
+     2.74,
+     540,
+     985,
+     1.03
+    ],
+    [
+     3.44,
+     690,
+     985,
+     1.4
+    ],
+    [
+     5.005,
+     700,
+     985,
+     1.48
+    ]
+   ],
+   "t1": 5.005
+  },
+  {
+   "t0": 5.005,
+   "kind": "thread",
+   "cap": 0,
+   "atm": "rsdine",
+   "group": {
+    "name": "Dad",
+    "sub": "online",
+    "av": "👴"
+   },
+   "k": "10:32 → 19:12",
+   "time": "“Only just <em>saw this.</em>”",
+   "ang": [
+    -8,
+    6,
+    3,
+    2
+   ],
+   "msgs": [
+    {
+     "date": "Sun 13 Dec",
+     "at": -1
+    },
+    {
+     "text": "Roast's on! You coming? 🙂",
+     "at": -1,
+     "tm": "10:32"
+    },
+    {
+     "me": 1,
+     "text": "Sorry!! Only just saw this 😩 Next Sunday! 👍",
+     "at": 1.94,
+     "typ": 0,
+     "tm": "19:12"
+    },
+    {
+     "date": "Sun 20 Dec",
+     "at": 3.06
+    },
+    {
+     "text": "Did extra potatoes 🥔",
+     "at": 3.21,
+     "typ": 0,
+     "tm": "10:30"
+    },
+    {
+     "me": 1,
+     "text": "Nooo, sorry Dad 🙈 Next Sunday, promise!",
+     "at": 4.09,
+     "typ": 0,
+     "tm": "19:40"
+    }
+   ],
+   "t1": 10.088
+  },
+  {
+   "t0": 10.088,
+   "kind": "thread",
+   "cut": 0,
+   "cap": 0,
+   "atm": "rsdine",
+   "group": {
+    "name": "Dad",
+    "sub": "online",
+    "av": "👴"
+   },
+   "k": "YESTERDAY · SUN 27 DEC",
+   "time": "He <em>didn’t ask.</em>",
+   "ang": [
+    3,
+    2,
+    -3,
+    1
+   ],
+   "zoomAt": 1.3,
+   "zoomK": 0.05,
+   "msgs": [
+    {
+     "date": "Sun 13 Dec",
+     "at": -1
+    },
+    {
+     "text": "Roast's on! You coming? 🙂",
+     "at": -1,
+     "tm": "10:32"
+    },
+    {
+     "me": 1,
+     "text": "Sorry!! Only just saw this 😩 Next Sunday! 👍",
+     "at": -1,
+     "typ": 0,
+     "tm": "19:12"
+    },
+    {
+     "date": "Sun 20 Dec",
+     "at": -1
+    },
+    {
+     "text": "Did extra potatoes 🥔",
+     "at": -1,
+     "typ": 0,
+     "tm": "10:30"
+    },
+    {
+     "me": 1,
+     "text": "Nooo, sorry Dad 🙈 Next Sunday, promise!",
+     "at": -1,
+     "typ": 0,
+     "tm": "19:40"
+    },
+    {
+     "date": "Yesterday",
+     "at": 0.1
+    },
+    {
+     "img": {
+      "kind": "rsdog"
+     },
+     "text": "Gordon says thanks for the jumper 🙂",
+     "at": 1.3,
+     "typ": 0,
+     "tm": "13:06"
+    }
+   ],
+   "t1": 15.218
+  },
+  {
+   "t0": 15.218,
+   "kind": "chat",
+   "cap": 0,
+   "retro": 1,
+   "clock": "09:15",
+   "day": "MONDAY 28 DEC",
+   "ang": [
+    -15,
+    9,
+    -5,
+    5
+   ],
+   "head": {
+    "k": "TODAY · ONE TEXT",
+    "h": "Just <em>tell it once.</em>",
+    "s": "Memopai = a reminder friend in WhatsApp",
+    "at": 0.1
+   },
+   "msgs": [
+    {
+     "me": 1,
+     "text": "Every Sunday at 11, remind me: lunch at Dad's 🍗",
+     "at": 1.08,
+     "tm": "09:15"
+    },
+    {
+     "me": 0,
+     "text": "Got it! ✅<br>Every Sunday · 11:00 🔁",
+     "at": 3.44,
+     "tm": "09:15"
+    }
+   ],
+   "t1": 20.912
+  },
+  {
+   "t0": 20.912,
+   "kind": "lock",
+   "date": "Sunday, 3 January",
+   "time": "11:00",
+   "gap": 1.5,
+   "capY": 1462,
+   "items": [
+    [
+     "🍗",
+     "#25d366",
+     "WhatsApp · Memopai",
+     "Lunch at Dad's 🍗",
+     "11:00"
+    ]
+   ],
+   "tag": "11:05 · I GRAB MY COAT",
+   "tagAt": 2.0,
+   "tagCol": "#a83c10",
+   "tagY": 1345,
+   "tagX": 200,
+   "t1": 25.168
+  },
+  {
+   "t0": 25.168,
+   "kind": "roast",
+   "mode": "ok",
+   "capY": 1462,
+   "cy": 958,
+   "k": "SUN 3 JAN · 13:00",
+   "time": "Dad’s house ✓",
+   "stampOut": 2.6,
+   "ang": [
+    4,
+    1,
+    -4,
+    0
+   ],
+   "say": [
+    {
+     "t": "You came! 🥹",
+     "at": 0.55,
+     "out": 2.55,
+     "x": 170,
+     "y": 500,
+     "tail": "l",
+     "fs": 50
+    }
+   ],
+   "mood": {
+    "d": [
+     [
+      0,
+      "cheese"
+     ]
+    ],
+    "y": [
+     [
+      0,
+      "cheese"
+     ],
+     [
+      1.5,
+      "sideL"
+     ],
+     [
+      2.3,
+      "cheese"
+     ]
+    ],
+    "g": [
+     [
+      0,
+      "side"
+     ],
+     [
+      2.6,
+      "mad"
+     ]
+    ]
+   },
+   "focus": [
+    [
+     0,
+     640,
+     1000,
+     1.16
+    ],
+    [
+     1.3,
+     530,
+     985,
+     1.03
+    ],
+    [
+     2.35,
+     530,
+     985,
+     1.03
+    ],
+    [
+     3.05,
+     530,
+     930,
+     1.42
+    ],
+    [
+     4.9190000000000005,
+     530,
+     930,
+     1.52
+    ]
+   ],
+   "t1": 30.087
+  },
+  {
+   "t0": 30.087,
+   "kind": "end",
+   "leak": 1,
+   "ps": "P.S. Gordon kept the jumper. 🐶",
+   "psAt": 1.5,
+   "t1": 35.02
+  },
+  {
+   "t0": 2000,
+   "t1": 2010,
+   "kind": "roast",
+   "mode": "dog",
+   "cy": 1240,
+   "ang": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "focus": [
+    [
+     0,
+     555,
+     1040,
+     1.08
+    ]
+   ],
+   "bites": [
+    -1,
+    -1
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "total": 35.02,
+ "lines": [
+  {
+   "t0": 0.2,
+   "t1": 4.855,
+   "text": "Every Sunday, my dad sets a plate for me. And every Sunday... the dog eats it.",
+   "tag": "h1",
+   "voice": "her_s"
+  },
+  {
+   "t0": 5.255,
+   "t1": 9.938,
+   "text": "He texts: roast's on. I see it at seven at night. Sorry, Dad! Next Sunday.",
+   "tag": "h2",
+   "voice": "her"
+  },
+  {
+   "t0": 10.388,
+   "t1": 12.601,
+   "text": "Yesterday... he didn't even ask.",
+   "tag": "h3",
+   "voice": "her_w"
+  },
+  {
+   "t0": 14.201,
+   "t1": 20.762,
+   "text": "I do want to go. I just lose Sundays. So I told Memopai, on WhatsApp: every Sunday at eleven, lunch at Dad's.",
+   "tag": "m1",
+   "voice": "her"
+  },
+  {
+   "t0": 21.212,
+   "t1": 25.018,
+   "text": "Sunday, eleven o'clock. Ping. Coat, keys... go.",
+   "tag": "m2",
+   "voice": "her"
+  },
+  {
+   "t0": 25.468,
+   "t1": 29.437,
+   "text": "Same table. Same plate. And Gordon... is furious.",
+   "tag": "r1",
+   "voice": "her_w"
+  },
+  {
+   "t0": 30.437,
+   "t1": 33.417,
+   "text": "Still saying next Sunday? Text Memopai on WhatsApp.",
+   "tag": "cta",
+   "voice": "her"
+  }
+ ]
+}
