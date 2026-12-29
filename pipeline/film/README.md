@@ -1,4 +1,14 @@
-# FILM style (test, 2026-12-28) - WAITING FOR THE OWNER'S APPROVAL. Scheduled runs: do not use yet.
+# FILM style = THE ONLY VIDEO STYLE (owner, 2026-12-29 02:47: "From now on all videos should be in this profesional style")
+Every English Memopai reel, every slot, every series. Cartoons (`pipeline/pro` kits, look3, low-poly, Gary, puppets) are retired for video. Model films: `cake/mums_birthday_cake.mp4` (best structure) and `phone/the_phone.mp4` (approved look). Rejected: `test_rose_and_frank.mp4` (dolls + TTS dialogue).
+
+## How a run makes one film (0 Higgsfield credits)
+1. `bash pipeline/film/setup.sh` (~1-3 min, must end with FILM_SETUP_OK).
+2. Copy `pipeline/film/cake/` to `~/vid/<slug>/` (skip the mp4). Write the story, then a NEW set, camera plan and lighting: never the same room, hero object and colour mood as the last 3 films. Reuse helpers from set2.py / room.py (sky by `hour(h)`, candles, crockery, phones, cards, trees, balloons).
+3. `vo.py` -> `tex2.py` + `node ui.js` -> `film.py test t1,t2,...` and LOOK at one still from EVERY shot, fix, repeat. Animate only after the stills are right.
+4. Render with `nohup python3 film.py render > r.log 2>&1 &` and poll in calls under 10 minutes. ~10 s a frame at 600x1068 on 2 cores. BUDGET: at most ~500 rendered frames (~80 min): slow shots at 12 fps, comp.py makes the in-betweens. It resumes: frames that exist are skipped. Work on score.py and captions meanwhile.
+5. `score.py` -> `comp.py` -> final.mp4. Check safecheck.py, a 2 fps contact sheet, loudness (-14 LUFS, peak under -0.5 dB) and that the voice is clear over the music.
+6. Save the project (py/js/html, no frames) in `pipeline/film/<slug>/` and list new reusable props here.
+Length 18-35 s; shorter films render faster. Hands, backs, shadows and traces of people are fine; no doll or cartoon faces, and no real person's likeness.
 3D puppet film in Blender Cycles (`pip install bpy`, Python 3.13), 0 Higgsfield credits (owner: "just Claude, no Higgsfield").
 Order: vo.py (voices) -> node ui.js (phone screens) -> film.py test t1,t2 | film.py render 0 999 1 (12 fps, ~10.5 s a frame, ~50 min for 23 s) -> mix.py -> comp.py.
 pup.py = puppets (face, lids, brows, mouth, arms), room.py = living room + lights, film.py = shots and acting.
@@ -14,12 +24,12 @@ pup.py = puppets (face, lids, brows, mouth, arms), room.py = living room + light
 
 ## Owner feedback 2026-12-28
 Rose and Frank (puppets + dialogue, test_rose_and_frank.mp4): REJECTED, "very bad". No dolls, no TTS dialogue. He wants it like his reference videos, with that sound and music that builds up.
-Test 2 = `phone/` ("This phone hasn't rung in 61 Sundays"), waiting for approval: realistic objects, almost wordless, one place changing through time.
+Test 2 = `phone/` ("This phone hasn't rung in 61 Sundays"): realistic objects, almost wordless, one place changing through time.
 Sound recipe (score.py, real instruments from GeneralUser-GS.sf2 with tinysoundfont): lonely piano -> theme -> 8-beat climb (strings, horn, choir, timpani, faster ticking) -> hard stop, 1 s of silence -> phone buzz -> ring -> full orchestra on the payoff.
 Render: Cycles 600x1068, 5 samples, 24 fps, ~6.5 s a frame, ~65 min for 25 s.
 
 ## Owner feedback 2026-12-28, 14:00
-"The Phone" (phone/the_phone.mp4): LOOK APPROVED ("like this is good"). Next step he asked for: "make the stories more clear and more emotional". The daily slots have NOT been switched to this style; scheduled runs still wait for his explicit go.
+"The Phone" (phone/the_phone.mp4): LOOK APPROVED ("like this is good"). Next step he asked for: "make the stories more clear and more emotional". (Switched on 2026-12-29: see the top of this file.)
 What was unclear in The Phone: nobody says who 'she' and 'him' are until shot 3, and nobody is ever seen texting Memopai, so the reminder comes from nowhere.
 Story rules from now on:
 1. Line 1 names the person and the problem in plain words ("My mum baked her own birthday cake.").
@@ -28,6 +38,6 @@ Story rules from now on:
 4. Show the text to Memopai and its answer, then the reminder arriving (real features only: here, remind several people, each taps Accept once).
 5. One quiet, painful moment with the music cut off, then the same place again, put right.
 6. End on a small trace of the person (her glasses on the kids' drawing), not on the logo alone.
-Test 3 = `cake/` ("My mum baked her own birthday cake", 35 s), waiting for the owner's verdict. Order: vo.py -> tex2.py + node ui.js -> film.py test t1,t2 | film.py render (~500 frames, ~8 s each, about 70 min on 2 cores; slow shots at 12 fps, the in-betweens are made in comp.py) -> score.py -> comp.py.
-Setup: pip install bpy, tinysoundfont --no-deps, opencv-python-headless; ~/tts/gu.sf2 = GeneralUser-GS.sf2 from github.com/mrbumpy409/GeneralUser-GS.
+Test 3 = `cake/` ("My mum baked her own birthday cake", 35 s), shown to the owner again on 2026-12-29; he answered 'all videos in this style'. Order: vo.py -> tex2.py + node ui.js -> film.py test t1,t2 | film.py render (~500 frames, ~8 s each, about 70 min on 2 cores; slow shots at 12 fps, the in-betweens are made in comp.py) -> score.py -> comp.py.
+Setup: pip install bpy, tinysoundfont --no-deps, opencv-python-headless; ~/tts/gu.sf2 comes from raw.githubusercontent.com (setup.sh does all of this).
 New in set2.py: number candles that melt (candles()), party hats, name cards, bunting, balloons, gifts, flowers, reading glasses, standing drawing, three phones on three surfaces; hour(h) = sky and light for any time of day.

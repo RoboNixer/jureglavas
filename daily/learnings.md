@@ -2,7 +2,10 @@
 
 Every run READS this first, then UPDATES it (sections 2–4) after checking the numbers. Keep it short and concrete: rules that change what the next video looks like. Delete rules that the data stops supporting.
 
-## 0. OWNER DIRECTION 2026-12-12 23:40 (read first)
+## 0. OWNER DIRECTION 2026-12-29 02:47 (read first): FILM STYLE ONLY
+"From now on all videos should be in this profesional style." = `pipeline/film/` (RUNBOOK top update: look, story rules, and each run works on the slot 3+ hours ahead). Compare film reels against each other and against the last cartoon week (IG mostly 110-240 views, best 604; avg watch 5-11 s). First film published: 'My mum baked her own birthday cake', 2026-12-29 12:00.
+
+## 0-old. OWNER DIRECTION 2026-12-12 23:40 (its reel looks are superseded; post and Story templates still apply)
 PRO style only (RUNBOOK top update + pipeline/pro/README.md): English, premium motion-design reels (no cartoons, no AI footage), concept-led PRO posts/Stories. The old scoreboard below measured cartoon looks; from 2026-12-13 compare PRO reels against each other and against the old averages (TOWN 12/20 ~1,100, 22:00 ~140-500, 08:00 ~110-180).
 
 HIGGSFIELD BUDGET: not set yet (owner asked 2026-12-13 00:45; 68.5 credits left). Until this line states a budget, spend 0 credits.
