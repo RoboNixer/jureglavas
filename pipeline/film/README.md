@@ -4,10 +4,18 @@ Every English Memopai reel, every slot, every series. Cartoons (`pipeline/pro` k
 ## How a run makes one film (0 Higgsfield credits)
 1. `bash pipeline/film/setup.sh` (~1-3 min, must end with FILM_SETUP_OK).
 2. Copy `pipeline/film/cake/` to `~/vid/<slug>/` (skip the mp4). Write the story, then a NEW set, camera plan and lighting: never the same room, hero object and colour mood as the last 3 films. Reuse helpers from set2.py / room.py (sky by `hour(h)`, candles, crockery, phones, cards, trees, balloons).
-3. `vo.py` -> `tex2.py` + `node ui.js` -> `film.py test t1,t2,...` and LOOK at one still from EVERY shot, fix, repeat. Animate only after the stills are right.
+3. `narr.py` (see NARRATION) -> `tex2.py` + `node ui.js` -> `film.py test t1,t2,...` and LOOK at one still from EVERY shot, fix, repeat. Animate only after the stills are right.
 4. Render with `nohup python3 film.py render > r.log 2>&1 &` and poll in calls under 10 minutes. ~10 s a frame at 600x1068 on 2 cores. BUDGET: at most ~500 rendered frames (~80 min): slow shots at 12 fps, comp.py makes the in-betweens. It resumes: frames that exist are skipped. Work on score.py and captions meanwhile.
 5. `score.py` -> `comp.py` -> final.mp4. Check safecheck.py, a 2 fps contact sheet, loudness (-14 LUFS, peak under -0.5 dB) and that the voice is clear over the music.
 6. Save the project (py/js/html, no frames) in `pipeline/film/<slug>/` and list new reusable props here.
+## NARRATION (owner, 2026-12-29 03:20: "make the voices better, less gaps between the sentences and words, more interesting so its a interesting talk") - overrides vo.py and the slow one-line-per-shot reading in cake/ and phone/
+Use `narr.py`, never vo.py: `script.py` = `LANG='en'; VOICE=None; PARTS=[(tag, text, mood, beat)]`, then `python3 pipeline/film/narr.py <projdir>` -> l_<tag>.wav for score.py + talk.wav + parts.json (start and end of every part). Do this BEFORE fixing CUT: the talk sets the length of the shots, the shots don't stretch the talk.
+- **Write a talk, not captions.** Someone telling a friend what happened: a question to the listener ("You know what my mum did last year?"), a reaction ("Her own cake!"), "and the worst part?", contractions, one concrete funny detail, sentences of different lengths. Banned: a row of separate 3-6 word statements ("She waited all day. We all forgot.").
+- 2-3 connected sentences per part, 4-6 parts, 60-85 words for 24-32 s. Moods: hook, tell, low (the quiet line), up (surprise, payoff).
+- No dead air: the narrator talks across the cuts. Gaps between parts .05-.2 s; only ONE long beat per film (.4-.9 s, after the `low` line). narr.py already squeezes silences inside the sentences. Target: under 18% silence while she talks (the old films had about 35%).
+- Several shots per part, a cut every 1.5-3 s, so the picture keeps up with the talk. Music ducks under the voice.
+- In every script, the CTA is one spoken sentence, not a list of fragments.
+
 Length 18-35 s; shorter films render faster. Hands, backs, shadows and traces of people are fine; no doll or cartoon faces, and no real person's likeness.
 3D puppet film in Blender Cycles (`pip install bpy`, Python 3.13), 0 Higgsfield credits (owner: "just Claude, no Higgsfield").
 Order: vo.py (voices) -> node ui.js (phone screens) -> film.py test t1,t2 | film.py render 0 999 1 (12 fps, ~10.5 s a frame, ~50 min for 23 s) -> mix.py -> comp.py.

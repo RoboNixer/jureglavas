@@ -2,11 +2,11 @@
 Look, build steps, render budget and story rules: `pipeline/film/README.md` (read it first; model film `pipeline/film/cake/mums_birthday_cake.mp4`). This file holds what is different in Croatian. Low-poly 3D, box-head characters and cartoons are retired here too. Never published by a run: Jure posts by hand.
 
 ## Setup and voice
-`bash pipeline/hr/setup.sh` (must end with HR_SETUP_OK). Write `script_hr.py` in the project folder (`L=[(tag, caption, spoken or None, speed)]`), then `python3 pipeline/hr/vo_hr.py <projdir>` INSTEAD of `vo.py`. It writes the same l_<tag>.wav files, so score.py and comp.py work unchanged; adjust CUT, the start times in score.py and CAP in comp.py to the new line lengths.
+`bash pipeline/hr/setup.sh` (must end with HR_SETUP_OK). Narration = `pipeline/film/narr.py` with `LANG='hr'; VOICE=6` in script.py (read NARRATION in the film README: a lively talk, connected sentences, almost no gaps). `python3 pipeline/hr/vo_hr.py <projdir>` runs the same thing. Example of the tone: "Znaš što je moja mama napravila prošle godine? Sama si je ispekla rođendansku tortu! Sama sebi!"
 - Narrator = the man, speaker 6, on every reel (owner's choice). Other men 9 (calm, deep), 5 (younger); kid 0; woman 2.
 - vo_hr.py makes up to 9 takes per line and keeps the one the checker hears best. A line with wer above 0.2 that is not just the brand name gets REWORDED and recorded again (very short lines and long compound words fail most). 'Memopaj' and 'Votsapu' heard slightly differently is fine.
 - Language must be set with the whole dict `g.extra={'lang':'hr'}` (the script does and asserts it); otherwise Croatian comes out with an American r, which the owner rejected.
-- Speed 1.0-1.05 for quiet emotional lines, 1.1-1.18 for funny ones. No whisper, no pitch shifting, no reverb on the narration.
+- Speed and melody come from the mood of each part (hook, tell, low, up). No whisper, no pitch shifting, no reverb on the narration.
 
 ## Language
 - Standard Croatian, "ti", warm, short sentences a person would say. Understandable in Bosnia and Serbia: numeric dates and weekdays ("u petak, 18. 12."), never Croatian month names; no prices; prefer "telefon", "poruka", "podsjeti me"; avoid "tjedan". At most one of the day's five reels may depend on a Croatia-only date; mark it HR in the log.
