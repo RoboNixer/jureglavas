@@ -19,6 +19,15 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 - **PRODUCTIVITY**: an everyday pain everyone knows (free trial renews, bins day, birthdays, parking, kids' pickup, bills, follow-ups, nagging a flatmate), solved on screen by texting Memopai.
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
+### Update 2026-12-29 07:15 (first scheduled FILM run, slot 13:00 WHAT IS MEMOPAI)
+Buffer, latest 100 posts since 26 Dec 12:00 UTC (python): 0 errors. No film reel has numbers yet (the first one, 'My mum baked her own birthday cake', goes out today 12:00), so the last cartoon days are the baseline:
+IG: POTATO BIRTHDAY 605 / 10.7 s (final #1), PICKLED ONIONS (28 Dec 22:00) 405 / 12.6 s after one night = new #2 and the longest watch of the window, chairs 237 / 8.9, curtains 178 / 9.1, sofa shop 169 / 8.7, Saturday school (WHAT IS, 28 Dec) 149 / 11.4, dog's plate 142 / 10.5, cardboard you 118 / 10.1, coffee soon 103 / 6.2, mission control 14 / 5.8.
+TikTok: horse 532 / 7.6, Dad pool 425 / 5.8 (22 likes), Wi-Fi 387 / 3.8, sofa shop 278, curtains 269 / 7.2. FB (post type): 100-204 for one or two a day, the rest under 20.
+Earlier experiments: 22:00 REAL RITUAL (grapes / onions; bar IG >= 150 or 8.5 s, and 1 share) = PASS on views and watch time (405 / 12.6 s, 1 save), no share. 20:00 YOU ARE THE WRONG OBJECT = 10.1 s passes the watch bar, views (118) miss. 19:00 BUILT TO BE SENT = MISS (103 / 6.2 s, 0 shares). 13:00 WHAT IS: 149 / 11.4 s beats every WHAT IS of the week (list 113 / 6.4 s): a confession of one silly mistake holds, a list doesn't.
+WHAT THE NUMBERS SAY FOR FILMS: one wrong object in frame 1 + a mistake somebody has to live with (potato, onions, school on a Saturday) = 10-12 s watch. Keep that logic, change the look.
+EXPERIMENT 13:00 film: THE CONFESSION. Line 1 = an absurd true-sounding state of things + 'and it's my fault' (a neighbour waters a plastic orchid), with the proof readable in frame 1 (the ARTIFICIAL PLANT tag under the watering can). Funny film with a bright winter mood against the emotional dark-brown cake film one hour earlier. Bar at 48 h: IG >= 200 or avg >= 11 s; at least 1 share or comment.
+Timely: people are away over New Year and somebody is minding their plants. The premise echoes a widely reported true case (a woman watered a plastic succulent for two years, CBS / Fox / Yahoo, March 2020), ours is fiction. Weekly watering of moth orchids checked against growing guides (RHS and others, search results).
+
 ### Update 2026-12-28 21:05 (22:00 REMINDER FOR TOMORROW run)
 Buffer, latest 100 sent posts since 25 Dec 18:00 UTC (python): 0 errors in the window. Today's IG reels still without numbers (lag).
 IG: POTATO BIRTHDAY 604 / 10.7 s (still #1), chairs 237 / 8.9, hot tub 172 / 10.2, badge 169 / 9.2, midnight 133 / 11.2, Dad pool 131 / 8.0, Wi-Fi 124 / 9.6, cardboard castle (22:00, 26 Dec) 117 / 7.2, lamp 110 / 7.9.
