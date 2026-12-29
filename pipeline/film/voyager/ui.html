@@ -1,0 +1,18 @@
+<meta charset=utf8><style>*{box-sizing:border-box;margin:0}body{width:720px;height:1540px;font-family:Inter,'Noto Color Emoji';overflow:hidden}
+.k{background:#e4d5bd;height:100%}.h{background:#064f40;color:#fff;height:210px;padding:70px 28px 0;display:flex;gap:24px;align-items:center}.av{width:104px;height:104px;border-radius:52px;background:#4a2fc0;padding:10px;object-fit:contain;flex:none}.ni{background:#f2a71b;padding:0;text-align:center;font-size:68px;line-height:100px}.h b{font:800 50px Inter,'Noto Color Emoji';display:block}.h i{font:500 30px Inter;opacity:.85}
+.day{margin:34px auto 0;width:max-content;background:#fff;border-radius:16px;padding:10px 24px;font:600 30px Inter;color:#234}
+.m{margin:30px 26px;padding:28px 30px 22px;border-radius:30px;font:600 62px/1.2 Inter,'Noto Color Emoji';width:max-content;max-width:612px;box-shadow:0 3px 6px #0003;color:#000}.me{background:#7fdc4e;margin-left:auto;margin-right:26px}.it{background:#fff}.m u{display:block;text-align:right;text-decoration:none;font:500 28px Inter;color:#22443b;margin-top:10px}
+.l{height:100%;color:#fff;text-align:center;padding-top:150px}.d{font:700 54px Inter;opacity:.95}.t{font:300 190px/1 Inter;letter-spacing:-6px;margin-top:6px}
+.n{margin:90px 24px 0;background:#f8f8fa;color:#111;border-radius:44px;padding:34px 30px;text-align:left}.n div{display:flex;gap:22px;align-items:center}.n .av{width:100px;height:100px;border-radius:30px}.n .ni{border-radius:50px}.n b{font:800 54px Inter,'Noto Color Emoji'}.n p{font:800 78px/1.1 Inter,'Noto Color Emoji';margin-top:20px;letter-spacing:-2px}.n s{text-decoration:none;margin-left:auto;font:700 38px Inter;color:#d3263a}
+.em{filter:saturate(1.6) brightness(.92)}</style><body><script>
+const s=new URLSearchParams(location.search).get('s');
+const head=(a,n,o)=>`<div class=h>${a}<div><b>${n}</b><i>${o}</i></div></div>`,MA=`<img class=av src=mascot.png>`,NI=`<div class="av ni">🌼</div>`;
+const lk=(d,h,n,bg)=>`<div class=l style="background:${bg}"><div class=d>${d}</div><div class=t>${h}</div>${n}</div>`,nt=(a,n,p,x)=>`<div class=n><div>${a}<b>${n}</b><s>${x||''}</s></div><p>${p}</p></div>`;
+const q=`<div class=day>Saturday, 19 December</div><div class="m me">Tonight at 8, remind me: reply to Nina <span class=em>💛</span><u>13:05 ✓✓</u></div>`,a=`<div class="m it">Got it! <span class=em>✅</span><br>Today · 20:00<u>13:05</u></div>`;
+const n0=`<div class=day>3 March</div><div class="m it">How are you?? I can see your kitchen light <span class=em>😄</span><u>19:12</u></div><div class=day>Today</div>`,n1=`<div class="m me">Sorry. I've been really far away <span class=em>🙈</span><u>20:01 ✓✓</u></div>`,n2=`<div class="m it">Welcome back to Earth! <span class=em>🌍</span> Coffee?<u>20:01</u></div>`;
+const NG='linear-gradient(#ff9a5a,#f2578a 55%,#6b3fd0)';
+document.body.innerHTML={chat1:()=>`<div class=k>${head(MA,'Memopai','online')}${q}</div>`,chat2:()=>`<div class=k>${head(MA,'Memopai','online')}${q}${a}</div>`,
+lock:()=>lk('Saturday, 19 December','20:00',nt(MA,'Memopai','Reply to Nina <span class=em>💛</span>'),'linear-gradient(#0c1c4a,#3b3a9a 55%,#c45a8a)'),
+nina:()=>lk('Tuesday, 3 March','19:12',nt(NI,'Nina','How are you?? I can see your kitchen light <span class=em>😄</span>'),NG),
+drift:()=>lk('Unread since','March',nt(NI,'Nina','How are you?? I can see your kitchen light <span class=em>😄</span>'),NG),
+n1:()=>`<div class=k>${head(NI,'Nina','online')}${n0}${n1}</div>`,n2:()=>`<div class=k>${head(NI,'Nina','online')}${n0}${n1}${n2}</div>`,n0:()=>`<div class=k>${head(NI,'Nina','online')}${n0}</div>`}[s]()</script>
