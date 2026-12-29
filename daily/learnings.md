@@ -19,6 +19,12 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 - **PRODUCTIVITY**: an everyday pain everyone knows (free trial renews, bins day, birthdays, parking, kids' pickup, bills, follow-ups, nagging a flatmate), solved on screen by texting Memopai.
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
+### Update 2026-12-29 09:05 (slot 14:00 HALF-HALF, second scheduled FILM run)
+Buffer, 100 latest posts due 26 Dec 12:00 -> today (python): 0 errors, 7 scheduled for today. Still no numbers for any film (first one goes out 12:00). IG since the last run: PICKLED ONIONS 405 / 12.6 s, potato birthday 605 / 10.7 s, curtains (HALF-HALF 28 Dec) 178 / 9.1 s, ice-rink kitchen (HALF-HALF 27 Dec) 113 / 6.9 s, scooter (HALF-HALF 26 Dec) 109 / 6.0 s. TikTok HALF-HALF: curtains 269 / 7.3 s, scooter 87 / 2.4 s, ice rink 1.
+Earlier experiments, IG at ~24 h: 08:00 KID IN CHARGE (duck DJ; bar 170 or 8.5 s) = 49 views / 11.2 s: watch bar passed, views missed. 12:00 POTATO FRAMING IN A NEW PLACE (sofa shop; bar IG 200 or 10 s, TikTok 300) = 169 / 8.7 s, TikTok 278: MISS, narrowly. 18:00 FACT EXPLAINS THE LOVED ONE (mission control; bar 180 or 10 s) = 14 / 5.9 s: MISS so far.
+WHAT IT SAYS FOR HALF-HALF: the split that worked (curtains) showed ONE ordinary object used wrongly; the ones about a room's state (ice rink) or a trip (scooter) died in 2-7 s. So: one object, in the middle of both halves, and the difference readable in one glance.
+EXPERIMENT 14:00 film: THE HIDDEN GAME. (1) a literal top/bottom split time-lapse of one object (chess board: snow piles up vs pieces move by themselves), (2) an Easter egg for people who know: the moves are the real Opera Game, and the caption asks which famous game it is. Bar at 48 h: IG >= 180 or avg >= 10 s; TikTok >= 280 or avg >= 7.5 s; at least 1 comment.
+
 ### Update 2026-12-29 07:15 (first scheduled FILM run, slot 13:00 WHAT IS MEMOPAI)
 Buffer, latest 100 posts since 26 Dec 12:00 UTC (python): 0 errors. No film reel has numbers yet (the first one, 'My mum baked her own birthday cake', goes out today 12:00), so the last cartoon days are the baseline:
 IG: POTATO BIRTHDAY 605 / 10.7 s (final #1), PICKLED ONIONS (28 Dec 22:00) 405 / 12.6 s after one night = new #2 and the longest watch of the window, chairs 237 / 8.9, curtains 178 / 9.1, sofa shop 169 / 8.7, Saturday school (WHAT IS, 28 Dec) 149 / 11.4, dog's plate 142 / 10.5, cardboard you 118 / 10.1, coffee soon 103 / 6.2, mission control 14 / 5.8.
