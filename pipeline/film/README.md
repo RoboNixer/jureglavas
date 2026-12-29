@@ -76,3 +76,13 @@ Order: node ui.js -> narr.py -> `set4.py masks` (one mask per tool) -> `tex4.py 
 - A long chat that really scrolls: ui.js takes the whole thread as one tall picture, `scroll(p, last)` moves the UVs under a fixed header. `flat(loops)` = any cut-out metal or wooden plate from a 2D outline with holes; `loft(sections)` = any rounded tool body.
 - mk_score.py: nylon-guitar waltz + clarinet + solo violin (the 'family' sound); sounds `chalk`, `slide` (wooden drawer), door creak, `whoosh`.
 
+## Reusable: `porch/` ("My dad's porch light is after that record", 2026-12-29 18:00, first match-cut film)
+Order: tex5.py + node ui.js -> narr.py -> film.py test t1,t2 | render [from to] (720x1280, 6 samples, ~8 s a frame) -> score.py (reads the synth helpers from chess/score.py) -> comp.py. Files that must lie next to it: pup.py and mascot.png from `cake/`, caveat.ttf from `orchid/`. score.py has the absolute path of chess/score.py on line 1: adjust it.
+- set5.py: four sets at x = 0 / 20 / 40 / 60 in four collections; `use('A'..'D')` shows one.
+- `Bulb(at,parent)`: old carbon-filament bulb; `.lit(k,W,t)` k 1 -> 0 fades white, orange, red, dark. `glassm()` = noise-free thin glass (jars, windows, drops, boxes).
+- A: vintage fire engine front, brick wall, helmets. B: porch with gooseneck lamp, red panelled door (letterbox, knob, number via `digit()`), lit window with curtains, wellies, bay tree, umbrella, wet stone; `porch(t,k,moon,win,W)` in film.py = lamp on/off, moonlight. C: kitchen worktop with green tiles, `kitchen(day,...)` day/night, food box with roast potatoes, `sticky(png,parent)` curling note, keys with a heart fob, mug, lemons. D: armchair table, `clockset(h,m)` alarm clock with real hands, crossword, glasses, tea, window with raindrops, `dad(h,m,'up'|'asleep')`.
+- comp.py: `rain(a,t,amt)` 2D rain lit by the picture, chips with a running clock. score.py: `rain()`, `snap()` switch, `jangle()` keys, filament hum, music box ('mbx').
+- ui.html: chat list screen (`list`), a second person's chat (`dad1`, `dad2`).
+
+## Repo tip
+`git clone --filter=blob:none --no-checkout --depth 1 --branch memopai-media <url>` then sparse-checkout `/pipeline/film/`, `/pipeline/pro/posts/`, `/pipeline/*.sh`, `/pipeline/*.py`, `/pipeline/RUNBOOK.md`, `/daily/*.md`; add files elsewhere with `git add --sparse`. A full checkout is over 7 GB.
