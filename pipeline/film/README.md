@@ -50,3 +50,13 @@ Story rules from now on:
 Test 3 = `cake/` ("My mum baked her own birthday cake", 35 s), shown to the owner again on 2026-12-29; he answered 'all videos in this style'. Order: vo.py -> tex2.py + node ui.js -> film.py test t1,t2 | film.py render (~500 frames, ~8 s each, about 70 min on 2 cores; slow shots at 12 fps, the in-betweens are made in comp.py) -> score.py -> comp.py.
 Setup: pip install bpy, tinysoundfont --no-deps, opencv-python-headless; ~/tts/gu.sf2 comes from raw.githubusercontent.com (setup.sh does all of this).
 New in set2.py: number candles that melt (candles()), party hats, name cards, bunting, balloons, gifts, flowers, reading glasses, standing drawing, three phones on three surfaces; hour(h) = sky and light for any time of day.
+
+## Reusable: `orchid/` ("My neighbour's been watering a plastic orchid for a year", 2026-12-29 13:00, first film with narr.py and the first funny one)
+Order: tex3.py + node ui.js -> narr.py -> film.py test | render (720x1280, 6 samples, ~8 s a frame) -> mk_score.py (writes score.py) -> score.py -> comp.py; stills.py + deck.json = the grid post pictures. Files that must lie next to it: pup.py and mascot.png from `cake/`.
+- set3.py (real scale in metres, sill top z=0): winter window with frosted panes (frost.png), snow that falls (`snow(t)`), firs, red cottage with lit windows, string lights as bokeh, linen curtains; `hour(h)` = sky, sun and fill for any hour (h may run past 24 for a time-lapse).
+- `Orchid(...)`: `set(opens, dead, wind, t)` opens buds one by one, or dries the plant out (stem bends, leaves go limp over the rim, flowers drop and lie on the sill). `Flower` alone works as a prop. `leafmat()` = petals the light shines through, tinted per object.
+- `can(tip, tilt, pour, z0, t)` copper watering can with a refractive water stream and splashes; `PUD` puddle; `sheet(png,w,h)` = any handwritten note standing up; brass key with ribbon, shop swing tag on a string, paper bag, plant food bottles, tape measure.
+- tex3.py: `hw()` handwriting (Caveat), notes, shop tag, petals with veins, frost with alpha.
+- score.py sounds: `water(t0,t1,g)`, `thud`, `dong` (doorbell), ticking that speeds up; pizzicato + clarinet + bassoon = the 'up to something' music for a funny film.
+- comp.py: captions as (from, to, text, y) so each line sits on an empty part of the picture.
+
