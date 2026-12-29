@@ -1,0 +1,40 @@
+{
+"slides": [
+{
+"type": "enamel",
+"size": "tall",
+"img": "file:///root/vid/bath/st/s1.jpg",
+"k": "NEW YEAR'S EVE",
+"h1": "OCCUPIED",
+"hs": 146,
+"sub": "until the fireworks stop 🎆",
+"top": 290,
+"rot": -1.5,
+"chip": "Got a dog like this? 🐕",
+"cb": 400
+},
+{
+"type": "viewfinder",
+"size": "tall",
+"img": "file:///root/vid/bath/st/s2.jpg",
+"tm": "15:00",
+"k": "TOMORROW · 31 DECEMBER",
+"h1": "Walk him while<br>it's <em>still light.</em>",
+"hs": 84,
+"fx": 375,
+"fy": 1040,
+"fw": 340,
+"fh": 460,
+"fl": "before the first bang",
+"iy": -170
+},
+{
+"type": "trio",
+"size": "tall",
+"m1": "“Tomorrow at 3, remind me and Ben: walk Biscuit 🐕”",
+"nt": "Memopai · now",
+"nm": "⏰ Walk Biscuit before it's dark!",
+"r3": "It reminds you both. You grab the lead."
+}
+]
+}
