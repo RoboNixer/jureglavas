@@ -60,3 +60,11 @@ Order: tex3.py + node ui.js -> narr.py -> film.py test | render (720x1280, 6 sam
 - score.py sounds: `water(t0,t1,g)`, `thud`, `dong` (doorbell), ticking that speeds up; pizzicato + clarinet + bassoon = the 'up to something' music for a funny film.
 - comp.py: captions as (from, to, text, y) so each line sits on an empty part of the picture.
 
+## Reusable: `chess/` ("My grandad waited four months for me to make one move", 2026-12-29 14:00, first split-screen film)
+Order: tex4.py + node ui.js -> narr.py -> film.py test t1,t2a,t2b | render (720x1280, 6 samples, ~8-9 s a frame) -> score.py -> comp.py. Files that must lie next to it: pup.py and mascot.png from `cake/`, caveat.ttf from `orchid/`. `pip install chess`.
+- set4.py (metres, table top z=0): GARDEN outdoors with a stone chess table, teal chair, hedge, stone cottage with lit windows, tree. `season(u)` = Aug (0) -> Dec (1) at five in the afternoon: sun, sky, grass, leaves, snow, window light.
+- Chess set turned on the lathe (`PR` profiles, real Staunton shapes, knight from a curve): `game(q, fall)` plays ANY game written in SAN (`OPERA`), q = number of moves done; captured pieces go to the side, `fall` tips the king over.
+- `pile(s, new)` snow that builds up on the table and on every piece (`blob` caps); `flakes(t,k)`; `leaves(q, only, s)` maple leaves that spin down one by one and get buried by snow.
+- `lantern(loc, lit, t)` iron lantern with a flickering candle and warm spill, chalkboard sign on legs (`chalk()` in tex4.py, `sign(k,s)`), enamel mug, biscuits, `phone(names)` for any number of phones.
+- film.py: a shot can have two halves ('a' = top 720x560, 'b' = bottom 720x720), comp.py stacks them with a white seam at y 840: the HALF-HALF split. The top half's subject must sit in its lower two thirds (app tabs), the bottom half's in its upper three quarters.
+- score.py: `tock()` = a weighted chess piece on stone (one on every sixteenth of the music in the split), `ring()` phone, birds, shrugging bassoon.
