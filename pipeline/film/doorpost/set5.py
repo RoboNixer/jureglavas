@@ -59,12 +59,16 @@ PEN=empty('pen');yl=mat('yl','#f3b61c',.30,coat=.5);wdp=mat('wdp','#e6c08e',.7);
 def hexp(r0,r1,z0,z1,m,N=6):return lathe('px',[(r0,z0),(r1,z1)],m,(0,0,0),PEN,N)
 hexp(.0004,.0011,0,.004,ld,8);hexp(.0011,.0040,.004,.020,wdp,12);o=hexp(.0041,.0041,.020,.150,yl);o.data.polygons.foreach_set('use_smooth',[False]*len(o.data.polygons));hexp(.0043,.0043,.150,.160,mt,16);lathe('er',[(.0040,.160),(.0040,.170),(.003,.172),(0,.172)],rd_,(0,0,0),PEN,16)
 NAIL=V((-.100,-.010,1.36));ball('nail',(.004,.004,.004),NAIL+V((0,-.004,0)),mt,None,12);STg=tube('str',[(0,0,0)]*6,.0009,mat('strg','#f2ead2',.9),None,res=6)
-def pencil(tip=None,tilt=0,sway=0,yaw=0):   # None = hanging still on its string, point down
+def pencil(tip=None,tilt=0,sway=0,yaw=0,rx=.42):   # None = hanging still on its string, point down
     if tip is None:
         top=NAIL+V((.004+sway*.6,-.010,-.20));PEN.location=top+V((sway*.4,0,-.166));PEN.rotation_euler=(0,-sway*1.2,0);end=PEN.location+V((0,0,.166));P=[NAIL+V((0,-.006,0))]+[NAIL.lerp(end,k/5)+V((.004*math.sin(k*1.3),-.006,0)) for k in(1,2,3,4)]+[end]
     else:
-        PEN.location=tip;PEN.rotation_euler=(.42,tilt,yaw);PEN.rotation_mode='XYZ';bpy.context.view_layer.update();M=PEN.rotation_euler.to_matrix();end=V(tip)+M@V((0,0,.166));a=NAIL+V((0,-.006,0));d=(end-a).length;sag=.10 if d<.5 else .02;P=[a]+[a.lerp(end,k/5)+V((0,-.01,-sag*4*(k/5)*(1-k/5))) for k in(1,2,3,4)]+[end]
+        PEN.location=tip;PEN.rotation_euler=(rx,tilt,yaw);PEN.rotation_mode='XYZ';bpy.context.view_layer.update();M=PEN.rotation_euler.to_matrix();end=V(tip)+M@V((0,0,.166));a=NAIL+V((0,-.006,0));d=(end-a).length;sag=.10 if d<.5 else .02;P=[a]+[a.lerp(end,k/5)+V((0,-.01,-sag*4*(k/5)*(1-k/5))) for k in(1,2,3,4)]+[end]
     setpts(STg,P)
+def swing(frm,u,t0):   # after drawing: the pencil goes back to its string and swings out
+    if u<1:
+        k=sm(u);r_=NAIL+V((.004,-.020,-.366));p=V(frm).lerp(r_,k)+V((0,-.05*math.sin(pi*k),0));pencil(p,-.75*(1-k),yaw=.2*(1-k),rx=.42*(1-k))
+    else:pencil(None,0,.05*math.sin(t0*8)*math.exp(-t0*2.2))
 # cobweb between the nail and the post: nine years
 WEB=empty('web');wm=mat('webm','#ffffff',.5,emit=.15);wc=NAIL+V((.004,-.012,-.27))
 for k,(x,z) in enumerate(((-.030,.05),(.030,.055),(.034,-.030),(-.030,-.035),(.0,.085))):tube('wb',[wc,wc+V((x*.5,.002,z*.5-.003)),wc+V((x,.004,z))],.00022,wm,WEB)

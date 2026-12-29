@@ -42,14 +42,21 @@ class Cv:
             p=[P[max(0,min(len(P)-1,i+j))] for j in(-1,0,1,2)]
             for k in range(n+1):
                 u=k/n;q=[.5*(2*p[1][m]+(p[2][m]-p[0][m])*u+(2*p[0][m]-5*p[1][m]+4*p[2][m]-p[3][m])*u*u+(3*p[1][m]-p[0][m]-3*p[2][m]+p[3][m])*u**3) for m in(0,1,2)];r=max(.002,q[2]);s.el(q[0],q[1],r,r)
-    def out(s,blur=.006):
+    def out(s,blur=.0035):
         a=np.asarray(s.im.filter(ImageFilter.GaussianBlur(blur*SC)));c,_=cv2.findContours((a>127).astype('u1'),cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE);R=[]
         for q in c:
             if len(q)<40:continue
             q=cv2.approxPolyDP(q,.7,True)[:,0].astype('f4');R.append([[round(float(x/SC-s.w/2),4),round(float(s.h-.15-y/SC),4)] for x,y in q])
         return R
 def head(c,x,z,hh,hair,tail=0,face=1):   # x,z = middle of the head
-    c.el(x+.03*hh,z+.05*hh,.44*hh,.45*hh);c.el(x-.10*hh,z-.17*hh,.27*hh,.27*hh);c.el(x-.20*hh,z+.16*hh,.22*hh,.20*hh);c.poly((x-.33*hh,z+.08*hh),(x-.50*hh,z-.09*hh),(x-.30*hh,z-.14*hh));c.el(x-.36*hh,z-.22*hh,.055*hh,.04*hh);c.el(x-.36*hh,z-.29*hh,.05*hh,.035*hh);c.el(x-.30*hh,z-.42*hh,.09*hh,.07*hh)
+    # smooth child-like profile: round skull, small forehead curve, button nose, lips, soft chin that belongs to the jaw
+    P=[(-.02,.50),(-.20,.47),(-.35,.36),(-.425,.20),(-.435,.06),(-.425,-.01),(-.455,-.075),(-.500,-.130),(-.470,-.165),(-.425,-.185),(-.445,-.225),(-.420,-.255),(-.432,-.290),(-.400,-.325),(-.405,-.375),(-.360,-.435),(-.270,-.460),(-.12,-.40),(.02,-.33),(.20,-.38),(.36,-.22),(.46,.02),(.42,.26),(.28,.43),(.12,.50)]
+    n=len(P);Q=[]
+    for i in range(n):
+        p=[P[(i+j)%n] for j in(-1,0,1,2)]
+        for k in range(8):
+            u=k/8;Q.append(tuple(.5*(2*p[1][m]+(p[2][m]-p[0][m])*u+(2*p[0][m]-5*p[1][m]+4*p[2][m]-p[3][m])*u*u+(3*p[1][m]-p[0][m]-3*p[2][m]+p[3][m])*u**3) for m in(0,1)))
+    c.poly(*[(x+u*hh,z+v*hh) for u,v in Q])
     if hair=='pony':
         a=x+.38*hh;s=tail;c.limb([(a-.05*hh,z+.22*hh),(a+.16*hh,z+(.32-.04*s)*hh),(a+(.36+.22*s)*hh,z+(.08+.16*s)*hh),(a+(.38+.42*s)*hh,z-(.32-.42*s)*hh),(a+(.24+.80*s)*hh,z-(.78-.70*s)*hh)],[.07*hh,.12*hh,.17*hh,.15*hh,.02*hh])
     if hair=='bun':c.el(x+.36*hh,z+.36*hh,.17*hh,.16*hh)
@@ -61,14 +68,17 @@ def head(c,x,z,hh,hair,tail=0,face=1):   # x,z = middle of the head
 def stand(H,hf,hair='pony',book=1,skirt=1,tip=0,arms=0,bulk=1.0):
     c=Cv();hh=hf*H;z=H-.5*hh;x=-.42*hh;sh=H-1.28*hh;b=x+.02*H
     head(c,x,z,hh,hair);c.limb([(x+.06*hh,H-.85*hh),(b,sh)],[.17*hh,.19*hh])
-    c.limb([(b,sh-.015*H),(b-.012*H,.64*H),(b,.53*H)],[.058*H*bulk,.060*H*bulk,.063*H*bulk])
-    if skirt:c.poly((b-.055*H,.60*H),(b+.055*H,.60*H),(b+.115*H,.36*H),(b-.125*H,.36*H))
-    c.limb([(b,.52*H),(b-.006*H,.28*H),(b+.012*H,.055*H+tip)],[.060*H,.040*H,.026*H]);c.limb([(b-.02*H,.52*H),(b-.035*H,.28*H),(b-.020*H,.055*H+tip)],[.055*H,.038*H,.026*H])
-    for q in(0,-.030*H):
-        if tip:c.limb([(b+.012*H+q,.045*H+tip),(b-.050*H+q,.016*H)],[.026*H,.018*H]);c.limb([(b-.050*H+q,.014*H),(b-.085*H+q,.012*H)],[.016*H,.013*H])
-        else:c.limb([(b+.020*H+q,.022*H),(b-.095*H+q,.018*H)],[.024*H,.018*H])
-    if arms==0:c.limb([(b+.0*H,sh-.03*H),(b+.035*H,.62*H),(b-.03*H,.49*H)],[.032*H,.026*H,.020*H])
-    if arms==1:c.limb([(b,sh-.03*H),(b+.075*H,.66*H),(b-.045*H,.58*H)],[.032*H,.026*H,.020*H])   # hand on hip
+    w=bulk
+    if skirt:
+        c.limb([(b+.004*H,sh-.02*H),(b,.70*H),(b,.62*H)],[.056*H*w,.052*H*w,.050*H*w]);c.poly((b-.048*H,.66*H),(b+.050*H,.66*H),(b+.125*H,.37*H),(b+.02*H,.352*H),(b-.125*H,.37*H))
+    else:   # oversized hoodie with the hood on the back
+        c.limb([(b+.006*H,sh-.02*H),(b-.002*H,.69*H),(b,.60*H),(b+.002*H,.525*H)],[.055*H*w,.053*H*w,.050*H*w,.056*H*w])
+    for q,f in(((.022*H,0),(-.030*H,-.020*H)) if skirt else ((.012*H,0),(-.014*H,-.010*H))):
+        c.limb([(b+q*.6,.50*H),(b+q+f*.6,.285*H),(b+q+f+.006*H,.050*H+tip)],[.050*H,.034*H,.021*H] if skirt else [.049*H,.036*H,.024*H]);X=b+q+f
+        if tip:c.limb([(X+.006*H,.045*H+tip),(X-.045*H,.017*H)],[.023*H,.018*H]);c.limb([(X-.045*H,.015*H),(X-.080*H,.013*H)],[.017*H,.013*H])
+        else:c.limb([(X+.012*H,.024*H),(X-.040*H,.024*H),(X-.088*H,.016*H)],[.024*H,.024*H,.015*H])
+    if arms==0:c.limb([(b,sh-.03*H),(b-.055*H,.64*H),(b-.150*H,.585*H)],[.030*H,.026*H,.018*H]);c.el(b-.168*H,.58*H,.019*H,.017*H)
+    if arms==1:c.limb([(b-.02*H,sh-.03*H),(b-.080*H,.665*H),(b-.055*H,.56*H)],[.030*H,.027*H,.024*H])   # hands in the front pocket
     if arms==2:c.limb([(b,sh-.03*H),(b-.07*H,.63*H),(b-.17*H,.70*H)],[.032*H,.026*H,.018*H]);c.el(b-.185*H,.715*H,.020*H,.020*H)
     if book:c.poly((x-.60*hh,H-.004),(x-.60*hh,H+.036),(.045,H+.036),(.045,H-.004))
     return c.out()
@@ -85,15 +95,15 @@ def run(H,hf,hair,ph,skirt=1,bag=0):
     return c.out()
 HF={3:.205,4:.195,5:.19,6:.183,7:.178,8:.172,9:.167,10:.162,11:.158,12:.154}
 HT={3:.95,4:1.02,5:1.09,6:1.15,7:1.21,8:1.27,9:1.33,10:1.38,11:1.44,12:1.495}
-D={'s3':stand(HT[3],HF[3],'pigs'),'s12':stand(HT[12],HF[12],'pony',0,0,0,1,1.12)}
+D={'s3':stand(HT[3],HF[3],'pigs',arms=9),'s12':stand(HT[12],HF[12],'pony',0,0,0,9,1.0)}
 for a in range(4,12):
     for p in(0,1):D[f'r{a}{p}']=run(HT[a],HF[a],'pigs' if a<7 else 'pony',p,a<9,a>6)
-for i in range(12):h=1.503+i*.00818;D[f'k{i}']=stand(h,.153,('pony','bun','phones','pony')[i%4],1,i in(5,6,7),0,(0,1,0,2)[i%4],1.12)
-D['s7']=stand(HT[7],HF[7],'pony',0,1,0,9);D['e']=stand(1.593,.152,'pony',0,0,0,9,1.10);TP=[0,.012,.025,.037,.050]
-for i,t in enumerate(TP):D[f'mum{i}']=stand(1.535+t,.146,'bob',0,1,t,9,1.10)
+for i in range(12):h=1.503+i*.00818;D[f'k{i}']=stand(h,.153,('pony','bun','phones','pony')[i%4],1,i in(5,6,7),0,(9,0,9,2)[i%4],1.0)
+D['s7']=stand(HT[7],HF[7],'pony',0,1,0,9);D['e']=stand(1.593,.152,'pony',0,0,0,9,1.0);TP=[0,.012,.025,.037,.050]
+for i,t in enumerate(TP):D[f'mum{i}']=stand(1.535+t,.146,'bob',0,1,t,9,1.12)
 json.dump(D,open('sil.json','w'))
 S=Image.new('L',(2400,900),255);d=ImageDraw.Draw(S);X=150
-for k in('s3','r40','r41','r70','r71','r110','r111','s12','k1','k2','k3','e','mum0','mum4'):
+for k in('s3','r41','r70','r71','r110','r111','s7','s12','k1','k2','k3','e','mum0','mum4'):
     for q in D[k]:d.polygon([(X+a*420,800-b*420) for a,b in q],fill=30)
     X+=165
 S.save('sil.jpg')
