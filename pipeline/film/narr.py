@@ -1,8 +1,8 @@
 # narr.py = LIVELY NARRATION, English + Croatian (owner 2026-12-29: "less gaps between the sentences and words, more interesting so its a interesting talk")
 # from narr import narrate;  x,marks=narrate(parts,lang='en'|'hr',voice=...)  -> 44.1 kHz mono + [(tag,start,end)]
-# parts = [(tag, "two or three connected sentences", mood, beat)]   mood: 'hook' | 'tell' | 'low' | 'up'   beat = pause AFTER the part in s (default .12; use ONE long beat per film)
+# parts = [(tag, "two or three connected sentences", mood, beat)]   mood: 'hook' | 'tell' | 'low' | 'up'   beat = pause AFTER the part in s (default .34; use ONE long beat per film)
 # How it gets lively: (1) connected sentences are spoken in ONE take, so the melody carries over; (2) every silence is squeezed: inside a sentence max .07 s,
-# between sentences max .16 s; (3) several takes, keep the clear one with the most melody; (4) melody widened and the register moved per mood with Praat PSOLA; (5) broadcast chain.
+# a real breath where a sentence ends (.34-.45 s, '|' = .65 s); (3) several takes, keep the clear one with the most melody; (4) melody widened and the register moved per mood with Praat PSOLA; (5) broadcast chain.
 import os,sys,re,numpy as np,parselmouth
 from parselmouth.praat import call
 from scipy.signal import butter,sosfilt,resample_poly,fftconvolve,lfilter
@@ -32,6 +32,29 @@ def squeeze(a,inside=.07,between=.16,thr=.016):
                 s=np.concatenate([L,r])
         out.append(s);i=j
     x=np.concatenate(out);f=200;x[:f]*=np.linspace(0,1,f);x[-f:]*=np.linspace(1,0,f);return x
+END={'?':.42,'!':.36,'.':.34,'…':.45,'|':.65}   # breath after a sentence ends (owner, 2026-12-29 03:45: "a little more pause after a sentence ends where the pause is needed")
+def phrase(a,text,scale=1.0,inside=.07):   # sentence ends get a real breath, every other silence stays tight. '|' after a sentence = a longer pause, for a punchline or a reveal
+    parts=[q for q in re.findall(r'[^.!?…]+[.!?…]+["”]?\s*\|?',text)] or [text];marks=[];c=0;L=sum(len(q) for q in parts)
+    for q in parts[:-1]:c+=len(q);marks.append((c/L,END['|'] if '|' in q else END[q.strip()[-1]] if q.strip()[-1] in END else .34))
+    n=int(.01*SR);e=np.sqrt(np.add.reduceat(a**2,np.arange(0,len(a),n))/n);q=e<max(.0096,.035*np.percentile(e,95));N=len(q);i=int(np.argmax(~q));last=N-int(np.argmax(~q[::-1]));runs=[]
+    while i<last:
+        j=i
+        while j<last and q[j]==q[i]:j+=1
+        runs.append([bool(q[i]),i,j]);i=j
+    pau=[k for k,r in enumerate(runs) if r[0]];span=max(1,last-runs[0][1]);want={};prev=-1
+    for f,g in marks:   # the longest silence near where this sentence should end, always in order
+        c=[(runs[k][2]-runs[k][1])*.01-1.6*abs((runs[k][1]-runs[0][1])/span-f) for k in pau if k>prev];ks=[k for k in pau if k>prev]
+        if not ks:break
+        b=ks[int(np.argmax(c))];want[b]=g*scale;prev=b
+    out=[]
+    for k,(sil,i,j) in enumerate(runs):
+        x=a[i*n:j*n]
+        if sil:
+            d=(j-i)*.01;m=want.get(k,min(d,inside+max(0,d-inside)*.2,.12));K=int(m*SR);h=min(len(x)//2,K//2);f=min(220,h);l=x[:h].copy();r=x[len(x)-h:].copy() if h else x[:0]
+            if f>4:l[-f:]*=np.linspace(1,0,f);r[:f]*=np.linspace(0,1,f)
+            x=np.concatenate([l,np.zeros(max(0,K-2*h)),r])
+        out.append(x)
+    x=np.concatenate(out);f=200;x[:f]*=np.linspace(0,1,f);x[-f:]*=np.linspace(1,0,f);return x,len(want),len(marks)
 def rng(a):   # pitch search range around this voice's own median, so creaky word ends aren't read as octave jumps
     p=parselmouth.Sound(a.astype('f8'),SR).to_pitch(time_step=.01,pitch_floor=65,pitch_ceiling=420).selected_array['frequency'];p=p[p>0]
     md=np.median(p) if len(p)>20 else 160;return max(60,md*.6),min(500,md*1.95)
@@ -67,11 +90,11 @@ def hr(text,sid,sp,takes):
 def narrate(parts,lang='en',voice=None,takes=4,log=True):
     out=[];marks=[];t=0
     for p in parts:
-        tag,text,mood=p[:3];beat=p[3] if len(p)>3 else .12;sp,w,rg=MOOD[mood];e=0
-        if lang=='en':a=en(text,voice or 'af_heart',sp)
-        else:a,e=hr(text,voice or 6,sp*1.13,takes)
-        a=squeeze(a);s0=spread(a);a=squeeze(melody(a,w,rg));a=a/np.sqrt((a[abs(a)>.02*abs(a).max()/.6]**2).mean())*(.115 if mood in('hook','up') else .10)
-        if log:print(tag,round(len(a)/SR,2),'s melody',round(s0,1),'->',round(spread(a),1),'st','wer',round(e,2),flush=True)
+        tag,text,mood=p[:3];beat=p[3] if len(p)>3 else .34;say=re.sub(r'\s*\|\s*',' ',text).strip();sp,w,rg=MOOD[mood];e=0
+        if lang=='en':a=en(say,voice or 'af_heart*0.6+bf_emma*0.4',sp)
+        else:a,e=hr(say,voice or 5,sp*1.13,takes)
+        s0=spread(a);a=melody(a,w,rg);a,got,need=phrase(a,text,1.15 if mood=='low' else 1.0);a=a/np.sqrt((a[abs(a)>.02*abs(a).max()/.6]**2).mean())*(.115 if mood in('hook','up') else .10)
+        if log:print(tag,round(len(a)/SR,2),'s melody',round(s0,1),'->',round(spread(a),1),'st','wer',round(e,2),'pauses',f'{got}/{need}',flush=True)
         marks.append((tag,t/SR,(t+len(a))/SR));out+=[a,np.zeros(int(beat*SR))];t+=len(a)+int(beat*SR)
     return master(np.concatenate(out)),marks
 # usage: python3 narr.py <projdir>   reads script.py there: LANG='en'|'hr'; VOICE=None|...; PARTS=[(tag,text,mood[,beat]),...]

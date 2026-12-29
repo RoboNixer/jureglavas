@@ -26,7 +26,7 @@ def ear(s):return s.replace('Memopai','Memopaj').replace('WhatsAppu','Votsapu').
 if __name__=='__main__':
     if os.path.exists(os.path.join(sys.argv[1],'script.py')) and 'PARTS' in open(os.path.join(sys.argv[1],'script.py')).read():   # the lively way (default since 2026-12-29)
         import subprocess;sys.exit(subprocess.call([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','film','narr.py'),sys.argv[1]]))
-    os.chdir(sys.argv[1]);exec(open('script_hr.py').read());SID=globals().get('SID',6);out={}
+    os.chdir(sys.argv[1]);exec(open('script_hr.py').read());SID=globals().get('SID',5);out={}
     for t,cap,spk,sp in L:
         spk=spk or ear(cap);best=None
         for k in range(9):
