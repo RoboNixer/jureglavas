@@ -43,7 +43,7 @@ def pose(t):
         look(L_(((-.03,-.52,.115),(.04,-.52,.110),(-.02,-.56,.120))[s-5],((-.02,-.47,.110),(.03,-.47,.105),(-.01,-.46,.110))[s-5],sm(u)),(.018,-.045,(.076,.074,.078)[s-5]),43,fs=5)
     elif s==8:
         k=flick(t,CUT[s]);fr(k);SA.rotation_euler=(0,0,.10);q=min(1,max(0,(t-PEAS)/.62));m=q*q*(3-2*q);stock('dec',peas=(-.16*m,-.20*m,.24*m));PEA.rotation_euler=(-.07-.5*m,-.25*m,.10+.5*m);him(dx=.030);signs(1)
-        g=sm((t-18.88)/1.72);w_=sm((t-17.38)/1.2);look(L_(L_((-.03,-.64,.110),(-.050,-.62,.106),w_),(-.060,-.540,.092),g),L_((-.050,-.02,.078),(-.062,.01,.073),g),42,f=.585*(1-g)+.52*g,fs=6)
+        g=sm((t-18.88)/1.72);w_=sm((t-17.38)/1.2);look(L_(L_((-.036,-.735,.112),(-.056,-.715,.108),w_),(-.066,-.630,.094),g),L_((-.058,-.02,.078),(-.067,.01,.074),g),42,f=.685*(1-g)+.62*g,fs=6)
     elif s==9:thu();show(SC1,'wx');P1.location=OD*0+V((0,-.02,0));look(OD+L_((-.03,-.17,.275),(-.01,-.13,.245),e),OD+V((0,-.012,0)),46,fs=8)
     elif s==10:thu();show(SC1,'chat2' if t>=24.45 else 'chat1');P1.location=(math.sin(t*140)*.0006*(1 if 24.45<t<24.67 else 0),-.02,0);look(OD+L_((.015,-.125,.250),(.0,-.100,.232),e),OD+L_((0,-.002,0),(0,-.006,0),e),46,fs=8)
     elif s==11:
@@ -53,7 +53,7 @@ def pose(t):
         garden('morn');h=abs(math.sin((t-28.82)*pi/.55))*.20;ph=int(min(2,h/.07));people({'dad':(.44,-3.2,0),'mum':(-1.17,-2.9,0),f'leo{ph}':(-.42,-2.35,h)});look(OC+L_((.35,-4.45,2.25),(.22,-4.15,2.10),e),OC+V((.0,-.62,.66)),36,fs=8)
     elif s==13:garden('morn');people({});look(OC+L_((.30,-2.45,1.34),(.14,-2.20,1.34),e),OC+V((.0,-.2,1.20)),43,fs=6)
     elif s==14:
-        k=flick(t,OPEN[14]);op=sm((t-32.14)/.55);kk=k if t>=OPEN[14] else 0;fr(kk,1,.13,1.95*op,('#5f86c8',.10+.16*kk));stock('igloo');him(ball=1,cos=None);SA.location=(.100,-.070,.004);SA.rotation_euler=(0,0,0);signs(3);g=sm((t-32.39)/1.35);A3.data.energy*=1-.85*g;A4.data.energy*=1-g;look(L_((-.10,-1.52,.12),(.0,-.46,.095),g),L_((.0,-.05,.075),(.018,.0,.076),g),42,fs=6)
+        k=flick(t,OPEN[14]);op=sm((t-32.14)/.55);kk=k if t>=OPEN[14] else 0;fr(kk,1,.13,1.95*op,('#5f86c8',.10+.16*kk));stock('igloo');him(ball=1,cos=None);SA.location=(.100,-.070,.004);SA.rotation_euler=(0,0,0);signs(3);g=sm((t-32.39)/1.35);A3.data.energy*=1-.85*g;A4.data.energy*=1-g;look(L_((-.10,-1.52,.12),(.014,-.635,.100),g),L_((.0,-.05,.075),(.018,.0,.078),g),42,fs=6)
     else:garden('dusk');k=sm(r/3.6);look(OC+L_((-.35,-2.75,1.25),(-.30,-3.05,1.25),k),OC+L_((.0,-.1,1.20),(.0,-.1,1.16),k),40,fs=3.2)
     return s
 def thu():use('D');world('#5a5f88',.30);D1.data.energy=1.5;D2.data.energy=9;tree(MUG,True);tree(MIT,False);tree(P2,False);P1.rotation_euler=(0,0,0)
