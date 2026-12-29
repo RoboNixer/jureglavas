@@ -60,7 +60,6 @@ Order: tex3.py + node ui.js -> narr.py -> film.py test | render (720x1280, 6 sam
 - score.py sounds: `water(t0,t1,g)`, `thud`, `dong` (doorbell), ticking that speeds up; pizzicato + clarinet + bassoon = the 'up to something' music for a funny film.
 - comp.py: captions as (from, to, text, y) so each line sits on an empty part of the picture.
 
-<<<<<<< Updated upstream
 ## Reusable: `chess/` ("My grandad waited four months for me to make one move", 2026-12-29 14:00, first split-screen film)
 Order: tex4.py + node ui.js -> narr.py -> film.py test t1,t2a,t2b | render (720x1280, 6 samples, ~8-9 s a frame) -> score.py -> comp.py. Files that must lie next to it: pup.py and mascot.png from `cake/`, caveat.ttf from `orchid/`. `pip install chess`.
 - set4.py (metres, table top z=0): GARDEN outdoors with a stone chess table, teal chair, hedge, stone cottage with lit windows, tree. `season(u)` = Aug (0) -> Dec (1) at five in the afternoon: sun, sky, grass, leaves, snow, window light.
@@ -69,7 +68,7 @@ Order: tex4.py + node ui.js -> narr.py -> film.py test t1,t2a,t2b | render (720x
 - `lantern(loc, lit, t)` iron lantern with a flickering candle and warm spill, chalkboard sign on legs (`chalk()` in tex4.py, `sign(k,s)`), enamel mug, biscuits, `phone(names)` for any number of phones.
 - film.py: a shot can have two halves ('a' = top 720x560, 'b' = bottom 720x720), comp.py stacks them with a white seam at y 840: the HALF-HALF split. The top half's subject must sit in its lower two thirds (app tabs), the bottom half's in its upper three quarters.
 - score.py: `tock()` = a weighted chess piece on stone (one on every sixteenth of the music in the split), `ring()` phone, birds, shrugging bassoon.
-=======
+
 ## Reusable: `drill/` ("My gran's been asking for her drill back for two years", 2026-12-29 16:00 CHAT STORY, the thread is the spine of the film)
 Order: node ui.js -> narr.py -> `set4.py masks` (one mask per tool) -> `tex4.py 1.34` (board.png: every painted outline is cut from the real tool, so it always fits; the argument = size of the tally marks) -> film.py test | render (720x1280, 6 samples, ~12.5 s a frame, 492 frames) -> mk_score.py -> score.py -> comp.py. Files that must lie next to it: pup.py and mascot.png from `cake/`, caveat.ttf from `orchid/`.
 - set4.py: `drill(colour, tape.png)` = a detailed cordless drill with a strip of handwritten tape (any colour, stands on its battery); `hammer` with a crocheted grip, `saw`, `screwdriver`, `spanner`, `pliers`, `brush`, `trowel` with painted daisies, `level`; cobalt pegboard, window-pane sunlight (`gobo`: bars seen only by shadow rays), dust in the sun, a drawer that slides (`DR.location.y`), green felt.
@@ -77,4 +76,3 @@ Order: node ui.js -> narr.py -> `set4.py masks` (one mask per tool) -> `tex4.py 
 - A long chat that really scrolls: ui.js takes the whole thread as one tall picture, `scroll(p, last)` moves the UVs under a fixed header. `flat(loops)` = any cut-out metal or wooden plate from a 2D outline with holes; `loft(sections)` = any rounded tool body.
 - mk_score.py: nylon-guitar waltz + clarinet + solo violin (the 'family' sound); sounds `chalk`, `slide` (wooden drawer), door creak, `whoosh`.
 
->>>>>>> Stashed changes
