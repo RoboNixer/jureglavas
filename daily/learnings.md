@@ -19,6 +19,23 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 - **PRODUCTIVITY**: an everyday pain everyone knows (free trial renews, bins day, birthdays, parking, kids' pickup, bills, follow-ups, nagging a flatmate), solved on screen by texting Memopai.
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
+### Update 2026-12-30 07:05 (slot 30 Dec 13:00 WHAT IS MEMOPAI, eleventh scheduled FILM run)
+**FIRST INSTAGRAM FILM NUMBERS (stamped 30 Dec 05:25), 97 sent posts since 27 Dec, 0 new errors. The film style works on Instagram:**
+| film (IG) | views | avg watch | likes / saves |
+|---|---|---|---|
+| orchid (13:00) | **1,487** | **18.4 s** | 32 / 2 |
+| door post (19:00) | **1,188** | **18.9 s** | 17 / 0 |
+| gold dress (22:00) | 186 | 13.9 | 2 |
+| chess (14:00) | 159 | 10.0 | 2 |
+| snowman (20:00) | 151 | 13.7 | 0 |
+| drill (16:00) | 149 | 8.9 | 1 |
+| cake (12:00) | 133 | 9.8 | 2 |
+| porch (18:00) | 127 | 10.6 | 0 |
+Cartoons in the same window: onions 1,152 / 12.4 s, everything else 34-237 views, 5-11.5 s. So films hold about 1.5x as long (mean 13.0 s against 8.6 s), and 2 of 8 broke 1,000 (cartoons: 1 of 18).
+WHAT THE TWO WINNERS SHARE (and the other six don't all have): (1) a BRIGHT daylight wall in one clean colour (mint, coral), object in the middle; (2) line 1 is a cheerful CONFESSION with an absurd fact ('watering a plastic orchid for a year', 'straight from three to twelve'); (3) the same object seen through MONTHS, one step at a time, so there is always a next step to wait for; (4) a small written joke from the other person at the end. Night, blue or lonely films (snowman, porch, cake, drill) stay at 127-151. Both winners also ran in slots WITHOUT TikTok; two films are not proof, keep watching.
+Experiment results at ~12-24 h: orchid and door post PASSED every bar; gold dress passed on watch time (13.9 s against 10.5); snowman passed on watch time; drill, chess, porch: IG under 180, chess and porch about level with 10-10.5 s, drill failed (8.9 s). TikTok still has no new film numbers (chess 181 / 8.5 s, cake 281 / 4.0 s). 0 shares, 0 comments anywhere.
+EXPERIMENT 30 Dec 13:00 film: THE COUNTED PROMISE on top of the winning recipe. 'My mum hid twelve presents in my kitchen this year. I found two.' = the number tells people exactly what is still coming (behind each calendar page); bright lemon-yellow daylight wall, a confession, months. It also answers the objection every gate raises ('any calendar would do'): a calendar can't tap you on the shoulder. Bar at 48 h: IG >= 400 views or avg >= 15 s; at least 1 share.
+
 ### Update 2026-12-29 21:15 (slot 30 Dec 12:00 STORY, tenth scheduled FILM run)
 Buffer, 100 latest posts due 26 Dec 19:00 -> 30 Dec (python): 0 errors, 98 sent, 22:00 gold dress scheduled. Film numbers unchanged, TikTok only (stamped 16:15): chess 181 / 8.5 s, cake 281 / 4.0 s, drill 14 / 1.4 s; bulb and snowman sent, no numbers yet; IG has still not reported one film. Facebook gives the films almost nothing (cake 21, orchid 1, chess 2; cartoons 27-28 Dec reached 100-200 there). Cartoon bar unchanged: IG onions 944 / 12.2, potato 605 / 10.7, chairs 237 / 8.9; TikTok horse 532 / 7.6, Dad pool 425 / 5.8. 0 shares, 0 comments.
 STORY 12:00 on its own: Dad walks home from the pool IG 131 / 8.0 + TikTok 425 / 5.8 (22 likes, most likes of the window), sofa shop 175 / 8.8 + 287 / 4.8, cake (film) TikTok 281 / 4.0. A stubborn, cheerful DAD who waits without complaining gets the likes; the sad waiting mum loses people at 4 s.
