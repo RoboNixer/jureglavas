@@ -65,6 +65,14 @@ def shadowtext(im,s,y,f,fill='#fff',a=1.0):
 masc=Image.open('mascot.png').convert('RGBA');masc=masc.crop(masc.getbbox());masc.thumbnail((170,170),Image.LANCZOS)
 yy,xx=np.mgrid[0:H,0:W];VG=(1.10-.32*np.clip(((xx-W/2)/(W*.75))**2+((yy-H/2)/(H*.72))**2,0,1))[...,None].astype('f4');rng=np.random.default_rng(1);GR=[rng.normal(size=(H//2,W//2)).astype('f4') for _ in range(5)]
 ease=lambda u:1-(1-min(1,max(0,u)))**3
+def zzz(im,t,t0,t1,x,y,sc=1.0,ph=0):   # a sleeper: three hand-drawn z's drift up
+    if not t0<=t<t1:return
+    l=Image.new('RGBA',im.size);d=ImageDraw.Draw(l)
+    for j in range(3):
+        u=((t-t0)*.62+ph-j*.30)
+        if u<0:continue
+        u=u%1.0;s_=int((104+90*u)*sc);f=ImageFont.truetype('caveat.ttf',s_);f.set_variation_by_axes([700]);a=int(255*min(1,u*6)*min(1,(1-u)*3));px,py=x+34*math.sin(u*5+j)+u*36,y-u*250*sc;d.text((px,py),'z' if u<.55 else 'Z',font=f,fill=(255,244,214,a),stroke_width=3,stroke_fill=(70,8,8,int(a*.55)))
+    im.paste(l,(0,0),l)
 def caps(im,t):
     for t0,t1,tx,y in CAP:
         if t0<=t+1e-6<t1:
@@ -75,6 +83,8 @@ def caps(im,t):
             shadowtext(im,tx,y,F(sz),a=k)
 def frame(k):
     t=k/FPS;src=srcf(k);im=src.resize((W,int(W*src.height/src.width)),Image.LANCZOS).crop((0,0,W,H)).filter(ImageFilter.UnsharpMask(2,60,2));s=max(i for i,q in enumerate(CUT) if t>=q-1e-6)
+    if 24.72<=t<25.2:
+        z_=1.05;q_=math.exp(-(t-24.72)*9);dx,dy=26*q_*math.sin(t*70),30*q_*math.cos(t*83);w_,h_=W/z_,H/z_;im=im.transform((W,H),Image.AFFINE,(1/(1+.05*q_),0,(W-W/(1+.05*q_))/2+dx*.7*q_,0,1/(1+.05*q_),(H-H/(1+.05*q_))/2+dy*.7*q_),Image.BICUBIC)
     sm_=im.resize((270,480));hi=sm_.point(lambda v:max(0,v-150)*2).filter(ImageFilter.GaussianBlur(13)).resize((W,H));bl=.06 if s<13 else .05 if s==13 else .14 if s==14 else .10 if s<19 else .05;im=ImageChops.screen(im,hi.point(lambda v:int(v*bl)))
     a=np.asarray(im,'f4')*(1-(1-VG)*(.9 if s!=19 and s!=13 else .45))
     g=np.kron(GR[k%5],np.ones((2,2),'f4'))[...,None]*2.8;a=a+g
@@ -83,6 +93,9 @@ def frame(k):
     if s in FOC:
         g_=ease((t-27.5)/.9);a=a*(1+g_*(np.array([1.04,.93,.76],'f4')-1));a=sparks(a,k,s)
     im=Image.fromarray(np.clip(a,0,255).astype('u1'))
+    if s==4:zzz(im,t,8.0,8.70,250,1030,1,.12);zzz(im,t,8.06,8.70,770,1010,1.1,.2)
+    if 5<=s<=10:zzz(im,t,8.70,11.46,250,1010,1,.6);zzz(im,t,8.70,11.46,790,980,1.1,.85)
+    if s==12:zzz(im,t,12.98,14.40,250,990,1,.5);zzz(im,t,12.98,14.40,800,960,1.1,.8)
     if t<35.1:caps(im,t)
     def chip(tx,a_,y=285,bgc='#ffffff',sz=50,cx=None):
         if a_<=0:return
@@ -103,7 +116,7 @@ def frame(k):
         f=F(48,'ExtraBold');tx='memopai.com';w=f.getlength(tx);d.rounded_rectangle(((W-w)/2-44,1486,(W+w)/2+44,1582),48,fill='#ffd45e');d.text(((W-w)/2,1503),tx,font=f,fill='#3a0c10');lay.putalpha(lay.getchannel('A').point(lambda q:int(q*p)));im.paste(lay,(0,int(30*(1-p))),lay)
         caps(im,t)
     return im
-GRD=[(1.22,.98,1.12)]*3+[(1.12,1.12,1.30),(1.12,1.0,1.22)]+[(1.12,1.0,1.22)]*6+[(1.12,1.10,1.18),(1.05,1.05,1.24),(1.22,1.14,1.16),(1.08,1.12,1.24),(1.12,1.0,1.18),(1.34,1.20,1.06),(1.34,1.16,.98),(1.22,1.12,1.14),(1.32,1.14,1.14)]
+GRD=[(1.22,.98,1.12)]*3+[(1.12,1.12,1.30),(1.12,1.0,1.22)]+[(1.12,1.0,1.22)]*6+[(1.06,1.06,1.40),(1.05,1.05,1.24),(1.22,1.14,1.16),(1.08,1.12,1.24),(1.12,1.0,1.18),(1.34,1.20,1.06),(1.30,1.14,1.10),(1.16,1.10,1.24),(1.32,1.14,1.14)]
 FR=sorted(glob.glob('fr/*.jpg'))
 if len(sys.argv)>1:
     for q in sys.argv[1].split(','):frame(int(float(q)*FPS)).resize((360,640)).save(f'c_{float(q):05.2f}.jpg')

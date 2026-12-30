@@ -8,6 +8,7 @@ def hop(t,ph):   # a child on a sofa: height 0..1, arms
     q=(t*2.15+ph)%1;return max(0,math.sin(pi*q))**.8
 YRS=[('bottle',0,(('#ff5a7a',.28,.22),('#ffd45e',.74,.36))),('bricks',1,(('#5ac8ff',.70,.20),('#ff8ac0',.30,.38))),('duck',2,(('#8dff7a',.30,.20),('#ffd45e',.75,.30))),('cars',3,(('#ffb02e',.66,.20),('#7ad0ff',.25,.33))),('crayons',4,(('#c77bff',.32,.20),('#ff6a4a',.74,.34))),('bowl',5,(('#5affc8',.68,.20),('#ff5a7a',.28,.32)))]
 FL_=[((.40,-.30,.03),(.46,.22,.04),(.42,-.20,.02),(.50,.36,.04)),((.52,-.10,.05),(.44,.40,.02),(.55,-.42,.04),(.48,.16,.05)),((.45,-.44,.02),(.55,.10,.05),(.40,-.12,.02),(.58,.46,.05)),((.56,-.24,.05),(.50,.34,.03),(.52,-.32,.04),(.44,.22,.02)),((.42,-.38,.02),(.58,.24,.05),(.58,-.16,.05),(.52,.44,.03)),FLOP]
+FLOP4=((.62,-.66,.05),(.60,.42,.06),(.58,-.40,.04),(.70,.70,.06))
 SIT=((0,-.06,1.0),(0,2.9,.63))   # my place on the sofa
 def lit(i,t):   # sparkler i: when it catches fire
     y=SPK[i][1];n=len(SPK)
@@ -39,7 +40,7 @@ def pose(t,cam_only=False):
     if s==0:
         items();packets(0);night((),.9);a=sm((r-.12)/1.92);h=8+4*a;w_=.10*math.exp(-max(0,r-2.04)*9)*math.sin(max(0,r-2.04)*40);clock(int(h+1e-6),(h%1)*60+w_*4,t*6);ang=2*pi*(h%1);X=.875-.02*math.sin(ang);balr(.42);shadows([(dad(CX+.265*math.sin(ang)-X+.02,CZ+.265*math.cos(ang)),X,0,1)]);room(key=3.0,fill=5,lamp_=1.2,top=0,clk=1.5,w=('#3a4690',.10));look(L_((.46,.05,1.50),(.47,.22,1.52),e),L_((.50,2.9,1.56),(.50,2.9,1.58),e),36,fs=8)
     elif s==1:
-        items();packets(0);night((),.9);clock(12,0,t*6);q=max(0,r-.25);balr(.42);X=.84+.95*max(0,q/1.35)**1.5;b=.035*abs(math.sin(q*8.5));shadows([(dad(-.24+.08*sm(q/.3),1.90-.42*sm(q/.35)),X,b-.05,1)]);room(key=3.0,fill=5,lamp_=1.2,clk=1.5,w=('#3a4690',.10));look(*[L_(a,b_,e) for a,b_ in(((.10,-.10,1.20),(.08,-.16,1.18)),((.10,2.9,1.22),(.08,2.9,1.20)))],31,fs=8)
+        items();packets(0);night((),.9);clock(12,0,t*6);q=max(0,r-.25);balr(.42);X=.84+.95*max(0,q/1.35)**1.5;b=.035*abs(math.sin(q*8.5));shadows([(dad(-.24+.08*sm(q/.3),1.90-.42*sm(q/.35)),X,b-.05,1)]+([(kid(H,0,.10,.018*math.sin(r*9+x),hr),x,-.80+.66*back((r-.62-dl)/.34,1.5),1) for H,x,hr,dl in((1.17,.02,'pig',0),(1.04,.76,'',.16)) if r>.62+dl]));room(key=3.0,fill=5,lamp_=1.2,clk=1.5,w=('#3a4690',.10));look(*[L_(a,b_,e) for a,b_ in(((.10,-.10,1.20),(.08,-.16,1.18)),((.10,2.9,1.22),(.08,2.9,1.20)))],31,fs=8)
     elif s==2:
         items();packets(0);night((),.9);clock(12,0,t*6);confetti(r-.02);q=t-.08;S_=[]
         for H,x,ph,hr in((1.17,.0,0,'pig'),(1.02,.70,.45,'')):j=hop(q,ph);S_.append((kid(H,j,.35+.65*j,.030*math.sin(q*6.5+ph*5),hr),x,.03+.17*j,1))
@@ -50,7 +51,7 @@ def pose(t,cam_only=False):
         fx_=.34+.12*tw+.012*br;HAT1.location=(0,math.sin(fx_)*.222,math.cos(fx_)*.222);HAT1.rotation_euler=(-fx_-.10,-.12,0)
         look(L_((20,-.90,.36),(20,-.79,.33),e),L_((20,.10,.095),(20,.10,.090),e),41,f=.86,fs=7);BA.data.energy=11;BB.data.energy=8
     elif s==4:
-        items('bricks');packets(0);night((),.8);clock(1,0,t*6);k=[back((r-.16-.07*i)/.34,2.4) for i in(1,0,3,2)];q=[tuple(a+(b-a)*w for a,b in zip(A_1,B_1)) for A_1,B_1,w in zip(UP,FLOP,k)];feet(q);wear('');room(key=.5,fill=16,lamp_=15,top=7,clk=3,w=('#3a4690',.08));look(L_(SIT[0],(0,-.06,1.0),e),SIT[1],30,f=1.35,fs=6)
+        items('bricks');packets(0);night((),.8);clock(1,0,t*6);k=[back((r-.16-.07*i)/.34,2.4) for i in(1,0,3,2)];q=[tuple(a+(b-a)*w for a,b in zip(A_1,B_1)) for A_1,B_1,w in zip(UP,FLOP4,k)];feet(q);wear('');room(key=.5,fill=16,lamp_=15,top=7,clk=3,w=('#3a4690',.08));look(L_(SIT[0],(0,-.06,1.0),e),SIT[1],30,f=1.35,fs=6)
     elif 5<=s<=10:
         i=s-5;it,n,B=YRS[i];items(it);packets(i+1,min(1,r/.17));feet(FL_[i],t);wear(str(n));clock(4,0,t*6);night([(u_,v_,c,.16+r*1.1+.22*j,1.0-.12*j) for j,(c,u_,v_) in enumerate(B)]);room(key=0,fill=11,lamp_=13,top=6,clk=2.6,w=('#3a4690',.09));look(L_(SIT[0],(0,-.07,1.0),e),SIT[1],30,f=1.35,fs=6)
     elif s==11:
