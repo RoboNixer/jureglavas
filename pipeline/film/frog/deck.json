@@ -1,0 +1,56 @@
+{
+"slides": [
+{
+"type": "museumlabel",
+"size": "feed",
+"img": "file:///root/vid/frog/g1.jpg",
+"h1": "One test square.",
+"s": "Mum painted it in January.<br>Dad put a rope round it.",
+"r": "Still not a wall.",
+"hs": 92,
+"tw": 860,
+"tp": 865,
+"lx": 110,
+"rs": 70
+},
+{
+"type": "museumlabel",
+"size": "feed",
+"h1": "How to finish it",
+"rows": [
+[
+"Text Memopai in WhatsApp",
+[
+"me",
+"Every Saturday at 10, remind me: paint one wall! 🎨"
+]
+],
+[
+"On Saturday it reminds you",
+[
+"it",
+"⏰ Paint one wall! 🎨"
+]
+],
+[
+"You paint. One wall is enough."
+]
+],
+"hs": 100,
+"cta1": 1
+},
+{
+"type": "museumlabel",
+"size": "feed",
+"img": "file:///root/vid/frog/g3.jpg",
+"h1": "Four Saturdays later",
+"s": "All green. He kept one square.",
+"r": "Old wall: very rare!",
+"hs": 78,
+"tw": 860,
+"tp": 880,
+"lx": 110,
+"rs": 70
+}
+]
+}
