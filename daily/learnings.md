@@ -19,6 +19,11 @@ Since 2026-11-11 evening EVERY category must pass the Memopai fit test (RUNBOOK 
 - **PRODUCTIVITY**: an everyday pain everyone knows (free trial renews, bins day, birthdays, parking, kids' pickup, bills, follow-ups, nagging a flatmate), solved on screen by texting Memopai.
 
 ## 2. Scoreboard (Instagram views; update each run with fresh numbers)
+### Update 2026-12-30 09:35 (slot 30 Dec 14:00 HALF-HALF, twelfth scheduled FILM run)
+Buffer, 100 latest posts, 27 Dec 12:00 -> 30 Dec 19:30 (python): 0 errors; numbers unchanged since the 07:05 pull (orchid 1,487 / 18.4 s, door post 1,188 / 18.9 s, gold dress 186 / 13.9, chess 159 / 10.0 + TikTok 181 / 8.5, snowman 151 / 13.7, drill 149 / 8.9, cake 133 / 9.8 + TikTok 281 / 4.0, porch 127 / 10.6); the 08:00 dog film is out, no numbers yet. TikTok still reports nothing for the porch and snowman films. 0 shares, 0 comments. Facebook gives films 0-21 views (cartoons 27-28 Dec up to 207).
+HALF-HALF on its own: ice rink kitchen (cartoon) IG 113 / 6.9, wearing the curtains (cartoon) IG 180 / 9.1 + TikTok 301 / 7.2, chess (first film split) IG 159 / 10.0 + TikTok 181 / 8.5. The split itself never made a difference; what holds is the object.
+EXPERIMENT 30 Dec 14:00 film: A CHARACTER MADE OF A REAL OBJECT, WITH A NAME AND A SOUND, on top of the winning recipe (bright one-colour daylight wall, cheerful confession, months). A smoke alarm with paper cricket legs called Kevin; its low-battery CHIRP is the first sound of the film and comes back as a gag, and in the payoff the alarm sings along with the orchestra (its real pitch, ~3.1 kHz, is a G). Second change: the last joke (a real cricket is eating the lettuce) lands before the call to action. Bar at 48 h: IG >= 400 or avg >= 14 s; TikTok >= 280 or avg >= 8.5 s; at least 1 share (caption: send it to somebody whose smoke alarm is chirping).
+
 ### Update 2026-12-30 07:05 (slot 30 Dec 13:00 WHAT IS MEMOPAI, eleventh scheduled FILM run)
 **FIRST INSTAGRAM FILM NUMBERS (stamped 30 Dec 05:25), 97 sent posts since 27 Dec, 0 new errors. The film style works on Instagram:**
 | film (IG) | views | avg watch | likes / saves |
