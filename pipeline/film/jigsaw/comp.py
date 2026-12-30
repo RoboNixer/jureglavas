@@ -11,7 +11,7 @@ Y=1520
 PH=[(.15,.95,["My dad's jigsaw"],Y),(.95,2.32,["has been missing","one piece"],Y),(2.32,3.02,["since January."],Y),(3.30,4.45,["It's in my coat."],Y),
 (4.67,5.80,["He's emptied","the hoover."],Y),(5.97,7.42,["He's taken","the sofa apart."],Y),(7.61,9.20,["He's even had","the dog X-rayed!"],Y),(9.30,10.42,["So I can't","tell him now."],Y),(10.86,12.85,["In October,","he made one himself."],Y),
 (13.37,15.55,["I only ever find it","when I'm looking","for my keys,"],Y),(15.60,17.30,["back home,","forty miles away."],Y),(17.43,20.65,["So I texted Memopai","on WhatsApp,","right there on","the doormat."],Y),(21.12,22.70,["Thursday at eleven:","ping!"],Y),
-(24.35,26.85,["And now it's finally","midnight","in Dad's village."],Y),(27.23,28.45,["Something in your pocket","that isn't yours?"],1430),(28.80,30.6,["Text Memopai."],1140)]
+(24.35,26.85,["And now it's finally","midnight","in Dad's village."],Y),(27.23,28.45,["Something","in your pocket","that isn't yours?"],1430),(28.80,30.6,["Text Memopai."],1140)]
 CAP=[]
 for a,b,c,y in PH:
     T=sum(len(q)+1 for q in c);p=a
