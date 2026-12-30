@@ -144,6 +144,7 @@ Order: `paint.py dover paris rome` (12 s each) -> tex.py + node ui.js -> narr.py
 - score.py sounds: `sea()`, `gull()`, bicycle `bell()`, `whirr()` flywheel, tape stop (the music slows down and dies).
 - **A picture that gets painted while we watch**: `paint.py romef` + rome_reveal.py -> `front(v)` in body8.py moves a ragged brush edge across the sheet (painted picture over bare cotton with pencil lines). Render every frame of it (no in-betweens).
 
+<<<<<<< Updated upstream
 ## Reusable: `calendar/` ("My mum hid twelve presents in my kitchen this year. I found two.", 2026-12-30 13:00, first film with a WALL CALENDAR whose pages really turn)
 Order: `tex.py` (pages, tickets, notes; it uses paint.py for the twelve painted pictures, 1 s each) + node ui.js -> narr.py -> mkset.py (glues golddress/set7.py helpers + body9.py into set9.py, path on line 1) -> film.py test t1,t2 [scale] | anim (every 6th frame at 360x640, 5 min) | render (864x1536, 6 samples; the fan 13-17 s a frame, closed calendar 8-12, phones 7) -> score.py (reads score_chess.py = chess/score.py) -> comp.py; stills.py + deck.json = the grid post. Files that must lie next to it: pup.py and mascot.png from `cake/`, caveat.ttf from `orchid/`, score_chess.py, paint.py from `dover/`.
 - **`Page(i, png)`** = one sheet of paper that hangs, lifts and goes over the top: `.set(angle, bend, wave, t)`; `.add(obj, u, s, offset, tilt)` sticks anything on it (coin, ticket, note, parcel) and it travels with the paper. `pages(cur, lift, bend)` = turn one page, `fan(k, t)` = all twelve pages open like a fan with a wrapped parcel on each (k 1 -> 0 falls shut one by one). Works for any calendar, notepad, menu, sketchbook.
@@ -152,3 +153,14 @@ Order: `tex.py` (pages, tickets, notes; it uses paint.py for the twelve painted 
 - **THEATRE**: `seat(x, y, num)` red velvet seats with brass frames and number plates, rows behind, stage lights; `coats(on, quiet)` = Mum's scarf and handbag on C12, C13 empty in a spotlight | my scarf and popcorn next to hers. An empty seat with things next to it shows a missing person without a person.
 - `S.view_settings.look='AgX - Punchy'` keeps bright sets colourful (Medium High Contrast washes them out).
 - score.py: a waltz that gets stuck on one bar, an orchestra tuning up (oboe A, open fifths) behind an empty seat, sounds `paper()` a stiff sheet turning, `coin()`, `munch()`.
+=======
+## Reusable: `kevin/` ("My son had a pet cricket called Kevin. Kevin was our smoke alarm.", 2026-12-30 14:00, first film whose CHARACTER is a real object with a name and a sound)
+Order: tex.py + leaf.py + sil9.py + node ui.js -> narr.py -> asr.py -> film.py test t1,t2 [scale] | anim (every 6th frame at 360x640, 7 min) | render (648x1152, 5 samples; hallway ~9 s a frame, phones 5) -> score.py -> comp.py. Files that must lie next to it: pup.py and mascot.png from `cake/`, caveat.ttf from `orchid/`. `cs.py FD t0 t1 step out.jpg` = contact sheet of any frame folder through comp.py; `pv.py t1,t2` = finished look of test stills.
+- set9.py HALLWAY (metres, wall y=0): bubblegum-pink wall, white skirting, oak floor; `hall('day'|'night', t, az, el, colour)` = sun or moon through an invisible window with leaves.
+- **`kevin(t, red, green, chirp, press)`**: a detailed smoke alarm (slots, test button with print, LED that lights the wall red or green) with googly eyes that jiggle, paper cricket legs and antennae (`strip()` = a strip of paper along any line). Works for any "object with a face".
+- **Cardboard house** with door and windows cut out (front.png with alpha, stacked 5 times = visible thickness), felt-tip flowers, scallop roof, light inside; `ladder(0..1)` of lolly sticks up a wall, `rstick()`; sardine-tin pool with moving water and a cocktail umbrella; saucer; `leaf()` ruffled lettuce leaf (leaf.png | leafb.png with bites) and a whole lettuce head; matchbox letterbox; signs in a child's letters (texlib.py has K, V, P, J now); `stars(n)`; `hand(p)` = cardboard pointing hand on a broomstick.
+- **`cricket(on, at, rz, t, nod, s)`** = a real great green bush-cricket: wings, six legs, long antennae that feel around, it nibbles.
+- B: red shopping basket from above with lettuce, bananas, tomatoes, `pack()` = 9V battery on a blister card. C: bedside table at 3 am with a red LED clock and curling sticky notes.
+- sil9.py `boy('leaf'|'up')` = shadow of a small boy; `person(name, x)`.
+- score.py sounds: `chirp()` low-battery chirp, `beep()` the alarm that sings a tune, `cri()` a real cricket, lift music for the shop.
+>>>>>>> Stashed changes
