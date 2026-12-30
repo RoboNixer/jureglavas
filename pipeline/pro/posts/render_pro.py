@@ -2,7 +2,7 @@
 """Memopai PRO posts + Stories renderer (owner 2026-12-12: professional, ultra creative).
 usage: python3 render_pro.py deck.json outdir [--sheet]
 deck.json = {"slides":[{"type":"search","size":"tall"|"feed", ...template fields}], "cta": optional CTA text}
-types: search warn review day cmp chat note peaks brand venn lock  (see posts.html; add new ones there)
+types: calpage (2026-12-30) search warn review day cmp chat note peaks brand venn lock  (see posts.html; add new ones there)
 tall = 1080x1920 (Stories, TikTok photo), feed = 1080x1350 (IG/FB grid). Writes NN_<type>_<size>.png (+ sheet.jpg)."""
 import json, sys, os, pathlib
 from playwright.sync_api import sync_playwright
