@@ -7,8 +7,8 @@ fl=glob.glob('/usr/share/fonts/**/Inter*',recursive=True)
 def F(s,w='Bold'):return ImageFont.truetype([p for p in fl if w in p and 'Italic' not in p and 'Display' not in p][0],s)
 Y=1520
 PH=[(.12,1.95,["For a whole year,","I thought my husband"],Y),(1.95,2.85,["was putting","our bins out."],Y),(3.2,4.25,["And he thought","it was me!"],Y),(4.42,5.40,["I even left him","a note:"],Y),(5.45,6.45,["thanks for the bins!"],Y),(6.68,7.32,["He wrote back:"],Y),(7.32,8.18,["no, thank YOU."],Y),(8.45,9.40,["I thought,","how sweet."],Y),
-(9.82,11.25,["Then last Thursday,","it snowed."],Y),(11.51,12.62,["And there were","footprints."],Y),(13.05,13.42,["Not boots,"],Y),(13.42,14.02,["slippers."],Y),(14.16,15.35,["And a walking stick."],Y),(15.66,17.12,["They went next door,","to Walter."],Y),(17.23,18.25,["He's eighty-four."],Y),(18.92,19.62,["I counted back,"],1610),(19.62,22.0,["and he'd started","the week we brought","our baby home."],1610),
-(22.62,23.28,["Our turn now."],Y),(23.62,24.80,["So I texted Memopai,"],1560),(24.80,26.35,["my reminder friend","in WhatsApp."],1560),(26.80,28.30,["Every Wednesday,","remind us both!"],1560),(28.62,29.10,["Wednesday,"],Y),(29.10,29.72,["seven o'clock:"],Y),(29.86,30.45,["ping!"],Y),(30.76,32.15,["And two bins go out,","ours and his."],Y),(32.18,32.95,["And Walter?"],Y),(33.90,34.85,["He thinks","it's the council."],1430),(35.12,36.70,["So, whose turn is it","at your house?"],1430),(37.11,38.35,["Just text Memopai."],1130)]
+(9.82,11.25,["Then last Thursday,","it snowed."],Y),(11.51,12.62,["And there were","footprints."],Y),(13.05,13.42,["Not boots,"],Y),(13.42,14.02,["slippers."],Y),(14.16,15.35,["And a walking stick."],Y),(15.66,17.12,["They went next door,","to Walter."],Y),(17.23,18.25,["He's eighty-four."],Y),(18.92,19.62,["I counted back,"],1522),(19.62,22.0,["and he'd started","the week we brought","our baby home."],1522),
+(22.62,23.28,["Our turn now."],Y),(23.62,24.80,["So I texted Memopai,"],1522),(24.80,26.35,["my reminder friend","in WhatsApp."],1522),(26.80,28.30,["Every Wednesday,","remind us both!"],1522),(28.62,29.10,["Wednesday,"],Y),(29.10,29.72,["seven o'clock:"],Y),(29.86,30.45,["ping!"],Y),(30.76,32.15,["And two bins go out,","ours and his."],Y),(32.18,32.95,["And Walter?"],Y),(33.90,34.85,["He thinks","it's the council."],1430),(35.12,36.70,["So, whose turn is it","at your house?"],1430),(37.11,38.35,["Just text Memopai."],1130)]
 CAP=[]
 for a,b,c,y in PH:
     T=sum(len(q)+1 for q in c);p=a
@@ -48,7 +48,7 @@ def caps(im,t):
     for t0,t1,tx,y in CAP:
         if t0<=t+1e-6<t1:
             sz=120 if tx in('ping!',) else 80
-            while F(sz).getlength(tx)>745:sz-=2
+            while F(sz).getlength(tx)>648:sz-=2
             pill(im,tx,y,F(sz),ease((t-t0)/.12))
             shadowtext(im,tx,y,F(sz),'#ffd45e' if tx in('ping!',) else '#fff',a=ease((t-t0)/.12))
 FKR=np.random.default_rng(5);FK=[(FKR.uniform(-80,1160),FKR.uniform(0,1),FKR.uniform(0,6.28),int(FKR.choice([0,0,0,0,1,1,2]))) for _ in range(330)]

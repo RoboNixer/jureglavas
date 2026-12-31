@@ -46,7 +46,7 @@ def pose(t):
         FSL.location=(-.090-.10*(1-q),.045+.05*(1-q),.022+.55*(1-q*q)+bz);FSL.rotation_euler=(.5*(1-q),.4*(1-q),pi+.10+.7*(1-q));tree(FSL,t>T_SL-.20)
         k=min(1,max(0,(t-T_ST+.18)/.18));FST.location=V((.235,.16,.004))+V((-.13,.20,.42))*(1-k*k);FST.rotation_euler=(-.46,-.30,0);tree(FST,t>T_ST-.18);top(L_((-.02,-.08,0),(.105,.12,0),z),.98-.03*u,.02,.44,8,OF_)
     elif s==7:
-        dawn();snowv('a');B8.at(*BX8,snow=True,z=.03);w=sm(r/1.55)*.97+.03*u;P=[(-1.0,.35,1.15),(.05,.20,1.15),(1.20,.05,1.30),(1.63,1.15,1.28)];Q=[(.45,.62,.0),(1.40,.78,.0),(1.67,2.2,.30),(1.68,3.8,.92)];f=w*3;i=min(2,int(f));f-=i;bz=lambda A_:tuple(.5*((2*A_[i][j])+(A_[i+1][j]-A_[max(0,i-1)][j])*f+(2*A_[max(0,i-1)][j]-5*A_[i][j]+4*A_[i+1][j]-A_[min(3,i+2)][j])*f*f+(3*A_[i][j]-A_[max(0,i-1)][j]-3*A_[i+1][j]+A_[min(3,i+2)][j])*f**3) for j in range(3));look(bz(P),bz(Q),30,fs=5.6)
+        dawn();snowv('a');tree(B8.e,False);w=sm(r/1.55)*.97+.03*u;P=[(-1.0,.35,1.15),(.05,.20,1.15),(1.20,.05,1.30),(1.63,1.15,1.28)];Q=[(.45,.62,.0),(1.40,.78,.0),(1.67,2.2,.30),(1.68,3.8,.92)];f=w*3;i=min(2,int(f));f-=i;bz=lambda A_:tuple(.5*((2*A_[i][j])+(A_[i+1][j]-A_[max(0,i-1)][j])*f+(2*A_[max(0,i-1)][j]-5*A_[i][j]+4*A_[i+1][j]-A_[min(3,i+2)][j])*f*f+(3*A_[i][j]-A_[max(0,i-1)][j]-3*A_[i+1][j]+A_[min(3,i+2)][j])*f**3) for j in range(3));look(bz(P),bz(Q),30,fs=5.6)
     elif s==8:
         dawn();snowv('a');AF1.data.energy=95;look(L_((1.35,2.40,1.30),(1.42,2.62,1.18),OUT(u)),L_((1.70,3.60,.33),(1.72,3.60,.31),OUT(u)),50,fs=5.6)
     elif s==9:
@@ -73,7 +73,7 @@ def pose(t):
     else:
         dawn(3.2,lamp=0);snowv('b');tree(B6.e,True);B8.at(*BX8,z=.03);B6.at(*BX6,z=.03);tree(TIN,True);TIN.location=(BX6[0],.18,1.125);TIN.rotation_euler=(0,0,.10);z=OUT(r/1.2);look(L_((1.23,-1.15,1.50),(1.25,-.98,1.42),z)+V((.0,.05*sm((r-1.2)/5),0)),L_((1.29,.03,1.19),(1.30,.03,1.105),z),50,fs=5.6)
     return s
-def fast(t):return t<2.9 or 3.18<=t<4.25 or T_N1-.2<=t<T_N1+.35 or T_N2-.4<=t<T_N2+.4 or 8.55<=t<9.1 or T_SL-.22<=t<T_SL+.2 or 14.0<=t<14.95 or 15.55<=t<16.9 or 22.6<=t<23.05 or 23.5<=t<24.0 or T_REPLY-.03<=t<T_REPLY+.35 or T_BEN-.25<=t<T_BEN+.15 or T_PING-.03<=t<T_PING+.5 or 30.75<=t<32.0 or 35.95<=t<36.6
+def fast(t):return t<2.9 or 18.85<=t<22.6 or 3.18<=t<4.25 or T_N1-.2<=t<T_N1+.35 or T_N2-.4<=t<T_N2+.4 or 8.55<=t<9.1 or T_SL-.22<=t<T_SL+.2 or 14.0<=t<14.95 or 15.55<=t<16.9 or 22.6<=t<23.05 or 23.5<=t<24.0 or T_REPLY-.03<=t<T_REPLY+.35 or T_BEN-.25<=t<T_BEN+.15 or T_PING-.03<=t<T_PING+.5 or 30.75<=t<32.0 or 35.95<=t<36.6
 if __name__=='__main__' and len(sys.argv)>1:
     import time
     W_,H__=864,1536
