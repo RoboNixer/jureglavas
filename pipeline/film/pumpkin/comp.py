@@ -89,9 +89,9 @@ def frame(k):
         rgb=tuple(int(bgc[i:i+2],16) for i in(1,3,5));f=F(sz,'ExtraBold');w=f.getlength(tx);l=Image.new('RGBA',im.size);d=ImageDraw.Draw(l);d.rounded_rectangle((cx-w/2-38,y,cx+w/2+38,y+84),42,fill=(*rgb,int(240*a_)));d.text((cx-w/2,y+42-sz*.62),tx,font=f,fill=(8,30,58,int(255*a_)));im.paste(l,(0,0),l)
     pp=lambda a,b:ease((t-a)/.22)*min(1,max(0,(b-t)/.12))
     yl='#ffd45e'
-    for a_,b_,m_ in((3.98,5.92,'JULY'),(9.16,12.08,'AUGUST'),(12.12,15.08,'OCTOBER'),(17.70,19.40,'NOVEMBER'),(19.55,21.0,'DECEMBER'),(25.2,26.14,'SUNDAY NIGHT'),(26.2,27.14,'SUNDAY NIGHT'),(27.2,28.22,'SUNDAY NIGHT. AGAIN.'),(33.92,34.96,"NEW YEAR'S EVE"),(39.9,41.6,'MIDNIGHT')):chip(m_,pp(a_,b_),300,yl)
+    for a_,b_,m_ in((3.98,5.92,'JULY'),(9.16,12.08,'AUGUST'),(12.12,13.97,'OCTOBER'),(17.70,19.40,'NOVEMBER'),(19.55,21.0,'DECEMBER'),(25.2,26.14,'SUNDAY NIGHT'),(26.2,27.14,'SUNDAY NIGHT'),(27.2,28.22,'SUNDAY NIGHT. AGAIN.'),(33.92,34.96,"NEW YEAR'S EVE"),(39.9,41.6,'MIDNIGHT')):chip(m_,pp(a_,b_),300,yl)
     if 11.24<=t<12.10:bubble(im,'b_nw',890,402,t-11.24)
-    if 13.95<=t<15.08:bubble(im,'b_hat',170,402,t-13.95,False)
+    if 13.95<=t<15.08:bubble(im,'b_hat',170,300,t-13.95,False)
     if t>=39.90:
         p=ease((t-40.95)/.35);sh=np.asarray(im,'f4');m=np.clip((np.arange(H)-1080)/110,0,1)[:,None,None]*.95*p;im=Image.fromarray((sh*(1-m)+np.array([16,58,40])*m).astype('u1'))
         f=F(66,'ExtraBold')

@@ -73,7 +73,7 @@ def pose(t):
         garden('dusk',t);fl_(t);glow(1);wy=yF-.02
         X=lambda q:.36-.70*sm((q-T_WIPE0)/(T_WIPE1-T_WIPE0))
         x=X(t);z0=DZ+.575+.100;wob=.030*math.sin((t-T_WIPE0)*24)*(T_WIPE0<t<T_WIPE1);inn=OUTC((r)/.16);out_=sm((t-T_WIPE1)/.30);wiped(x+.02);crumbs(t,X);tree(MTN,out_<1);MTN.scale=(1.75,)*3;MTN.location=(x+.02+.35*(1-inn)-.55*out_,wy-.115-.10*out_,z0+wob-.02-.25*out_);MA.rotation_euler=(-.45,.55,0);MTN.rotation_euler=(0,.12*math.sin((t-T_WIPE0)*24),0)
-        fill(F3,(.35,-2.6,1.6),(0,yF,.78),9,.5,'#ffd2a0');z=OUTC((t-T_WIPE1+.1)/.5);look(L_((.18,yF-1.55,.92),(.03,yF-1.42,.86),z),L_((-.01,yF,.79),(-.01,yF,.76),z),50,fs=8)
+        fill(F3,(.35,-2.6,1.6),(0,yF,.78),9,.5,'#ffd2a0');z=OUTC((t-T_WIPE1+.1)/.5);look(L_((.18,yF-1.55,.92),(.03,yF-1.63,.87),z),L_((-.01,yF,.79),(-.01,yF,.76),z),50,fs=8)
     elif s==14:
         use('I');off();world('#ffd9b8',.22);point(P1,(0,.30,1.60),30,'#ffe2bd');point(P2,(-.2,-.9,1.5),10,'#ffd9b0');point(P3,(0,.40,.62),1.2,'#6fb4ff');fill(FL,(0,-1.0,2.1),(0,.6,.4),15,.8,'#fff0dc');KSP.inputs['Location'].default_value=(0,-t*.8,t*.1)
         a=sm((r-.10)/.55);b=sm((r-.62)/.45)*(1-.25*sm((r-2.0)/.3));KT.location=(-.045*a-.02*b,.05-.135*a,.39+.135*a+.02*b);KT.rotation_euler=(0,.62*b,0);BLF.hide_render=False;KSO.hide_render=False
