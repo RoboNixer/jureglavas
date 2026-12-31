@@ -1,0 +1,28 @@
+def pipe(t,f,d,g,sag=0,wh=.10):   # the bellows of a cuckoo clock
+    m=int(d*sr);w=np.arange(m)/sr;fr=f*(1-.012*np.exp(-w*60))*(1-sag*np.clip((w-.06)/d,0,1)**1.4);p=2*np.pi*np.cumsum(fr)/sr;e=np.minimum(1,w/.012)*np.minimum(1,(d-w)/.05)*(1 if not sag else np.exp(-w*2.6));x=(np.sin(p)+.22*np.sin(2*p)+.10*np.sin(3*p)+wh*bp(rng.normal(size=m),f*.8,f*2.4))*e;add(x,t,g);add(x,t+.021,g*.22,.4);add(x,t+.047,g*.13,-.5)
+def cuckoo(t,g):pipe(t,784,.15,g);pipe(t+.175,659.3,.24,g*.95);knock(t-.012,.10,2.2)
+def boingf(t,g,f=190,d=.75):   # the spring he sits on
+    m=int(d*sr);w=np.arange(m)/sr;p=2*np.pi*np.cumsum(f*(1+.35*np.sin(2*np.pi*(15*w-6*w*w))*np.exp(-w*3)))/sr;add((np.sin(p)+.5*np.sin(2.01*p)+.3*np.sin(3.98*p))*np.exp(-w*5.5),t,g)
+def tictoc(t0,t1,g,per=.38):
+    for k,t in enumerate(np.arange(t0,t1,per)):tock(t,g*(1 if k%2 else .8),1.25 if k%2 else .95);tick(t,g*.18)
+def ratchet(t0,t1,g):   # the chain runs over its wheel
+    k=int((t1-t0)*24)
+    for j in range(k):t=t0+(t1-t0)*j/k;tock(t,g*rng.uniform(.5,1),rng.uniform(1.9,2.4));mm=int(.03*sr);z=np.arange(mm)/sr;add(np.sin(2*np.pi*rng.uniform(3200,5200)*z)*np.exp(-z*150),t,g*.35,rng.uniform(-.2,.2))
+tictoc(.0,.78,.30)
+click(.03,.40);knock(.045,.35,1.7);cuckoo(.012,.30);cuckoo(.41,.30);pipe(.79,784,.15,.30);pipe(.965,640,.42,.24,.42,.30);boingf(.97,.16)
+swish(3.50,.18,.04);thud(3.56,.10)
+for t_ in(5.98,6.36):tick(t_,.12)
+tock(7.03,.12,1);tock(7.25,.50,.55);thud(7.26,.36);jangle(7.27,.035);swish(7.56,.12,.05);pipe(7.74,610,.34,.075,.45,.75)
+swish(8.62,.30,.06);ratchet(8.98,10.60,.16);tictoc(8.9,11.55,.20);bird(9.4,3,.010)
+swish(13.16,.30,.14);paper(13.18,.30,.24);tock(13.56,.30,1.3)
+swish(14.42,.34,.10);paper(16.70,.10,.03);thud(16.96,.30);boingf(16.98,.05,260,.45)
+swish(18.60,.25,.07);jangle(18.88,.03)
+pop(20.40,700);pop(22.62,520);pop(24.10,740)
+m=int(1.75*sr);add(bp(rng.normal(size=m),60,240)*np.minimum(1,np.arange(m)/sr/.2),24.05,.020);pipe(25.12,250,.40,.020,.25,.5)
+pop(26.25,740);pop(27.95,880);pop(28.06,1175)
+buzz(31.62,.42);dong(31.63,1175,.34);dong(31.79,1568,.28)
+ratchet(32.34,33.26,.18);tictoc(32.6,33.95,.22)
+for k in range(16):tock(33.42+k*.050,.04+.016*k,1.7+.03*k)
+cuckoo(34.24,.60);boingf(34.27,.10,230,.6);pipe(34.24,1568,.15,.10);pipe(34.415,1318.6,.24,.10)
+swish(35.30,.16,.14);knock(35.52,.62,1.2);click(35.52,.40);thud(35.525,.30)
+tictoc(36.10,41.7,.17);clink(37.25,.05)
