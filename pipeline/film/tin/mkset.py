@@ -1,0 +1,15 @@
+F='/home/claude/jureglavas/pipeline/film/'
+r=lambda p:open(F+p).read()
+def cut(s,a,b):i=s.index(a);return s[i:s.index(b,i+len(a))]
+b=open('body17.py').read();n13=r('bins/body13.py');s=r('sleeve/body11.py');bb=r('bath/set7.py');c=r('cuckoo/body14.py');pre=r('jigsaw/_pre.py')
+help_=n13[:n13.index('#FURMAT')]+"HB_=None\n"+cut(n13,'def soles(','BX8=')+cut(n13,'def cap(','for i,(a,b) in enumerate(segs)')
+b=b.replace('#HELP',help_).replace('#FURMAT',cut(bb,'def furmat(','class Dog')).replace('#KNIT',cut(s,'def knitm(','def I(p)')).replace('#KUV',cut(s,'def kuv(',"kuv(grid('tor'"))
+mt=cut(c,'def mf(u,v):','slm=mat(').replace(',MA)',',MA_)')
+b=b.replace('#MITT',"GMT=empty('gmt',(0,0,0),T);MA_=empty('ma_',(0,0,0),GMT)\nMR=knitm('mrg',c='#2f7fd6');MW=knitm('mwg',c='#fff4e0')\n"+mt+"\nkuv(grid('sl',lambda u,v:((.052+.012*v)*math.cos(2*pi*u),(.040+.014*v)*math.sin(2*pi*u),-.108-.6*v),48,40,knitm('slk',c='#b8326e'),MA_),5,9)\n")
+b=b.replace('SCR,P)',"['c0','c1','c2','l0','l1'],P)").replace('#DAISY','')
+open('set17.py','w').write(pre+b+r('jigsaw/_post.py').replace('SETS=dict(A=CA,B=CB,C=CC,D=CD,E=CE,F=CF,G=CG)','SETS=dict(A=CA,T=CT,P=CP)'))
+s=open('set17.py').read()
+s=s.replace("# ---------------------------------------------------------------- the biscuit tin","""DAI=empty('dai',(GX+.12,.06,.0),A);tube('ds',[(0,0,0),(.01,0,.10),(.0,0,.17)],.006,mat('dstm','#4f9f3c',.6),DAI);ball('dc',(.020,.012,.020),(0,-.012,.175),mat('dcc','#ffc21a',.7,bump=.6,scale=200),DAI,18)
+for k in range(13):a=k*2*pi/13;o=ball('dp',(.011,.004,.030),(.040*math.sin(a),-.006,.175+.040*math.cos(a)),mat('dpt','#ffffff',.6,sss=.2),DAI,12);o.rotation_euler=(0,a,0)
+# ---------------------------------------------------------------- the biscuit tin""")
+open('set17.py','w').write(s)

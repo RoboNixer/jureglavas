@@ -1,0 +1,36 @@
+def ping(t,g=1):dong(t,1318,.24*g);dong(t+.13,1046,.18*g)
+def spade(t,g,pan=0):   # steel into earth
+    m=int(.30*sr);w=np.arange(m)/sr;gr=np.repeat(rng.random(m//60+1),60)[:m];add(bp(rng.normal(size=m),700,6500)*np.exp(-w*16)*gr*1.2+np.sin(2*np.pi*(95*w))*np.exp(-w*26)*.8+.12*np.sin(2*np.pi*2100*w)*np.exp(-w*40),t,g,pan)
+def soilf(t,g,pan=-.3,d=.55):   # a load of earth lands
+    m=int(d*sr);w=np.arange(m)/sr;x=bp(rng.normal(size=m),180,2600);gr=np.repeat(rng.random(m//150+1)**3,150)[:m];add(x*gr*np.sin(np.pi*np.minimum(1,w/d))**.6*2.2+np.sin(2*np.pi*70*w)*np.exp(-w*20)*.5,t,g,pan)
+def clonk(t,g,f=520):   # a spade on a biscuit tin / a lid
+    m=int(.7*sr);w=np.arange(m)/sr;add(sum(a*np.sin(2*np.pi*f*k*w)*np.exp(-w*dc) for k,a,dc in((1,1,9),(1.52,.7,11),(2.31,.6,14),(3.17,.4,18),(4.6,.3,26)))+bp(rng.normal(size=m),1500,8000)*np.exp(-w*90)*.8,t,g)
+def rustle(t,d,g,pan=0):
+    m=int(d*sr);w=np.arange(m)/sr;gr=np.repeat(rng.random(m//200+1)**2,200)[:m];add(bp(rng.normal(size=m),1800,9000)*gr*np.sin(np.pi*w/d)**.7,t,g,pan)
+def gush(t0,t1,g):
+    m=int((t1-t0)*sr);w=np.arange(m)/sr;add((bp(rng.normal(size=m),500,7000)*.8+bp(rng.normal(size=m),90,500))*np.minimum(1,w/.05)*np.minimum(1,(t1-t0-w)/.05),t0,g)
+def grow(t0,d,g):
+    m=int(d*sr);u=np.linspace(0,1,m);add(np.sin(2*np.pi*np.cumsum(260+420*u+25*np.sin(u*60))/sr)*np.sin(np.pi*u)**.7*.4+bp(rng.normal(size=m),2500,7000)*np.sin(np.pi*u)*.25,t0,g)
+bird(.3,3,.012);bird(1.0,2,.010,3900,-.3)
+soilf(.0,.30,0);soilf(.50,.32,0)
+for k in range(4):c=.80*k+1.18+.13-.0;spade(c+.18,.30);soilf(c+.72,.22,-.4)
+swish(1.10,.8,.10)
+bird(4.6,4,.012);bird(8.7,2,.010)
+thud(5.35,.25);clonk(5.36,.10,410);rustle(5.9,.4,.05,.3)
+rustle(7.18,.22,.08);tock(7.32,.10,1.4);rustle(7.93,.22,.08);tock(8.07,.10,1.2);clonk(9.42,.34,470);thud(9.42,.30)
+soilf(11.16,.40,0,.8);soilf(11.5,.25,.1);thud(11.86,.25);thud(12.08,.25);thud(12.30,.2);grow(12.2,1.1,.06);bird(12.9,3,.014)
+for t in(14.02,14.32,14.62):thud(t,.55);soilf(t,.35,0,.35)
+spade(15.13,.34,-.2);clonk(15.55,.12,1500);clonk(15.58,.06,2100)
+clonk(16.50,.24,300);gush(16.53,17.40,.10)
+spade(17.45,.28);thud(17.60,.55);tock(17.60,.35,.6);rustle(18.8,.3,.05);pop(19.0,900)
+snap(20.05,.30)
+for k in range(6):tock(20.30+k*.13,.09,1.7+.3*(k%2))
+for t in(21.25,21.7):spade(t,.28,.1);soilf(t+.2,.16,-.3)
+clonk(22.30,.60,440);clonk(22.33,.25,660);thud(22.30,.4)
+rustle(21.3,1.2,.02,.4);clonk(23.62,.12,600);creak(23.6,.35,.05,300,420);rustle(24.40,.65,.13)
+bird(26.2,1,.006)
+clonk(28.30,.28,540);thud(28.30,.35);soilf(29.45,.35,0,.8);thud(29.9,.2);pop(30.88,740);pop(32.90,880);pop(33.01,1175)
+buzz(35.30,.42);buzz(35.32,.40);ping(35.31,1.1)
+thud(36.02,.25);thud(36.74,.35);clonk(37.24,.12,620);rustle(37.52,.6,.13)
+bird(38.9,2,.007);bird(40.4,4,.012);bird(42.2,3,.010,3900,.3)
+soilf(43.10,.45,0,.5);pop(43.14,420);thud(43.12,.3)

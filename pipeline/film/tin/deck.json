@@ -1,0 +1,89 @@
+{
+ "slides": [
+  {
+   "type": "strata",
+   "size": "tall",
+   "img": "file:///root/vid/tin/st/2.5.jpg",
+   "iy": "40%",
+   "sp": 1056,
+   "tp": 1000,
+   "hs": 66,
+   "h1": "“I'll remember<br>where I put it.”",
+   "rows": [
+    [
+     "Or text Memopai, in WhatsApp",
+     [
+      "me",
+      "“Friday at 8, remind me: the passports are in the blue tin!”"
+     ]
+    ],
+    [
+     "Friday, 08:00: ping!",
+     [
+      "it",
+      "The passports are in the blue tin!"
+     ]
+    ],
+    [
+     "One look. Zero holes. ✅<br><span style='font:600 40px Inter;color:#ffd45e'>memopai.com</span>"
+    ]
+   ],
+   "lh": [
+    352,
+    215
+   ],
+   "p1": 160
+  },
+  {
+   "type": "swingtag",
+   "size": "tall",
+   "img": "file:///root/vid/tin/st/8.9d.jpg",
+   "c": "#b8326e",
+   "k": "NEW YEAR'S DAY",
+   "h1": "Write yourself a letter today.",
+   "hs": 86,
+   "sub": "Hide it. Memopai tells you when to open it.",
+   "rows": [
+    [
+     "Text it in WhatsApp",
+     [
+      "me",
+      "“1 February at 8, remind me: open my letter!”"
+     ]
+    ],
+    [
+     "1 February, 08:00: ping!",
+     [
+      "it",
+      "Open my letter! 💌"
+     ]
+    ]
+   ],
+   "tp": 175
+  },
+  {
+   "type": "film3",
+   "size": "tall",
+   "im": [
+    [
+     "file:///root/vid/tin/st/33.5.jpg",
+     "50% 33.5%",
+     "96%",
+     "You text it 💬"
+    ],
+    [
+     "file:///root/vid/tin/st/35.7.jpg",
+     "50% 48%",
+     "100%",
+     "It pings on time ⏰"
+    ],
+    [
+     "file:///root/vid/tin/st/36.5.jpg",
+     "100% 67%",
+     "100%",
+     "Found it ✅"
+    ]
+   ]
+  }
+ ]
+}
