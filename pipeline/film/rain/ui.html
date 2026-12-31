@@ -1,0 +1,20 @@
+<meta charset=utf8><style>*{box-sizing:border-box;margin:0}body{width:720px;height:1540px;font-family:Inter,'Noto Color Emoji';overflow:hidden}
+.k{background:#d9c7ad;height:100%;position:relative;overflow:hidden}.h{background:#064f40;color:#fff;height:190px;padding:62px 28px 0;display:flex;gap:24px;align-items:center;position:relative;z-index:2}.av{width:98px;height:98px;border-radius:50px;background:#4a2fc0;padding:10px;object-fit:contain;flex:none}.ga{width:98px;height:98px;border-radius:50px;background:#3f8f34;font-size:60px;display:grid;place-items:center;flex:none}.h b{font:800 50px Inter,'Noto Color Emoji';display:block}.h i{font:500 30px Inter;opacity:.85}
+.day{margin:26px auto 0;width:max-content;background:#fff;border-radius:16px;padding:9px 24px;font:600 28px Inter;color:#234}
+.m{margin:18px 26px;padding:20px 28px 14px;border-radius:30px;font:600 56px/1.18 Inter,'Noto Color Emoji';width:max-content;max-width:640px;box-shadow:0 3px 6px #0003;color:#000}.me{background:#7fdc4e;margin-left:auto;margin-right:26px}.it{background:#fff}.m u{display:block;text-align:right;text-decoration:none;font:500 27px Inter;color:#22443b;margin-top:8px}
+.ph{padding:12px 12px 14px;width:600px}.ph img{width:576px;border-radius:22px;display:block;object-fit:cover;margin-bottom:12px}.ph p{padding:0 16px;font-size:48px}
+.big{font-size:84px;padding:26px 40px 18px}
+.btm{position:absolute;bottom:330px;left:0;right:0}
+.l{height:100%;color:#fff;text-align:center;padding-top:150px}.d{font:700 48px Inter;opacity:.95}.t{font:300 190px/1 Inter;letter-spacing:-6px;margin-top:6px}
+.n{margin:80px 24px 0;background:#f6f6f8;color:#111;border-radius:44px;padding:34px 30px;text-align:left}.n div{display:flex;gap:22px;align-items:center}.n .av{width:96px;height:96px;border-radius:26px}.n b{font:800 40px Inter;color:#0b6b58}.n p{font:800 80px/1.08 Inter,'Noto Color Emoji';margin-top:20px;letter-spacing:-2px}
+.dots span{display:inline-block;width:26px;height:26px;border-radius:13px;background:#789;margin:14px 8px 4px 0}
+.em{filter:saturate(1.6) brightness(.95)}</style><body><script>
+const s=new URLSearchParams(location.search).get('s'),MA=`<img class=av src=mascot.png>`;
+const hd=(a,b,c)=>`<div class=h>${a}<div><b>${b}</b><i>${c}</i></div></div>`,hm=hd(MA,'Memopai','online'),hg=c=>hd('<div class=ga>🎃</div>','Grandad',c);
+const lk=(d,t,n,bg)=>`<div class=l style="background:${bg}"><div class=d>${d}</div><div class=t>${t}</div>${n}</div>`,nt=p=>`<div class=n><div>${MA}<b>Memopai</b></div><p>${p}</p></div>`;
+const day=d=>`<div class=day>${d}</div>`,me=(x,t)=>`<div class="m me">${x}<u>${t} ✓✓</u></div>`,it=(x,t,c='')=>`<div class="m it ${c}">${x}<u>${t}</u></div>`,ph=(p,h,x,t)=>`<div class="m it ph"><img src=${p}.png style="height:${h}px"><p>${x}</p><u>${t}</u></div>`;
+const K=(h,b,bot)=>`<div class=k>${h}${bot?`<div class=btm>${b}</div>`:b}</div>`;
+const D=day('Sat, 12 December'),c1=D+me("Monday at 9, remind me: ring a plumber! 🔧",'22:41'),E=day('Tue, 15 December'),w1=E+me("Every Sunday at 11, remind me: take Pearl some rain! ☔",'18:05');
+const bg='linear-gradient(#5a2a9c,#d9558a 55%,#ffb14e)';
+document.body.innerHTML={c0:()=>K(hm,D),c1:()=>K(hm,c1),c2:()=>K(hm,c1+it(`Got it! <span class=em>✅</span><br>Mon, 14 Dec, 09:00.`,'22:41')),w1:()=>K(hm,w1),w2:()=>K(hm,w1+it(`Got it! <span class=em>✅</span><br>Every Sunday, 11:00.`,'18:05')),
+l0:()=>lk('Monday, 14 December','8:59','',bg),l1:()=>lk('Monday, 14 December','9:00',nt("Ring a plumber! 🔧"),bg),w0:()=>lk('Sunday, 20 December','11:00',nt("Take Pearl some rain! ☔"),bg)}[s]()</script>
