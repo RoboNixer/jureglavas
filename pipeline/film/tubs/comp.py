@@ -86,7 +86,7 @@ def frame(k):
         rgb=tuple(int(bgc[i:i+2],16) for i in(1,3,5));f=F(sz,'ExtraBold');w=f.getlength(tx);l=Image.new('RGBA',im.size);d=ImageDraw.Draw(l);d.rounded_rectangle((cx-w/2-38,y,cx+w/2+38,y+84),42,fill=(*rgb,int(240*a_)));d.text((cx-w/2,y+42-sz*.62),tx,font=f,fill=(8,30,58,int(255*a_)));im.paste(l,(0,0),l)
     pp=lambda a,b:ease((t-a)/.22)*min(1,max(0,(b-t)/.12))
     yl='#ffd45e'
-    for a_,b_,m_ in((8.14,9.93,'JANUARY'),(10.0,12.90,'EVERY SUNDAY'),(15.97,17.88,'MARCH'),(17.92,19.33,'JUNE'),(19.37,21.36,'SEPTEMBER'),(21.40,23.44,'NOVEMBER'),(26.3,28.08,"GRAN'S CUPBOARD"),(39.62,42.18,"NEW YEAR'S EVE")):chip(m_,pp(a_,b_),300,yl)
+    for a_,b_,m_ in((8.14,9.93,'JANUARY'),(10.0,12.90,'EVERY SUNDAY'),(16.12,17.88,'MARCH'),(18.07,19.33,'JUNE'),(19.52,21.36,'SEPTEMBER'),(21.56,23.44,'NOVEMBER'),(26.3,28.08,"GRAN'S CUPBOARD"),(39.62,42.18,"NEW YEAR'S EVE")):chip(m_,pp(a_,b_),300,yl)
     if t>=42.5:
         p=ease((t-43.75)/.35);sh=np.asarray(im,'f4');m=np.clip((np.arange(H)-1080)/110,0,1)[:,None,None]*.95*p;im=Image.fromarray((sh*(1-m)+np.array([16,58,40])*m).astype('u1'))
         f=F(66,'ExtraBold')
