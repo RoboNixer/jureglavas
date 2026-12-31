@@ -86,7 +86,7 @@ def frame(k):
         rgb=tuple(int(bgc[i:i+2],16) for i in(1,3,5));f=F(sz,'ExtraBold');w=f.getlength(tx);l=Image.new('RGBA',im.size);d=ImageDraw.Draw(l);d.rounded_rectangle((cx-w/2-38,y,cx+w/2+38,y+84),42,fill=(*rgb,int(240*a_)));d.text((cx-w/2,y+42-sz*.62),tx,font=f,fill=(8,30,58,int(255*a_)));im.paste(l,(0,0),l)
     pp=lambda a,b:ease((t-a)/.22)*min(1,max(0,(b-t)/.12))
     yl='#ffd45e'
-    for a_,b_,m_ in((-.5,2.60,'JULY'),(4.24,5.86,'FEBRUARY'),(5.90,6.84,'EASTER'),(6.90,8.80,'JULY'),(8.86,9.96,"HALLOWEEN"),(10.05,T3,'4 NEEDLES'),(T3,11.66,'...3'),(11.74,14.2,'DECEMBER'),(18.26,21.40,'LAST JANUARY'),(32.84,34.10,'TUESDAY')):chip(m_,pp(a_,b_),300,yl)
+    for a_,b_,m_ in((-.5,2.60,'JULY'),(4.24,5.86,'FEBRUARY'),(5.90,6.84,'EASTER'),(7.34,8.80,'JULY'),(8.86,9.96,"HALLOWEEN"),(10.05,T3,'4 NEEDLES'),(T3,11.66,'...3'),(11.74,14.2,'DECEMBER'),(18.26,21.40,'LAST JANUARY'),(32.84,34.10,'TUESDAY')):chip(m_,pp(a_,b_),300,yl)
     for k_,x_,y_,t_,rt in(('b1',150,330,21.62,0),('b2',150,452,22.40,0),('b3',150,574,23.08,0),('b4',150,696,23.72,0),('b5',900,836,25.03,1)):
         if t_<=t<26.0:bubble(im,k_,x_,y_,t-t_,bool(rt))
     if t>=39.40:

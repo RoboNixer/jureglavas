@@ -14,7 +14,7 @@ def emi(n,c,k):m=mat(n,c,.6,emit=k);m.cycles.emission_sampling='NONE';return m
 LC=bpy.data.collections.new('light');S.collection.children.link(LC);col=LC
 SUN=bpy.data.lights.new('sun','SUN');SUN.angle=.02;SO=link(bpy.data.objects.new('sun',SUN))
 FL=area('fill',(0,0,1),(0,0,0),1,1.5,'#ffffff');F2=area('fill2',(0,0,1),(0,0,0),1,.5,'#ffffff');F3=area('fill3',(0,0,1),(0,0,0),1,.5,'#ffffff')
-def fill(L,loc=(0,0,1),tgt=(0,0,0),e=0,size=1,c='#ffffff'):L.data.energy=e;L.data.size=size;L.data.color=lin(c)[:3];L.location=loc;L.rotation_euler=(V(tgt)-V(loc)).to_track_quat('-Z','Y').to_euler();L.hide_render=e<=0
+def fill(L,loc=(0,0,1),tgt=(0,0,0),e=0,size=1,c='#ffffff'):L.data.energy=e;L.data.size=size;L.data.color=lin(c)[:3];L.location=loc;L.rotation_euler=(V(tgt)-V(loc)).to_track_quat('-Z','Y').to_euler();L.hide_render=bool(e<=0)
 def pt(n,r=.08):o=bpy.data.objects.new(n,bpy.data.lights.new(n,'POINT'));o.data.shadow_soft_size=r;col.objects.link(o);o.visible_camera=False;return o
 P1,P2=pt('p1'),pt('p2',.05)
 def point(o,loc=(0,0,0),e=0,c='#ffffff'):o.location=loc;o.data.energy=e;o.data.color=lin(c)[:3];o.hide_render=e<=0
