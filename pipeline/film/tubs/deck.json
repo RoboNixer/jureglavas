@@ -1,0 +1,91 @@
+{
+"slides": [
+{
+"type": "loancard",
+"size": "feed",
+"img": "file:///root/vid/tubs/g1.jpg",
+"h1": "Gran's Tub Library",
+"lines": [
+[
+"Name",
+"me"
+],
+[
+"Tubs borrowed",
+"46"
+],
+[
+"Tubs returned",
+"0"
+]
+],
+"stamp": [
+"OVERDUE",
+"#d0122f"
+],
+"tp": 610,
+"tw": 800,
+"lx": 140,
+"hs": 76,
+"rt": -2,
+"pb": 96
+},
+{
+"type": "loancard",
+"size": "feed",
+"h1": "How to give them back",
+"rows": [
+[
+"Text Memopai in WhatsApp",
+[
+"me",
+"Every Sunday at 11, remind me: take Gran's tubs back!"
+]
+],
+[
+"It answers",
+[
+"it",
+"Got it! ✅ Every Sunday, 11:00."
+]
+],
+[
+"Sunday, 11:00: ping!",
+[
+"it",
+"⏰ Take Gran's tubs back!"
+]
+]
+],
+"tp": 90,
+"tw": 900,
+"lx": 90,
+"hs": 74,
+"rt": -1,
+"cta1": 1
+},
+{
+"type": "loancard",
+"size": "feed",
+"img": "file:///root/vid/tubs/g3.jpg",
+"h1": "Gran's Tub Library",
+"lines": [
+[
+"Tubs returned",
+"46"
+]
+],
+"sg": "So I filled them. x Gran",
+"stamp": [
+"RETURNED",
+"#138a4a"
+],
+"tp": 715,
+"tw": 800,
+"lx": 140,
+"hs": 76,
+"rt": 2,
+"pb": 120
+}
+]
+}

@@ -1,0 +1,16 @@
+<meta charset=utf8><style>*{box-sizing:border-box;margin:0}body{width:720px;height:1540px;font-family:Inter,'Noto Color Emoji';overflow:hidden}
+.k{background:#d9c7ad;height:100%}.h{background:#064f40;color:#fff;height:210px;padding:70px 28px 0;display:flex;gap:24px;align-items:center}.av{width:104px;height:104px;border-radius:52px;background:#4a2fc0;padding:10px;object-fit:contain;flex:none}.ga{width:104px;height:104px;border-radius:52px;background:#ff8f6b;font-size:64px;display:grid;place-items:center;flex:none}.h b{font:800 50px Inter,'Noto Color Emoji';display:block}.h i{font:500 30px Inter;opacity:.85}
+.day{margin:34px auto 0;width:max-content;background:#fff;border-radius:16px;padding:10px 24px;font:600 28px Inter;color:#234}
+.m{margin:22px 26px;padding:22px 30px 16px;border-radius:30px;font:600 58px/1.2 Inter,'Noto Color Emoji';width:max-content;max-width:636px;box-shadow:0 3px 6px #0003;color:#000}.me{background:#7fdc4e;margin-left:auto;margin-right:26px}.it{background:#fff}.m u{display:block;text-align:right;text-decoration:none;font:500 28px Inter;color:#22443b;margin-top:10px}
+.big{font-size:104px;padding:26px 44px 18px}
+.l{height:100%;color:#fff;text-align:center;padding-top:150px}.d{font:700 48px Inter;opacity:.95}.t{font:300 190px/1 Inter;letter-spacing:-6px;margin-top:6px}
+.n{margin:90px 24px 0;background:#f6f6f8;color:#111;border-radius:44px;padding:34px 30px;text-align:left}.n div{display:flex;gap:22px;align-items:center}.n .av{width:96px;height:96px;border-radius:26px}.n b{font:800 40px Inter;color:#0b6b58}.n p{font:800 80px/1.1 Inter,'Noto Color Emoji';margin-top:20px;letter-spacing:-2px}
+.dots span{display:inline-block;width:26px;height:26px;border-radius:13px;background:#789;margin:14px 8px 4px 0}
+.em{filter:saturate(1.6) brightness(.95)}</style><body><script>
+const s=new URLSearchParams(location.search).get('s'),MA=`<img class=av src=mascot.png>`;
+const hd=(a,b,c)=>`<div class=h>${a}<div><b>${b}</b><i>${c}</i></div></div>`,hm=hd(MA,'Memopai','online'),hg=c=>hd('<div class=ga>🌷</div>','Gran',c);
+const lk=(n,bg)=>`<div class=l style="background:${bg}"><div class=d>Sunday, 27 December</div><div class=t>11:00</div>${n}</div>`,nt=p=>`<div class=n><div>${MA}<b>Memopai</b></div><p>${p}</p></div>`;
+const dy=`<div class=day>Sun, 20 December</div>`;
+const q=`${dy}<div class="m me">Every Sunday at 11, remind me: take Gran's tubs back!<u>21:14 ✓✓</u></div>`,a=`<div class="m it">Got it! <span class=em>✅</span><br>Every Sunday, 11:00.<u>21:14</u></div>`;
+const bg='linear-gradient(#4a1450,#a8326e 55%,#ff9a5c)';
+document.body.innerHTML={c0:()=>`<div class=k>${hm}${dy}</div>`,c1:()=>`<div class=k>${hm}${q}</div>`,c2:()=>`<div class=k>${hm}${q}${a}</div>`,r0:()=>lk('',bg),r1:()=>lk(nt("Take Gran's tubs back!"),bg)}[s]()</script>

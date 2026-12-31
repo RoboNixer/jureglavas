@@ -1,0 +1,1 @@
+cd ~/vid/tubs; rm -rf pv;mkdir pv;for f in p_*.jpg; do t=${f#p_}; t=${t%.jpg}; cp $f pv/$(python3 -c "print('%04d'%int(float('$t')*24+1e-6))").jpg; done; L=$(ls p_*.jpg | sed 's/p_//;s/.jpg//' | paste -sd,); FD=pv timeout 100 python3 comp.py $L; python3 sheet.py $1 c_*.jpg
