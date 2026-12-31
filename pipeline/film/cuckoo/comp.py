@@ -76,7 +76,7 @@ def frame(k):
         rgb=tuple(int(bgc[i:i+2],16) for i in(1,3,5));f=F(sz,'ExtraBold');w=f.getlength(tx);l=Image.new('RGBA',im.size);d=ImageDraw.Draw(l);d.rounded_rectangle((cx-w/2-38,y,cx+w/2+38,y+84),42,fill=(*rgb,int(240*a_)));d.text((cx-w/2,y+42-sz*.62),tx,font=f,fill=(8,30,58,int(255*a_)));im.paste(l,(0,0),l)
     pp=lambda a,b:ease((t-a)/.22)*min(1,max(0,(b-t)/.12))
     yl='#ffd45e'
-    for a_,b_,m_ in((-.3,.92,"4 O'CLOCK"),(1.02,4.72,'STUCK SINCE AUGUST'),(8.62,11.58,'MY JOB: 10 SECONDS A WEEK'),(14.32,16.64,'OCTOBER'),(16.98,18.06,'NOVEMBER'),(18.16,20.22,'DECEMBER')):chip(m_,pp(a_,b_),300,yl)
+    for a_,b_,m_ in((-.3,.92,"4 O'CLOCK"),(1.02,2.20,'STUCK SINCE AUGUST'),(3.56,4.72,'STUCK SINCE AUGUST'),(8.62,11.58,'MY JOB: 10 SECONDS A WEEK'),(14.32,16.64,'OCTOBER'),(16.98,18.06,'NOVEMBER'),(18.16,20.22,'DECEMBER')):chip(m_,pp(a_,b_),300,yl)
     # one number for every cuckoo he gets out
     for k_,h_ in enumerate((0,.40,.78)):
         if h_<=t<(h_+.36 if k_<2 else 1.32):big(im,str(k_+1),(250,250,250)[k_],560,t-h_)

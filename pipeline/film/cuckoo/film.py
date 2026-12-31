@@ -62,7 +62,7 @@ def pose(t,half=None):
     elif s==8:
         lit('oct',t,k=.70);stuck(t,beak=.2);door(2.12);weights(0);wear(1);k=OUTC((r-.12)/.40);SCF.location=(0,-.0085,.0040+.060*(1-k));SCF.rotation_euler=(.42,0,2.6*(1-k));tree(SCF,r>.12);web(True,(.004,-.217,.645));look(L_((-.12,-.43,.655),(-.09,-.41,.640),e),L_((-.002,-.165,.632),(-.002,-.165,.626),e),50,fs=8)
     elif s==9:
-        lit('nov',t);b_h=OUTC((r-.02)/.24);sq=.25*boing(r-.26,10,38)*(r>.26);stuck(t,beak=.15);BIR.location.z-=.004*max(0,boing(r-.26,8,30))*(r>.26);door(2.12);weights(0);wear(1,1);SCF.location=(0,-.0085,.0040);SCF.rotation_euler=(.42,0,0);HT.location=(0,-.0035,.0105+.055*(1-b_h));HT.scale=(.150*(1+sq*.4),.150*(1+sq*.4),.150*(1-sq));look(L_((.10,-.44,.655),(.085,-.41,.65),e),L_((0,-.165,.645),(0,-.165,.640),e),50,fs=8)
+        lit('nov',t);b_h=OUTC((r-.02)/.24);sq=.25*boing(r-.26,10,38)*(r>.26);stuck(t,beak=.15);BIR.location.z-=.004*max(0,boing(r-.26,8,30))*(r>.26);door(2.12);weights(0);wear(1,1);SCF.location=(0,-.0085,.0040);SCF.rotation_euler=(.42,0,0);HT.location=(0,-.0035,.0105+.055*(1-b_h));HT.scale=(.150*(1+sq*.4),.150*(1+sq*.4),.150*(1-sq));look(L_((.080,-.45,.655),(.062,-.42,.65),e),L_((-.022,-.165,.645),(-.022,-.165,.640),e),50,fs=8)
     elif s==10:
         lit('dec',t);stuck(t,beak=.15);door(2.12);weights(0);wear(1,1,1,1);HT.location=(0,-.0035,.0105);HT.scale=(.150,)*3;k=OUTC((r-.55)/.35);tree(STK,r>.50);STK.location.z=.566+.05*(1-k);STK.rotation_euler=(0,.35*boing(r-.70,3,9)*(r>.7),0);twinkle(t);look(L_((.00,-.74,.63),(.080,-.72,.600),e),L_((.025,-.13,.615),(.066,-.13,.590),e),50,fs=8)
     elif s in(11,13):
