@@ -1,0 +1,24 @@
+<meta charset=utf8><style>*{box-sizing:border-box;margin:0}body{width:720px;height:1540px;font-family:Inter,'Noto Color Emoji';overflow:hidden}
+.k{background:#d9c7ad;height:100%;position:relative;overflow:hidden}.h{background:#064f40;color:#fff;height:190px;padding:62px 28px 0;display:flex;gap:24px;align-items:center;position:relative;z-index:2}.av{width:98px;height:98px;border-radius:50px;background:#4a2fc0;padding:10px;object-fit:contain;flex:none}.ga{width:98px;height:98px;border-radius:50px;background:#3f8f34;font-size:60px;display:grid;place-items:center;flex:none}.h b{font:800 50px Inter,'Noto Color Emoji';display:block}.h i{font:500 30px Inter;opacity:.85}
+.day{margin:26px auto 0;width:max-content;background:#fff;border-radius:16px;padding:9px 24px;font:600 28px Inter;color:#234}
+.m{margin:18px 26px;padding:20px 28px 14px;border-radius:30px;font:600 56px/1.18 Inter,'Noto Color Emoji';width:max-content;max-width:640px;box-shadow:0 3px 6px #0003;color:#000}.me{background:#7fdc4e;margin-left:auto;margin-right:26px}.it{background:#fff}.m u{display:block;text-align:right;text-decoration:none;font:500 27px Inter;color:#22443b;margin-top:8px}
+.ph{padding:12px 12px 14px;width:600px}.ph img{width:576px;border-radius:22px;display:block;object-fit:cover;margin-bottom:12px}.ph p{padding:0 16px;font-size:48px}
+.big{font-size:84px;padding:26px 40px 18px}
+.btm{position:absolute;bottom:330px;left:0;right:0}
+.l{height:100%;color:#fff;text-align:center;padding-top:150px}.d{font:700 48px Inter;opacity:.95}.t{font:300 190px/1 Inter;letter-spacing:-6px;margin-top:6px}
+.n{margin:80px 24px 0;background:#f6f6f8;color:#111;border-radius:44px;padding:34px 30px;text-align:left}.n div{display:flex;gap:22px;align-items:center}.n .av{width:96px;height:96px;border-radius:26px}.n b{font:800 40px Inter;color:#0b6b58}.n p{font:800 80px/1.08 Inter,'Noto Color Emoji';margin-top:20px;letter-spacing:-2px}
+.dots span{display:inline-block;width:26px;height:26px;border-radius:13px;background:#789;margin:14px 8px 4px 0}
+.em{filter:saturate(1.6) brightness(.95)}</style><body><script>
+const s=new URLSearchParams(location.search).get('s'),MA=`<img class=av src=mascot.png>`;
+const hd=(a,b,c)=>`<div class=h>${a}<div><b>${b}</b><i>${c}</i></div></div>`,hm=hd(MA,'Memopai','online'),hg=c=>hd('<div class=ga>🎃</div>','Grandad',c);
+const lk=(d,t,n,bg)=>`<div class=l style="background:${bg}"><div class=d>${d}</div><div class=t>${t}</div>${n}</div>`,nt=p=>`<div class=n><div>${MA}<b>Memopai</b></div><p>${p}</p></div>`;
+const day=d=>`<div class=day>${d}</div>`,me=(x,t)=>`<div class="m me">${x}<u>${t} ✓✓</u></div>`,it=(x,t,c='')=>`<div class="m it ${c}">${x}<u>${t}</u></div>`,ph=(p,h,x,t)=>`<div class="m it ph"><img src=${p}.png style="height:${h}px"><p>${x}</p><u>${t}</u></div>`;
+const K=(h,b,bot)=>`<div class=k>${h}${bot?`<div class=btm>${b}</div>`:b}</div>`;
+const J=day('Sun, 12 July')+ph('jul',610,'Come and see it, love! 🙂','10:14'),A=day('Sun, 30 August')+ph('aug',430,'It sat on my barrow 🙂','11:02')+me('Next weekend! 👍','11:40'),O=day('Sun, 11 October')+ph('oct',560,'Suits it, I think 🙂','09:51');
+const q0=day('Sun, 11 October')+me('Next weekend, Grandad!','10:20')+me('I PROMISE 😩','10:21')+day('Sun, 20 December'),q1=q0+me("What have you done with the pumpkin? 🙈",'18:02');
+const c1=day('Sun, 27 December')+me("New Year's Eve at 3, remind me: Grandad's pumpkin! 🎃",'23:42');
+document.body.innerHTML={h1:()=>K(hg('online'),J),h2:()=>K(hg('online'),J+me('Next weekend! 👍','10:31'),1),p1:()=>K(hg('online'),A,1),p2:()=>K(hg('online'),A+O+me('Next weekend, Grandad!','10:20'),1),p3:()=>K(hg('online'),A+O+me('Next weekend, Grandad!','10:20')+me('I PROMISE 😩','10:21'),1),
+q0:()=>K(hg('last seen 17:58'),q0),q1:()=>K(hg('online'),q1),q2:()=>K(hg('typing…'),q1+'<div class="m it dots"><span></span><span></span><span></span></div>'),q3:()=>K(hg('typing…'),q1+it("I've put a kettle in it.",'18:05')),q4:()=>K(hg('online'),q1+it("I've put a kettle in it.",'18:05')+it('For when you come. 🙂','18:05'),1),
+n1:()=>lk('Sunday, 18 October','23:38','','linear-gradient(#05070f,#101a3a 60%,#1c2a55)'),n2:()=>lk('Sunday, 22 November','23:52','','linear-gradient(#05070f,#101a3a 60%,#1c2a55)'),n0:()=>lk('Sunday, 27 December','23:41','','linear-gradient(#05070f,#101a3a 60%,#1c2a55)'),
+c0:()=>K(hm,day('Sun, 27 December')),c1:()=>K(hm,c1),c2:()=>K(hm,c1+it(`Got it! <span class=em>✅</span><br>Thu, 31 December,<br>15:00.`,'23:42')),
+l0:()=>lk('Thursday, 31 December','15:00','','linear-gradient(#5b2a8a,#d8567a 55%,#ffb35c)'),l1:()=>lk('Thursday, 31 December','15:00',nt("Grandad's pumpkin! 🎃"),'linear-gradient(#5b2a8a,#d8567a 55%,#ffb35c)')}[s]()</script>
