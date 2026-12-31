@@ -1,0 +1,35 @@
+exec(open('/home/claude/jureglavas/pipeline/film/pumpkin/fx15.py').read().split("windy(0,3.9,.05)")[0])
+def patter(t,g,k=2):   # small feet in socks on oak
+    for j in range(k):thud(t+j*.085,g);tock(t+j*.085,g*.25,.6)
+def velvet(t,d,g,pan=0):
+    m=int(d*sr);w=np.linspace(0,1,m);add(bp(rng.normal(size=m),250,2600,1)*np.sin(np.pi*w)**1.4*(.6+.4*np.sin(w*40)),t,g,pan)
+def rings(t,g,k=14):   # brass curtain rings along the pole
+    for j in range(k):
+        u=t+.24*(j/k)**1.3;m=int(.12*sr);w=np.arange(m)/sr;f=rng.uniform(3000,6200);add(np.sin(2*np.pi*f*w)*np.exp(-w*50),u,g*rng.uniform(.4,1),(-1)**j*.5)
+for t in(.30,.85,1.45):velvet(t,.25,.05)
+patter(.55,.10);patter(1.20,.09)
+for t in np.concatenate([np.arange(.0,2.0,.5),2.0+3.5*(np.linspace(0,1,34)**.8)]):tock(t,.10 if t<2 else .085,1.5 if int(t*20)%2 else 1.2)
+for k in range(1,8):patter(2.0+k*3.55/8,.13,2);velvet(2.0+k*3.55/8,.16,.05)
+for k in range(5):tock(5.70+k*.42,.10,2.2)
+buzz(7.95,.42);ring(7.95,1,.10);knock(8.24,.12,1.6) if 'knock' in globals() else None
+snap(9.95,.30);velvet(9.4,.5,.06)
+swish(10.92,.35,.10);thud(11.18,.20);velvet(11.35,.35,.09);thud(11.52,.35)
+swish(12.62,.32,.12,.3);clink(12.98,.05);munch=[tock(13.14+k*.075,.16,.9+.2*(k%2)) for k in range(4)];swish(13.46,.32,.12,.3);clink(13.80,.06)
+for k,t in enumerate((.02,.14,.26,.36,.46,.56,.66,.80)):pop(14.06+t,520*2**(k*2/12))
+dong(14.56,988,.16);dong(14.72,784,.14)
+swish(15.36,.22,.09);swish(15.80,.20,.12);tock(16.06,.45,.8);thud(16.06,.14);dong(16.14,1175,.06)
+sea(16.65,21.90,.075,250,3200,3.2,.1);gull(17.5,.018,-.4,2);gull(19.0,.012,.5,2)
+for k in range(4):tock(19.5+k*.24,.16,.55)
+for k in range(4):patter(20.75+k*.30,.16,2)
+m=int(2.5*sr);w=np.arange(m)/sr;add(bp(rng.normal(size=m),90,420,1)*np.minimum(1,np.minimum(w/.3,(2.5-w)/.3)),21.95,.020)
+for t in(22.0,22.5,23.0,23.5,24.0):tock(t,.075,1.4)
+for t in(24.52,24.60,24.74,24.92):tock(t,.10,2.6)
+buzz(26.12,.42);ring(26.12,1,.09);tock(25.47,.10,2.2);tock(25.80,.10,2.2);pop(27.05,740);pop(29.45,880);pop(29.56,1175)
+buzz(30.62,.42);ping(30.63,1.05)
+rings(31.50,.05);velvet(31.42,.42,.16);swish(31.50,.35,.16)
+swish(32.92,.42,.12);swish(33.3,.3,.06)
+for k in range(5):thud(34.05+k*.33,.10)
+for k in range(16):thud(38.7+k*.24,.035)      # the dog's tail against the curtain
+velvet(33.9,1.4,.035);snap(36.60,.22)
+for t in np.arange(38.75,40.7,.5):tock(t,.09,1.5 if int(t*2)%2 else 1.2)
+pop(41.12,620);pop(43.02,880);shimmer(43.1,44.2,.02,16)
