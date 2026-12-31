@@ -10,7 +10,7 @@ PH=[(.05,1.30,["Everybody blamed","the mole."],Y),(1.65,2.62,["But it was","my h
 (15.04,16.30,["By March,","he'd found a fork,"],Y),(16.32,17.64,["a water pipe,","and Gerald."],Y),(18.27,19.35,["Sorry, Gerald!"],Y),(19.62,20.85,["And the mole","had moved out."],Y),
 (21.28,23.12,["In October,","he finally hit the tin."],Y),(23.49,25.00,["And right on top,","there was a map!"],Y),(25.80,27.55,["Of where we'd","buried the tin."],Y),
 (28.04,29.05,["So we buried a new one."],Y),(29.35,30.85,["Just till New Year,","this time!"],Y),(31.17,34.00,["And I told Memopai,","on WhatsApp,","exactly where it is."],Y),
-(34.33,35.78,["And this morning, ping!"],Y),(36.13,36.50,["One hole."],Y),(36.76,37.15,["One!"],Y),(37.40,38.60,["And in the tin,","a letter from Tom."],Y)]
+(34.33,35.28,["And this morning,"],Y),(35.34,35.92,["ping!"],Y),(36.13,36.50,["One hole."],Y),(36.76,37.15,["One!"],Y),(37.40,38.60,["And in the tin,","a letter from Tom."],Y)]
 CAP=[]
 for a,b,c,y in PH:
     T=sum(len(q)+1 for q in c);p=a
@@ -51,7 +51,7 @@ def caps(im,t):
             sz=104 if tx in('One!',) else 80
             while F(sz).getlength(tx)>745:sz-=2
             pill(im,tx,y,F(sz),ease((t-t0)/.12))
-            shadowtext(im,tx,y,F(sz),'#ffd45e' if tx in('my husband!','We did not.','and Gerald.','there was a map!','One!','Memopai') else '#fff',a=ease((t-t0)/.12))
+            shadowtext(im,tx,y,F(sz),'#ffd45e' if tx in('my husband!','We did not.','and Gerald.','there was a map!','One!','ping!') else '#fff',a=ease((t-t0)/.12))
 _rs=np.random.default_rng(6);FLK=[(_rs.uniform(-60,1140,n),_rs.uniform(0,2000,n),_rs.uniform(.6,1.4,n),_rs.uniform(0,6,n),r_,v_,bl_,o_) for n,r_,v_,bl_,o_ in((90,3.0,130,1,.75),(45,5.5,230,2.2,.70),(12,15,420,8,.42))]
 def snowfall(a,t,amt=1.0,zoom=0):
     for x,y,k,ph,r_,v_,bl_,o_ in FLK:
@@ -68,13 +68,14 @@ PJ=json.load(open('proj.json')) if os.path.exists('proj.json') else {}
 _pm=ImageFont.truetype('permanent-marker.ttf',74)
 def label(im,p,a,t):   # felt-tip arrow: the viewer knows where the tin is, he doesn't
     if a<=0:return
-    x,y=p;y+=0;l=Image.new('L',im.size,0);d=ImageDraw.Draw(l);x0,y0=x-150,y+175;q=[]
-    for i in range(24):u=i/23*a;q.append((x0+(x-40-x0)*u+50*math.sin(u*math.pi)*-.6,y0-20+(y+100-y0+20)*u))
-    d.line(q,fill=255,width=13,joint='curve')
-    if a>.9:X_,Y_=q[-1];d.line([(X_-44,Y_+20),(X_,Y_),(X_+6,Y_+48)],fill=255,width=13,joint='curve')
+    x,y=p;y+=0;l=Image.new('L',im.size,0);d=ImageDraw.Draw(l);x0,y0=x-165,y+186;q=[]
+    for i in range(24):u=i/23*a;q.append((x0+(x-40-x0)*u**1.35,y0-6+(y+104-y0+6)*u**.75))
+    d.line(q,fill=255,width=12,joint='curve')
+    if a>.9:X_,Y_=q[-1];d.line([(X_-40,Y_+6),(X_,Y_),(X_-6,Y_+40)],fill=255,width=12,joint='curve')
     d.text((x0-20,y0+34),'the tin',font=_pm,fill=255,anchor='mm');sh=l.filter(ImageFilter.GaussianBlur(9)).point(lambda v:min(255,int(v*1.6)));im.paste((20,8,4),(0,0),sh);im.paste('#fff6de',(0,0),l)
 def frame(k):
     t=wt(k/FPS)+1e-4;src=srcf(k);im=src.resize((W,int(W*src.height/src.width)),Image.LANCZOS).crop((0,0,W,H)).filter(ImageFilter.UnsharpMask(2,60,2));s=max(i for i,q in enumerate(CUT) if t>=q-1e-6)
+    if s==17:im=im.resize((1112,1977),Image.LANCZOS).crop((32,28,1112,1948))
     if s==0 or s==5:a=snowfall(np.asarray(im,'f4'),t,.45);im=Image.fromarray(np.clip(a,0,255).astype('u1'))
     sm=im.resize((270,480));hi=sm.point(lambda v:max(0,v-150)*2).filter(ImageFilter.GaussianBlur(13)).resize((W,H));bl={14:.02,15:.03,12:.03,17:.03}.get(s,.08);im=ImageChops.screen(im,hi.point(lambda v:int(v*bl)))
     a=np.asarray(im,'f4')*VG;g=np.kron(GR[k%5],np.ones((2,2),'f4'))[...,None]*3.0;a=a+g
