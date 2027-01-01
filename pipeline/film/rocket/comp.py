@@ -45,7 +45,7 @@ ease=lambda u:1-(1-min(1,max(0,u)))**3
 def caps(im,t):
     for t0,t1,tx,y in CAP:
         if t0<=t+1e-6<t1:
-            if 30.14<=t<36.63:y=306
+            if 30.14<=t<35.70:y=306
             sz=100 if tx in('Ping!',) else 78
             while F(sz).getlength(tx)>745:sz-=2
             pill(im,tx,y,F(sz),ease((t-t0)/.10));shadowtext(im,tx,y,F(sz),'#ffd45e' if tx in GOLD else '#fff',a=ease((t-t0)/.10))
@@ -53,7 +53,7 @@ def frame(k):
     t=k/FPS+1e-4;im=srcf(k);im=im.resize((W,int(W*im.height/im.width)),Image.LANCZOS).crop((0,0,W,H)).filter(ImageFilter.UnsharpMask(2,60,2));s=max(i for i,q in enumerate(CUT) if t>=q-1e-6);ph=s in(15,16)
     sm=im.resize((270,480));hi=sm.point(lambda v:max(0,v-160)*2).filter(ImageFilter.GaussianBlur(13)).resize((W,H));bl=.03 if ph else .09;im=ImageChops.screen(im,hi.point(lambda v:int(v*bl)))
     a=np.asarray(im,'f4')*VG;a=a+np.kron(GR[k%5],np.ones((2,2),'f4'))[...,None]*2.6
-    gm,sat,ex=(1.04,1.06,1.06) if ph else (1.08,1.08,1.16) if s in(8,14) else (1.10,1.14,1.20) if s in(9,10,11,12,13) else (1.16,1.22,1.12)
+    gm,sat,ex=(1.04,1.06,1.06) if ph else (1.08,1.08,1.16) if s in(8,14) else (1.14,1.16,1.06) if s==12 else (1.10,1.14,1.18) if s in(9,10,11,12,13) else (1.16,1.22,1.12)
     a=255*(np.clip(a*ex,0,255)/255)**gm;l=a.mean(2,keepdims=True);a=l+(a-l)*sat;im=Image.fromarray(np.clip(a,0,255).astype('u1'))
     if t<46.28:caps(im,t)
     def chip(tx,a_,y=300,bgc='#ffd45e',sz=50,cx=None):
@@ -77,6 +77,6 @@ def frame(k):
 if len(sys.argv)>1:
     for q in sys.argv[1].split(','):frame(int(float(q)*FPS+1e-6)).resize((360,640)).save(f'c_{float(q):05.2f}.jpg')
     sys.exit()
-p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','24','-i','-','-i','mix.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=14,alimiter=limit=0.84:level=false:attack=2:release=60','-c:v','libx264','-preset','medium','-crf','19','-maxrate','9M','-bufsize','20M','-pix_fmt','yuv420p','-c:a','aac','-b:a','224k','-ar','48000','-movflags','+faststart','-shortest','final.mp4'],stdin=subprocess.PIPE)
+p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','24','-i','-','-i','mix.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=14,alimiter=limit=0.84:level=false:attack=2:release=60','-c:v','libx264','-preset','medium','-crf','19','-maxrate','7800k','-bufsize','20M','-pix_fmt','yuv420p','-c:a','aac','-b:a','224k','-ar','48000','-movflags','+faststart','-shortest','final.mp4'],stdin=subprocess.PIPE)
 for k in range(int(LEN*FPS)):p.stdin.write(frame(k).tobytes())
 p.stdin.close();print(p.wait())
