@@ -116,7 +116,7 @@ def thought(im,lines,cx,cy,a,life,sx,sy):   # a thought cloud; small puffs run t
     for i,q in enumerate(lines):d.text((cx,cy+(i-(len(lines)-1)/2)*74*k),q,font=f,fill='#3a1230',anchor='mm')
 def over(im,t,s):
     if s==3:
-        thought(im,['Ah! The new','boyfriend!'],675,1395,t-8.62,9.84-8.62,560,1215);thought(im,['Ah! He came','with the flat!'],430,372,t-10.30,11.70-10.30,520,500)
+        thought(im,['Ah! The new','boyfriend!'],610,1395,t-8.62,9.84-8.62,560,1215);thought(im,['Ah! He came','with the flat!'],430,372,t-10.30,11.70-10.30,520,500)
     if s==7:
         for q,(a,b) in enumerate(((19.30,20.05),(20.05,21.40))):
             if a<=t<b:bubble(im,0,150,1235,t-a,False)
@@ -149,7 +149,7 @@ def frame(k):
         rgb=tuple(int(bgc[i:i+2],16) for i in(1,3,5));f=F(sz,'ExtraBold');w=f.getlength(tx);l=Image.new('RGBA',im.size);d=ImageDraw.Draw(l);d.rounded_rectangle((cx-w/2-38,y,cx+w/2+38,y+84),42,fill=(*rgb,int(240*a_)));d.text((cx-w/2,y+42-sz*.62),tx,font=f,fill=(8,30,58,int(255*a_)));im.paste(l,(0,0),l)
     pp=lambda a,b:ease((t-a)/.22)*min(1,max(0,(b-t)/.12))
     yl='#ffd45e'
-    for a_,b_,m_,c_,y_ in((.0,3.03,'EVERY SUNDAY',yl,292),(11.76,13.40,'APRIL',yl,292),(13.46,15.36,'JUNE',yl,292),(15.44,17.40,'OCTOBER',yl,292),(17.50,18.75,'SUNDAY 2',yl,292),(18.76,20.05,'SUNDAY 15',yl,292),(20.06,21.38,'SUNDAY 31',yl,292),(24.14,25.42,'MONDAY MORNING',yl,292),(40.0,41.1,'SUNDAY, 27 DECEMBER',yl,292),(30.95,31.45,'SUNDAY 2',yl,1290),(31.45,31.95,'SUNDAY 15',yl,1290),(31.95,32.45,'SUNDAY 31',yl,1290),(32.45,33.32,'SUNDAY 40',yl,1290)):chip(m_,pp(a_,b_) if a_ else float(t<b_),y_,c_,52)
+    for a_,b_,m_,c_,y_ in((.0,3.03,'EVERY SUNDAY',yl,292),(11.76,13.40,'APRIL',yl,292),(13.46,15.36,'JUNE',yl,292),(15.44,17.40,'OCTOBER',yl,292),(17.50,18.75,'SUNDAY 2',yl,292),(18.76,20.05,'SUNDAY 15',yl,292),(20.06,21.38,'SUNDAY 31',yl,292),(24.14,25.42,'MONDAY MORNING',yl,292),(40.0,41.1,'SUNDAY, 27 DECEMBER',yl,292),(30.95,31.45,'SUNDAY 2',yl,1400),(31.45,31.95,'SUNDAY 15',yl,1400),(31.95,32.45,'SUNDAY 31',yl,1400),(32.45,33.32,'SUNDAY 40',yl,1400)):chip(m_,pp(a_,b_) if a_ else float(t<b_),y_,c_,52)
     if t>=48.02:
         p=ease((t-49.75)/.35);sh=np.asarray(im,'f4');m=np.clip((np.arange(H)-1090)/110,0,1)[:,None,None]*.95*p;im=Image.fromarray((sh*(1-m)+np.array([6,44,36])*m).astype('u1'))
         f=F(66,'ExtraBold')

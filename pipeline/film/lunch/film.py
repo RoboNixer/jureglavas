@@ -71,8 +71,8 @@ def pose(t):
         k='dec' if t<T_BACK[0] else ('mar','jul','oct','dec')[sum(t>=q for q in T_BACK)-1];tab(k,t)
         g=max(0,1-sm((t-26.9)/.4)) if t<28 else 0;eat(t if t<26.9 else 26.9+.15*(t-26.9),1,True)
         if t<T_BACK[0]:
-            b=sm((t-26.85)/1.05);c_=sm((t-28.02)/.95);y=L_((-.215,0,0),(.075,0,0),b).lerp(V((.43,0,0)),c_).x;w=L_((.55,0,0),(.82,0,0),b).lerp(V((.42,0,0)),c_).x;e=sm((t-29.3)/1.6);w-=.022*e;tcam(y,w)
-        else:z=(t-T_BACK[0])/2.4;tcam(.085,.83-.03*z)
+            b=sm((t-26.85)/1.05);c_=sm((t-28.02)/.95);y=L_((-.215,0,0),(.150,0,0),b).lerp(V((.43,0,0)),c_).x;w=L_((.55,0,0),(.82,0,0),b).lerp(V((.42,0,0)),c_).x;e=sm((t-29.3)/1.6);w-=.022*e;tcam(y,w)
+        else:z=(t-T_BACK[0])/2.4;tcam(.150,.83-.03*z)
     elif s==11:
         use('P');[tree(e,False) for e,_ in PM];BED.hide_render=False;DAYT.hide_render=True;tree(TO,False);i=sum(t>=q for q in T_K)-1;k='c2' if t>=T_C2 else 'c1' if t>=T_C1 else 'k%d'%KT[max(0,i)];show(SCR,k);day(0,'#ffffff',(0,0,0),0,40);world('#e0d8ff',.48);fill(FL,(80.45,.5,.8),(80,0,0),5.0,.35,'#ffe0b8');fill(F2,(79.4,-.3,.7),(80,0,0),2.2,.3,'#9fd8ff');fill(F3,(0,0,1),(0,0,0),0,1,'#ffffff')
         b=0<=t-T_C2<.12;phoneP(sm(r/2.4),(0,.022),.300,.248,.0005*math.sin(t*130)*b)
@@ -99,7 +99,7 @@ def pose(t):
     else:
         CBO.location=(0,.400,0);CBO.rotation_euler=(0,0,0);tab('mar',t,'new');topl('#fff0cc',.62,4.2,-125,42,t);a=math.sin(t*2.8);hands(-.085,-.0+.006*a,0,0,0,0,False);z=sm(r/3.5);tcam(-.005,.70+.05*z,0)
     return s
-FAST=[(0,1.2),(6.1,7.9),(11.72,12.9),(13.6,14.3),(15.6,16.6),(24.45,24.8),(26.8,29.0),(39.95,43.1),(46.35,48.0)]   # 24 fps here, 12 elsewhere
+FAST=[(0,1.2),(6.1,7.9),(11.72,12.9),(13.6,14.3),(15.6,16.6),(24.45,24.8),(26.8,29.0),(39.95,44.75),(46.35,48.0)]   # 24 fps here, 12 elsewhere
 if __name__=='__main__' and len(sys.argv)>1:
     import time
     W_,H_=720,1280

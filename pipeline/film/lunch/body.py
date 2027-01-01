@@ -39,7 +39,7 @@ def flatcap(par):
         a=2*pi*u;c,s=math.cos(a),math.sin(a)
         if v<.35:k=v/.35;r=.092+.030*math.sin(k*pi/2);z=.028+.030*k
         else:k=(v-.35)/.65;r=.122*math.cos(k*pi/2)**.75;z=.058+.050*math.sin(k*pi/2)
-        fr=max(0,s);return(r*c*.98,r*s*1.10+.022*fr*(z>.03),z-.030*fr*(1 if v>.2 else .3)+.012*max(0,-s))
+        fr=max(0,s);return(r*c*.98,r*s*1.10+.022*fr*(z>.03),z-(.030*fr*(1 if v>.2 else .3)-.012*max(0,-s))*(1-max(0,(v-.35)/.65)**2))
     grid('cp',f,72,40,TWD,e);grid('pk',lambda u,v:((.088+.006*v)*math.sin((u-.5)*2.5),.085+.056*v*math.cos((u-.5)*2.5)**.7+.012*math.cos((u-.5)*3)-.03*(1-math.cos((u-.5)*2.5)),.030-.018*v-.020*abs(u-.5)),30,8,TWD,e);ball('bt',(.011,.011,.006),(0,.004,.109),mat('capb','#5c4326',.95),e,16);return e
 # --- the crumble: oval dish, gingham cloth round it
 def crumble(par,cloth=True,eaten=0):
