@@ -41,7 +41,7 @@ def feed(i,k,r,d,fat,led):   # the same picture three times: clock, scoop, bowl,
     a=sm((r-1.25)/.28);norman(x-.14,BY,0,0,fat,neck=-.16*(1-a)+1.02*a,head=-.30*(1-a)+.30*a,look=(.1,.35*(1-a)),lid=.10+.25*a,wag=.55*math.sin(r*26),tail=1.0,chew=(r*5 if r>1.5 else 0),ear=.25*(1-a),tong=0,br=math.sin(r*6));z=sm(r/d);wide(x+.05,.02,64+3*z)
 def kit(t,t0,g=.045):return 0
 def pose(t,half=None):
-    s=max(i for i,q in enumerate(CUT) if t>=q-1e-6);r=t-CUT[s];d=(CUT+[LEN])[s+1]-CUT[s];nohands()
+    s=max(i for i,q in enumerate(CUT) if t>=q-1e-6);r=t-CUT[s];d=(CUT+[LEN])[s+1]-CUT[s];nohands();NTE.location.x=.098 if s in(2,14) else .165
     if s==0:
         u=(t-.50)/3.62;u=min(1,max(0,u));e=u*u*(3-2*u)*.35+u*.65;dx=-.14+6.60*e;v=0<u<1;cx=max(.03,min(6.62,dx+.10));house('zones',cx,t,1);clocks(7,6,5,t,'o19');setbowls(dict(k=.62,h=1,l=1,b=1));K=BW_['k'][1];K.full(.62,t if t<.45 else 0)
         y=BY+.34*sm((t-.40)/.35)-.34*sm((t-3.95)/.25);yw=.55*math.sin(pi*sm((t-.36)/.45))*(t<.9)-.5*math.sin(pi*sm((t-3.85)/.40))*(t>3.8);hd=1-sm((t-.34)/.20)+sm((t-4.12)/.20)
@@ -85,7 +85,7 @@ def pose(t,half=None):
         house('zones',0,t,0);k=t>=36.86;clocks(6,6,6,t,['o19','oer','o19','ohp'][int(t*9)%4] if t<36.80 else 'o18',2.6+2.2*math.exp(-max(0,t-36.86)*5)*k);norman(on=False);setbowls({});tree(MAN,True);MAN.location=(-.10,-.735,-.585);tree(TWE,False);pr=abs(math.sin(t*19))*(t<36.8);sl=sm((t-37.02)/.4);glove(0,V((.245,-.735,1.160))+V((-.012,.060,.020))*pr+V((.02,-.03,-.42))*sl,(.38,-.62,-.68),.3);z=OUTC(r/1.2);cam_(.05,-2.30,1.12,-.01,-.62,1.05,58+3*z,7)
     elif s==15:
         sx={'a':0,'b':2.2,'c':4.4}[half or 'a'];house('same',sx,t,0);clocks(6,6,6,t,'o18');norman(on=False);setbowls({});q=1-.05*damp(r,6,24);z=sm(r/d)
-        if half in(None,'a'):cam_(0,-2.3,1.137,0,-.62,1.137,110*q,8)
+        if half in(None,'a'):cam_(0,-2.3,1.290,0,-.62,1.290,110*q,8)
         if half=='b':cam_(2.2,-2.3,1.235,2.2,-.34,1.235,106*q,8)
         if half=='c':cam_(4.4,-2.5,1.235,4.4,0,1.235,92*q,8)
     elif s==16:
@@ -107,7 +107,7 @@ def out_(t,p,w,h,spp):
         for k,q in zip('abc',hh):pose(t,k);shoot(p[:-4]+k+'.tmp.jpg',w,q,spp);im.paste(Image.open(p[:-4]+k+'.tmp.jpg'),(0,y));y+=q;os.remove(p[:-4]+k+'.tmp.jpg')
         im.save(p,quality=95)
     else:pose(t);shoot(p,w,h,spp)
-FAST=[(0,4.55),(6.35,8.75),(16.06,17.6),(18.36,19.9),(20.78,22.3),(28.5,29.4),(33.5,34.0),(35.5,35.9),(36.02,37.4),(37.5,37.9),(38.42,39.5),(40.4,41.5)]   # 24 fps here, 12 elsewhere
+FAST=[(0,4.55),(6.35,8.75),(16.06,17.6),(18.36,19.9),(20.78,22.3),(28.5,29.4),(33.5,34.0),(35.5,35.9),(36.02,37.4),(37.5,37.9),(38.42,39.5),(40.4,41.5),(4.55,6.35),(8.75,11.60),(13.5,16.06),(17.6,18.36),(19.9,20.78),(22.3,23.3),(31.05,31.85),(33.42,34.7),(38.42,47.6)]   # 24 fps here, 12 elsewhere
 if __name__=='__main__' and len(sys.argv)>1:
     import time
     W_,H_=720,1280

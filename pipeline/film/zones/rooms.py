@@ -169,7 +169,7 @@ MAN=empty('man',(-.52,-.66,0),A);col=CA;grid('mn',lambda u,v:((u-.5)*.25,-.03-.0
 # ================================================================== the vet (x=30)
 CV_=setcol('V');VV=empty('VV',(30,0,0));grid('vw',lambda u,v:(-2+4*u,.9,-.9+3.2*v),1,1,img('vtm','vtile.png',.25),VV,lambda u,v:(4*u/.9,3.2*v/.9),False)
 box('tb',(1.9,.80,.035),(0,0,-.060),stl,VV,.010);box('tr',(1.95,.85,.02),(0,0,-.10),mat('vtr','#e7eef0',.3,coat=.5),VV,.006);box('tl',(1.5,.5,.9),(0,.05,-.56),mat('vtl','#f7f2e6',.4,coat=.3),VV,.02);box('sp',(1.05,.46,.040),(0,0,-.020),mat('spm','#20262e',.55,bump=.4,scale=300),VV,.012);box('sp2',(1.09,.50,.020),(0,0,-.034),stl,VV,.008)
-SDP=empty('sdp',(-.50,.30,0),VV);tube('sd',[(0,0,-.05),(0,0,.40)],.014,stl,SDP);box('sdb',(.30,.06,.155),(0,0,.46),mat('sdb','#f4f1ea',.35,coat=.4),SDP,.014);SD={}
+SDP=empty('sdp',(-.395,.30,.115),VV);tube('sd',[(0,0,-.17),(0,0,.40)],.014,stl,SDP);box('sdb',(.30,.06,.155),(0,0,.46),mat('sdb','#f4f1ea',.35,coat=.4),SDP,.014);SD={}
 for k in('kg0','kg1','kg2'):q=quad('sdq',.245,.105,screenm(k+'.png',.9),SDP);q.location=(0,-.032,.408);SD[k]=q
 def scale_(k):
     for q,o in SD.items():o.hide_render=q!=k

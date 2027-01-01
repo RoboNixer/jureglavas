@@ -106,7 +106,7 @@ def camx(t):   # the same path as in film.py: where the camera stands in the hoo
 _ts=[i/240 for i in range(1093)];XC=[next(q for q in _ts if camx(q)>x) for x in(1.1,3.3,5.5)]
 def over(im,t,s):
     if s==9:
-        for k,(x,y,q,z) in enumerate(((245,1330,25.76,40),(540,1372,25.98,0),(835,1330,26.20,-40))):talkd(im,'One!',x,y,t-q,26.66-q+.02,z)
+        for k,(x,y,q,z) in enumerate(((242,1330,25.76,40),(500,1374,25.98,0),(752,1330,26.20,-20))):talkd(im,'One!',x,y,t-q,26.66-q+.02,z)
     if s==15:
         d=ImageDraw.Draw(im);[d.rectangle((0,y-5,W,y+5),fill=(255,255,255)) for y in(int(1920*.335),int(1920*.670))]
 def shadowtext2(im,s,x,y,f,fill,a):
