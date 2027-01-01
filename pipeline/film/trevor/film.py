@@ -53,7 +53,7 @@ def pose(t):
         roomA('oct',t,True);on=t<T_OFF;show(MPR,('rgp' if (t%.62)<.40 and int((t%.62)/.07)%2 else 'rg') if on else 'off');duv(br);MP.location=(.0022*math.sin(t*150)*on,.016,.092);k=sm((t-15.25)/.35);w=sm((t-T_OFF-.25)/.30)
         trevor(TV,x=-.180-.030*k,yaw=-1.25,hy=.10-.15*k+.75*w,hp=-.02+.05*math.sin(t*20)*on,hr=.30*k*(1-w),lid=.0+.0*k,puff=.2,roll=-.10*k*(1-w));point(P2o,(-.565,-.05,.0),.9 if on else 0,'#ff7a4a',.05);fill(F3,(-1.2,-1.6,.9),(-.8,.2,-.1),12,.6,'#ffe0c0');fill(FL,(.05,-1.9,.8),(-.12,0,.2),14,.4,'#fff0dc');z=sm(r/3.0);look(L_((-.375,-2.12,.14),(-.375,-1.86,.13),z),L_((-.375,0,.08),(-.375,0,.10),z),50,None,9)
     elif s==8:
-        roomA('cold',t);seeds(None);k=OUTC((t-T_LOOK)/.35);h=sm((t-18.35)/.5);trevor(TV,x=.045,yaw=.80,lean=.10*h*(1-.6*k),hy=.05+(-.95)*k,hp=.62*h-.62*k-.05*k,hr=.16*k,hup=-.030*h*(1-k),lid=.12+.80*bl(19.85,21.15),puff=0,tail=0);z=sm(r/3.4);look(L_((.24,-.80,.44),(.21,-.62,.33),z),L_((.145,-.03,.115),(.145,-.03,.140),z),46,None,4.2)
+        roomA('cold',t);seeds(None);k=OUTC((t-T_LOOK)/.35);h=sm((t-18.35)/.5);trevor(TV,x=.045,yaw=.80,lean=.10*h*(1-.6*k),hy=.05+(-.95)*k,hp=.62*h-.62*k-.05*k,hr=.16*k,hup=-.030*h*(1-k),lid=.12+.80*bl(19.85,21.15),puff=0,tail=0);z=sm(r/3.4);look(L_((.22,-.90,.46),(.185,-.77,.37),z),L_((.128,-.03,.115),(.122,-.03,.140),z),46,None,4.2)
     elif s==9:
         i=sum(t>=q for q in MT);b=any(0<=t-q<.22 for q in MT);PH.scale=(1,1,1);phoneP('m%d'%i,'desk',sm(r/1.2),at=(0,.003),bz=.0009*math.sin(t*140)*b,h1=.232)
     elif s==10:

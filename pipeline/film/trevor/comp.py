@@ -8,7 +8,7 @@ Y=1500
 PH=[(.85,1.90,["That's not my alarm."],Y),(2.50,3.58,["That's next door's","parrot,"],Y),(3.58,4.55,["being my alarm!"],Y),(4.80,6.87,["In October, Mrs Bell","went away, and I said:"],Y),(6.95,8.30,["I'll do Trevor's","breakfast!"],Y),
 (8.57,10.25,["Every day,","quarter past seven."],Y),(10.50,11.55,["So I set an alarm."],Y),(11.83,14.75,["But I've got nine alarms,","and not one of them","says what it's for!"],Y),(15.29,16.05,["What was that one?"],Y),(16.35,17.95,["So I turned it off,","and went to work."],Y),
 (18.33,20.75,["And next door,","poor Trevor's got","an empty bowl."],Y),(21.63,23.66,["By lunchtime, the whole","building was texting me:"],Y),(23.75,24.96,["Your alarm's still going!"],Y),(25.54,26.45,["It was Trevor!"],Y),(26.83,27.95,["He wasn't copying me."],Y),(28.40,29.55,["He was reminding me!"],Y),
-(29.77,31.82,["So now I text Memopai,","on WhatsApp:"],Y),(31.91,34.98,["Every day at","quarter past seven,","remind me:","Trevor's breakfast!"],Y),(35.25,35.80,["Ping!"],Y),(35.95,37.50,["And I know exactly","what it's for."],Y),
+(29.77,31.82,["So now I text Memopai,","on WhatsApp:"],Y),(31.91,32.50,["Every day at"],Y),(32.50,33.50,["quarter past seven,"],Y),(33.50,34.02,["remind me:"],Y),(34.02,34.98,["Trevor's breakfast!"],Y),(35.25,35.80,["Ping!"],Y),(35.95,37.50,["And I know exactly","what it's for."],Y),
 (37.79,38.45,["And Trevor?"],Y),(38.71,40.20,["He's up to","three alarms now!"],Y),(40.67,42.50,["I don't know what","the other two are for,","either."],Y)]
 CAP=[]
 for a,b,c,y in PH:
@@ -92,7 +92,7 @@ def big(im,s,x,y,a):   # a white number that jumps out with the call
 
 PER_=.62
 def arcs(im,x,y,ang,t0s,t,col='#ffd45e',n=3,r0=70,gap=58,spread=.62,wd=15,life=.42):   # a beep you can see: bows that leave the beak or the phone
-    S2=2;l=Image.new('L',(W//S2,H//S2),0);d=ImageDraw.Draw(l);on=False
+    S2=.5;l=Image.new('L',(int(W/S2),int(H/S2)),0);d=ImageDraw.Draw(l);on=False
     for t0 in t0s:
         a=t-t0
         if a<0 or a>life:continue
@@ -121,7 +121,7 @@ def frame(k):
     im=Image.fromarray(np.clip(a,0,255).astype('u1'))
     sm=im.resize((270,480));hi=sm.point(lambda v:max(0,v-150)*2).filter(ImageFilter.GaussianBlur(13)).resize((W,H));bl={5:.02,6:.02,9:.02,12:.02,13:.05,0:.12,2:.10,16:.12}.get(s,.08);im=ImageChops.screen(im,hi.point(lambda v:int(v*bl)))
     a=np.asarray(im,'f4')*VG;g=np.kron(GR[k%5],np.ones((2,2),'f4'))[...,None]*2.0;a=a+g
-    gm,sat,ex={0:(1.02,1.10,1.42),1:(1.02,1.10,1.30),2:(1.0,1.10,1.34),3:(1.04,1.08,1.22),4:(1.05,1.10,1.24),5:(1.0,1.05,1.22),6:(1.0,1.05,1.22),7:(1.05,1.10,1.22),8:(1.02,1.02,1.34),9:(1.02,1.05,1.24),10:(1.05,1.12,1.26),11:(1.05,1.12,1.26),12:(1.02,1.06,1.22),13:(1.04,1.08,1.18),14:(1.05,1.12,1.22),15:(1.03,1.10,1.34),16:(1.02,1.10,1.40)}[s]
+    gm,sat,ex={0:(1.04,1.06,1.24),1:(1.02,1.10,1.30),2:(1.02,1.08,1.26),3:(1.04,1.08,1.22),4:(1.05,1.10,1.24),5:(1.0,1.05,1.22),6:(1.0,1.05,1.22),7:(1.05,1.10,1.22),8:(1.02,1.02,1.34),9:(1.02,1.05,1.24),10:(1.05,1.12,1.26),11:(1.05,1.12,1.26),12:(1.02,1.06,1.22),13:(1.04,1.08,1.18),14:(1.05,1.12,1.22),15:(1.03,1.10,1.34),16:(1.04,1.07,1.27)}[s]
     a=255*(np.clip(a*ex,0,255)/255)**gm;l=a.mean(2,keepdims=True);a=l+(a-l)*sat
     im=Image.fromarray(np.clip(a,0,255).astype('u1'))
     im=air(im,t,s)

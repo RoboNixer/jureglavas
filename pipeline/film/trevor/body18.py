@@ -36,8 +36,8 @@ def cover(ells,n,skip=None,seed=1,front=None):   # points spread evenly over a g
     if skip is not None:k=~skip(P);P,Nn=P[k],Nn[k]
     o=np.argsort(P[:,2]);return P[o],Nn[o]
 def Parrot(parent):
-    R=empty('trevor',(0,0,0),parent);BD=empty('bd',(0,0,0),R);skinm=mat('uskin','#8f1016',.8)
-    BT=smoothT([(-.004,.010,.012,.034),(.016,.034,.034,.024),(.055,.056,.055,.011),(.105,.068,.064,.000),(.155,.0695,.066,-.006),(.200,.061,.058,-.011),(.240,.0495,.049,-.0155),(.280,.0425,.0440,-.0190),(.306,.0350,.0380,-.0200),(.317,.0240,.0260,-.0200),(.3235,.0004,.0004,-.0200)],8)
+    R=empty('trevor',(0,0,0),parent);BD=empty('bd',(0,0,0),R);skinm=mat('uskin','#c9141c',.8,bump=.6,scale=260)
+    BT=smoothT([(-.004,.010,.012,.034),(.016,.034,.034,.024),(.055,.056,.055,.011),(.105,.068,.064,.000),(.155,.0695,.066,-.006),(.200,.061,.058,-.011),(.240,.0495,.049,-.0155),(.280,.0400,.0400,-.0175),(.300,.0300,.0310,-.0180),(.312,.0200,.0210,-.0180),(.3180,.0004,.0004,-.0180)],8)
     def bs(u,v,k=1.0):
         q=min(len(BT)-1.001,max(0,v*(len(BT)-1)));i=int(q);f=q-i;z,rx,ry,cy=(BT[i][w]*(1-f)+BT[i+1][w]*f for w in range(4));a=2*pi*u;return np.array([rx*k*math.cos(a),cy+ry*k*math.sin(a),z])
     grid('bb',lambda u,v:tuple(bs(u,v,.955)),48,60,skinm,BD);ball('bbb',(.030,.030,.016),(0,.026,.008),skinm,BD,24)
@@ -46,7 +46,7 @@ def Parrot(parent):
         v=(i+.5)/nr;rad=np.linalg.norm(bs(0,v)[:2]-bs(.5,v)[:2])/2;m=max(6,int(rad*2*pi/.0098))
         for j in range(m):
             u=(j+.5*(i%2)+r_.uniform(-.22,.22))/m;vv=min(.999,max(0,v+r_.uniform(-.35,.35)/nr));p=bs(u,vv);t1=bs(u+.002,vv)-p;t2=bs(u,min(1,vv+.004))-bs(u,max(0,vv-.004));n_=np.cross(t1,t2);P.append(p);Nn.append(n_/np.linalg.norm(n_))
-    P=np.array(P);Nn=np.array(Nn);D=np.tile([0,.10,-1.0],(len(P),1));zz=P[:,2];L=.031-.013*np.clip((zz-.15)/.12,0,1);C=vary(LC_(RED),len(P));low=(P[:,1]>.03)&(zz<.10);C[low]=vary(LC_(LBL),low.sum())
+    P=np.array(P);Nn=np.array(Nn);k_=~((P[:,2]>.283)&(P[:,1]<-.004)|(P[:,2]>.300));P,Nn=P[k_],Nn[k_];D=np.tile([0,.10,-1.0],(len(P),1));zz=P[:,2];L=.031-.013*np.clip((zz-.15)/.12,0,1);C=vary(LC_(RED),len(P));low=(P[:,1]>.03)&(zz<.10);C[low]=vary(LC_(LBL),low.sum())
     feathers('body',P,D,Nn,L,L*.62,C,BD)
     # wings: a curved shell each side, rows from shoulder to tip
     WG=[]
@@ -79,18 +79,18 @@ def Parrot(parent):
     # head
     HD=empty('head',(0,-.022,.292),BD);HD.rotation_mode='ZXY'
     HE=[((0,.0,.016),(.0400,.0480,.0410)),((0,.018,-.004),(.036,.036,.036))]
-    for c_,r_ in HE:ball('hb',tuple(q*.985 for q in r_),c_,mat('hskin','#d8141c',.75,bump=.5,scale=500),HD,40)
+    for c_,r_ in HE:ball('hb',tuple(q*.965 for q in r_),c_,mat('hskin','#d8141c',.75,bump=.5,scale=500),HD,40)
     chk=lambda p:(np.abs(p[:,0])>.014)&(p[:,1]<-.004-.0*p[:,2])&(p[:,2]<.037)&(p[:,2]>-.028)|((p[:,1]<-.036)&(p[:,2]<.040))
     P,Nn=cover(HE,1500,skip=chk,seed=7);D=np.tile([0,.9,-.55],(len(P),1));D[P[:,1]>.02]=[0,.35,-1];feathers('hf',P,D,Nn,.0155,.0098,vary(LC_(RED),len(P),.12),HD,.15,.10)
     wsk=mat('wskin','#f3ece4',.75,sss=.2,bump=.35,scale=420)
     for sx in(-1,1):
-        c_=ball('ck',(.0404,.0480,.0365),(0,-.0012,.0095),wsk,HD,48);break
+        c_=ball('ck',(.0412,.0488,.0372),(0,-.0012,.0095),wsk,HD,48);break
     # little red feather lines on the white skin
     for sx in(-1,1):
         for k in range(5):
             pts=[]
             for j in range(7):
-                a=-1.33+j*.155+.02*k;z=-.004-.0056*k+.0035*math.sin(j*.5);q=max(0,1-((z-.0095)/.0365)**2)**.5;pts.append((sx*.0412*q*math.cos(a),-.0015+.0478*q*math.sin(a),z))
+                a=-1.33+j*.155+.02*k;z=-.004-.0056*k+.0035*math.sin(j*.5);q=max(0,1-((z-.0095)/.0365)**2)**.5;pts.append((sx*.0417*q*math.cos(a),-.0012+.0493*q*math.sin(a),z))
             tube('fl',pts[1+k//3:],.00062,mat('rl','#b3121c',.7),HD)
     # beak
     ivo=mat('ivory','#f6ead2',.22,coat=.6,bump=.05,scale=90);blkb=mat('bkb','#17141a',.20,coat=.7)
