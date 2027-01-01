@@ -1,0 +1,99 @@
+{
+ "slides": [
+  {
+   "type": "broadsheet",
+   "size": "tall",
+   "mh": "THE ROOF TIMES",
+   "dt": [
+    "Saturday",
+    "2 January 2027",
+    "Day 268"
+   ],
+   "h1": "“Back in five minutes!”",
+   "hs": 118,
+   "dk": "Borrowed in April. Still not back.",
+   "img": "file:///root/vid/roof/st/0.3.jpg",
+   "iy": "39%",
+   "iz": "150%",
+   "ih": 440,
+   "rows": [
+    [
+     "Text Memopai, in WhatsApp:",
+     [
+      "me",
+      "“Tomorrow at 10, remind me: take the ladder back!”"
+     ]
+    ],
+    [
+     "Sunday, 10:00: ping! ⏰"
+    ],
+    [
+     "Ladder's home. So is Grandad. ✅"
+    ]
+   ]
+  },
+  {
+   "type": "polaroid",
+   "size": "tall",
+   "k": "Lent something out?",
+   "h1": "Ask once. Very politely.",
+   "img": "file:///root/vid/roof/st/39.4.jpg",
+   "cap": "still waiting. no rush! x",
+   "steps": [
+    [
+     "Text Memopai, in WhatsApp",
+     "“Sunday at 11, remind Tom: bring my drill back!”"
+    ],
+    [
+     "Tom taps Accept, once",
+     "Sunday, 11:00: ping, on HIS phone!"
+    ],
+    [
+     "Drill's back ✅",
+     "And nobody had to nag."
+    ]
+   ]
+  },
+  {
+   "type": "rungs",
+   "size": "tall",
+   "img": "file:///root/vid/roof/st/1.5.jpg",
+   "iy": "100%",
+   "rows": [
+    [
+     "You text it 💬",
+     [
+      "me",
+      "“Tomorrow at 7:30, remind me: Grandad's ladder!”"
+     ]
+    ],
+    [
+     "It pings on time ⏰",
+     [
+      "it",
+      "07:30 · Grandad's ladder! 🪜"
+     ]
+    ],
+    [
+     "You do it. Done ✅"
+    ]
+   ],
+   "iz": "112%",
+   "rs": [
+    60,
+    440,
+    990,
+    1240,
+    1470,
+    1700,
+    1880
+   ],
+   "ys": [
+    870,
+    1168,
+    1414
+   ],
+   "uy": 1568
+  }
+ ]
+}

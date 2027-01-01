@@ -141,7 +141,7 @@ def talkl(im,tx,cx,cy,a,life,dx,dy):   # a speech bubble whose tail points to (c
     l=Image.new('RGBA',im.size);d=ImageDraw.Draw(l);bx=cx+max(-bw*.3,min(bw*.3,dx*.6));d.polygon([(bx-38*k,cy+44*k),(bx+38*k,cy+44*k),(cx+dx*k,cy+dy*k)],fill=(255,255,255,252));d.rounded_rectangle((cx-bw/2,cy-bh/2,cx+bw/2,cy+bh/2),int(62*k),fill=(255,255,255,252));sh=l.getchannel('A').filter(ImageFilter.GaussianBlur(16)).point(lambda v:int(v*.5));im.paste((20,24,50),(0,10),sh);im.paste(l,(0,0),l);ImageDraw.Draw(im).text((cx,cy),tx,font=f,fill='#1d2f7a',anchor='mm')
 def over(im,t,s):
     if s==1:talkl(im,'Five minutes!',500,1260,t-7.50,1.16,-170,150)
-    if s==4:thought(im,['Something','yellow?'],500,420,t-15.10,1.74,690,830)
+    if s==4:thought(im,['Something','yellow?'],540,420,t-15.10,1.74,745,830)
     if s==14:talkl(im,'Just five minutes!',425,420,t-48.95,9,330,150)
 def sm_(u):u=min(1,max(0,u));return u*u*(3-2*u)
 def shadowtext2(im,s,x,y,f,fill,a):
@@ -170,7 +170,7 @@ def frame(k):
     for a_,b_,m_,c_,y_ in((.0,3.0,'DAY 268 ON THE ROOF',yl,300),(4.90,8.66,'APRIL',yl,300),(10.46,13.56,'EVERY EVENING',yl,300),(16.96,18.98,'JUNE',yl,300),(19.06,20.70,'OCTOBER',yl,300),(28.22,29.28,'LAST NIGHT',yl,300),(34.60,36.1,'THIS MORNING',yl,300),(42.70,42.98,'OCTOBER',yl,300),(42.98,43.26,'JULY',yl,300),(43.26,44.44,'APRIL',yl,300)):chip(m_,(pp(a_,b_) if a_<42 else float(a_<=t<b_)) if a_ else float(t<b_),y_,c_,52)
     if t>=44.45:
         p=ease((t-46.60)/.35);sh=np.asarray(im,'f4');m=np.clip((np.arange(H)-1010)/150,0,1)[:,None,None]*.95*p;im=Image.fromarray((sh*(1-m)+np.array([6,44,36])*m).astype('u1'))
-        f=F(62,'ExtraBold')
+        f=F(54 if t<46.6 else 62,'ExtraBold')
         for a_,b_,q in((44.56,46.52,"So, what have you still got|that isn't yours?"),(46.72,99,"Text Memopai,|and take it back!")):
             if a_<=t<b_:
                 yb=1430 if t<46.6 else 1108
