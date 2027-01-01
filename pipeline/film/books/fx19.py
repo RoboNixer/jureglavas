@@ -1,0 +1,37 @@
+def ping(t,g=1):dong(t,1318,.24*g);dong(t+.13,1046,.18*g)
+def boing(t,g,f=190):   # wood knocking on wood
+    m=int(.18*sr);q=np.arange(m)/sr;add((np.sin(2*np.pi*f*q)*np.exp(-q*34)+.5*np.sin(2*np.pi*f*2.7*q)*np.exp(-q*60)+.3*bp(rng.normal(size=m),300,3000)*np.exp(-q*120)),t,g)
+def creak(t0,d,g,f0=210,f1=330):
+    m=int(d*sr);q=np.arange(m)/sr;f=f0+(f1-f0)*q/d+18*np.sin(2*np.pi*5*q);p=np.cumsum(f)/sr%1;x=(p<.12)*1.0-.12;x=x*(.5+.5*np.sign(np.sin(2*np.pi*31*q+2*np.sin(9*q))));add(bp(x,500,3600)*np.sin(np.pi*q/d)**.6,t0,g,-.2)
+def wind(t0,t1,g,pk=None):
+    m=int((t1-t0)*sr);q=np.arange(m)/sr;u=q/(t1-t0);x=rng.normal(size=m);a=bp(x,250,700)*(.6+.4*np.sin(2*np.pi*.9*q));b=bp(x,700,1300)*(.5+.5*np.sin(2*np.pi*1.3*q+1))*.8;ev=np.minimum(1,np.minimum(q/.35,(t1-t0-q)/.25));add((a+b)*ev*(.5+.8*(u if pk else .6)),t0,g,-.15)
+def slam(t,g):
+    m=int(.9*sr);q=np.arange(m)/sr;add(np.sin(2*np.pi*(52*q+3*(1-np.exp(-q*26))))*np.exp(-q*9)+.9*bp(rng.normal(size=m),90,900)*np.exp(-q*20)+.35*bp(rng.normal(size=m),900,5000)*np.exp(-q*70),t,g)
+    for k in range(5):add(np.sin(2*np.pi*(310+60*k)*q[:int(.1*sr)])*np.exp(-q[:int(.1*sr)]*60),t+.09+.055*k,g*.10)
+def slideb(t0,d,g):m=int(d*sr);q=np.linspace(0,1,m);add(bp(rng.normal(size=m),350,2600)*np.sin(np.pi*q)**.5*(1-.5*q),t0,g,.1)
+def paperf(t0,d,g,pan=0):   # a page that turns: a rising rustle and a soft landing
+    m=int(d*sr);q=np.linspace(0,1,m);x=bp(rng.normal(size=m),1400,9000)*(np.sin(np.pi*q)**1.2)*(.55+.45*np.sin(2*np.pi*(17*q+5*q*q)));add(x,t0,g,pan);k=int(.09*sr);w=np.arange(k)/sr;add(bp(rng.normal(size=k),200,1800)*np.exp(-w*60),t0+d*.92,g*1.3,pan)
+def purr(t0,t1,g):
+    m=int((t1-t0)*sr);q=np.arange(m)/sr;e=.55+.45*np.sin(2*np.pi*.9*q);add(bp(rng.normal(size=m),90,420)*(.5+.5*np.sin(2*np.pi*25*q))**2*e*np.minimum(1,np.minimum(q/.15,(t1-t0-q)/.15)),t0,g)
+def scrib(t,g):m=int(.34*sr);q=np.arange(m)/sr;add(bp(rng.normal(size=m),2200,7500)*(.5+.5*np.sin(2*np.pi*13*q))*np.sin(np.pi*q/.34),t,g,.2)
+pop(.12,760);clink(.45,.016);tock(1.05,.10,.8);clink(2.05,.014);tock(3.1,.08,.8)
+for t in(4.95,5.55,6.10):boing(t,.30)
+creak(4.66,.28,.05);creak(5.25,.28,.05)
+m_=int(.84*sr);q_=np.arange(m_)/sr;add(bp(rng.normal(size=m_),120,700)*(.4+.6*abs(np.sin(2*np.pi*(1.2*q_+2.6*q_**2))))*np.minimum(1,q_/.1),6.55,.30,.1)
+tock(7.66,.30,.55);thud(7.66,.16);tock(7.92,.16,.6);tock(8.04,.08,.65)
+purr(8.34,10.52,.20);thud(9.22,.10);thud(9.82,.10);thud(10.42,.08)
+for t in(10.58,11.45,12.15,13.60):pop(t,620)
+for t in(11.10,11.85,12.55,14.55):pop(t,930);click(t,.10)
+thud(15.72,.40);tock(15.74,.16,.5);clink(16.52,.02)
+wind(16.60,19.9,.34,1);creak(16.95,.75,.10,170,260);slam(18.17,.95);slideb(17.98,.42,.30);thud(18.36,.34);paperf(18.34,.42,.30);wind(19.7,23.5,.07)
+for k in range(11):boing(23.62+.03+.165*k,.24+.012*(k%3),182+9*(k%4))
+creak(25.0,.35,.04)
+for k in range(20):tick(25.75+k*.135+rng.uniform(-.015,.015),.075)
+pop(28.52,740);pop(28.84,880);pop(28.95,1175)
+buzz(29.90,.38);ping(29.92,1.0);click(31.00,.10);pop(31.0,930);pop(31.62,620)
+for k in range(8):tick(32.08+k*.16,.26)
+buzz(33.36,.38);ping(33.38,1.15)
+for k,q in enumerate((34.05,34.45,34.85,35.25,35.65,36.02)):paperf(q,.44,.34,(-.2,.2)[k%2])
+scrib(39.50,.09)
+pop(41.05,930);[tick(42.02+k*.15,.14) for k in range(6)];pop(43.0,700);pop(43.1,1050)
+thud(45.16,.14);purr(45.3,48.4,.10)
