@@ -1,0 +1,74 @@
+{
+ "slides": [
+  {
+   "type": "teatag",
+   "size": "feed",
+   "img": "file:///root/vid/mug/g1.jpg",
+   "k": "Finest tea",
+   "h1": "Brewing instructions",
+   "hs": 70,
+   "steps": [
+    "Add hot water.",
+    "Wait four minutes.",
+    "Forget it on the car roof."
+   ],
+   "tp": 715,
+   "tw": 800,
+   "lx": 140,
+   "rt": -2,
+   "sx": 860,
+   "ls": 45
+  },
+  {
+   "type": "teatag",
+   "size": "feed",
+   "k": "Better instructions",
+   "h1": "How to finish your tea",
+   "hs": 70,
+   "rows": [
+    [
+     "Text Memopai in WhatsApp",
+     [
+      "me",
+      "Every morning at 8, remind me: drink my tea! ☕"
+     ]
+    ],
+    [
+     "It answers",
+     [
+      "it",
+      "Got it! ✅ Every day, 8:00."
+     ]
+    ],
+    [
+     "8:00, ping! Drink it while it's hot",
+     [
+      "it",
+      "⏰ Drink your tea! ☕"
+     ]
+    ]
+   ],
+   "tp": 110,
+   "tw": 880,
+   "lx": 100,
+   "rt": -1,
+   "sx": 700,
+   "cta1": 1
+  },
+  {
+   "type": "teatag",
+   "size": "feed",
+   "img": "file:///root/vid/mug/g3.jpg",
+   "k": "P.S.",
+   "h1": "Always check<br>the bottom.",
+   "hs": 70,
+   "tp": 955,
+   "tw": 740,
+   "lx": 170,
+   "rt": 2,
+   "sx": 1000,
+   "bow": 190,
+   "by": 0.97
+  }
+ ]
+}
