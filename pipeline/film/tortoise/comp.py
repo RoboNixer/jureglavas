@@ -55,7 +55,7 @@ def zzz(im,t,x,y):
     for i in range(3):
         q=((t*.55+i/3)%1);s=int(44+54*q);l=Image.new('RGBA',(160,160));d=ImageDraw.Draw(l);d.text((80,80),'z',font=MK(s),fill=(255,255,255,int(255*math.sin(math.pi*q)**.6)),anchor='mm',stroke_width=5,stroke_fill=(24,40,110,int(225*math.sin(math.pi*q)**.6)));l=l.rotate(12*math.sin(q*6+i));im.paste(l,(int(x+70*q+22*math.sin(q*7+i)-80),int(y-190*q-80)),l)
 def bubble(im,tx,x,y,dx,a):
-    if a<=.02:return
+    if a<=.30:return
     f=MK(72);w=f.getlength(tx)+84;h=128;k=max(.05,a);l=Image.new('RGBA',(int(w)+80,h+120));d=ImageDraw.Draw(l);X0=40;cx=X0+w/2+(dx if abs(dx)<w/2-50 else math.copysign(w/2-50,dx))*.8
     d.polygon([(cx-26,h-8+10),(cx+26,h-8+10),(cx+(18 if dx>0 else -18),h+64)],fill=(255,255,255,255));d.rounded_rectangle((X0,10,X0+w,10+h),60,fill=(255,255,255,255));d.text((X0+w/2,10+h/2),tx,font=f,fill=(30,18,60,255),anchor='mm')
     g=Image.new('RGBA',l.size,(30,18,60,0));g.putalpha(l.getchannel('A').point(lambda q:int(q*.45)));g=g.filter(ImageFilter.GaussianBlur(9));g.alpha_composite(l);l=g
@@ -76,13 +76,14 @@ def frame(k):
     if s==3:zzz(im,t,700,640)
     if s==4:zzz(im,t,800,560)
     if s==16 and t<31.3:zzz(im,t,690,700)
-    for a_,b_,tx,x,y,dx in((17.50,18.86,'You!',300,560,-120),(18.05,18.90,'You!',760,560,120),(24.22,25.10,'Door!',640,610,40),(36.34,36.82,'Ping!',300,470,80),(42.95,46.80,'Is it March yet?',560,455,-10)):
+    for a_,b_,tx,x,y,dx in((17.42,18.90,'You!',750,560,120),(18.05,18.90,'You!',320,560,-120),(24.22,25.10,'Door!',640,610,40),(36.34,36.82,'Ping!',300,470,80),(42.95,46.80,'Is it March yet?',560,455,-10)):
         if a_<=t<b_:bubble(im,tx,x,y,dx,ease((t-a_)/.16)*min(1,(b_-t)/.08))
     if t>=41.90:
         p=ease((t-44.45)/.35);sh=np.asarray(im,'f4');m=np.clip((np.arange(H)-930)/150,0,1)[:,None,None]*.93*p;im=Image.fromarray((sh*(1-m)+np.array([52,18,98])*m).astype('u1'));f=F(74,'ExtraBold')
         for a_,b_,q in((42.15,44.34,"So don't leave the note|in the fridge."),(44.52,99,'Text Memopai!')):
             if a_<=t<b_:
-                for n_,z in enumerate(q.split('|')):y=(1380 if '|' in q else 1130)+n_*100;pill(im,z,y,f,ease((t-a_)/.12));shadowtext(im,z,y,f,'#ffd45e' if z=='in the fridge.' else '#fff',ease((t-a_)/.12))
+                f=F(64 if '|' in q else 74,'ExtraBold')
+                for n_,z in enumerate(q.split('|')):y=(1380 if '|' in q else 1130)+n_*90;pill(im,z,y,f,ease((t-a_)/.12));shadowtext(im,z,y,f,'#ffd45e' if z=='in the fridge.' else '#fff',ease((t-a_)/.12))
         lay=Image.new('RGBA',(W,H));d=ImageDraw.Draw(lay);f=F(104,'ExtraBold');w=f.getlength('Memopai');x=(W-w-170)/2;ms=masc.resize((int(masc.width*.88),int(masc.height*.88)));lay.alpha_composite(ms,(int(x),1270+(150-ms.height)//2));d.text((x+172,1278),'Memopai',font=f,fill='#fff');f=F(42);tx='Reminders in your WhatsApp';d.text(((W-f.getlength(tx))/2,1420),tx,font=f,fill='#efe3ff')
         f=F(48,'ExtraBold');tx='memopai.com';w=f.getlength(tx);d.rounded_rectangle(((W-w)/2-44,1496,(W+w)/2+44,1588),46,fill='#ffd45e');d.text(((W-w)/2,1511),tx,font=f,fill='#2c1054');lay.putalpha(lay.getchannel('A').point(lambda q:int(q*p)));im.paste(lay,(0,int(30*(1-p))),lay)
     return im

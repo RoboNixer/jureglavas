@@ -85,7 +85,7 @@ def prints():
 BUM=mat('but','#ffd84a',.30,sss=.35,coat=.35);B_(BUM,'Subsurface Scale').default_value=.006;fine(BUM,.25,260,.0006)
 BUP=BUM.copy();BUP.name='butp';_N,_L=nodes(BUP);_a=_N.new('ShaderNodeVertexColor');_a.layer_name='C';_q=_N.new('ShaderNodeMix');_q.data_type='RGBA';_q.blend_type='MULTIPLY';_q.inputs[0].default_value=1;_q.inputs[6].default_value=lin('#ffd84a');_L.new(_a.outputs[0],_q.inputs[7]);_L.new(_q.outputs[2],B_(BUP,'Base Color'))
 _X,_Y,_H=prints();_n,_m=_X.shape[1],_X.shape[0]
-BU1=mesh('bu1',np.stack([_X,_Y,.0125+BZ+_H],-1).reshape(-1,3).tolist(),[(j*_n+i,j*_n+i+1,(j+1)*_n+i+1,(j+1)*_n+i) for j in range(_m-1) for i in range(_n-1)],BUP,DSH);_at=BU1.data.color_attributes.new('C','FLOAT_COLOR','POINT');_k=np.clip(1+_H/.0042,0,1).reshape(-1);_at.data.foreach_set('color',np.stack([.42+.58*_k,.20+.80*_k,.10+.90*_k,_k*0+1],-1).reshape(-1).astype('f4'));box('bub',(BX,BY,BZ-.008),(0,0,.0125+BZ/2-.004),BUM,DSH,.0);[box('bur',(BX,.0012,.0067),(0,a*(BY/2-.0006),.0125+BZ-.00465),BUM,DSH,0) for a in(-1,1)];[box('bur',(.0012,BY,.0067),(a*(BX/2-.0006),0,.0125+BZ-.00465),BUM,DSH,0) for a in(-1,1)]
+BU1=mesh('bu1',np.stack([_X,_Y,.0125+BZ+_H],-1).reshape(-1,3).tolist(),[(j*_n+i,j*_n+i+1,(j+1)*_n+i+1,(j+1)*_n+i) for j in range(_m-1) for i in range(_n-1)],BUP,DSH);_at=BU1.data.color_attributes.new('C','FLOAT_COLOR','POINT');_k=np.clip(1+_H/.0042,0,1).reshape(-1);_at.data.foreach_set('color',np.stack([.42+.58*_k,.20+.80*_k,.10+.90*_k,_k*0+1],-1).reshape(-1).astype('f4'));box('bub',(BX,BY,BZ-.008),(0,0,.0125+BZ/2-.004),BUM,DSH,.0);[box('bur',(BX,.0012,.0067),(0,a*(BY/2-.0006),.0125+BZ-.00465),BUM,DSH,0) for a in(-1,1)];[box('bur',(.0012,BY-.0030,.0067),(a*(BX/2-.0006),0,.0125+BZ-.00465),BUM,DSH,0) for a in(-1,1)]
 BU0=box('bu0',(BX+.0006,BY+.0006,BZ+.0016),(0,0,.0125+BZ/2),BUM,DSH,.004)
 # ---- strawberries
 SBM=mat('sbm','#e01428',.18,sss=.15,coat=.8);_N,_L=nodes(SBM);_tc=_N.new('ShaderNodeTexCoord');_v=_N.new('ShaderNodeTexVoronoi');_v.inputs['Scale'].default_value=210;_r=_N.new('ShaderNodeValToRGB');_r.color_ramp.elements[0].color=lin('#ffd85a');_r.color_ramp.elements[0].position=.16;_r.color_ramp.elements[1].color=lin('#e01428');_r.color_ramp.elements[1].position=.24;_L.new(_tc.outputs['Object'],_v.inputs['Vector']);_L.new(_v.outputs['Distance'],_r.inputs[0]);_L.new(_r.outputs[0],B_(SBM,'Base Color'));_b=_N.new('ShaderNodeBump');_b.inputs['Strength'].default_value=.7;_b.inputs['Distance'].default_value=.0008;_L.new(_v.outputs['Distance'],_b.inputs['Height']);_L.new(_b.outputs[0],B_(SBM,'Normal'))
@@ -114,7 +114,7 @@ for k in range(11):   # butter footprints all the way up
 CZ_=col;col=CZ;BOX=empty('BOX',(0,.135,0));BW,BD,BH=.250,.215,.082;CRD=mat('crd','#c8945a',.9);_fm=img('boxm','x_box.png',.9)
 def side(n,f,m):o=grid(n,f,24,6,m,BOX,None,False);o.modifiers.new('s','SOLIDIFY').thickness=.0035;return o
 side('bf',lambda u,v:((u-.5)*BW,-BD/2-.0015*math.sin(pi*u),BH*v),_fm);side('bb',lambda u,v:((.5-u)*BW,BD/2,BH*v),CRD)
-for a in(-1,1):side('bs',lambda u,v:(a*BW/2,(u-.5)*BD*a,BH*v),CRD)
+for a in(-1,1):side('bs',lambda u,v:(a*(BW/2-.0005),(u-.5)*(BD-.0085)*a,(BH-.0006)*v),CRD)
 box('bt',(BW,BD,.003),(0,0,.0015),CRD,BOX,0)
 NOT=grid('not',lambda u,v:((u-.5)*.068,-.010*(1-v)**2.2-.0005,(v-1)*.068),8,14,img('notm','x_note.png',.85),BOX);NOT.location=(.078,-BD/2-.0045,BH-.004);NOT.rotation_euler=(0,.07,0)
 _R=np.random.default_rng(8);n_=3400;_x=_R.uniform(-BW/2+.006,BW/2-.006,n_);_y=_R.uniform(-BD/2+.006,BD/2-.006,n_);_ed=np.maximum(np.abs(_x)/(BW/2),np.abs(_y)/(BD/2));_z=.034+.030*_ed**2+_R.uniform(-.010,.006,n_);_a=_R.uniform(0,6.28,n_);_L=_R.uniform(.018,.055,n_);_t=_R.normal(0,.22,n_)
@@ -189,7 +189,7 @@ PS=[straw(P_E,(.085,-.090,.0145),(1.5,0,.5)),straw(P_E,(-.095,.115,.0145),(1.4,0
 # ================================================================== H (x=80): the first of March. a warm bath
 CH=setcol('H');H_E=empty('H',(80,0,0));grid('ht',lambda u,v:(-1.2+2.4*u,-2.2+3.2*v,-.022),2,2,_tb,H_E);grid('hw',lambda u,v:(-1.6+3.2*u,1.0,-.9+2.8*v),2,2,TIL,H_E,lambda u,v:(3.2*u/.56,2.8*v/.56))
 YEL=mat('yelb','#fdfaf2',.16,coat=.9);o=lathe('bas',spl([(0,-.018),(.120,-.018),(.150,-.010),(.180,.045),(.190,.062),(.196,.066),(.192,.060),(.182,.056),(.150,.002),(.120,-.008),(0,-.008)],5),YEL,(0,0,0),H_E,80);o.scale=(1,.92,1);tube('bar',[(.194*math.cos(k*pi/20),.194*.92*math.sin(k*pi/20),.064) for k in range(40)],.0042,mat('barw','#1746c8',.2,coat=.8),H_E,cyc=True)
-WTM=wmat('bw','#d8f4ff',2.0);WAT=grid('wat',lambda u,v:(.172*v*math.cos(2*pi*u),.158*v*math.sin(2*pi*u),0),96,50,WTM,H_E);_wc=np.zeros(97*51*3,'f4');WAT.data.vertices.foreach_get('co',_wc);_wc=_wc.reshape(-1,3).copy()
+WTM=wmat('bw','#c4ecff',.55);WAT=grid('wat',lambda u,v:(.172*v*math.cos(2*pi*u),.158*v*math.sin(2*pi*u),0),96,50,WTM,H_E);_wc=np.zeros(97*51*3,'f4');WAT.data.vertices.foreach_get('co',_wc);_wc=_wc.reshape(-1,3).copy()
 def water(t,z=.030):
     c=_wc.copy();x,y=c[:,0],c[:,1];r=np.hypot(x,y+.05);c[:,2]=z+.0011*np.sin(r*210-t*7)*np.exp(-r*7)+.0005*np.sin(x*80+t*2.1)+.0004*np.sin(y*95-t*1.6);WAT.data.vertices.foreach_set('co',c.reshape(-1));WAT.data.update()
 skin=mat('gskin','#f0bd98',.5,sss=.2);prl=mat('prl','#fff6ea',.12,coat=1)

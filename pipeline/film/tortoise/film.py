@@ -30,7 +30,7 @@ def pose(t):
     CAP.rotation_euler=(-.30,0,.03*math.sin(t*1.9));b=br(t)
     if s==0:
         k=OUTC((t+.10)/.95);base(1,1,-1.0-.85*k-.03*boing(t-.8,5,16)*(t>.8));clive(1);inbox(BX_,breath=b,nod=.02+.03*b)
-        q=sm((t+.12)/1.25);look(L_((.14,-1.20,.24),(.02,-.52,.145),q),L_((.02,.10,.05),(.008,.05,.072),q),38,fs=8)
+        q=sm((t+.16)/1.15);look(L_((.10,-.96,.21),(.016,-.345,.122),q),L_((.015,.10,.062),(.006,.03,.080),q),40,fs=9)
     elif s==1:
         base();clive(1);inbox(BX_,breath=b,nod=.02+.03*b);x=-.165+.165*sm((t-1.62)/.62)+.185*sm((t-2.34)/.42)
         look((x*.96,-.43,.135),(x,.05,.062),44,fs=9)
@@ -46,11 +46,11 @@ def pose(t):
     elif s==6:
         base();clive(1);inbox(BX_,breath=b);NDL.rotation_euler=(0,-math.radians(60+1.5*math.sin(t*9)),0);look(L_((.03,.10,.235),(.012,.16,.215),e),(0,.446,.200),46,fs=10)
     elif s==7:
-        on=1 if t<10.86 or 11.24<t<12.14 else 0;base(on,.9 if on else .10);clive(1);h=sm((t-11.26)/.26);l_=sm((t-11.56)/.50);o=sm((t-11.46)/.14)*(1-sm((t-11.92)/.16));x=.30*(1-h)+.42*l_
-        inbox(BX_,breath=b,lid=(1-.02*o,1-.52*o),look=(.75*o,0),nod=.02,lidb=0);p=V((BEA0.x+x,BEA0.y-.30*(1-h)-.10*l_,.056+.05*math.sin(pi*min(1,l_))+.03*l_));tree(HGR,11.25<t<12.14);HGR.location=p
+        on=1 if t<10.86 or 11.24<t<12.14 else 0;base(on,.9 if on else .10);clive(1);h=sm((t-11.24)/.22);l_=sm((t-11.66)/.46);o=sm((t-11.48)/.14)*(1-sm((t-11.98)/.14));x=.30*(1-h)+.42*l_
+        inbox(BX_,breath=b,lid=(1-.02*o,1-.85*o),look=(.75*o,0),nod=.02,lidb=0);p=V((BEA0.x+x,BEA0.y-.30*(1-h)-.10*l_,.056+.05*math.sin(pi*min(1,l_))+.03*l_));tree(HGR,11.25<t<12.14);HGR.location=p
         if l_>0:BEA.location=p-V((0,0,.056))
         if not on:fill(FL,(-.5,-1.0,.7),(0,0,.05),2.6,.5,'#9db4ff')
-        look((.075,-.50,.155),(.065,.05,.075),42,fs=9)
+        look((.125,-.68,.165),(.108,.05,.072),44,fs=9)
     elif s==8:
         k=1-sm((t-14.18)/.10);base(k,.15+.85*k);clive(1);inbox(BX_,breath=b,nod=.02+.03*b)
         if k<.5:fill(FL,(-.5,-1.0,.7),(0,0,.05),2.6,.5,'#9db4ff')
@@ -86,7 +86,7 @@ def pose(t):
     elif s==18:
         use('H');FLI.hide_render=FLV.hide_render=True;boxat((0,0,-50));clive(1,cap=False);world('#dfeaff',.46);day(4.2,'#ffe6bc',(80,0,.03),238,34,t,.9);fill(FL,(79.0,-1.2,1.0),(80,0,.05),7,.6,WARM);fill(F2,(80.9,-.7,.5),(80,0,.05),3.5,.4,'#eaf2ff');F4.hide_render=True;water(t)
         q=sm((t-37.20)/.50);bt=sm((t-37.84)/.08);ch=(t>37.92);CL.pose((80.01,.050,.008),.12,ext=.45+.65*q,lift=.010*q,nod=.02-.16*q,lid=.08+.9*(ch and .0<(t*1.1)%1<.12),jaw=.9*sm((t-37.35)/.25)*(1-bt)+ch*.40*(.5+.5*math.sin(t*14)),look=(.1,.2))
-        h=OUTC((t-36.84)/.55);GHA.location=(.048+.20*(1-h)-.014*q,-.122-.05*(1-h)+.006*q,.092+.04*(1-h)-.004*bt);GHA.rotation_euler=(0,-.20,-.50);tree(GSB,t<37.88);GRH.rotation_euler=(.10,.04*math.sin(t*2),-.30+.25*sm((t-38.1)/.5));w=t>=37.95
+        h=OUTC((t-36.84)/.55);GHA.location=(.072+.20*(1-h)-.014*q,-.108-.05*(1-h)+.010*q,.072+.04*(1-h)-.004*bt);GHA.rotation_euler=(0,-.20,-.50);tree(GSB,t<37.88);GRH.rotation_euler=(.10,.04*math.sin(t*2),-.30+.25*sm((t-38.1)/.5));w=t>=37.95
         for o in GRP.children_recursive:o.hide_render=not w
         GSH.hide_render=not w
         if w:tree(GHA,False)
@@ -120,7 +120,7 @@ if __name__=='__main__' and len(sys.argv)>1:
         os.makedirs('fr',exist_ok=True);T0=time.time();n=0
         for i in range(int(LEN*FPS)):
             t=i/FPS
-            if i%2 and 'all' not in sys.argv and not any(abs(t-c)<.06 for c in CUT[1:]+SUB+[a for a,_ in TYP]+[T_R0,T_R1,T_PING,10.86,11.24,12.14]) and not fast(t):continue
+            if i%2 and not any(abs(t-c)<.06 for c in CUT[1:]+SUB+[a for a,_ in TYP]+[T_R0,T_R1,T_PING,10.86,11.24,12.14]) and not fast(t):continue
             p=f"fr/{i:04d}.jpg"
             if not os.path.exists(p):pose(t);shoot(p,W_,H_,5);n+=1;print('F',i,n,round(time.time()-T0),flush=True)
         print('RENDERDONE',flush=True)
