@@ -1,0 +1,88 @@
+{
+ "slides": [
+  {
+   "type": "flapboard",
+   "size": "feed",
+   "img": "file:///root/vid/zones/g1b.jpg",
+   "k": "Norman's dinners tonight",
+   "k2": "🐕",
+   "fl": [
+    [
+     "KITCHEN",
+     "6:00",
+     "SERVED"
+    ],
+    [
+     "HALL",
+     "6:00",
+     "SERVED"
+    ],
+    [
+     "LIVING ROOM",
+     "6:00",
+     "SERVED"
+    ],
+    [
+     "BEDROOM",
+     "6:00",
+     "ALWAYS",
+     "#ffb45a"
+    ]
+   ],
+   "tp": 862
+  },
+  {
+   "type": "flapboard",
+   "size": "feed",
+   "k": "One message, every clock",
+   "k2": "⏰",
+   "rows": [
+    [
+     "Text Memopai in WhatsApp",
+     [
+      "me",
+      "Sunday at 10, remind me: change ALL the clocks! ⏰"
+     ]
+    ],
+    [
+     "It answers",
+     [
+      "it",
+      "Got it! ✅ Sun, 10:00."
+     ]
+    ],
+    [
+     "Sunday, 10:00: ping!",
+     [
+      "it",
+      "⏰ Change ALL the clocks!"
+     ]
+    ]
+   ],
+   "tp": 80,
+   "cta1": 1
+  },
+  {
+   "type": "flapboard",
+   "size": "feed",
+   "img": "file:///root/vid/zones/g3.jpg",
+   "k": "Norman's dinners tonight",
+   "k2": "🐕",
+   "fl": [
+    [
+     "WHOLE HOUSE",
+     "6:00",
+     "ONE"
+    ],
+    [
+     "BEDROOM",
+     "6:00",
+     "HOPING",
+     "#ffb45a"
+    ]
+   ],
+   "sg": "We left him this one.",
+   "tp": 930
+  }
+ ]
+}
