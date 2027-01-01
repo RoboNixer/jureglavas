@@ -1,0 +1,27 @@
+def ping(t,g=1):dong(t,1318,.24*g);dong(t+.13,1046,.18*g)
+def squeak(t,d,g,f0=1500,f1=2300,pan=.1):
+    m=int(d*sr);w=np.arange(m)/sr;u=w/d;f=f0+(f1-f0)*u+60*np.sin(2*np.pi*31*w);p=2*np.pi*np.cumsum(f)/sr;add((np.sin(p)+.4*np.sin(2*p))*np.sin(np.pi*u)**.6*(.7+.3*np.sin(2*np.pi*43*w)),t,g,pan)
+def crunch(t,g,pan=0):
+    for k in range(5):
+        u=t+.018*k+rng.uniform(0,.008);m=int(.03*sr);w=np.arange(m)/sr;add(bp(rng.normal(size=m),700,5200)*np.exp(-w*150),u,g*rng.uniform(.5,1),pan)
+def wind(t0,t1,g):
+    m=int((t1-t0)*sr);w=np.arange(m)/sr;x=bp(rng.normal(size=m),180,900)*(.55+.45*np.sin(2*np.pi*.37*w+1))*np.minimum(1,np.minimum(w/.3,(t1-t0-w)/.15).clip(0));add(x,t0,g)
+def rustle(t,g,pan=0):m=int(.20*sr);w=np.arange(m)/sr;add(bp(rng.normal(size=m),2200,8000)*np.sin(np.pi*w/.20)**2*(rng.random(m)>.35),t,g,pan)
+def wood(t,g,f=1.0,pan=0):m=int(.16*sr);w=np.arange(m)/sr;add(np.sin(2*np.pi*260*f*w)*np.exp(-w*42)+.6*np.sin(2*np.pi*655*f*w)*np.exp(-w*70)+.35*bp(rng.normal(size=m),600,4200)*np.exp(-w*130),t,g,pan)
+wind(0,4.8,.05);paper(.05,.25,.06);squeak(1.1,.18,.006);paper(1.75,.22,.05);swish(2.50,.85,.12,-.3);wood(3.45,.14,.9,-.2);crunch(3.48,.10)
+bird(5.1,3,.03);[wood(u,.05,1.6,.3) for u in(5.25,5.48,5.9)];wood(6.58,.20,.9);[(rustle(6.95+k*.39,.05,-.1-.15*k),wood(7.0+k*.39,.06,1.2,-.1-.15*k)) for k in range(4)];pop(7.52,760)
+wood(8.95,.26,.8);wood(9.10,.10,.85);buzz(8.98,.42);ring(8.98,2,.07);buzz(9.98,.34)
+for i,t in enumerate((10.46,11.50,12.56)):[squeak(t+.08+k*.26,.17,.014,1250+120*i,1650+120*i) for k in range(3)];wood(t+.02,.08,1.5)
+swish(13.52,.18,.05);pop(15.12,420);pop(15.24,360);rustle(13.9,.03)
+for k in range(5):stretch(17.0+k*.20,.24,.020,260+40*k,520+60*k)
+[plop(17.75+k*.085,620+55*k,.10) for k in range(8)];bird(18.3,2,.03)
+click(19.06,.35);m_=int(1.45*sr);add(bp(rng.normal(size=m_),900,3000)*(.5+.5*np.sign(np.sin(2*np.pi*3.1*np.arange(m_)/sr))),19.12,.012)
+swish(20.70,.2,.05);wind(20.8,28.1,.055);bird(22.0,2,.016);swish(24.16,.14,.03);swish(24.8,.14,.03);swish(25.42,.14,.03)
+for k in range(17):tick(29.42+k*.125+rng.uniform(-.015,.015),.085)
+swish(31.52,.12,.05);pop(31.62,740);pop(32.22,880);pop(32.33,1175);swish(29.24,.14,.04)
+buzz(33.87,.40);ping(33.88,1.15)
+for k in range(6):wood(34.58+k*.385,.20,.85+.05*k,(-.2,.2)[k%2]);crunch(34.60+k*.385,.06)
+paper(36.95,.3,.07);wind(36.9,42.6,.03);paper(39.3,.2,.04);crunch(40.5,.07);crunch(40.95,.05)
+for t in(42.70,42.98,43.26):swish(t-.05,.14,.05)
+bird(43.5,3,.03);bird(45.2,3,.03,3100,-.3)
+[wood(48.14+.11*k,.07,1.3) for k in range(3)];wood(48.38,.18,.9,.1);[(rustle(48.75+k*.34,.05,.1+.15*k),wood(48.8+k*.34,.07,1.2,.1+.15*k)) for k in range(4)];pop(49.02,760);paper(49.1,.2,.03)
