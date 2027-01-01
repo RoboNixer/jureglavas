@@ -107,7 +107,7 @@ if __name__=='__main__' and len(sys.argv)>1:
     elif sys.argv[1]=='render':
         os.makedirs('fr',exist_ok=True);T0=time.time();n=0
         for i in range(int(LEN*FPS)):
-            if 'all' not in sys.argv and i%2:continue
+            if not set(sys.argv)&{'all','sub'} and i%2:continue
             if 'sub' in sys.argv and max(k for k,q in enumerate(CUT) if i/FPS>=q-1e-6) in(5,6,7,9,11,12,13,16,17):continue
             p=f"fr/{i:04d}.jpg"
             if not os.path.exists(p):pose(i/FPS);shoot(p,W_,H_,5);n+=1;print('F',i,n,round(time.time()-T0),flush=True)
