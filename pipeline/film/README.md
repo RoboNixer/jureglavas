@@ -1,4 +1,5 @@
 # FILM style = THE ONLY VIDEO STYLE (owner, 2026-12-29 02:47: "From now on all videos should be in this profesional style")
+**Owner, 2027-01-02: 15-20 s, Memopai by second 6, natural everyday cases between people (one forgot, the others say 'just text Memopai!'). See the top of RUNBOOK.md. It overrides every longer length below.**
 Every English Memopai reel, every slot, every series. Cartoons (`pipeline/pro` kits, look3, low-poly, Gary, puppets) are retired for video. Model films: `cake/mums_birthday_cake.mp4` (best structure) and `phone/the_phone.mp4` (approved look). Rejected: `test_rose_and_frank.mp4` (dolls + TTS dialogue).
 
 ## How a run makes one film (0 Higgsfield credits)
