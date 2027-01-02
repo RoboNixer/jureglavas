@@ -114,9 +114,9 @@ def thought(im,lines,cx,cy,a,life,sx,sy):   # a thought cloud; small puffs run t
     sh=l.getchannel('A').filter(ImageFilter.GaussianBlur(16)).point(lambda v:int(v*.45));im.paste((30,10,10),(0,10),sh);im.paste(l,(0,0),l);d=ImageDraw.Draw(im)
     for i,q in enumerate(lines):d.text((cx,cy+(i-(len(lines)-1)/2)*74*k),q,font=f,fill='#3a1230',anchor='mm')
 def over(im,t,s):
-    if s==9:talkd(im,'Hello?',560,470,t-15.30,1.15,-40)
+    if s==9:talkd(im,'Hello?',600,545,t-15.30,1.15,-40)
     if s==13:talkd(im,'The HEDGE!',620,700,t-23.98,1.02,40,-130)
-    if s==22:talkd(im,"He's got a BUM!",660,790,t-39.05,1.45,-20)
+    if s==22:talkd(im,'A BUM!!',715,800,t-39.05,1.45,-110)
 def sm_(u):u=min(1,max(0,u));return u*u*(3-2*u)
 def shadowtext2(im,s,x,y,f,fill,a):
     w=f.getlength(s);l=Image.new('RGBA',im.size);d=ImageDraw.Draw(l);d.rounded_rectangle((x-w/2-24,y,x+w/2+24,y+f.size+18),34,fill=(16,26,66,int(225*a)));d.text((x-w/2,y+4),s,font=f,fill=(*ImageColor.getrgb(fill),int(255*a)));im.paste(l,(0,0),l)
