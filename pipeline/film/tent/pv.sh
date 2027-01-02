@@ -1,0 +1,2 @@
+cd ~/vid/tent; python3 mkset.py; rm -rf p_[0-9]* c_[0-9]* pv; mkdir pv; python3 -W ignore film.py test $1 ${2:-.5} 2>&1 | grep -E "Error|line [0-9]+,|^T " | grep -v CUEW
+for f in $(ls p_[0-9]*.jpg | grep -v m.jpg); do t=${f#p_}; t=${t%.jpg}; n=$(python3 -c "print('%04d'%int(float('$t')*24+1e-6))"); cp $f pv/$n.jpg; [ -f ${f%.jpg}m.jpg ] && cp ${f%.jpg}m.jpg pv/${n}m.jpg; done; FD=pv python3 comp.py $1 2>&1 | tail -3; python3 sheet.py ${3:-4} c_[0-9]*.jpg
